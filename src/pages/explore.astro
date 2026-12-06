@@ -72,16 +72,7 @@ const beforeAi = Math.max(...d.aiShare.slice(0, d.wikiYears.indexOf(2022) + 1));
 	</section>
 
 	<section class="start-topic">
-		<h3>3. מה המליצו המנחים? קטלוג הקישורים</h3>
-		<p>
-			בהערות הפרקים יש {s.links.toLocaleString('en-US')} קישורים. הם מסודרים לפי פרק, זמן ומי המליץ.
-			אלה הריפוזיטוריז של GitHub שהופיעו הכי הרבה פעמים:
-		</p>
-		<Fragment set:html={hbars('ריפוזיטוריז של GitHub שהופיעו הכי הרבה פעמים', d.topRepos, SERIES[1])} />
-	</section>
-
-	<section class="start-topic">
-		<h3>4. שאלה על כל השנים</h3>
+		<h3>3. שאלה על כל השנים</h3>
 		<p>עוזר AI עם הסקיל יכול לענות על שאלות כמו אלה, עם קישור לפרק ולדקה:</p>
 		<ul>
 			<li>״מה אמרו בפודקאסט על Vendor Lock-in, ובאיזה פרק?״</li>
@@ -93,13 +84,13 @@ const beforeAi = Math.max(...d.aiShare.slice(0, d.wikiYears.indexOf(2022) + 1));
 	<h2 class="section-title">גרפים: מה דיברנו עליו</h2>
 
 	<section class="start-topic">
-		<h3>5. כמה פרקים יש בכל שנה, לפי סוג</h3>
+		<h3>4. כמה פרקים יש בכל שנה, לפי סוג</h3>
 		<Fragment set:html={stackedBars('מספר הפרקים בכל שנה לפי סוג', d.years, d.perYear.map((p, i) => ({ ...p, color: SERIES[i] })))} />
 		<p class="ex-note">לא כולל {s.summitAudio} פוסטים של הקלטות מכנס Summit. הם גם בארכיון, אבל הם לא פרקי פודקאסט.</p>
 	</section>
 
 	<section class="start-topic">
-		<h3>6. עליית ה-AI, בפודקאסט ובכנס</h3>
+		<h3>5. עליית ה-AI, בפודקאסט ובכנס</h3>
 		<p>
 			בשנת {bestYear}, {best}% מהפרקים בוויקי עסקו ב-AI וב-LLMs.
 			עד 2022 זה לא עבר {beforeAi}% בשנה. הקו הכתום הוא הכנס Reversim Summit, לפי אותו כלל על {d.summitTalks} הרצאות.
@@ -115,29 +106,28 @@ const beforeAi = Math.max(...d.aiShare.slice(0, d.wikiYears.indexOf(2022) + 1));
 	</section>
 
 	<section class="start-topic">
-		<h3>7. נושאים לפי שנה</h3>
+		<h3>6. נושאים לפי שנה</h3>
 		<p>אחוז הפרקים של כל שנה שעוסקים בכל נושא. פרק יכול להיות בכמה נושאים. הצבע הכהה יותר הוא אחוז גבוה יותר.</p>
 		<Fragment set:html={heat('אחוז הפרקים בכל נושא, לפי שנה', d.years, d.topicRows, { max: 100, fmt: (n) => `${n}%` })} />
 	</section>
 
 	<section class="start-topic">
-		<h3>8. טכנולוגיות באות והולכות</h3>
+		<h3>7. טכנולוגיות באות והולכות</h3>
 		<p>מספר הפרקים בכל שנה שדנים בטכנולוגיה (לפי הוויקי). שורת הסיכום למטה היא מספר הפרקים בוויקי באותה שנה.</p>
 		<Fragment set:html={heat('מספר הפרקים בכל שנה שמזכירים כל טכנולוגיה', d.wikiYears, [...d.techRows, { label: 'סך הפרקים בוויקי', values: d.wikiN }], { max: 12 })} />
 	</section>
 
 	<section class="start-topic">
-		<h3>9. אורך הפרק הממוצע</h3>
+		<h3>8. אורך הפרק הממוצע</h3>
 		<Fragment set:html={lines('אורך הפרק הממוצע בדקות, לפי שנה', d.years, [{ name: 'דקות', color: SERIES[0], values: d.avgLen }], { fmt: (n) => `${Math.round(n)}` })} />
 		<p class="ex-note">שנים עם פחות משלושה פרקים עם אורך מדוד לא מופיעות.</p>
 	</section>
 
 	<section class="start-topic">
-		<h3>10. מי מוזכר ומי חוזר</h3>
+		<h3>9. מה מוזכר הכי הרבה</h3>
 		<div class="ex-cols">
 			<div><h4>החברות שהוזכרו בהכי הרבה פרקים</h4><Fragment set:html={hbars('החברות שהוזכרו בהכי הרבה פרקים', d.topCompanies)} /></div>
 			<div><h4>הטכנולוגיות שהוזכרו בהכי הרבה פרקים</h4><Fragment set:html={hbars('הטכנולוגיות שהוזכרו בהכי הרבה פרקים', d.topTechs, SERIES[2])} /></div>
-			<div><h4>האורחים שחזרו הכי הרבה פעמים</h4><Fragment set:html={hbars('האורחים שחזרו הכי הרבה פעמים', d.topGuests, SERIES[3])} /></div>
 			<div><h4>האתרים שאליהם הקישו הכי הרבה</h4><Fragment set:html={hbars('האתרים שאליהם הקישו הכי הרבה בהערות הפרקים', d.topDomains, SERIES[1])} /></div>
 		</div>
 		<p class="ex-note">החברות והטכנולוגיות הן לפי הוויקי, שנכתב אוטומטית ממקורות הפרק ובדוק מול הטקסט. אותה חברה עשויה להופיע בכמה כתיבות.</p>

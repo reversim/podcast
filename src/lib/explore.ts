@@ -77,25 +77,11 @@ export async function exploreData() {
 	const dom = new Map<string, number>();
 	for (const l of links) dom.set(l.domain.replace(/^www\./, ''), (dom.get(l.domain.replace(/^www\./, '')) ?? 0) + 1);
 	const topDomains = [...dom.entries()].sort((a, b) => b[1] - a[1]).slice(0, 12).map(([label, value]) => ({ label, value }));
-	const repo = new Map<string, number>();
-	// github.com/features, /orgs, /topics and similar are product pages, not repositories.
-	const NOT_OWNER = new Set(['features', 'orgs', 'topics', 'sponsors', 'about', 'pricing', 'marketplace', 'apps', 'settings', 'enterprise', 'collections', 'trending', 'explore', 'login', 'join', 'security', 'customer-stories', 'readme', 'resources', 'solutions']);
-	for (const l of links) {
-		const m = l.url.match(/^https?:\/\/(?:www\.)?github\.com\/([^/?#]+\/[^/?#]+)/i);
-		if (m && !NOT_OWNER.has(m[1].split('/')[0].toLowerCase())) { const k = m[1].replace(/\.git$/, ''); repo.set(k, (repo.get(k) ?? 0) + 1); }
-	}
-	const topRepos = [...repo.entries()].sort((a, b) => b[1] - a[1]).slice(0, 8).map(([label, value]) => ({ label, value }));
 
-	// 7. Recurring guests
-	const guests = new Map<string, { name: string; n: number }>();
-	for (const p of eps) for (const g of catalog[p.id]?.guests ?? []) {
-		const key = (g.name_en || g.name_he).toLowerCase();
-		const r = guests.get(key) ?? { name: g.name_en || g.name_he, n: 0 };
-		r.n++;
-		guests.set(key, r);
-	}
-	const topGuests = [...guests.values()].sort((a, b) => b.n - a.n).slice(0, 12).map((g) => ({ label: g.name, value: g.n }));
-	const uniqueGuests = guests.size;
+	// 7. Guests (the number of different guests for the tile)
+	const guestNames = new Set<string>();
+	for (const p of eps) for (const g of catalog[p.id]?.guests ?? []) guestNames.add((g.name_en || g.name_he).toLowerCase());
+	const uniqueGuests = guestNames.size;
 
 	// 8. Search examples: in how many transcripts does a word appear
 	const withTranscript = eps.filter((p) => getTranscript(p.id).length);
@@ -117,7 +103,7 @@ export async function exploreData() {
 			episodes: eps.length, years: years.length, firstYear: years[0], hours, guests: uniqueGuests, transcripts: withTranscript.length,
 			links: links.length, summitAudio, wikiEntries: wiki.length,
 		},
-		years, perYear, avgLen, topicRows, wikiYears, wikiN, aiShare, summitAi, techRows, topCompanies, topTechs, topDomains, topRepos, topGuests, search, jump,
+		years, perYear, avgLen, topicRows, wikiYears, wikiN, aiShare, summitAi, techRows, topCompanies, topTechs, topDomains, search, jump,
 		summitTalks: Object.values(sy).reduce((a, v) => a + v.talks, 0),
 	};
 }
