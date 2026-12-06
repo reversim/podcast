@@ -174,7 +174,9 @@ function parseArgs() {
 // Pricing per 1M tokens — source: https://ai.google.dev/gemini-api/docs/pricing
 // Audio input: 25 tokens/second (e.g. 90-min episode = 135k tokens = ~$0.27)
 // Long context (>200k tokens): $4.00 in / $18.00 out
-const GEMINI_MODEL = 'gemini-3.1-pro-preview';
+// Flash instead of Pro (decided 2026-12-06): transcripts at near-Pro quality for a fraction of the price.
+// Set POST_PRODUCTION_MODEL to use another model.
+const GEMINI_MODEL = process.env.POST_PRODUCTION_MODEL || 'gemini-3.8-flash';
 
 // Constant bit rate: players calculate the duration and the seek position exactly (VBR files can show both wrong).
 const MP3_ENCODE = '-c:a libmp3lame -b:a 128k';
@@ -184,6 +186,7 @@ const MP3_SCALE_FIX = 'volume=1.0526';
 const SHOW_NAME = 'רברס עם פלטפורמה';
 const SHOW_COVER = join(REPO_ROOT, 'public/podcast-cover.png');
 const GEMINI_PRICING = {
+  'gemini-3.8-flash':      { inputPerM: 0.75, outputPerM: 3.75  }, // standard price; doubles on 2027-01-01
   'gemini-3.1-pro-preview': { inputPerM: 2.00, outputPerM: 12.00 },
   'gemini-3-pro-preview':  { inputPerM: 2.00, outputPerM: 12.00 },
   'gemini-2.5-pro-preview': { inputPerM: 2.00, outputPerM: 12.00 },
