@@ -1,0 +1,185 @@
+---
+// Explore: what you can do with the archive, from a simple search to charts. Every number is computed at build time.
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { exploreData } from '../lib/explore';
+import { stackedBars, lines, heat, hbars, SERIES } from '../lib/charts';
+import { withBase } from '../lib/urls';
+
+const d = await exploreData();
+const s = d.stats;
+const lastYear = d.years[d.years.length - 1];
+const skillUrl = 'https://www.reversim.com/skills/podcast/SKILL.md';
+const best = d.aiShare.length ? Math.max(...d.aiShare) : 0;
+const bestYear = d.wikiYears[d.aiShare.indexOf(best)];
+const beforeAi = Math.max(...d.aiShare.slice(0, d.wikiYears.indexOf(2022) + 1));
+---
+
+<BaseLayout title="חקר הארכיון: מה אפשר לעשות עם כל הפרקים | רברס עם פלטפורמה" description={`${s.episodes} פרקים, ${s.hours} שעות הקלטה ו-${s.transcripts} תמלולים. חיפוש, שאלות לעוזר AI וגרפים על מה דיברנו מאז ${s.firstYear}.`}>
+	<h1 class="section-title">מה אפשר לעשות עם {s.years} שנים של פרקים?</h1>
+	<p class="index-note">
+		התמלולים, התקצירים והגרפים בעמוד הזה נוצרו אוטומטית על ידי מודלי שפה. ייתכנו בהם שגיאות.
+		כדאי לבדוק מול הפרק לפני שמצטטים. כל המספרים כאן מחושבים בזמן הבנייה מנתוני האתר.
+	</p>
+
+	<div class="ex-stats">
+		<div><b>{s.episodes}</b><span>פרקים</span></div>
+		<div><b>{s.hours}</b><span>שעות הקלטה מדודות</span></div>
+		<div><b>{s.transcripts}</b><span>תמלולים</span></div>
+		<div><b>{s.guests}</b><span>אורחות ואורחים</span></div>
+		<div><b>{s.links.toLocaleString('en-US')}</b><span>קישורים מהערות הפרקים</span></div>
+		<div><b>{s.firstYear}–{lastYear}</b><span>שנים</span></div>
+	</div>
+	<p>
+		לארכיון שלוש שכבות: <b>תמלולים</b> (טקסט מלא עם זמנים, ל-{s.transcripts} פרקים),
+		<a href={withBase('/wiki.html')}><b>ויקי</b></a> (תקציר, נקודות מרכזיות וטכנולוגיות לכל אחד מ-{s.wikiEntries} פרקים),
+		ו<a href={withBase('/skills/podcast/SKILL.md')}><b>סקיל לסוכן</b></a> (קובץ אחד שמלמד עוזר AI להשתמש בשתיים הראשונות).
+	</p>
+
+	<section class="start-topic">
+		<h2 class="section-title">תנו את הארכיון לעוזר ה-AI שלכם</h2>
+		<p>אפשר להדביק את זה בכל עוזר שקורא דפי אינטרנט (Claude, ChatGPT, Gemini, Cursor ועוד):</p>
+		<pre class="code-block"><code>Read {skillUrl} and use it to answer:
+&lt;your question&gt;</code></pre>
+		<p>
+			עוזרים שתומכים ב-MCP יכולים גם להתחבר ישירות: <a href={withBase('/mcp.html')}>הוראות חיבור</a>.
+			להרצאות מכנס Reversim Summit יש ארכיון משלו: <a href="https://summit.reversim.com/explore/" target="_blank" rel="noreferrer noopener">summit.reversim.com/explore</a>.
+		</p>
+	</section>
+
+	<h2 class="section-title">הדוגמאות, מהפשוטה למתקדמת</h2>
+
+	<section class="start-topic">
+		<h3>1. חיפוש במילים</h3>
+		<p>תיבת החיפוש בראש האתר מחפשת בכל הטקסט. התמלולים בעברית, אבל שמות הטכנולוגיות נאמרים בשתי הכתיבות, ולכן כדאי לחפש בשתיהן:</p>
+		<ul>
+			<li><bdi dir="ltr">kafka</bdi> מופיע ב-{d.search.kafka} תמלולים. <bdi>קפקא</bdi> מופיע ב-{d.search.kafkaHe}.</li>
+			<li><bdi dir="ltr">kubernetes</bdi> מופיע ב-{d.search.k8s} תמלולים. <bdi>קוברנטיס</bdi> מופיע ב-{d.search.k8sHe}.</li>
+			<li><bdi>חוב טכני</bdi> מופיע ב-{d.search.debt} תמלולים. <bdi dir="ltr">LLM</bdi> מופיע ב-{d.search.llm}.</li>
+		</ul>
+		<p class="ex-note">הספירה היא של פרקים שמילה מופיעה בתמלול שלהם, מתוך {s.transcripts} פרקים עם תמלול.</p>
+	</section>
+
+	<section class="start-topic">
+		<h3>2. קפיצה לדקה המדויקת</h3>
+		<p>לכל נקודה מרכזית בוויקי יש קישור לדקה בפרק. לדוגמה, מהפרק האחרון עם תמלול:</p>
+		{d.jump && (
+			<blockquote class="ex-quote">
+				<a href={withBase(d.jump.url)} dir="ltr">{d.jump.time}</a> · {d.jump.point}
+				<footer>{d.jump.label}</footer>
+			</blockquote>
+		)}
+		<p>עוזר AI שקרא את הסקיל מצטט כך את הפרק והדקה, בלי שתחפשו אותם בעצמכם.</p>
+	</section>
+
+	<section class="start-topic">
+		<h3>3. מה המליצו המנחים? קטלוג הקישורים</h3>
+		<p>
+			בהערות הפרקים יש {s.links.toLocaleString('en-US')} קישורים. הם מסודרים לפי פרק, זמן ומי המליץ.
+			אלה הריפוזיטוריז של GitHub שהופיעו הכי הרבה פעמים:
+		</p>
+		<Fragment set:html={hbars('ריפוזיטוריז של GitHub שהופיעו הכי הרבה פעמים', d.topRepos, SERIES[1])} />
+	</section>
+
+	<section class="start-topic">
+		<h3>4. שאלה על כל השנים</h3>
+		<p>עוזר AI עם הסקיל יכול לענות על שאלות כמו אלה, עם קישור לפרק ולדקה:</p>
+		<ul>
+			<li>״מה אמרו בפודקאסט על Vendor Lock-in, ובאיזה פרק?״</li>
+			<li>״אילו חברות הוזכרו הכי הרבה בפרקי Carburetor?״</li>
+			<li>״איך השתנו הדעות על Microservices מ-2014 עד היום?״</li>
+		</ul>
+	</section>
+
+	<h2 class="section-title">גרפים: מה דיברנו עליו</h2>
+
+	<section class="start-topic">
+		<h3>5. כמה פרקים יש בכל שנה, לפי סוג</h3>
+		<Fragment set:html={stackedBars('מספר הפרקים בכל שנה לפי סוג', d.years, d.perYear.map((p, i) => ({ ...p, color: SERIES[i] })))} />
+		<p class="ex-note">לא כולל {s.summitAudio} פוסטים של הקלטות מכנס Summit. הם גם בארכיון, אבל הם לא פרקי פודקאסט.</p>
+	</section>
+
+	<section class="start-topic">
+		<h3>6. עליית ה-AI, בפודקאסט ובכנס</h3>
+		<p>
+			בשנת {bestYear}, {best}% מהפרקים בוויקי עסקו ב-AI וב-LLMs.
+			עד 2022 זה לא עבר {beforeAi}% בשנה. הקו הכתום הוא הכנס Reversim Summit, לפי אותו כלל על {d.summitTalks} הרצאות.
+		</p>
+		<Fragment set:html={lines('שיעור הפרקים וההרצאות על AI ו-LLMs בכל שנה', d.wikiYears, [
+			{ name: 'פרקי הפודקאסט', color: SERIES[0], values: d.aiShare },
+			{ name: 'הרצאות Summit', color: SERIES[1], values: d.summitAi },
+		], { yMax: 100, fmt: (n) => `${Math.round(n)}%` })} />
+		<p class="ex-note">
+			הכלל: פרק או הרצאה נספרים אם אחת מהתגיות, הטכנולוגיות או הכלים שלהם כוללת מילה כמו AI, LLM, GPT, Claude, Copilot, RAG או MCP.
+			לכנס אין הרצאות ב-2023. הנתונים של הכנס מ-<a href="https://summit.reversim.com/wiki/talks.jsonl" target="_blank" rel="noreferrer noopener" dir="ltr">talks.jsonl</a>.
+		</p>
+	</section>
+
+	<section class="start-topic">
+		<h3>7. נושאים לפי שנה</h3>
+		<p>אחוז הפרקים של כל שנה שעוסקים בכל נושא. פרק יכול להיות בכמה נושאים. הצבע הכהה יותר הוא אחוז גבוה יותר.</p>
+		<Fragment set:html={heat('אחוז הפרקים בכל נושא, לפי שנה', d.years, d.topicRows, { max: 100, fmt: (n) => `${n}%` })} />
+	</section>
+
+	<section class="start-topic">
+		<h3>8. טכנולוגיות באות והולכות</h3>
+		<p>מספר הפרקים בכל שנה שדנים בטכנולוגיה (לפי הוויקי). שורת הסיכום למטה היא מספר הפרקים בוויקי באותה שנה.</p>
+		<Fragment set:html={heat('מספר הפרקים בכל שנה שמזכירים כל טכנולוגיה', d.wikiYears, [...d.techRows, { label: 'סך הפרקים בוויקי', values: d.wikiN }], { max: 12 })} />
+	</section>
+
+	<section class="start-topic">
+		<h3>9. אורך הפרק הממוצע</h3>
+		<Fragment set:html={lines('אורך הפרק הממוצע בדקות, לפי שנה', d.years, [{ name: 'דקות', color: SERIES[0], values: d.avgLen }], { fmt: (n) => `${Math.round(n)}` })} />
+		<p class="ex-note">שנים עם פחות משלושה פרקים עם אורך מדוד לא מופיעות.</p>
+	</section>
+
+	<section class="start-topic">
+		<h3>10. מי מוזכר ומי חוזר</h3>
+		<div class="ex-cols">
+			<div><h4>החברות שהוזכרו בהכי הרבה פרקים</h4><Fragment set:html={hbars('החברות שהוזכרו בהכי הרבה פרקים', d.topCompanies)} /></div>
+			<div><h4>הטכנולוגיות שהוזכרו בהכי הרבה פרקים</h4><Fragment set:html={hbars('הטכנולוגיות שהוזכרו בהכי הרבה פרקים', d.topTechs, SERIES[2])} /></div>
+			<div><h4>האורחים שחזרו הכי הרבה פעמים</h4><Fragment set:html={hbars('האורחים שחזרו הכי הרבה פעמים', d.topGuests, SERIES[3])} /></div>
+			<div><h4>האתרים שאליהם הקישו הכי הרבה</h4><Fragment set:html={hbars('האתרים שאליהם הקישו הכי הרבה בהערות הפרקים', d.topDomains, SERIES[1])} /></div>
+		</div>
+		<p class="ex-note">החברות והטכנולוגיות הן לפי הוויקי, שנכתב אוטומטית ממקורות הפרק ובדוק מול הטקסט. אותה חברה עשויה להופיע בכמה כתיבות.</p>
+	</section>
+
+	<section class="start-topic">
+		<h3>הנתונים עצמם</h3>
+		<ul>
+			<li><a href={withBase('/episodes.jsonl')}><code>/episodes.jsonl</code></a>: רשומה לכל פרק עם תקציר, תגיות, טכנולוגיות וחברות. השדות יציבים.</li>
+			<li><a href={withBase('/wiki.html')}>הוויקי</a>: עמוד ועותק Markdown לכל פרק (מוסיפים <code>.md</code> לכתובת).</li>
+			<li><a href={withBase('/llms.txt')}><code>/llms.txt</code></a>: נקודת הכניסה לסוכנים.</li>
+		</ul>
+	</section>
+</BaseLayout>
+
+<style is:global>
+	.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+	.ex-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 0.8rem; margin: 1.2rem 0; }
+	.ex-stats div { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 0.8rem 1rem; display: flex; flex-direction: column; }
+	.ex-stats b { font-size: 1.7rem; line-height: 1.2; color: var(--accent-strong); }
+	.ex-stats span { color: var(--muted); font-size: 0.9rem; }
+	.ex-note { color: var(--muted); font-size: 0.9rem; }
+	.ex-quote { margin: 1rem 0; padding: 0.7rem 1rem; border-inline-start: 4px solid var(--accent); background: var(--surface-muted); border-radius: 8px; }
+	.ex-quote footer { color: var(--muted); font-size: 0.9rem; margin-top: 0.3rem; }
+	.ex-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; }
+	.ex-cols h4 { margin: 0 0 0.4rem; }
+	.ch { margin: 0.8rem 0; }
+	.ch-svg { width: 100%; height: auto; display: block; }
+	.ch-grid { stroke: var(--line); stroke-width: 1; }
+	.ch-tick { fill: var(--muted); font-size: 11px; }
+	.ch-legend { list-style: none; display: flex; flex-wrap: wrap; gap: 0.4rem 1.1rem; padding: 0; margin: 0 0 0.4rem; font-size: 0.9rem; }
+	.ch-key { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-inline-end: 0.35rem; }
+	.ch-scroll { overflow-x: auto; }
+	.ch table { border-collapse: collapse; font-size: 0.85rem; width: 100%; }
+	.ch th, .ch td { padding: 0.25rem 0.45rem; text-align: center; border: 1px solid var(--line); white-space: nowrap; }
+	.ch th[scope='row'] { text-align: start; font-weight: 600; background: var(--surface); }
+	.ch-heat td { min-width: 2.1rem; }
+	.ch-heat th[scope='row'] { min-width: 13rem; max-width: 16rem; white-space: normal; direction: rtl; text-align: right; position: sticky; left: 0; }
+	.ch-data summary { cursor: pointer; color: var(--accent-strong); margin: 0.4rem 0; }
+	.ch-bars ol { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.3rem; }
+	.ch-bars li { display: grid; grid-template-columns: minmax(7rem, 11rem) 1fr 3rem; gap: 0.6rem; align-items: center; font-size: 0.9rem; }
+	.ch-bar-track { background: var(--surface-muted); border-radius: 4px; height: 12px; overflow: hidden; }
+	.ch-bar { display: block; height: 100%; border-radius: 4px; }
+	.ch-bar-value { text-align: end; font-variant-numeric: tabular-nums; }
+</style>

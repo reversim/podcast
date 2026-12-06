@@ -15,6 +15,8 @@ export async function GET({ site }: { site: URL }) {
 		{ loc: '/guests.html' },
 		{ loc: '/companies.html' },
 		{ loc: '/summit-talks.html' },
+		{ loc: '/explore.html' },
+		{ loc: '/wiki.html' },
 		{ loc: '/mcp.html' },
 		{ loc: '/share-guide.html' },
 		...Object.keys(TOPIC_LABELS).map((topic) => ({ loc: `/topics/${topic}.html` })),
