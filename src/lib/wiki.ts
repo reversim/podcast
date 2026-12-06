@@ -29,15 +29,15 @@ export interface WikiEpisode {
 }
 
 const files = import.meta.glob('../../wiki/data/episodes/*.json', { eager: true, import: 'default' }) as Record<string, WikiRecord>;
-const records = new Map<string, WikiRecord>(Object.values(files).map((r) => [r.id.toLowerCase().replace(/\.html$/, ''), r]));
+const records = new Map<string, WikiRecord>(Object.values(files).map((r) => [r.id.toLowerCase().replace(/\./g, ''), r]));
 
 export async function wikiEpisodes(): Promise<WikiEpisode[]> {
 	const posts = await getAllPosts();
 	const out: WikiEpisode[] = [];
 	for (const post of posts) {
-		const rec = records.get(post.id.toLowerCase().replace(/\.html$/, ''));
+		const rec = records.get(post.id.toLowerCase().replace(/\./g, ''));
 		if (!rec) continue;
-		out.push({ rec, post, path: getPostPath(post), year: post.data.date.getFullYear(), slug: post.id.toLowerCase().replace(/\.html$/, '') });
+		out.push({ rec, post, path: getPostPath(post), year: post.data.date.getFullYear(), slug: post.id.toLowerCase().replace(/\./g, '') });
 	}
 	return out;
 }
