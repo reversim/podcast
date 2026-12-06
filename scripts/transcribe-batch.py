@@ -18,7 +18,7 @@ ROOT = Path(__file__).resolve().parent.parent
 POSTS = ROOT / "src/content/posts"
 import os
 MODEL = os.environ.get("TRANSCRIBE_MODEL", "gemini-3.5-flash-lite")
-PRICE_IN, PRICE_OUT, PRICE_AUDIO_IN = 0.30, 2.50, 0.30  # USD per 1M tokens, standard tier; Batch is half. Check against the price page before a big run.
+PRICE_IN, PRICE_OUT = (0.75, 3.75) if "3.8-flash" in MODEL else (0.30, 2.50)  # USD per 1M tokens, standard tier. Batch is half. 3.8-flash: intro price until 2026-12-31 (x2 after). Check the price page before a big run.
 BATCH = 0.5
 MAX_DRIFT = 90  # seconds between the last timestamp and the audio end
 
@@ -77,31 +77,50 @@ def split(mp3, out, post, minutes):
     return parts
 
 
-def submit(a):
-    from google.genai import types
-    cl = client()
-    out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
-    state = json.loads((out / "batch.json").read_text()) if (out / "batch.json").exists() else {"items": {}, "posts": {}}
-    reqs = []
-    for post in a.ids:
-        m = front(post)
-        mp3 = out / f"{post}.mp3"
+def prepare(cl, types, out, post, minutes):
+    """Download one episode, cut it, upload the parts. Returns (post_info, items, requests) or None. Deletes the local audio."""
+    m = front(post)
+    mp3 = out / f"{post}.mp3"
+    try:
         if not mp3.exists():
             req = urllib.request.Request(m["audio"], headers={"user-agent": "reversim-transcribe-batch/1.0 (bot)"})
-            mp3.write_bytes(urllib.request.urlopen(req, timeout=120).read())
-        parts = split(mp3, out, post, a.chunk_min)
-        state["posts"][post] = {"seconds": dur_of(mp3), "parts": len(parts)}
+            mp3.write_bytes(urllib.request.urlopen(req, timeout=180).read())
+        parts = split(mp3, out, post, minutes)
+        info = {"seconds": dur_of(mp3), "parts": len(parts)}
+        items, reqs = {}, []
         for i, (f, off) in enumerate(parts):
             key = f"{post}__{i:03d}"
             up = cl.files.upload(file=str(f), config=types.UploadFileConfig(mime_type="audio/mpeg", display_name=key))
             while up.state.name == "PROCESSING":
                 time.sleep(3); up = cl.files.get(name=up.name)
             if up.state.name != "ACTIVE":
-                print(f"✗ {key}: file state {up.state.name}"); continue
-            state["items"][key] = {"post": post, "offset": off}
+                raise RuntimeError(f"file state {up.state.name}")
+            items[key] = {"post": post, "offset": off}
             reqs.append({"key": key, "request": {"contents": [{"role": "user", "parts": [{"file_data": {"file_uri": up.uri, "mime_type": "audio/mpeg"}}, {"text": prompt(m, guests(post), (i + 1, len(parts)))}]}],
                                                   "generation_config": {"temperature": 0.0, "max_output_tokens": 16384}}})
-        print(f"uploaded {post}: {len(parts)} parts, {state['posts'][post]['seconds']/60:.0f} min")
+        return post, info, items, reqs
+    except Exception as e:  # dead URL, bad audio, upload failure: report and go on
+        print(f"✗ {post}: {e}", flush=True)
+        return None
+    finally:
+        for f in out.glob(f"{post}*.mp3"):
+            f.unlink(missing_ok=True)
+
+
+def submit(a):
+    from concurrent.futures import ThreadPoolExecutor
+    from google.genai import types
+    cl = client()
+    out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
+    state = {"items": {}, "posts": {}}
+    reqs, failed = [], []
+    with ThreadPoolExecutor(a.workers) as ex:
+        for r in ex.map(lambda post: prepare(cl, types, out, post, a.chunk_min), a.ids):
+            if not r: continue
+            post, info, items, rq = r
+            state["posts"][post] = info; state["items"].update(items); reqs += rq
+            print(f"uploaded {post}: {info['parts']} parts, {info['seconds']/60:.0f} min", flush=True)
+    state["failed"] = [p for p in a.ids if p not in state["posts"]]
     jsonl = out / "requests.jsonl"
     jsonl.write_text("\n".join(json.dumps(r) for r in reqs) + "\n")
     up = cl.files.upload(file=str(jsonl), config=types.UploadFileConfig(mime_type="jsonl", display_name="reversim-requests"))
@@ -119,20 +138,24 @@ def fmt(sec):
     return f"{sec//3600}:{sec%3600//60:02d}:{sec%60:02d}" if sec >= 3600 else f"{sec//60:02d}:{sec%60:02d}"
 
 
-def clean_part(text, offset, seconds_cap):
-    """Shift timestamps by offset. Drop a paragraph whose text was already written 2 times. Return (lines, dropped, kept)."""
+MARK = re.compile(r"\[(?:(\d+):)?(\d+):(\d\d)\]")
+
+
+def clean_part(text, offset, cap):
+    """Split the text at each [MM:SS] mark (the model sometimes puts many paragraphs on one line), shift the times by
+    `offset`, drop a paragraph whose text was already written 2 times, drop a time beyond the real length of the part.
+    Returns (lines, dropped, kept)."""
+    marks = list(MARK.finditer(text))
     seen, lines, dropped = {}, [], 0
-    for raw in text.splitlines():
-        m = TS.match(raw.strip())
-        if not m:
-            continue
+    for i, m in enumerate(marks):
+        end = marks[i + 1].start() if i + 1 < len(marks) else len(text)
+        body = text[m.end():end].strip()
         s = int(m.group(1) or 0) * 3600 + int(m.group(2)) * 60 + int(m.group(3))
-        body = m.group(4)
-        if s > seconds_cap + 30:  # a timestamp beyond the part is wrong
+        if not body or s > cap + 5:
             dropped += 1; continue
         key = re.sub(r"^\*\*[^*]*\*\*:?\s*", "", body)
         seen[key] = seen.get(key, 0) + 1
-        if seen[key] > 2 and len(key) > 12 or (lines and lines[-1][1] == body):
+        if (seen[key] > 2 and len(key) > 12) or (lines and lines[-1][1] == body):
             dropped += 1; continue
         lines.append((offset + s, body))
     return lines, dropped, len(lines)
@@ -163,10 +186,12 @@ def collect(a):
             per_post[post]["bad_parts"].append(key); continue
         u = resp.get("usageMetadata", {})
         total_in += u.get("promptTokenCount", 0); total_out += u.get("candidatesTokenCount", 0) + u.get("thoughtsTokenCount", 0)
-        lines, dropped, kept = clean_part(text, it["offset"], 660)
+        offs = sorted(v["offset"] for v in state["items"].values() if v["post"] == post) + [state["posts"][post]["seconds"]]
+        cap = offs[offs.index(it["offset"]) + 1] - it["offset"]
+        lines, dropped, kept = clean_part(text, it["offset"], cap)
         pp = per_post[post]; pp["got"] += 1
         pp["lines"] += lines; pp["dropped"] += dropped
-        if dropped > 0.2 * max(1, kept + dropped) or kept < 2:
+        if dropped > 0.2 * max(1, kept + dropped) or (kept < 2 and cap > 60):
             pp["bad_parts"].append(key)
     for post, pp in per_post.items():
         lines = sorted(pp["lines"], key=lambda x: x[0])
@@ -181,6 +206,6 @@ def collect(a):
 
 p = argparse.ArgumentParser()
 s = p.add_subparsers(dest="cmd", required=True)
-x = s.add_parser("submit"); x.add_argument("--out", required=True); x.add_argument("--chunk-min", type=int, default=10); x.add_argument("ids", nargs="+"); x.set_defaults(f=submit)
+x = s.add_parser("submit"); x.add_argument("--out", required=True); x.add_argument("--chunk-min", type=int, default=10); x.add_argument("--workers", type=int, default=6); x.add_argument("ids", nargs="+"); x.set_defaults(f=submit)
 y = s.add_parser("collect"); y.add_argument("--out", required=True); y.add_argument("--wait", action="store_true"); y.set_defaults(f=collect)
 a = p.parse_args(); a.f(a)
