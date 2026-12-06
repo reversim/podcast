@@ -8,7 +8,7 @@ export interface Env {
 }
 
 const PROTOCOL = '2025-06-18';
-const SERVER = { name: 'reversim-podcast', title: 'רברס עם פלטפורמה — ארכיון הפרקים', version: '1.0.0' };
+const SERVER = { name: 'reversim-podcast', title: 'רברס עם פלטפורמה — ארכיון הפרקים', version: '1.1.0' };
 const MAX_BODY = 64 * 1024;
 
 const TOOLS = [
@@ -61,6 +61,39 @@ const TOOLS = [
 		name: 'list_recent_episodes',
 		description: 'List the newest episodes, newest first.',
 		inputSchema: { type: 'object', properties: { limit: { type: 'integer', minimum: 1, maximum: 50, default: 10 } } },
+	},
+	{
+		name: 'list_topics',
+		description: 'List the 14 topics of the archive (AI, security, infrastructure and more) with the number of episodes of each.',
+		inputSchema: { type: 'object', properties: {} },
+	},
+	{
+		name: 'get_topic',
+		description: 'Get the overview of one topic: what the episodes cover, the different views they show, and the episodes to start with. The text is written by an AI from the episode summaries.',
+		inputSchema: { type: 'object', properties: { topic: { type: 'string', description: 'A topic key from list_topics, for example "security".' } }, required: ['topic'] },
+	},
+	{
+		name: 'get_guest',
+		description: 'Find a guest by name (Hebrew or English, part of a name works). Returns the episodes where the person was a guest, with company and role.',
+		inputSchema: { type: 'object', properties: { name: { type: 'string', description: 'Guest name, at least 2 characters.' } }, required: ['name'] },
+	},
+	{
+		name: 'search_links',
+		description: 'Search the links that the hosts put in the show notes (articles, GitHub repositories, videos, papers). Returns the link, its text and the episode.',
+		inputSchema: {
+			type: 'object',
+			properties: {
+				query: { type: 'string', description: 'Part of the link text or address, for example "kubernetes" or "github.com".' },
+				kind: { type: 'string', enum: ['article', 'video', 'github-repo', 'github', 'wikipedia', 'paper', 'site'], description: 'Optional: only this kind.' },
+				limit: { type: 'integer', minimum: 1, maximum: 30, default: 10 },
+			},
+			required: ['query'],
+		},
+	},
+	{
+		name: 'get_predictions',
+		description: 'Predictions that the hosts and guests made in the Carburetor episodes, with what happened. Only predictions whose status was checked and approved by the host are listed; others are not public yet.',
+		inputSchema: { type: 'object', properties: { status: { type: 'string', enum: ['came_true', 'partly', 'no', 'too_early'], description: 'Optional filter.' } } },
 	},
 ];
 
@@ -156,6 +189,51 @@ async function callTool(env: Env, name: string, args: Args): Promise<unknown> {
 		case 'list_recent_episodes': {
 			const { results } = await env.ARCHIVE.prepare('SELECT * FROM episodes ORDER BY date DESC LIMIT ?1').bind(clampInt(args.limit, 10, 1, 50)).all<Record<string, unknown>>();
 			return { episodes: results.map(brief) };
+		}
+		case 'list_topics': {
+			const { results } = await env.ARCHIVE.prepare('SELECT key, label, episodes, url FROM topics ORDER BY episodes DESC').all<Record<string, unknown>>();
+			return { topics: results };
+		}
+		case 'get_topic': {
+			const key = String(args.topic ?? '').trim().toLowerCase().slice(0, 40);
+			const r = await env.ARCHIVE.prepare('SELECT * FROM topics WHERE key = ?1').bind(key).first<Record<string, unknown>>();
+			if (!r) throw new ToolError(`No topic "${key}". Use list_topics.`);
+			return { key: r.key, label: r.label, episodes: r.episodes, url: r.url, note: 'Written by an AI from the episode summaries.', overview: r.overview, views: String(r.views || '').split('\n').filter(Boolean), start_here: JSON.parse(String(r.start_here || '[]')) };
+		}
+		case 'get_guest': {
+			const name = String(args.name ?? '').trim().slice(0, 60);
+			if ([...name].length < 2) throw new ToolError('Give at least 2 characters of the name.');
+			const like = `%${name.replace(/[%_]/g, '')}%`;
+			const { results } = await env.ARCHIVE.prepare('SELECT * FROM guests WHERE name LIKE ?1 OR name_en LIKE ?1 LIMIT 10').bind(like).all<Record<string, unknown>>();
+			const out = [];
+			for (const g of results) {
+				const ids = JSON.parse(String(g.episodes)) as string[];
+				const { results: eps } = await env.ARCHIVE.prepare(`SELECT * FROM episodes WHERE id IN (${ids.slice(0, 20).map((_, i) => `?${i + 1}`).join(',')}) ORDER BY date DESC`).bind(...ids.slice(0, 20)).all<Record<string, unknown>>();
+				out.push({ name: g.name, name_en: g.name_en || undefined, company: g.company || undefined, role: g.role || undefined, episodes: eps.map(brief) });
+			}
+			return { count: out.length, guests: out };
+		}
+		case 'search_links': {
+			const q = String(args.query ?? '').trim().slice(0, 80).replace(/[%_]/g, '');
+			if ([...q].length < 2) throw new ToolError('The query needs 2 or more characters.');
+			const like = `%${q}%`;
+			const kind = args.kind ? String(args.kind) : null;
+			const { results } = await env.ARCHIVE.prepare(
+				`SELECT l.url, l.text, l.kind, l.time, e.title, e.number, e.url AS episode_url FROM links l JOIN episodes e ON e.id = l.episode_id
+				 WHERE (l.text LIKE ?1 OR l.url LIKE ?1) AND (?2 IS NULL OR l.kind = ?2) ORDER BY e.date DESC LIMIT ?3`,
+			).bind(like, kind, clampInt(args.limit, 10, 1, 30)).all<Record<string, unknown>>();
+			return { count: results.length, links: results.map((r) => ({ url: r.url, text: r.text, kind: r.kind, episode: r.title, number: r.number, episode_url: r.episode_url })) };
+		}
+		case 'get_predictions': {
+			const status = args.status ? String(args.status) : null;
+			const { results } = await env.ARCHIVE.prepare(
+				`SELECT p.*, e.title, e.url FROM predictions p JOIN episodes e ON e.id = p.episode_id WHERE (?1 IS NULL OR p.status = ?1) ORDER BY e.date, p.n`,
+			).bind(status).all<Record<string, unknown>>();
+			return {
+				count: results.length,
+				note: results.length ? 'Statuses were checked by the host.' : 'No prediction has an approved status yet.',
+				predictions: results.map((r) => ({ episode: r.title, link: `${r.url}#t=${r.sec}`, by: r.by, prediction: r.text, about_year: r.about_year, status: r.status, evidence: r.evidence, sources: JSON.parse(String(r.sources || '[]')) })),
+			};
 		}
 		default:
 			throw new ToolError(`Unknown tool: ${name.slice(0, 60)}`);

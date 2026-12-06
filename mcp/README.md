@@ -5,7 +5,8 @@ It lets an AI assistant search what was said in the podcast and link to the exac
 
 - Runtime: one Cloudflare Worker and one D1 database (SQLite full-text search with trigram tokens). Both fit the free plan.
 - Endpoint: `POST /mcp` (Streamable HTTP, JSON responses, no sessions, no login).
-- Tools: `search_episodes`, `search_transcripts`, `get_episode`, `get_transcript`, `list_recent_episodes`.
+- Tools: `search_episodes`, `search_transcripts`, `get_episode`, `get_transcript`, `list_recent_episodes`, `list_topics`, `get_topic`, `get_guest`, `search_links`, `get_predictions`.
+  The new tables (topics, guests, links, predictions) add about 11,800 rows to the seed (no full-text index).
 
 ## Local test
 
