@@ -145,6 +145,8 @@ Notes for AI agents:
 - [Companies](${site}/companies.html): each company with its episodes
 - [Explore the archive](${site}/explore.html): examples, charts and statistics computed from the data
 - [Episode wiki](${site}/wiki.html): machine-made summary, key points and technologies for each episode; data in [episodes.jsonl](${site}/episodes.jsonl)
+- [Carburetor predictions](${site}/wiki/predictions.html): what the hosts predicted, with the minute; a status shows only after the host approved it
+- [Carburetor predictions](${site}/wiki/predictions.html): what the hosts predicted, with the minute; a status shows only after the host approved it
 - [Reversim Summit talks](${site}/summit-talks.html): conference talks by podcast guests
 - [About and contact](${site}/about.html)
 - [How to connect an AI assistant (MCP)](${site}/mcp.html)

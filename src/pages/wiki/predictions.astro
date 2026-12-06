@@ -1,0 +1,41 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { predictionEpisodes, STATUS_LABEL } from '../../lib/predictions';
+import { mmss, WIKI_NOTICE } from '../../lib/wiki';
+import { withBase } from '../../lib/urls';
+
+const eps = await predictionEpisodes();
+const all = eps.flatMap((e) => e.predictions);
+const approved = all.filter((p) => p.approved_status);
+const count = (s: string) => approved.filter((p) => p.approved_status === s).length;
+---
+
+<BaseLayout title="תחזיות Carburetor: מה חזינו ומה קרה | רברס עם פלטפורמה" description={`${all.length} תחזיות מפרקי Carburetor, עם הזמן המדויק בפרק. סטטוס מופיע אחרי בדיקה.`}>
+	<p><a href={withBase('/wiki.html')}>← הוויקי</a></p>
+	<h1 class="section-title">תחזיות Carburetor: מה חזינו ומה קרה</h1>
+	<p class="index-note">{WIKI_NOTICE} סטטוס של תחזית מופיע רק אחרי שרן תבורי בדק ואישר אותו.</p>
+	<p>
+		בפרקי Carburetor על DevOps ותשתיות, המנחים והאורח חוזים מה יקרה בשנה הקרובה.
+		כאן {all.length} תחזיות מ-{eps.length} פרקים, עם קישור לדקה שבה נאמרה כל אחת.
+		{approved.length > 0
+			? <> אושרו {approved.length}: התגשמו {count('came_true')}, חלקית {count('partly')}, לא התגשמו {count('no')}, מוקדם לדעת {count('too_early')}.</>
+			: <> עדיין לא אושר אף סטטוס.</>}
+	</p>
+	{eps.map((e) => (
+		<section class="start-topic">
+			<h2 class="section-title" dir="auto"><a href={withBase(e.url)}>{e.title}</a></h2>
+			<ul>
+				{e.predictions.map((p) => (
+					<li>
+						<a href={withBase(`${e.url}#t=${p.sec}`)} dir="ltr">{mmss(p.sec)}</a> <b dir="auto">{p.by}</b>: {p.text}
+						<span class="index-meta"> · על {p.about_year === 'unspecified' ? 'שנה לא מוגדרת' : p.about_year} · {p.approved_status ? <strong>{STATUS_LABEL[p.approved_status]}</strong> : 'טרם נבדק'}</span>
+						{p.approved_status && p.evidence && (
+							<p class="start-hook">{p.evidence} {p.sources.map((u, i) => <a href={u} target="_blank" rel="noreferrer noopener" dir="ltr">[{i + 1}]</a>)}</p>
+						)}
+					</li>
+				))}
+			</ul>
+		</section>
+	))}
+	<p><a href={withBase('/wiki/predictions.md')}>עותק Markdown</a></p>
+</BaseLayout>

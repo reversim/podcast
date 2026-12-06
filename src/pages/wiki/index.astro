@@ -21,6 +21,8 @@ const years = [...new Set(all.map((e) => e.year))].sort((a, b) => b - a);
 		<h2 class="section-title">סקירות</h2>
 		<p>סדרות: {Object.entries(series).map(([k, v], i) => <>{i > 0 && ' · '}<a href={withBase(`/wiki/series/${k}.html`)} dir="auto">{v.title}</a></>)}</p>
 		<p>נושאים: {Object.entries(TOPIC_LABELS).map(([k, v], i) => <>{i > 0 && ' · '}<a href={withBase(`/topics/${k}.html`)} dir="auto">{v}</a></>)}</p>
+		<p>עוד: <a href={withBase('/wiki/predictions.html')}>תחזיות Carburetor: מה חזינו ומה קרה</a></p>
+		<p>עוד: <a href={withBase('/wiki/predictions.html')}>תחזיות Carburetor: מה חזינו ומה קרה</a></p>
 		<p>שנים: {years.map((y, i) => <>{i > 0 && ' · '}<a href={withBase(`/wiki/years/${y}.html`)}>{y}</a></>)}</p>
 	</section>
 	<nav class="index-letters" aria-label="קפיצה לשנה">
