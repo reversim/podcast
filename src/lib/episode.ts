@@ -92,8 +92,13 @@ function vttTime(seconds: number): string {
 }
 
 /** WebVTT with speaker voice tags. A cue ends where the next one starts (maximum 30 s). */
+/** Shown as the first cue of each VTT transcript. */
+export const MACHINE_TRANSCRIPT_NOTICE = 'תמלול אוטומטי, ייתכנו בו שגיאות';
+
 export function transcriptToVtt(lines: TranscriptLine[], duration?: number): string {
 	const out = ['WEBVTT', ''];
+	// First cue: a notice that a machine made the transcript. It can overlap the first line.
+	out.push(`${vttTime(0)} --> ${vttTime(4)}`, MACHINE_TRANSCRIPT_NOTICE, '');
 	lines.forEach((line, i) => {
 		const next = lines[i + 1]?.start ?? duration ?? line.start + 10;
 		const end = Math.min(Math.max(next, line.start + 1), line.start + 30);

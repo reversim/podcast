@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { cutHtml, listDescription, formatDuration, formatTime, parseChapters, parseTime, parseTranscript, plainDescription, transcriptToVtt } from '../episode';
+import { cutHtml, listDescription, formatDuration, formatTime, parseChapters, parseTime, parseTranscript, plainDescription, transcriptToVtt, MACHINE_TRANSCRIPT_NOTICE } from '../episode';
 
 describe('time helpers', () => {
   it('parses MM:SS and H:MM:SS', () => {
@@ -45,6 +45,10 @@ describe('transcripts', () => {
     expect(vtt).toContain('00:00:00.000 --> 00:00:11.000\n<v רן>שלום המשך השורה');
     expect(vtt).toContain('<v אורי>היי &lt;b&gt; noise');
     expect(vtt).toContain('01:00:05.000 --> 01:00:10.000');
+  });
+  it('starts with a machine-transcript notice as the first cue', () => {
+    const vtt = transcriptToVtt(lines, 3610);
+    expect(vtt.startsWith(`WEBVTT\n\n00:00:00.000 --> 00:00:04.000\n${MACHINE_TRANSCRIPT_NOTICE}\n`)).toBe(true);
   });
 });
 
