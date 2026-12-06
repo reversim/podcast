@@ -10,7 +10,7 @@ import { fileURLToPath } from 'node:url';
 import { TOPICS } from './catalog.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const MODEL = process.env.START_HERE_MODEL || 'gemini-3.1-pro-preview';
+const MODEL = process.env.START_HERE_MODEL || 'gemini-3.8-flash';
 const PICKS = 6;
 const key = process.env.GEMINI_API_KEY;
 if (!key) { console.error('GEMINI_API_KEY is required'); process.exit(1); }

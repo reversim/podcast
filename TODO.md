@@ -11,7 +11,7 @@ Last update: 2026-12-06.
 - Running: retry of 28 failed transcripts (one try only, Ran's rule).
 - Next: topic, year and series synthesis pages; guest and company pages; predictions ledger (Ran approves statuses); summit joins (D13 to D15); weekly routine (D17); Explore page (D8, D9); MCP tools (D10), then `make mcp-update`.
 - Decided by Ran (2026-12-06): episodes 412 and 413 stay as they are (their audio files were a mistake; the wiki entries use the show notes only). `post-production.mjs` uses `gemini-3.8-flash`. MCP update: Ran thinks `.env` has the credentials; the `.env` token is `CLOUDFLARE_API_TOKEN`, and an earlier note says the update needs `env -u CLOUDFLARE_API_TOKEN` with Ran's wrangler login. Claude tests this when the new MCP tools are ready.
-- Open: `scripts/start-here.mjs` still uses `gemini-3.1-pro-preview` (rare script, not bulk). Ran decides if it also moves to Flash.
+- Decided by Ran (2026-12-06): `scripts/start-here.mjs` also uses `gemini-3.8-flash` now.
 
 Plan for "agent and analytics capabilities, same as Summit" (2026-12-06). Phases 1 to 4 are partly built: see "Status" below. Costs use the Summit facts: Flash-Lite Batch transcription $10.74 for 259 hours = $0.042 per hour; wiki $1.76 for 629 talks.
 Data here: 826 posts with audio; 724 files have a measured length = 473 hours (about 100 audio URLs are dead, see Declined 2026-11-14); 300 "Summit 20xx" posts (85 embed YouTube); 37 Carburetor posts.
