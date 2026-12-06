@@ -1,17 +1,51 @@
 # Open tasks, decisions and ideas
 
 Claude keeps this list. Claude shows the open items at the end of each work session until the list is empty.
-Last update: 2026-11-26.
+Last update: 2026-12-06.
 
 ## Decisions for Ran
 
-| # | Item | Status |
-|---|------|--------|
+Plan for "agent and analytics capabilities, same as Summit" (2026-12-06). Nothing is built yet. Costs use the Summit facts: Flash-Lite Batch transcription $10.74 for 259 hours = $0.042 per hour; wiki $1.76 for 629 talks.
+Data here: 826 posts with audio; 724 files have a measured length = 473 hours (about 100 audio URLs are dead, see Declined 2026-11-14); 300 "Summit 20xx" posts (85 embed YouTube); 37 Carburetor posts.
+Note: Ran declined the transcript backfill on 2026-11-13. This new request replaces that decision. Claude lists it again for a clear yes.
+
+| # | Item | Value | Cost (Gemini + work) | Depends on | Claude recommends |
+|---|------|-------|----------------------|------------|-------------------|
+| D1 | A1: Transcripts for ~510 old episodes, Flash-Lite Batch, same format and VTT. The 300 Summit audio posts are excluded (Ran, 2026-12-06: the summit repo has them) | High. Unlocks D2 to D5 and "what did X say about Y" | About $16 (473 measured episodes = 354 h x $0.042 = $14.7, plus about $1.3 for 40 episodes with unknown length). The current Pro script: about $0.5 per episode = about $255. Work: new batch script, 1 day | Pilot D0 | Yes, after the pilot. Run oldest-first in 3 batches |
+| D0 | Pilot: 5 episodes (2 old, 2 middle, 1 new; different audio quality) with Flash-Lite Batch and with the current Pro script | Shows quality and real cost before the big spend | About $3 (Pro for 5 episodes) + $0.2 | none | Yes, first. Ran compares both transcripts |
+| D2 | A2: Report of missing, dead and low-quality audio. No made-up transcripts | Honest coverage | $0, half a day | D1 | Yes |
+| D3 | B1/B2/B5: wiki data per episode (`wiki/data/episodes/<id>.json`), episode wiki section, topic pages extended (14 URLs stay), series pages (Bumpers, Carburetor, Final Class, April 1, Summit audio), year pages, technologies index, `episodes.jsonl`, `log.md`, schema section in CLAUDE.md | High: same product as Summit wiki | About $3 to $6 for ~830 episodes (Summit: $0.003 per talk; longer input here) + topic and year synthesis about $1. Work: 2 to 3 days | D1 for key points with seconds. Without D1 it works from show notes only | Yes. Start with show-notes-only data for all episodes, add transcript key points when D1 lands |
+| D4 | B3: Links and recommendations catalog (parse show notes, no LLM for parsing; 🔥/💩 rating; who recommended) | High for "which repo did Alon recommend". Only 3 posts use the 🔥/💩 marks, so ratings are rare | $0 to $0.5 (LLM only to attribute the recommender in Bumpers). Work: 1 day | none | Yes |
+| D5 | B4: Predictions ledger (Carburetor #202, #288, #384, #432, #452, #489 and more) and April 1 jokes | Medium to high, good content | About $0.5 (extract) + status proposals. Ran approves each status. Work: 1 day + Ran review time | D1 helps (the prediction episodes need a transcript) | Yes, only the prediction episodes first (about 10 transcripts, $0.5) |
+| D6 | B/guests: guest and company pages (one page each, now only index pages) | Medium. SEO and the summit link | $0 (data in catalog.json). Work: 1 day | D3 | Yes, with D3 |
+| D7 | C: Agent skill at `/skills/podcast/SKILL.md`, link from llms.txt and /mcp.html, points to the summit skill | High, cheap | $0, half a day | D3 for wiki URLs; can ship a first version now | Yes. First version in phase 1 |
+| D8 | D: Explore page (Hebrew RTL), 6 groups of real examples, inline SVG charts with data tables, dark and light | High for reach | $0, 1.5 days. Every number is checked | D3, D4, D5, D1 for search examples | Yes, last |
+| D9 | D6: combined chart with summit (AI share per year, podcast and summit) | Medium, nice | $0, half a day | D3, summit talks.jsonl | Yes, with D8 |
+| D10 | E1: new MCP tools (list_topics, get_topic, get_guest, search_links, get_predictions) | Medium. The MCP already works | $0. Work: 1 day. Free-plan D1 limits need a check (more tables) | D3, D4, D5 | Yes, after D8 |
+| D11 | E2: `search_summit_talks` in the same MCP | Low to medium. The summit skill already covers it | $0. Work: half a day. Uses more Worker CPU and D1 rows | D10 | No for now. Link to the summit skill and MCP instead |
+| D12 | F1/F2: summit-talks page: transcript and wiki links from talks.jsonl (build-time fetch + copy in `src/data`); add 2013, 2014, 2015 | High, cheap | $0, half a day | none | Yes, phase 1 |
+| D13 | F3: link 300 Summit audio posts to summit transcript and wiki (YouTube id first, then year and title; report of no-match posts; no guessing) | Medium | $0, 1 day | D12 | Yes |
+| D14 | F4: guest and summit speaker matching; "הרצאות ב-Reversim Summit" on guest pages; uncertain matches to Ran | Medium | $0, 1 day | D6 | Yes. Only exact matches are automatic |
+| D15 | F5: `/summit-links.json` (documented, stable) | Low now, good for the summit "Also on the podcast" | $0, 2 hours | D13, D14 | Yes |
+| D16 | F6: llms.txt "Related: Reversim Summit" | Small | $0, 15 minutes | none | Yes, phase 1 |
+| D17 | B6: weekly routine: new episode enters wiki in `make produce` (one LLM call); monthly topic synthesis; `log.md` | Needed to keep all this alive | About $0.01 per episode. Work: half a day | D3 | Yes |
+
+Spend gate: Claude asks Ran again before any Gemini run above $3. Total estimate: about $23 (D1 $16, D3 $5, D5 $0.5, rest small). Summit audio posts are not transcribed; D13 links them to the summit transcripts.
+Answers (Ran, 2026-12-06): (1) yes, depending on cost; (2) pilot approved; (3) new `/wiki/` section; (4) Claude decides: one language, Hebrew, for the wiki pages and their `.md` copies (the episodes are Hebrew; one LLM pass, no double cost). The skill and llms.txt stay English.
+Old questions: (1) OK to replace the 2026-11-13 decline? (2) Flash-Lite quality for Hebrew with English terms: Ran decides after D0. (3) Where does the wiki live: new `/wiki/` section (Claude recommends, like Summit) or inside the existing episode pages? (4) Is the wiki UI Hebrew with an English Markdown copy for agents, or Hebrew in both?
+
 
 ## Tasks for Claude (after the decisions)
 
 | # | Item | Depends on |
 |---|------|------------|
+| T1 | Phase 1, no Gemini: D7 first skill, D12, D16, summit-talks links, 2013 to 2015 playlists. Commit, push, check live | none |
+| T2 | Phase 2: D0 pilot, show Ran quality and cost | Ran: D0 yes |
+| T3 | Phase 3: D1 batch transcripts, D2 report | Ran: D1 yes after T2 |
+| T4 | Phase 4: D3 wiki data and pages, D4 links catalog, D6 guest and company pages, D17 routine | Ran: D3 |
+| T5 | Phase 5: D5 predictions (Ran approves statuses) | T3 |
+| T6 | Phase 6: D13, D14, D15 summit joins and reports | T4, T1 |
+| T7 | Phase 7: D8, D9 Explore page, D10 MCP tools | T4, T5 |
 ## Reminders with dates
 
 - Sign-off line (2026-11-26): `assets/signoff.wav` is text A in a Gemini computer voice (Charon). The pipeline mixes it over the outro music from episode 525. Ran can replace the file with an own recording at any time. No file = no sign-off.
