@@ -1,0 +1,111 @@
+{
+ "id": "2020-05-389-with-roy-osherove-cdxp-in-enterprise",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "פרק 389 של הפודקאסט, שהוקלט באולפן בכרכור, מארח את האורח רועי אושרוב. השיחה עוסקת ב-Continuous Delivery וב-Continuous Deployment, ובאיך ארגונים גדולים יכולים לאמץ אותם. האורח מסביר מדוע הבעיות בשינוי הן בעיקר אנושיות ותרבותיות ולא טכנולוגיות. הפרק עוסק גם בהיסטוריה של Extreme Programming, בתפקיד ה-QA והאבטחה, בתיאוריית האילוצים ובמטריקות כמו רמת הביטחון בקוד.",
+ "key_points": [
+  {
+   "sec": 126,
+   "point": "האורח מציג את רקעו: מתכנת מזה יותר מ-20 שנה, שכותב כעת את המהדורה השלישית של הספר The Art of Unit Testing, הפעם ב-JavaScript."
+  },
+  {
+   "sec": 276,
+   "point": "האורח עבר עם משפחתו לנורווגיה, אחר כך לניו ג'רזי ולקליפורניה, ולפני כשנתיים-שלוש חזר לישראל."
+  },
+  {
+   "sec": 342,
+   "point": "המעבר לנורווגיה נעשה ביוזמת האורח עצמו, ללא מסגרת של חברה, לאחר שלימד שם פעם בחודש."
+  },
+  {
+   "sec": 558,
+   "point": "לפני כעשר שנים Continuous Delivery עמד במרכז העניין של סטארטאפים, והיום הוא מעניין גם ארגונים גדולים מאוד."
+  },
+  {
+   "sec": 636,
+   "point": "האורח ייעץ לארגונים גדולים מאוד, עם עשרות אלפי עובדים, בנושאי Continuous Delivery, DevOps ו-Extreme Programming."
+  },
+  {
+   "sec": 816,
+   "point": "שינוי כזה דורש שינוי בהתנהגות האנשים, בתרבות ובתפיסת האחריות, וצריך להעביר אחריות אל המפתח."
+  },
+  {
+   "sec": 971,
+   "point": "לפי האורח, הבעיות והאנטי-פטרנים קשורים כמעט תמיד לאנשים, והטכנולוגיה, כמו Kubernetes, היא החלק הפשוט."
+  },
+  {
+   "sec": 1020,
+   "point": "Extreme Programming החל בסביבות 1996 וכולל practices כמו Continuous Integration, TDD, Pair Programming, Refactoring ו-Shared Code Ownership."
+  },
+  {
+   "sec": 1135,
+   "point": "המונח DevOps הפך לאנטי-פטרן לפי האורח, כי יצרו קטגוריה של אנשי DevOps שמפרידה בין האחריויות."
+  },
+  {
+   "sec": 1308,
+   "point": "האורח הקים את הקהילה CD XP Israel כמקום בטוח לשתף ניסיון, הצלחות וכישלונות בנושא הטרנספורמציה לעולם הזה."
+  },
+  {
+   "sec": 1571,
+   "point": "לפי המנחים וגם האורח, ה-QA ואבטחת המידע צריכים להפוך לגורם מאפשר ולא לשומר שער שמאט את הפיתוח."
+  },
+  {
+   "sec": 1865,
+   "point": "האורח מציע להסתכל על ה-pipeline הארגוני לפי תיאוריית האילוצים, ולזהות את נקודות ההעברה שבהן אדם צריך ללחוץ כדי להמשיך."
+  },
+  {
+   "sec": 2177,
+   "point": "המנחים טוענים שה-definition of done אינו קוד ב-production בלבד, אלא יצירת אימפקט עסקי שמשפר את ה-KPI."
+  },
+  {
+   "sec": 2534,
+   "point": "האורח ממליץ למדוד את רמת הביטחון של הצוות בקוד ובטסטים בסקר של 1 עד 5, כי מטריקות כמו coverage עלולות להטעות."
+  }
+ ],
+ "takeaways": [
+  "Continuous Delivery הוא בעיקר שינוי תרבותי וארגוני, לא שינוי כלים.",
+  "כדי להצליח צריך להעביר אחריות לצוותי הפיתוח ולבנות בטחון בטסטים ובקוד.",
+  "לפני שינוי יש למדוד נקודת התחלה כדי לדעת אם השינוי הצליח.",
+  "מטריקות כמו coverage עלולות לייצר התנהגות שגויה במקום איכות."
+ ],
+ "technologies": [
+  "Angular",
+  "C#",
+  "C++",
+  "Continuous Deployment",
+  "Continuous Integration",
+  "Extreme Programming",
+  "Java",
+  "JavaScript",
+  "Kubernetes",
+  "Python",
+  "Ruby",
+  "Test-Driven Development",
+  "Visual Basic"
+ ],
+ "companies": [
+  "Microsoft",
+  "Netflix",
+  "Outbrain",
+  "RiseUp",
+  "Wix"
+ ],
+ "tools_repos": [],
+ "books": [
+  "Elastic Leadership",
+  "Extreme Programming Explained",
+  "How to Measure Anything",
+  "Lies, Damned Lies, and Metrics",
+  "Test Driven Development: By Example",
+  "The Art of Unit Testing"
+ ],
+ "tags": [
+  "agile",
+  "continuous-delivery",
+  "continuous-deployment",
+  "culture",
+  "devops",
+  "extreme-programming",
+  "metrics",
+  "unit-testing"
+ ]
+}

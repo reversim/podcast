@@ -1,0 +1,139 @@
+{
+ "id": "2018-08-347-bumpers-50",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "זהו פרק מספר 50 של סדרת הקצרצרים \"באמפרס\", בו המנחים מספרים על פרויקטים, מאמרים וחדשות מהחודש האחרון. בין הנושאים: הודעת מייסד Python על פרישה מתפקידו, פריצה לחשבון מתחזק של ESLint, ותמיכת AWS Lambda ב-SQS. בנוסף נדונים GraphQL, React, Node.js 10.5 עם worker threads, וכלי פיתוח חדשים כמו MDX ו-VS Code. הפרק כולל גם הכרזה על כנס רברסים 2018 שייערך באוקטובר.",
+ "key_points": [
+  {
+   "sec": 65,
+   "point": "מאזין שלח פרויקט בשם Awesome Design Patterns, אוסף של מימושי דפוסי תכנון בשפות שונות שצבר מעל 7,600 כוכבים ב-GitHub."
+  },
+  {
+   "sec": 135,
+   "point": "השפה Fo מוסיפה ל-Go תכונות פונקציונליות ניסיוניות, ובעיקר generics, והקהילה חלוקה לגביה."
+  },
+  {
+   "sec": 262,
+   "point": "היוצר של jQuery, שעובד כעת ב-Khan Academy, תומך ב-GraphQL כמחליף ל-REST ומפרסם ספר על הנושא."
+  },
+  {
+   "sec": 328,
+   "point": "AWS Lambda מקבל תמיכה מובנית ב-SQS, אבל ה-FIFO של SQS עדיין לא נתמך."
+  },
+  {
+   "sec": 629,
+   "point": "מייסד Python הודיע שהוא מפסיק את תפקידו בקהילה, מה שמעורר שאלות לגבי עתיד השפה."
+  },
+  {
+   "sec": 1403,
+   "point": "יצאה גרסה Node.js 10.5 עם תמיכה ניסיונית ב-worker threads."
+  },
+  {
+   "sec": 1474,
+   "point": "שירותי Slack היו מושבתים כמה שעות, ללא post-mortem רשמי בזמן הפרק."
+  },
+  {
+   "sec": 1649,
+   "point": "חשבון מתחזק של ESLint נפרץ דרך סיסמה שנגנבה מאתר אחר, ללא אימות דו-שלבי, וקוד זדוני הופץ דרך npm."
+  },
+  {
+   "sec": 2291,
+   "point": "צוות תיאר את המעבר משימוש ב-Node ל-Go עבור GraphQL, בעיקר בגלל חוסר type-safety ושיפור בביצועים."
+  },
+  {
+   "sec": 2597,
+   "point": "MDX מאפשר לכתוב Markdown עם רכיבי React בתוכו, וזה שימושי לתיעוד ולמדריכי עיצוב."
+  },
+  {
+   "sec": 2906,
+   "point": "דפוס React Headless Components מפריד את הלוגיקה של הרכיב מהחלק הוויזואלי, ונמצא בשימוש בספרייה של PayPal."
+  },
+  {
+   "sec": 3157,
+   "point": "פייסבוק פתחה את XAR, כלי ליצירת קבצים עצמאיים להרצה, והוא מוצג כמהיר יותר מ-PEX ומ-Shiv."
+  },
+  {
+   "sec": 4151,
+   "point": "Home Assistant הוא פרויקט קוד פתוח לבית חכם, כתוב ב-Python, עם אפליקציית מובייל."
+  },
+  {
+   "sec": 4311,
+   "point": "בלוג AI Weirdness מציג כשלים משעשעים של מודלי למידת מכונה."
+  }
+ ],
+ "takeaways": [
+  "שמירה על אימות דו-שלבי בכל שירות חשוב מונעת פריצות דרך סיסמאות שנגנבו.",
+  "מעבר משפה דינמית לשפה סטטית ל-GraphQL יכול לשפר את ה-type-safety ואת הביצועים.",
+  "כלי קוד פתוח חדשים כמו MDX, Storybook ו-Styleguidist עוזרים לתעד ולהציג רכיבי UI.",
+  "הפרק מציג מגמות בשפות ובכלי פיתוח, ובעיקר מה חדש ב-Python, Node.js ו-AWS."
+ ],
+ "technologies": [
+  "Docker",
+  "Go",
+  "GraphQL",
+  "JavaScript",
+  "Linux",
+  "Node.js",
+  "Python",
+  "REST",
+  "React",
+  "React Native",
+  "TypeScript"
+ ],
+ "companies": [
+  "AWS",
+  "Amazon",
+  "Bloomberg",
+  "Google",
+  "Graphcool",
+  "Khan Academy",
+  "LinkedIn",
+  "Netlify",
+  "PayPal",
+  "Prisma",
+  "Slack",
+  "ZEIT",
+  "npm"
+ ],
+ "tools_repos": [
+  "Apollo GraphQL",
+  "Awesome Design Patterns",
+  "Babel",
+  "Chromeless",
+  "Compositor",
+  "Crystal",
+  "Downshift",
+  "ESLint",
+  "Fo",
+  "GitLens",
+  "Home Assistant",
+  "Kit",
+  "MDX",
+  "Machine Learning Template",
+  "MicroPython",
+  "Node.js",
+  "PEX",
+  "React Native Reanimated",
+  "Shiv",
+  "Storybook",
+  "Styleguidist",
+  "VS Code",
+  "XAR",
+  "docopt",
+  "requests-html",
+  "tracking.js"
+ ],
+ "books": [
+  "Hands-On Machine Learning with Scikit-Learn and TensorFlow"
+ ],
+ "tags": [
+  "cloud",
+  "devtools",
+  "graphql",
+  "javascript",
+  "machine-learning",
+  "python",
+  "react",
+  "security"
+ ]
+}

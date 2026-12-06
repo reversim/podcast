@@ -1,0 +1,157 @@
+{
+ "id": "2014-04-210-bumpers-13",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "זה פרק Bumpers, סדרה של קצרים מהחודשים האחרונים, עם רן ודותן ואחד המנחים הנוסף. הם מדברים על מתמטיקאי שפרץ לאתר היכרויות, על מותו של מפתח Ruby, ועל המחלוקת סביב npm ב-Node.js. הם סוקרים כלים חדשים כמו Grafana, Rearview, Gremlins, Homebrew Cask ו-Jenkins, ונוגעים גם בנושאי code review ובפרויקטי frontend.",
+ "key_points": [
+  {
+   "sec": 127,
+   "point": "מתמטיקאי יצר מאות פרופילים אוטומטיים באתר היכרויות ומיפה את הנתונים כדי למצוא התאמות."
+  },
+  {
+   "sec": 225,
+   "point": "מפתח Ruby ותיק, שכתב את Rake, נפטר, וה-commit האחרון שלו הפך לזיכרון עם הודעות רבות."
+  },
+  {
+   "sec": 305,
+   "point": "אחרי שהמובילה של Node.js עזבה, חברה בשם Nodejitsu ניסתה לקחת זכויות יוצרים על npm, ואחר כך ויתרה."
+  },
+  {
+   "sec": 480,
+   "point": "בעולם Node.js יש מספר רב של frameworks ל-web, כמו Express, Koa, Restify ו-Sails.js."
+  },
+  {
+   "sec": 553,
+   "point": "Uniter הוא קומפיילר שממיר PHP ל-JavaScript."
+  },
+  {
+   "sec": 663,
+   "point": "Homebrew Cask מאפשר לנהל הגדרות ומשימות של Mac מהשורת פקודה."
+  },
+  {
+   "sec": 778,
+   "point": "Grafana החליף את GDash כ-dashboard ל-Graphite, אבל ההתראות נכתבו בנפרד."
+  },
+  {
+   "sec": 953,
+   "point": "הצוות עבר מ-cron ל-Jenkins, כי Jenkins מציג מגמות ושולח התראות על משימות."
+  },
+  {
+   "sec": 1144,
+   "point": "Rearview הוא כלי monitoring של נתוני זמן, שפותח על ידי LivingSocial וכולל התראות ומתחבר ל-Graphite."
+  },
+  {
+   "sec": 1451,
+   "point": "Gremlins הוא כלי monkey testing לאפליקציות web, שמבצע פעולות אקראיות על ה-front end."
+  },
+  {
+   "sec": 1571,
+   "point": "שירות ב-Go מחבר לספריות תמונה ב-C, ומאפשר עיבוד תמונות בזמן אמת בלי בעיות זליגת זיכרון."
+  },
+  {
+   "sec": 1696,
+   "point": "הדוברים משווים בין code review אסינכרוני ב-pull requests לבין pairing, וטוענים שחוסר תהליך נוקשה יכול לעבוד."
+  },
+  {
+   "sec": 2156,
+   "point": "TaskRabbit ויתרה על ארכיטקטורת שירותים ובנתה אפליקציית Rails מודולרית מ-Rails engines."
+  },
+  {
+   "sec": 2605,
+   "point": "הספר Book of Modern Frontend Tooling סוקר כלי פיתוח frontend, והמנחים מציגים גם את North כתיאור של תהליך עבודה לצוותי web."
+  }
+ ],
+ "takeaways": [
+  "כלי monitoring ו-alerting ל-Graphite הם נושא חשוב, והמנחים רואים בו חלל בשוק.",
+  "Jenkins הוא כלי נפוץ גם למשימות שאינן build, כמו הרצה מתוזמנת של סקריפטים.",
+  "בעולם Node.js יש הרבה frameworks חדשים, ויש מחלוקות משפטיות על הקהילה.",
+  "כלי קטנים כמו tldr ו-localForage יכולים לחסוך זמן בעבודה היומיומית."
+ ],
+ "technologies": [
+  "C",
+  "Clojure",
+  "Elasticsearch",
+  "Erlang",
+  "Git",
+  "Go",
+  "GraphicsMagick",
+  "Graphite",
+  "Hadoop",
+  "Hive",
+  "ImageMagick",
+  "Impala",
+  "Java",
+  "JavaScript",
+  "Node.js",
+  "PHP",
+  "Redshift",
+  "Ruby",
+  "Ruby on Rails",
+  "Scala",
+  "Spark"
+ ],
+ "companies": [
+  "Cloudera",
+  "Dataloop",
+  "GitHub",
+  "IKEA",
+  "LivingSocial",
+  "Mozilla",
+  "New Relic",
+  "Nodejitsu",
+  "OkCupid",
+  "Oracle",
+  "TaskRabbit",
+  "ThoughtWorks",
+  "Wired",
+  "npm"
+ ],
+ "tools_repos": [
+  "AppDynamics",
+  "Chaos Monkey",
+  "Express",
+  "GDash",
+  "Grafana",
+  "Graphene",
+  "Gremlins.js",
+  "Homebrew",
+  "Homebrew Cask",
+  "Hudson",
+  "Icinga",
+  "Jenkins",
+  "Koa",
+  "Logstash",
+  "Mach",
+  "Nagios",
+  "North",
+  "Pingdom",
+  "Rake",
+  "Rearview",
+  "Restify",
+  "Riemann",
+  "Rundeck",
+  "Sails.js",
+  "Sensu",
+  "SocketStream",
+  "Splunk",
+  "Uniter",
+  "Whenever",
+  "Zabbix",
+  "javascriptoo.com",
+  "localForage",
+  "tldr"
+ ],
+ "books": [
+  "Book of Modern Frontend Tooling"
+ ],
+ "tags": [
+  "alerting",
+  "code review",
+  "devops",
+  "frontend",
+  "go",
+  "monitoring",
+  "node.js",
+  "ruby"
+ ]
+}

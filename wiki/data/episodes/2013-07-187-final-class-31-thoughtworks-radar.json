@@ -1,0 +1,190 @@
+{
+ "id": "2013-07-187-final-class-31-thoughtworks-radar",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "הפרק סוקר את ThoughtWorks Technology Radar לשנת 2013, דוח שנתי שמדרג טכנולוגיות לפי ארבע קטגוריות ו-Adopt, Trial, Assess ו-Hold. המשתתפים, רן, עידו, ארז וישי, בוחרים פריטים מתוך הדוח ומביעים את דעתם עליהם. הם מדברים על מסדי נתונים כמו Elasticsearch, MongoDB ו-Redis, על כלי CI בענן, על D3, על Graphite ו-Logstash, ועל השפות Scala ו-TypeScript. בסוף הם מודיעים על כנס DevOpsDays Israel ועל Tech Talks Week ב-Outbrain.",
+ "key_points": [
+  {
+   "sec": 80,
+   "point": "רן מסביר את הדוח: ארבע קטגוריות (טכניקות, פלטפורמות, כלים, שפות ו-frameworks) וארבעה דירוגים מ-Adopt עד Hold."
+  },
+  {
+   "sec": 340,
+   "point": "עידו ורן מסבירים שכלי analytics נעשו זולים ונגישים, ולא דורשים עוד תואר דוקטורט בתחום."
+  },
+  {
+   "sec": 377,
+   "point": "רן מציג את Elasticsearch, מנוע חיפוש ואנליטיקה שמבוסס על Lucene, וכתוב בו שנחשב ל-Adopt."
+  },
+  {
+   "sec": 532,
+   "point": "רן מסביר ש-MongoDB נותן פשרה טובה בין פונקציונליות לסקיילביליות, אבל הוא היה שם אותו ב-Trial ולא ב-Adopt."
+  },
+  {
+   "sec": 577,
+   "point": "ארז מסביר ש-Redis מהיר מאוד ותומך ב-replication, אבל לא מומלץ בין מרכזי נתונים שונים."
+  },
+  {
+   "sec": 804,
+   "point": "עידו מציג שירותי CI בענן, כמו CloudBees, שמריצים Jenkins על AWS, ומסביר למה הוא מעדיף להריץ Jenkins בעצמו."
+  },
+  {
+   "sec": 894,
+   "point": "רן ממליץ על Travis CI ו-CircleCI, שירותי CI בענן שמחוברים ל-GitHub, ומתארים את היתרונות שלהם."
+  },
+  {
+   "sec": 1244,
+   "point": "עידו מסביר ש-D3 היא ספרייה דקלרטיבית ליצירת גרפים, ורן ממליץ על ספריות שנבנו מעליה כמו NVD3."
+  },
+  {
+   "sec": 1446,
+   "point": "עידו מסביר ש-NuGet הוא מנהל חבילות ל-.NET, בדומה ל-Maven, ומקל על התקנת ספריות."
+  },
+  {
+   "sec": 1757,
+   "point": "רן שואל על גישה שמאפשרת לכתוב לוגיקה אחת בשפה סמנטית אחת, ולהריץ אותה גם ב-batch וגם ב-real-time, ואורי להב מציג כלים קיימים."
+  },
+  {
+   "sec": 1931,
+   "point": "רן מציג את Logstash לעיבוד לוגים, עם ארכיטקטורת scale טובה ואוסף פלאגינים עשיר, ואורי מספר שב-Outbrain החליפו אליו את Graylog."
+  },
+  {
+   "sec": 2162,
+   "point": "עידו ממליץ על Font Awesome, ספריית אייקונים וקטוריים שנשענת על פונטים."
+  },
+  {
+   "sec": 2679,
+   "point": "ישי ממליץ על Scala, שנכנסה ל-Adopt, ואומר שהיא מושכת מהנדסים טובים ומתאימה ל-concurrency."
+  },
+  {
+   "sec": 3206,
+   "point": "ישי מתאר את Play framework כמקביל ל-Rails בעולם Scala, עם תמיכה ב-WebSockets ו-Akka."
+  }
+ ],
+ "takeaways": [
+  "ThoughtWorks Technology Radar מדרג טכנולוגיות לפי Adopt, Trial, Assess ו-Hold.",
+  "כלים לניתוח נתונים נעשו נגישים וזולים, ולא דורשים מומחיות גבוהה.",
+  "ישנם פתרונות CI בענן, אבל לפעמים הרצה עצמית זולה ונוחה יותר.",
+  "Scala ו-Play נחשבות לבחירה מודרנית לאפליקציות web עם concurrency גבוה."
+ ],
+ "technologies": [
+  ".NET",
+  "ASP.NET",
+  "Akka",
+  "AngularJS",
+  "Blade",
+  "Bootstrap",
+  "Cassandra",
+  "Clojure",
+  "CocoaPods",
+  "CoffeeScript",
+  "Compass",
+  "Complex Event Processing",
+  "CouchDB",
+  "Couchbase",
+  "D3",
+  "Elasticsearch",
+  "Ember.js",
+  "Esper",
+  "Git",
+  "Gradle",
+  "Graphite",
+  "Graylog",
+  "Hadoop",
+  "Haml",
+  "Hive",
+  "IIS",
+  "Jade",
+  "Java",
+  "JavaScript",
+  "Kibana",
+  "LINQ",
+  "Less",
+  "Logstash",
+  "Lucene",
+  "Maven",
+  "Memcached",
+  "MongoDB",
+  "Nagios",
+  "NuGet",
+  "OWIN",
+  "PhantomJS",
+  "Pig",
+  "Play framework",
+  "Rake",
+  "Reactive Extensions",
+  "Redis",
+  "Ruby",
+  "SSL",
+  "Sass",
+  "Scala",
+  "Selenium",
+  "Storm",
+  "Team Foundation Server",
+  "TypeScript",
+  "WebSockets",
+  "ZooKeeper"
+ ],
+ "companies": [
+  "Amazon Web Services",
+  "CircleCI",
+  "CloudBees",
+  "Cloudera",
+  "Couchbase",
+  "Google",
+  "Microsoft",
+  "Netflix",
+  "Orbitz",
+  "Outbrain",
+  "Square",
+  "ThoughtWorks",
+  "Travis CI",
+  "Twitter",
+  "Yahoo"
+ ],
+ "tools_repos": [
+  "Bootstrap",
+  "CasperJS",
+  "CircleCI",
+  "CloudBees",
+  "CocoaPods",
+  "Compass",
+  "Couchbase",
+  "Crossfilter",
+  "D3",
+  "Elasticsearch",
+  "Esper",
+  "Font Awesome",
+  "Git",
+  "Gradle",
+  "Graphite",
+  "Jenkins",
+  "Kibana",
+  "Less",
+  "Logstash",
+  "MsTest",
+  "NVD3",
+  "NuGet",
+  "PhantomJS",
+  "Pig",
+  "Redis",
+  "Rickshaw",
+  "Riemann",
+  "Sass",
+  "Travis CI",
+  "Trident"
+ ],
+ "books": [
+  "ThoughtWorks Technology Radar 2013"
+ ],
+ "tags": [
+  "analytics",
+  "ci",
+  "databases",
+  "devops",
+  "javascript",
+  "scala",
+  "technology-radar",
+  "thoughtworks"
+ ]
+}

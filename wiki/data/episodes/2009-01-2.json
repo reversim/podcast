@@ -1,0 +1,35 @@
+{
+ "id": "2009-01-2",
+ "model": "claude-haiku-5-5",
+ "has_transcript": false,
+ "summary": "הפרק עוסק ב-Hadoop, מסגרת קוד פתוח של Apache לעיבוד ואחסון של מאגרי נתונים גדולים. המנחים דיברו על מקורותיו, על המקבילות שלו אצל Google ועל מערכת הקבצים HDFS. הם הזכירו גם את MapReduce, HBase, Pig ו-Hive. מידע זה מבוסס על הערות התוכנית בלבד, ללא תמלול.",
+ "key_points": [],
+ "takeaways": [
+  "Hadoop הוא פרויקט קוד פתוח של Apache למאגרי נתונים גדולים.",
+  "HDFS היא מערכת הקבצים של Hadoop.",
+  "MapReduce הוא מודל למיפוי וצמצום של נתונים.",
+  "HBase הוא מסד נתונים שפועל מעל Hadoop."
+ ],
+ "technologies": [
+  "HBase",
+  "HDFS",
+  "Hadoop",
+  "Hive",
+  "MapReduce",
+  "Pig"
+ ],
+ "companies": [],
+ "tools_repos": [
+  "HBase",
+  "Hadoop",
+  "Hive",
+  "Pig"
+ ],
+ "books": [],
+ "tags": [
+  "big data",
+  "distributed systems",
+  "hadoop",
+  "open source"
+ ]
+}

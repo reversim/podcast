@@ -1,0 +1,132 @@
+{
+ "id": "2013-02-166-bumpers-3",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "הפרק עונה על שאלה של מאזין: אילו טכנולוגיות לבחור כשמקימים סטארטאפ חדש, בהתחשב בזריזות פיתוח, בגיוס כוח אדם, ב-scaling ובעלויות. המנחים ו-האורחים דנים בגישת ה-polyglot לעומת התמקדות בשפה אחת, ובהשפעת סביבת ה-production ותקציב על הבחירה. בסוף הפרק יש המלצות קצרות על כלים, אתרים וקורס, ודיון על native מול HTML5 לאפליקציות mobile.",
+ "key_points": [
+  {
+   "sec": 80,
+   "point": "השאלה של המאזין היא אילו טכנולוגיות לבחור לסטארטאפ חדש, וזו שאלה פתוחה שמשפיעה על הרבה החלטות אחרות."
+  },
+  {
+   "sec": 154,
+   "point": "האפשרויות הנפוצות שנדונו הן .NET, Java, Ruby, Node ו-Python, וגם שילובים ביניהן."
+  },
+  {
+   "sec": 247,
+   "point": "גם Rails היא בחירה שמרנית יחסית, ופלטפורמות hosted כמו Meteor הן סיכון גדול יותר בגלל התלות בספק."
+  },
+  {
+   "sec": 340,
+   "point": "גישת ה-polyglot מציעה לבנות שירותים קטנים ומבודדים, שכל אחד מהם יכול להיכתב בשפה אחרת."
+  },
+  {
+   "sec": 466,
+   "point": "סטארטאפ consumer web שונה מתחומים שמרניים כמו רפואה או הנדסת חשמל, ולכן כדאי לבחור פלטפורמה עם ecosystem גדול."
+  },
+  {
+   "sec": 901,
+   "point": "שימוש ב-polyglot מכריח ארכיטקטורה של שירותים (service oriented), במקום מונוליט אחד."
+  },
+  {
+   "sec": 1091,
+   "point": "לקבוצה קטנה כדאי לבחור את הטכנולוגיה לפי הבעיה, ולקבוצה גדולה כדאי לבחור שפה סטטית כמו Java או .NET."
+  },
+  {
+   "sec": 1206,
+   "point": "שפה סטטית מצמצמת הרגלים רעים של מתכנתים שעוברים משפה אחרת, ולכן היא מתאימה לצוותים שלא מכירים את השפה לעומק."
+  },
+  {
+   "sec": 1441,
+   "point": "ברוב השירותים יש API לכל השפות, לכן בחירת השפה לא תמיד קריטית, וכדאי לחשוב על minimal marketable feature."
+  },
+  {
+   "sec": 1500,
+   "point": "לפעמים בוחרים קודם את סביבת ה-production, ואז את הכלים, כמו Heroku שתמך רק ב-Ruby בזמנו."
+  },
+  {
+   "sec": 1629,
+   "point": "ל-UI איכותי באפליקציה לטלפון, native מהיר יותר מ-HTML5, אבל HTML5 נותן יותר גמישות לעדכונים מחוץ לחנויות."
+  },
+  {
+   "sec": 1922,
+   "point": "המלצה על highscalability.com למידע על ארכיטקטורות של אתרים גדולים, ועל Node Toolbox לחיפוש ספריות Node.js."
+  },
+  {
+   "sec": 2146,
+   "point": "The Silver Searcher הוא כלי חיפוש מהיר יותר מ-ack, והוזכר גם Elasticsearch מה-command line."
+  }
+ ],
+ "takeaways": [
+  "בחירת הטכנולוגיה משפיעה על גיוס כוח האדם, על מבנה הארגון ועל התקציב.",
+  "גישת polyglot דורשת ארכיטקטורה של שירותים קטנים, אבל גם מגדילה את עומס התחזוקה.",
+  "כשאין הרבה כסף, כדאי להתחיל מ-performance baseline ולבחור את הפלטפורמה שדורשת הכי פחות משאבים.",
+  "לאפליקציית mobile עם מוצר תחרותי, native בדרך כלל נותן UI טוב יותר בזמן קצר יותר."
+ ],
+ "technologies": [
+  ".NET",
+  "Active Record",
+  "Clojure",
+  "CoffeeScript",
+  "Flash",
+  "HTML5",
+  "Haskell",
+  "Java",
+  "JavaScript",
+  "Memcached",
+  "Meteor",
+  "Node.js",
+  "Python",
+  "Redis",
+  "Ruby",
+  "Ruby on Rails",
+  "Sass",
+  "Scala",
+  "jQuery",
+  "polyglot architecture"
+ ],
+ "companies": [
+  "Automattic",
+  "Capriza",
+  "Conduit",
+  "Coursera",
+  "Facebook",
+  "Fiverr",
+  "GitHub",
+  "Google",
+  "Heroku",
+  "Social Studios",
+  "ThoughtWorks",
+  "Tumblr",
+  "Twitter",
+  "WordPress.com"
+ ],
+ "tools_repos": [
+  "Blitz",
+  "Elasticsearch",
+  "Firebug",
+  "Firefox",
+  "Grunt",
+  "JRuby",
+  "Node Toolbox",
+  "Rubinius",
+  "Sinatra",
+  "Sprockets",
+  "The Silver Searcher",
+  "Yeoman",
+  "ack",
+  "jQuery Registry"
+ ],
+ "books": [
+  "Startup Engineering"
+ ],
+ "tags": [
+  "architecture",
+  "hiring",
+  "mobile",
+  "programming-languages",
+  "startups",
+  "tools",
+  "web"
+ ]
+}

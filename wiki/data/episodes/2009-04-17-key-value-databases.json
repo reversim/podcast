@@ -1,0 +1,45 @@
+{
+ "id": "2009-04-17-key-value-databases",
+ "model": "claude-haiku-5-5",
+ "has_transcript": false,
+ "summary": "הפרק עוסק בבסיסי נתונים מסוג Key-Value ובבסיסי נתונים לא רלציוניים בכלל. האורח חגי, ה-CTO של Nuconomy, סקר את התפתחות בסיסי הנתונים מתקופת Oracle ועד לפרסום ה-BigTable של גוגל. השיחה כללה בסיסי נתונים בענן, בסיסי נתונים למסמכים, בסיסי נתונים שרצים בתוך התהליך, וביזור נתונים (Sharding). התיאור מבוסס על דפי ההערות בלבד, ללא תמלול.",
+ "key_points": [],
+ "takeaways": [
+  "בסיסי נתונים לא רלציוניים מתאימים לחלק מהשימושים ולא לכולם.",
+  "פרסום ה-BigTable של גוגל נחשב לאירוע מכונן בהתפתחות בסיסי הנתונים.",
+  "ביזור נתונים (Sharding) הוא אחד האתגרים שהובילו לפיתוח בסיסי הנתונים החדשים."
+ ],
+ "technologies": [
+  "BerkeleyDB",
+  "BigTable",
+  "CouchDB",
+  "HBase",
+  "Hadoop",
+  "Key-Value Store",
+  "Oracle Database",
+  "SQLite",
+  "Sharding"
+ ],
+ "companies": [
+  "Amazon",
+  "Google",
+  "Microsoft",
+  "Nuconomy",
+  "Oracle"
+ ],
+ "tools_repos": [
+  "CouchDB",
+  "HBase",
+  "Hadoop",
+  "ThruDB",
+  "memcacheDB"
+ ],
+ "books": [],
+ "tags": [
+  "databases",
+  "distributed-systems",
+  "key-value",
+  "nosql",
+  "scalability"
+ ]
+}

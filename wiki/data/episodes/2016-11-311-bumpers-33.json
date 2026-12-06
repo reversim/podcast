@@ -1,0 +1,163 @@
+{
+ "id": "2016-11-311-bumpers-33",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "זהו פרק 'באמפרס' מספר 33, סדרת קצרצרים שבה המנחים מספרים על מה שמצאו מעניין בחודש האחרון. רן פותח בסיכום של כנס Reversim Summit 2016, שהתקיים במכון ויצמן עם כ-800 משתתפים. בהמשך עוברים על חדשות בכלי פיתוח, כמו Vim 8, GitHub Universe, GitLab, Node 7 ו-Yarn, ועל מאמרים ומאמרי דעה בתחום ה-web ו-AI. הפרק מסתיים בקבוצת מפגשים חדשה בבנימינה על איך חברות עובדות.",
+ "key_points": [
+  {
+   "sec": 77,
+   "point": "רן מסכם את Reversim Summit 2016, שנערך במכון ויצמן ובו השתתפו כ-800 איש במשך יומיים."
+  },
+  {
+   "sec": 171,
+   "point": "יצאה גרסה 8 של Vim, עם תמיכה אסינכרונית שמאפשרת לקמפל בלי לתקוע את ממשק המשתמש."
+  },
+  {
+   "sec": 372,
+   "point": "לפי GitHub Universe, Microsoft היא החברה שתרמה הכי הרבה קוד פתוח ל-GitHub בשנה האחרונה."
+  },
+  {
+   "sec": 413,
+   "point": "GitHub הוסיפה Projects, דומה ל-Trello, ושיפרה את ה-code review בתוך ה-pull request."
+  },
+  {
+   "sec": 489,
+   "point": "ל-GitHub יש עכשיו API בצורת GraphQL, וכל ה-API זמין דרכו."
+  },
+  {
+   "sec": 772,
+   "point": "GitLab הציגה את ה-Master Plan שלה, שמציע סביבת עבודה מלאה ולא רק repository לקוד."
+  },
+  {
+   "sec": 863,
+   "point": "כלי Chrome Developer Tools מכילים הרבה טריקים פחות מוכרים, כמו תמיכה ב-arrow functions בקונסול."
+  },
+  {
+   "sec": 1068,
+   "point": "מאמר מסביר בצורה פשוטה איך עובדות רשתות נוירונים קונבולוציוניות, ומתאים למי שמתחיל ב-deep learning."
+  },
+  {
+   "sec": 1200,
+   "point": "מתקפת DDoS שהשביתה אתרים גדולים נבעה ממצלמות IoT זולות עם ממשקי telnet חבויים, שאי אפשר לכבות."
+  },
+  {
+   "sec": 1596,
+   "point": "Yarn הוא package manager חדש שנועד להחליף את npm, ותואם לאחור ל-npm."
+  },
+  {
+   "sec": 1964,
+   "point": "Elastic הוציאה את כל המוצרים שלה בגרסה 5, כולל שיפורי ביצועים ו-ingest node ב-Elasticsearch."
+  },
+  {
+   "sec": 2068,
+   "point": "TechEmpower הוציאה את round 13 של ה-benchmark, שבו ASP.NET Core מתחרה ב-Go וב-Node.js."
+  },
+  {
+   "sec": 2445,
+   "point": "דותן ממליץ על הרצאה Surviving the Framework Hype Cycle, שעוזרת לבחור framework שישרוד לטווח ארוך."
+  },
+  {
+   "sec": 2803,
+   "point": "מחלוקת בין WordPress ל-Wix סביב טענה לשימוש בקוד פתוח, והנושא מתפתח."
+  }
+ ],
+ "takeaways": [
+  "GitHub ו-GitLab מתחרים יותר ויותר על תהליכי פיתוח מלאים, לא רק על אחסון קוד.",
+  "כלים חדשים כמו Vim 8 ו-Yarn מציעים שיפורים מעשיים לחוויית הפיתוח היומיומית.",
+  "השוואות ביצועים כמו TechEmpower מציגות מגמות, אבל יש להבין את ההקשר שלהן.",
+  "בחירת framework כדאי לבסס על הבנת מי עומד מאחוריו ועל הפוטנציאל לטווח ארוך."
+ ],
+ "technologies": [
+  ".NET",
+  "Angular",
+  "C",
+  "C#",
+  "CSS",
+  "Convolutional neural networks",
+  "DDoS",
+  "DNS",
+  "Deep learning",
+  "Elasticsearch",
+  "Electron",
+  "Git",
+  "Go",
+  "GraphQL",
+  "IoT",
+  "Java",
+  "JavaScript",
+  "Linux",
+  "Logstash",
+  "Node.js",
+  "Python",
+  "React",
+  "React Native",
+  "Redux",
+  "Ruby",
+  "Ruby on Rails",
+  "Rust",
+  "SSH",
+  "Swift",
+  "Telnet",
+  "Vim",
+  "Vue.js",
+  "Yarn",
+  "npm"
+ ],
+ "companies": [
+  "Amazon",
+  "Apple",
+  "Automattic",
+  "Cisco",
+  "Dyn",
+  "Elastic",
+  "Facebook",
+  "GitHub",
+  "GitLab",
+  "Google",
+  "IBM",
+  "Microsoft",
+  "RethinkDB",
+  "Stripe",
+  "TechEmpower",
+  "Wix",
+  "WordPress",
+  "eToro"
+ ],
+ "tools_repos": [
+  "Adobe After Effects",
+  "Atom",
+  "Electron",
+  "GOSL",
+  "Gallium",
+  "Go",
+  "GopherJS",
+  "Kap",
+  "Neovim",
+  "Origami Studio",
+  "Principle",
+  "Redux",
+  "Redux DevTools",
+  "Vim",
+  "Yarn",
+  "csvkit",
+  "git-time-machine",
+  "ripgrep",
+  "text-spinners"
+ ],
+ "books": [
+  "How Convolutional Neural Networks Work",
+  "How to save the princess using 8 programming languages",
+  "Reversim Summit 2016 By the Numbers",
+  "Surviving the Framework Hype Cycle",
+  "Why we choose Vue.js"
+ ],
+ "tags": [
+  "devtools",
+  "frontend",
+  "github",
+  "iot-security",
+  "news",
+  "programming-languages",
+  "tooling"
+ ]
+}

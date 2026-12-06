@@ -1,0 +1,138 @@
+{
+ "id": "2019-05-369-bumpers-68",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "פרק Bumpers מספר 58 של רברס עם פלטפורמה, שבו רן, אלון ודותן סוקרים כלים, מאמרים ופרויקטים מהחודש שלפני ההקלטה. הנושאים כוללים מודל מנטלי של מערכות, פרויקט של Kafka ב-Go על Kubernetes, והמתח בין AWS לחברות קוד פתוח כמו Elastic ו-Redis Labs. בהמשך מדברים על שפות כמו Elixir ו-Rust, על גיוס עובדים, ועל כלים מעשיים כמו מנהלי סיסמאות. הפרק מסתיים בקטעים קלילים כמו JSFuck.",
+ "key_points": [
+  {
+   "sec": 63,
+   "point": "רן מציג את Hacker Tools, מדריך בסיסי ומקיף לכלים שימושיים לפיתוח ותפעול."
+  },
+  {
+   "sec": 114,
+   "point": "המארחים דנים במאמר Operable Software על איך כותבים תוכנה שקל לתפעל, ומה חשוב יותר מפשטות."
+  },
+  {
+   "sec": 226,
+   "point": "המאמר משתמש במפת הרכבת התחתית של לונדון כדוגמה למודל מנטלי פשוט, שלא מדויק אבל שימושי."
+  },
+  {
+   "sec": 625,
+   "point": "רן מתאר פרויקט קוד פתוח שלו: Kafka clients ב-Go, שרצים על שני אשכולות Kubernetes לצורך multi-region."
+  },
+  {
+   "sec": 863,
+   "point": "Git History הוא כלי שמציג את היסטוריית ה-Git של כל repository דרך הדפדפן."
+  },
+  {
+   "sec": 986,
+   "point": "המארחים מנתחים את המתח בין AWS לחברות כמו Elastic, כשחברה גדולה מציעה מוצר קוד פתוח כשירות מנוהל."
+  },
+  {
+   "sec": 1210,
+   "point": "אורי מציין את Redis Labs כדוגמה למודל דומה, שבו שירות של ענן מתחרה במוצר הקוד הפתוח."
+  },
+  {
+   "sec": 1342,
+   "point": "דותן מציין את DocumentDB של Amazon, שתואם פרוטוקול MongoDB, כמהלך שפוגע בחברת MongoDB."
+  },
+  {
+   "sec": 1697,
+   "point": "פרויקט של Google Cloud חישב את מספר פאי, והמארחים מציינים שהחישוב נמשך כ-121 ימים."
+  },
+  {
+   "sec": 2068,
+   "point": "דותן מזכיר את מות Joe Armstrong, יוצר שפת Erlang, ואת Elixir שנבנתה מעל ה-VM של Erlang."
+  },
+  {
+   "sec": 2219,
+   "point": "מאמר של Discord על הרחבת מערכת Elixir למיליוני משתמשים במקביל, ומאמרים נוספים שלהם על אופטימיזציה ב-Go."
+  },
+  {
+   "sec": 2449,
+   "point": "המארחים דנים במנהלי סיסמאות, ודותן מציין שהוא משתמש ב-KeePass ובווריאנטים שלו."
+  },
+  {
+   "sec": 3575,
+   "point": "דותן מספר על למידה של Rust לאורך זמן, ומציין שהכניסה לשפה קשה, אבל אחרי הלמידה אין מה שעוצר."
+  },
+  {
+   "sec": 4800,
+   "point": "JSFuck היא שפה שנכתבת רק עם סוגריים, ודותן מציין שאלרט פשוט דורש 1,227 תווים."
+  }
+ ],
+ "takeaways": [
+  "מודל עסקי של קוד פתוח נחלש כשחברה גדולה מציעה גרסה מנוהלת של המוצר.",
+  "כדי לתפעל מערכת צריך מודל מנטלי ברור שלה, גם אם הוא לא מדויק במלואו.",
+  "Kubernetes מאפשר להקים אשכולות במספר אזורים, לצורך פרויקטים מבוזרים.",
+  "Rust דורשת השקעה ראשונית גדולה, אבל מי שעבר אותה ממשיך בלי קושי גדול."
+ ],
+ "technologies": [
+  "AWS Lambda",
+  "Aurora PostgreSQL",
+  "Elasticsearch",
+  "Elixir",
+  "Erlang",
+  "GPU",
+  "Go",
+  "Java",
+  "JavaScript",
+  "Kafka",
+  "Kubernetes",
+  "Linux",
+  "MongoDB",
+  "Node.js",
+  "Python",
+  "React",
+  "Redis",
+  "Ruby on Rails",
+  "Rust",
+  "V8"
+ ],
+ "companies": [
+  "Amazon Web Services",
+  "Cloudinary",
+  "Discord",
+  "Elastic",
+  "Google Cloud",
+  "MongoDB",
+  "Nvidia",
+  "Outbrain",
+  "Redis Labs",
+  "Twitch",
+  "Uber",
+  "ZEIT"
+ ],
+ "tools_repos": [
+  "1Password",
+  "Ant Design",
+  "AresDB",
+  "Base Web",
+  "Git History",
+  "Google Cloud Run",
+  "Hacker Tools",
+  "Ink",
+  "JSFuck",
+  "KeePass",
+  "Nuclio",
+  "PySnooper",
+  "kops",
+  "styled-components"
+ ],
+ "books": [
+  "Finding Great Developers",
+  "Hiring Lemons",
+  "How B players hire C players",
+  "Operable Software"
+ ],
+ "tags": [
+  "bumpers",
+  "cloud",
+  "databases",
+  "frontend",
+  "go",
+  "hiring",
+  "open-source",
+  "security"
+ ]
+}

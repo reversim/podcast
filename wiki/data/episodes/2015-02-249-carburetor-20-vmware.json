@@ -1,0 +1,119 @@
+{
+ "id": "2015-02-249-carburetor-20-vmware",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "בפרק זה רן תבורי ואורי להב משוחחים עם האורח על VMware ועל ההכרזות האחרונות שלה. האורח מתאר את ההיסטוריה של החברה, את האיומים של OpenStack ו-Docker, ואת שיתוף הפעולה החדש עם Google סביב Kubernetes ו-Bigtable. בהמשך מוצגים NSX ו-microsegmentation, וכן vCloud Air כענן ציבורי שמתחבר לסביבה הפרטית של הלקוח. הפרק כולל גם דיון על מאמר בנושא תקלות בענני AWS ו-Azure, וסיפור על חברות ישראליות שמשתלבות ב-VMware.",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "הפרק עוסק בהכרזות החדשות של VMware, והמנחים מציגים את הנושאים."
+  },
+  {
+   "sec": 176,
+   "point": "כנס SYSTOR בחיפה מקבל הגשות מאמרים עד 5 במרץ."
+  },
+  {
+   "sec": 409,
+   "point": "VMware הייתה חלוצה בתחום הווירטואליזציה, ולפי האורח רוב סביבות הארגונים מריצות אותה."
+  },
+  {
+   "sec": 600,
+   "point": "OpenStack, מערכת ענן קוד פתוח, מהווה איום על מודל ההכנסות של VMware."
+  },
+  {
+   "sec": 625,
+   "point": "לקוחות גדולים כמו PayPal עוזבים את VMware למערכות ענן קוד פתוח."
+  },
+  {
+   "sec": 645,
+   "point": "Docker מאיים על הצורך בווירטואליזציה, כי הוא מייתר חלק מהפונקציות שלה."
+  },
+  {
+   "sec": 780,
+   "point": "VMware וגוגל מכריזות על שיתוף פעולה סביב Kubernetes ו-Bigtable, והשירותים יופיעו בתוך סביבת VMware."
+  },
+  {
+   "sec": 913,
+   "point": "אורי שואל אם אפשר להריץ שירותי Google Cloud בשקיפות דרך VMware, והאורח עונה שכן, דרך vCloud."
+  },
+  {
+   "sec": 1053,
+   "point": "vCloud Air הוא ענן ציבורי של VMware, שמתחבר לרשת הפרטית של הלקוח כאילו הוא הרחבה שלה."
+  },
+  {
+   "sec": 1188,
+   "point": "VMware רכשה את Nicira, וממנה נבנה המוצר NSX, שהוא מעין Neutron מתקדם."
+  },
+  {
+   "sec": 1341,
+   "point": "microsegmentation מאפשר בידוד הדוק של רכיבי האפליקציה ברמת הרשת, וזהו נושא ביטחוני חשוב."
+  },
+  {
+   "sec": 1389,
+   "point": "הפרק דן במאמר על תקלות בענני AWS ו-Azure, והמסקנה היא שצריך high availability."
+  },
+  {
+   "sec": 1625,
+   "point": "לפי המאמר, ל-EC2 היו 46 תקלות במהלך 2014, ו-Azure נראית פחות טוב בהשוואה."
+  },
+  {
+   "sec": 1821,
+   "point": "JFrog ו-Cloudify, שתיהן חברות ישראליות, משלבות את הפתרונות שלהן בתוך VMware."
+  }
+ ],
+ "takeaways": [
+  "VMware נמצאת תחת לחץ מ-OpenStack ומ-Docker, והחברה מגיבה בשיתופי פעולה ובמוצרי ענן חדשים.",
+  "שיתוף הפעולה עם Google מאפשר שירותי Google בתוך סביבת VMware, אף שהשירותים רצים בתשתית של Google.",
+  "microsegmentation מציע בידוד ברמת הרשת שחסר ב-security groups, והוא מוצג כפיצ'ר ביטחוני מרכזי.",
+  "תקלות גדולות בענן קורות, ולכן כדאי לתכנן high availability מראש."
+ ],
+ "technologies": [
+  "Bigtable",
+  "Docker",
+  "Hypervisor",
+  "IPsec",
+  "Kubernetes",
+  "OpenStack",
+  "Rocket",
+  "VLAN"
+ ],
+ "companies": [
+  "Amazon Web Services",
+  "Cisco",
+  "CloudEndure",
+  "Cloudify",
+  "EMC",
+  "Forbes",
+  "Google",
+  "JFrog",
+  "LivePerson",
+  "Microsoft Azure",
+  "Nicira",
+  "Outbrain",
+  "PayPal",
+  "Pivotal",
+  "SpringSource",
+  "VMware"
+ ],
+ "tools_repos": [
+  "CloudFormation",
+  "Cloudify",
+  "Jenkins",
+  "NSX",
+  "Neutron",
+  "vCloud Air"
+ ],
+ "books": [
+  "Keeping the cloud up: The great Amazon, Microsoft cloud reliability showdown"
+ ],
+ "tags": [
+  "cloud",
+  "devops",
+  "docker",
+  "kubernetes",
+  "networking",
+  "openstack",
+  "virtualization",
+  "vmware"
+ ]
+}

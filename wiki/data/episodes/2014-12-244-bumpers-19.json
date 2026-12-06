@@ -1,0 +1,141 @@
+{
+ "id": "2014-12-244-bumpers-19",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "פרק Bumpers מסוף 2014 של רברס עם פלטפורמה. המנחים קודם מפרסמים כנס APIL ומדברים על מספר ספלים לתגובות. אחר כך הם סוקרים כלים, מאמרים והרצאות קצרים בנושאי פיתוח. הנושאים העיקריים הם Node.js, Go, Java, Scala ו-Rust.",
+ "key_points": [
+  {
+   "sec": 22,
+   "point": "המנחים מפרסמים את כנס APIL 2015, שייערך ב-27 וב-28 בינואר, עם הנחה למאזינים בקוד REVERSIM."
+  },
+  {
+   "sec": 346,
+   "point": "המנחים מציגים את icdiff, כלי diff צבעוני שמשווה צד לצד ברמת מילים ותווים ומשתלב ב-Git."
+  },
+  {
+   "sec": 579,
+   "point": "אלון מציג מאמר על עשר הטעויות הנפוצות של מפתחי Node.js."
+  },
+  {
+   "sec": 663,
+   "point": "אלון משווה בין Express, Koa ו-Hapi כ-web frameworks ל-Node.js ומסביר מה כל אחד טוב בו."
+  },
+  {
+   "sec": 911,
+   "point": "דותן מציג מאמר טכני על השפעת ה-cache של המעבד, כולל L1, L2 ו-L3 ו-cache lines."
+  },
+  {
+   "sec": 1043,
+   "point": "דותן מציג את html-pipeline, ספריית Ruby ש-GitHub משתמשת בה לעיבוד טקסט, עם פילטרים כמו MentionFilter."
+  },
+  {
+   "sec": 1141,
+   "point": "המנחים סוקרים רשימת כלי Go, ומציינים שבמקום generics משתמשים בכלי שמייצר קוד."
+  },
+  {
+   "sec": 1514,
+   "point": "המנחים מציגים את Parallel Universe ואת Quasar, שמביאים fibers ל-Java."
+  },
+  {
+   "sec": 1652,
+   "point": "אלון מציג דרך לבנות microservice ב-Java 8 בעזרת Spark."
+  },
+  {
+   "sec": 1765,
+   "point": "רן מציין ש-Dropwizard יציב ופופולרי לבניית microservices ב-Java, אבל הוא Java קלאסי."
+  },
+  {
+   "sec": 2001,
+   "point": "המנחים מציגים את Go Mobile, שמאפשר לקמפל Go ל-Android ול-iOS."
+  },
+  {
+   "sec": 2502,
+   "point": "המנחים מספרים על פרשת הפריצה ל-Sony ועל ההאקרים שמציעים ל-Sony להדליף את הסרט."
+  },
+  {
+   "sec": 2736,
+   "point": "המנחים מדברים על מקרה של המנהל הטכנולוגי של Amazon שלומד Rust, ועל הדחיפה של Mozilla לשפה."
+  },
+  {
+   "sec": 2875,
+   "point": "המנחים מהמרים בין Scala ל-Java 8, ורן חושב ש-Java סוגרת את הפערים ו-Scala מורכבת מדי לרוב המפתחים."
+  }
+ ],
+ "takeaways": [
+  "כלי diff מתקדמים יכולים להקל על הבנת שינויים בקוד.",
+  "Node.js מציע כלים ודפוסים מתעדכנים, וכדאי לבדוק את ה-web frameworks.",
+  "Go מתפתח מהר, וכולל כלי עזר שמשלימים את היעדר ה-generics.",
+  "Java 8 עם lambdas הפך לנוח יותר לבניית microservices."
+ ],
+ "technologies": [
+  "AWS Lambda",
+  "Android",
+  "C#",
+  "Express",
+  "Go",
+  "Hapi",
+  "Java",
+  "Java 8",
+  "JavaScript",
+  "Koa",
+  "NATS",
+  "Node.js",
+  "Ruby",
+  "Rust",
+  "Scala",
+  "Windows 8.1",
+  "iOS"
+ ],
+ "companies": [
+  "Amazon",
+  "GitHub",
+  "Microsoft",
+  "Mozilla",
+  "Netflix",
+  "Parallel Universe",
+  "Sony",
+  "Stripe",
+  "Tumblr",
+  "Twitter",
+  "Typesafe",
+  "Y Combinator",
+  "Yammer",
+  "thoughtbot"
+ ],
+ "tools_repos": [
+  "Amethyst",
+  "DevOps Bookmarks",
+  "Dropwizard",
+  "Finagle",
+  "Finatra",
+  "Go Mobile",
+  "Go Tools",
+  "I want to use",
+  "Nodemon",
+  "Quasar",
+  "Ratpack",
+  "Spark",
+  "forever",
+  "html-pipeline",
+  "icdiff",
+  "stringer"
+ ],
+ "books": [
+  "Gallery of Processor Cache Effects",
+  "Software Playbooks",
+  "The Birth & Death of JavaScript",
+  "The Worst Programming Language Ever",
+  "Top 10 Mistakes Node.js Developers Make",
+  "Wat"
+ ],
+ "tags": [
+  "go",
+  "java",
+  "javascript",
+  "node.js",
+  "programming-languages",
+  "rust",
+  "scala",
+  "tooling"
+ ]
+}

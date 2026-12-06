@@ -1,0 +1,76 @@
+{
+ "id": "2014-11-237-bumpers-17",
+ "model": "claude-haiku-5-5",
+ "has_transcript": false,
+ "summary": "הפרק מבוסס על הערות התוכנית בלבד, ללא תמלול, והמנחים מציגים רשימת קישורים בלבד. הם מבקשים עזרה מהקהילה בתקצור הפרקים. הרשימה כוללת נושאים כמו פרצת Bash, מערכות build כמו Pants, השוואת מסדי נתונים, Docker בייצור ו-Material Design. יש בה גם קישורים לכלי פיתוח, לספרות מקצועית ולמאמרים על ארכיטקטורה.",
+ "key_points": [],
+ "takeaways": [
+  "פרצת Bash חשובה במיוחד, והמנחים מפנים לשני מספרי CVE שלה.",
+  "Pants היא מערכת build של Twitter שבונה Java, Scala ו-Python.",
+  "המאמר של Iron.io מתאר לקחים משימוש ב-Docker בייצור.",
+  "Material Design icons נפתחו כקוד פתוח על ידי Google."
+ ],
+ "technologies": [
+  "Apache Spark",
+  "Bash",
+  "CSS",
+  "Cassandra",
+  "ClojureScript",
+  "CouchDB",
+  "Docker",
+  "Java",
+  "Java 8",
+  "JavaScript",
+  "MongoDB",
+  "Python",
+  "Redis",
+  "Scala",
+  "Swift",
+  "Web Components"
+ ],
+ "companies": [
+  "Amazon",
+  "Atlassian",
+  "Foursquare",
+  "GitHub",
+  "Google",
+  "Heroku",
+  "Iron.io",
+  "Pivotal",
+  "Spotify",
+  "Square",
+  "Stack Overflow",
+  "Twitter",
+  "Yelp"
+ ],
+ "tools_repos": [
+  "Bootstrap Material Design",
+  "Boxen",
+  "Docker",
+  "Dokku",
+  "Exercism",
+  "Goby",
+  "Logstalgia",
+  "Pants",
+  "Pyleus",
+  "Sprout",
+  "Storm",
+  "TweetNLP",
+  "Vagrant",
+  "awesome-shell",
+  "cool-retro-term"
+ ],
+ "books": [
+  "The Art of Computer Programming"
+ ],
+ "tags": [
+  "build-systems",
+  "culture",
+  "databases",
+  "devops",
+  "frontend",
+  "mobile",
+  "resources",
+  "security"
+ ]
+}

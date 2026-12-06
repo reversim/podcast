@@ -1,0 +1,139 @@
+{
+ "id": "2020-12-399-bumpers-70",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "בפרק 399 (Bumpers 70) המנחים מסכמים כנס Reversim Summit 2020, שנערך באופן וירטואלי בפעם הראשונה. בהמשך הם דנים בעבודה מרחוק בחברות גדולות, בשינויים בקהילת Python, בתמיכה של AWS ב-gRPC ובכלים שונים לפיתוח ולתשתיות. הפרק כולל גם סבב של המלצות על פרויקטים, כלים וכתבות קצרות.",
+ "key_points": [
+  {
+   "sec": 36,
+   "point": "כנס Reversim Summit 2020 נערך באופן וירטואלי לראשונה, עם כ-12 הרצאות בשישה טראקים במשך שלושה ימים."
+  },
+  {
+   "sec": 110,
+   "point": "Dropbox הכריזה על מדיניות עבודה מרחוק לתמיד, וחללי העבודה שלה יהפכו למשותפים ללא שולחנות קבועים."
+  },
+  {
+   "sec": 343,
+   "point": "לפי המנחים, מנכ\"ל Netflix אמר שעבודה מהבית היא הדבר הגרוע ביותר, והחזיר את העובדים למשרד ברגע שאפשר."
+  },
+  {
+   "sec": 409,
+   "point": "היוצר של Python חזר לעבוד ב-Microsoft והודיע שימשיך לפתח את השפה ואת הכלים שלה במסגרת Microsoft."
+  },
+  {
+   "sec": 550,
+   "point": "AWS הכריזה על תמיכה ב-HTTP/2 וב-gRPC ב-Application Load Balancers שלה."
+  },
+  {
+   "sec": 609,
+   "point": "\"תורים ישראליים\" הוא מבנה נתונים שבו פריטים מאותו סוג מצמידים יחד, ומאמר מסביר מתי זה יעיל."
+  },
+  {
+   "sec": 904,
+   "point": "code-server של Coder מריץ את VS Code בדפדפן במלואו, ומוצג כהפגנה טכנית מרשימה."
+  },
+  {
+   "sec": 1190,
+   "point": "urlhunter מאנדקס מיפויים של קיצורי URL ומאפשר לחפש בהם קישורים רגישים שהוסתרו מאחורי קיצור."
+  },
+  {
+   "sec": 1316,
+   "point": "maddy הוא שרת מייל שנכתב ב-Go, ומגיע עם תמיכה מובנית ב-DKIM, SPF ותקנים נוספים נגד ספאם."
+  },
+  {
+   "sec": 1800,
+   "point": "eul הוא כלי ל-macOS שמציג מידע על ביצועים וחומרה, כמו סוללה, מתח ומאווררים, והקוד שלו כתוב ב-Swift."
+  },
+  {
+   "sec": 1978,
+   "point": "Amazon הודיעה על השקעה עמוקה ב-Rust, כולל ב-Tokio, ספריית ה-runtime ל-async."
+  },
+  {
+   "sec": 2732,
+   "point": "יצא .NET 5 עם שיפורי ביצועים, והמנחים ציינו מאמר ארוך ומפורט על השיפורים."
+  },
+  {
+   "sec": 3118,
+   "point": "רשתות GAN מייצרות פנים של אנשים שאינם קיימים, והתצוגה של New York Times מאפשרת לשנות גיל, מין והבעה."
+  },
+  {
+   "sec": 3256,
+   "point": "OKify נותן משוב חיובי על תוצאות CI, ו-SingleLoad מפשט את האיזון לשרת יחיד."
+  }
+ ],
+ "takeaways": [
+  "עבודה מרחוק הופכת לנורמה בחברות גדולות, והיא מעלה שאלות על מיסוי, ביטוח וציוד בבית.",
+  "Rust מתרחבת, וחברות גדולות משקיעות בה ובתשתיות שלה.",
+  "כלים רבים מביאים את סביבת הפיתוח לדפדפן, כמו VS Code ב-code-server.",
+  "כלים קטנים וממוקדים מפשטים משימות יומיומיות, כמו הצגת דיסק, שרתי מייל ותצורת שרת HTTP."
+ ],
+ "technologies": [
+  ".NET",
+  "DKIM",
+  "DNS",
+  "Deep Learning",
+  "GAN",
+  "Go",
+  "HTTP/2",
+  "Node.js",
+  "Python",
+  "Rust",
+  "SMTP",
+  "SPF",
+  "SQL",
+  "Swift",
+  "Tokio",
+  "XSS",
+  "gRPC"
+ ],
+ "companies": [
+  "AWS",
+  "Amazon",
+  "Apple",
+  "Business Insider",
+  "Cloud9",
+  "Cloudflare",
+  "Coder",
+  "Dropbox",
+  "Geektime",
+  "Google",
+  "Heroku",
+  "Intel",
+  "Microsoft",
+  "MyHeritage",
+  "Netflix",
+  "New York Times",
+  "StackBlitz"
+ ],
+ "tools_repos": [
+  "Caddy",
+  "OKify",
+  "Old Photo Restoration",
+  "Simples",
+  "SingleLoad",
+  "VS Code",
+  "code-server",
+  "croc",
+  "duf",
+  "eul",
+  "fast.com",
+  "howdns.works",
+  "ko",
+  "maddy",
+  "speed.cloudflare.com",
+  "urlhunter"
+ ],
+ "books": [
+  "The Israeli Queue with Priorities",
+  "The Rust Performance Book"
+ ],
+ "tags": [
+  "devtools",
+  "mail-server",
+  "networking",
+  "open-source",
+  "python",
+  "remote-work",
+  "rust"
+ ]
+}

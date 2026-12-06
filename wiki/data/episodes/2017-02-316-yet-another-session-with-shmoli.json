@@ -1,0 +1,115 @@
+{
+ "id": "2017-02-316-yet-another-session-with-shmoli",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "שלומי נוח, מומחה MySQL שעובד ב-GitHub, משוחח עם המנחים על MySQL. השיחה עוסקת בבחירת טכנולוגיות, בתחרות בין גרסאות MySQL ובאתגרי scale. מרכז השיחה הוא מיגרציות סכמה בסביבה עם הרבה מפתחים, וההסבר על gh-ost, כלי קוד פתוח שפותח ב-GitHub. בסוף יש סקירה של מה שהתחדש בעולם ה-SQL.",
+ "key_points": [
+  {
+   "sec": 346,
+   "point": "בחירה בטכנולוגיה ותיקה כמו MySQL יכולה להיות נכונה, כי יש לה בסיס ידע גדול ובעיות ידועות, ואפשר לפרוץ את מגבלותיה."
+  },
+  {
+   "sec": 474,
+   "point": "ב-Booking.com ניסו לפתור בעיות של Redis, שכבר נפתרו ב-MySQL, ובסוף חזרו ל-MySQL."
+  },
+  {
+   "sec": 538,
+   "point": "ב-GitHub פועלים כיום להעביר שימושים מ-Redis חזרה ל-MySQL, בזכות הניסיון והתשתית הקיימת."
+  },
+  {
+   "sec": 655,
+   "point": "קיימת תחרות בין גרסאות MySQL של Oracle, Percona ו-MariaDB, וכל אחת מוסיפה פיצ'רים משלה."
+  },
+  {
+   "sec": 835,
+   "point": "ככל שחברה גדלה, ניהול שינויי סכמה במודל continuous deployment הופך לתהליך שצריך לנהל."
+  },
+  {
+   "sec": 997,
+   "point": "ב-GitHub עובדים כ-600 איש, מעל 300 מהם טכנולוגים, ומערך ה-MySQL כולל כמה עשרות שרתים."
+  },
+  {
+   "sec": 1220,
+   "point": "Online schema change יוצר טבלה חדשה, מעתיק אליה את הנתונים ומסנכרן את השינויים, ולכן אפשר לבצע שינוי בלי נעילה."
+  },
+  {
+   "sec": 1366,
+   "point": "gh-ost הוא כלי מיגרציה שפותח ב-GitHub וקוד פתוח, והוא לא משתמש בטריגרים אלא ב-binary logs."
+  },
+  {
+   "sec": 1421,
+   "point": "קריאת ה-binary logs היא תהליך אסינכרוני שלא יוצר נעילות, ומאפשרת להשהות מיגרציה ולהמשיך ממקום שעצרה."
+  },
+  {
+   "sec": 1505,
+   "point": "Facebook ו-Dropbox פתרו בעיות דומות בדרכים שונות, כולל כתיבה מחדש של הכלים ושימוש ב-switchover."
+  },
+  {
+   "sec": 1602,
+   "point": "כיום מיגרציות מופעלות ידנית, המפתח אחראי על הבעיה, וה-DBA רק מאשר את הריצה."
+  },
+  {
+   "sec": 1877,
+   "point": "גרסאות MySQL של Oracle ו-MariaDB הופכות לבלתי תואמות, ולכן מעבר לאחת מהן הוא החלטה שאי אפשר לחזור ממנה."
+  },
+  {
+   "sec": 1952,
+   "point": "ב-MySQL 5.7 יש תמיכה רצינית ב-JSON וברפליקציה מרובת חוטים."
+  },
+  {
+   "sec": 2079,
+   "point": "Vitess, שמקורו ב-YouTube, מאפשר sharding גנרי, וצוותו מקדם אותו בחברות נוספות."
+  }
+ ],
+ "takeaways": [
+  "טכנולוגיה ותיקה יכולה לספק יתרון, כי הבעיות וההפתרונות שלה ידועים.",
+  "מיגרציה של סכמה בלי נעילה דורשת כלי שמעתיק את הנתונים, ועדיף שלא ישתמש בטריגרים.",
+  "ככל שמספר המפתחים גדל, צריך תהליך אוטומטי ושקוף לשינויי מסד נתונים.",
+  "מעבר בין גרסאות MySQL שונות הוא החלטה חד-כיוונית אם משתמשים בפיצ'רים שאינם תואמים."
+ ],
+ "technologies": [
+  "GTID",
+  "InnoDB",
+  "JSON",
+  "MyISAM",
+  "MySQL",
+  "PHP",
+  "Perl",
+  "Python",
+  "Redis",
+  "Ruby on Rails",
+  "binary logs",
+  "sharding"
+ ],
+ "companies": [
+  "Amazon Web Services",
+  "Booking.com",
+  "Dropbox",
+  "Facebook",
+  "GitHub",
+  "Google",
+  "MariaDB",
+  "Oracle",
+  "Outbrain",
+  "Percona",
+  "YouTube"
+ ],
+ "tools_repos": [
+  "MaxScale",
+  "MySQL Router",
+  "Percona Toolkit",
+  "ProxySQL",
+  "Vitess",
+  "gh-ost",
+  "pt-online-schema-change"
+ ],
+ "books": [],
+ "tags": [
+  "databases",
+  "github",
+  "migrations",
+  "mysql",
+  "scaling",
+  "schema-changes"
+ ]
+}

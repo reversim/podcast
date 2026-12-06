@@ -1,0 +1,131 @@
+{
+ "id": "2013-05-181-carburetors-7",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "הפרק עוסק בכנס OpenStack שנערך בפורטלנד, ובמגמות שעולות ממנו. המנחים סוקרים את מבנה הקהילה והארגון מאחוריה, ואת הפרויקטים החדשים Ceph, Quantum ו-Heat. הם מדברים גם על מימוש bare metal ועל בחירת Puppet מול Chef. בסוף מוזכר כנס OpenStack בישראל שייערך ב-27 במאי.",
+ "key_points": [
+  {
+   "sec": 44,
+   "point": "המנחה מסכם שבכנס בפורטלנד הוכרע שהענן הפתוח העיקרי הוא OpenStack, והוא גדל בקצב מהיר ומשך חברות גדולות."
+  },
+  {
+   "sec": 124,
+   "point": "גרסה 7 של OpenStack יצאה בזמן ובאיכות סבירה, ומוכיחה שהארגון מסוגל להוציא releases קבועים."
+  },
+  {
+   "sec": 182,
+   "point": "ל-OpenStack Foundation יש מבנה היררכי יותר מ-Apache, שבו השפעה נובעת מהשקעה בכסף ובמשאבים."
+  },
+  {
+   "sec": 272,
+   "point": "חברות ב-foundation נעה בין 50,000 דולר לחצי מיליון דולר, ומחייבת התחייבות של שלוש שנים."
+  },
+  {
+   "sec": 360,
+   "point": "OpenStack מאפשר לבנות data center פרטי בלי להמציא את הגלגל מחדש, ובלי לוותר על יתרונות הענן."
+  },
+  {
+   "sec": 436,
+   "point": "HubSpot בנתה hybrid cloud עם Rackspace, בעזרת OpenStack ותמיכה ב-bare metal."
+  },
+  {
+   "sec": 473,
+   "point": "PXE boot מאפשר להעלות מכונה פיזית מ-image, באותו API שמשמש להעלאת VM."
+  },
+  {
+   "sec": 791,
+   "point": "Ceph הוא פרויקט storage שמנסה לאחד block storage ו-blob storage, ויש ויכוח אם האיחוד נכון."
+  },
+  {
+   "sec": 883,
+   "point": "Quantum מוסיף network API ל-OpenStack, ומאפשר ליצור VLAN, VPN ו-load balancer דרך ה-API."
+  },
+  {
+   "sec": 1042,
+   "point": "SDN הוא נושא נפרד מ-OpenStack, שמטרתו לאפשר שפה אחידה לכל ה-switches של ספקים שונים."
+  },
+  {
+   "sec": 1200,
+   "point": "Heat נועד להיות כלי orchestration בסגנון OpsWorks ו-CloudFormation, עם תמיכה ב-Chef וב-Puppet."
+  },
+  {
+   "sec": 1324,
+   "point": "לפי אחד היזמים של Mirantis, רוב מימושי OpenStack מבוססים על Puppet, כי Puppet מתאים יותר לאנשי operations."
+  },
+  {
+   "sec": 1384,
+   "point": "OpenStack כתוב כולו ב-Python, ומי שרוצה להיות committer צריך להתחיל מתיקון bugs קטנים ולהגיב מהר."
+  },
+  {
+   "sec": 1497,
+   "point": "כנס OpenStack בישראל ייערך ב-27 במאי, עם מרצים מחו\"ל ו-committers של הפרויקט."
+  }
+ ],
+ "takeaways": [
+  "OpenStack הפך לפרויקט ענן פתוח מוביל, עם תמיכה רחבה מהתעשייה.",
+  "ניתן לבנות private cloud עם OpenStack ולשלב אותו עם public cloud בתרחישי hybrid.",
+  "Ceph, Quantum ו-Heat הם פרויקטים חדשים שמרחיבים את היכולות של OpenStack.",
+  "השתתפות בקהילה של OpenStack דורשת מעורבות ארוכת טווח והשקעה."
+ ],
+ "technologies": [
+  "Ceph",
+  "Chef",
+  "CloudFormation",
+  "Heat",
+  "OpenStack",
+  "PXE",
+  "Puppet",
+  "Python",
+  "Quantum",
+  "SDN",
+  "VLAN",
+  "VPN",
+  "bare metal",
+  "blob storage",
+  "block storage"
+ ],
+ "companies": [
+  "Amazon",
+  "Cisco",
+  "Cloudify",
+  "Cloudscaling",
+  "HP",
+  "Huawei",
+  "HubSpot",
+  "IBM",
+  "Intel",
+  "Juniper",
+  "LivePerson",
+  "Microsoft",
+  "Mirantis",
+  "NTT DOCOMO",
+  "Netflix",
+  "PayPal",
+  "Rackspace",
+  "Red Hat",
+  "Ubuntu",
+  "VMware",
+  "eBay"
+ ],
+ "tools_repos": [
+  "Ceph",
+  "Chef",
+  "Cloudify",
+  "Fuel",
+  "Heat",
+  "OpenStack",
+  "OpsWorks",
+  "Puppet",
+  "Quantum",
+  "xCAT"
+ ],
+ "books": [],
+ "tags": [
+  "cloud-computing",
+  "devops",
+  "networking",
+  "openstack",
+  "private-cloud",
+  "storage"
+ ]
+}

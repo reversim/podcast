@@ -1,0 +1,121 @@
+{
+ "id": "2014-01-202-carburetor-11",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "זהו פרק שנתי של הקרבורטור, שבו אחד המנחים מציג את התחזיות שלו ל-2014 בנושאי ענן ו-Big Data. הוא מדבר על חלוקת השוק בין ספקי הענן הגדולים, על המעבר של ארגונים גדולים ל-private cloud ועל OpenStack. בהמשך הוא מסביר למה זיכרון ו-Flash משתלבים טוב לניתוח בזמן אמת, ועל Linux containers. המנחים מדברים גם על ניתוח בזמן אמת שנעשה פופולרי.",
+ "key_points": [
+  {
+   "sec": 41,
+   "point": "אחד המנחים מציג תחזית שנתית ל-2014 בנושאי ענן ו-Big Data, כתרגיל מחשבתי ללא התחייבות."
+  },
+  {
+   "sec": 142,
+   "point": "לפי דוח של Gartner, נתח השוק של Amazon בענן הציבורי גדול פי חמישה מהשחקנים האחרים ביחד, למרות שההשקעה שלו נמוכה משל Google ו-Microsoft."
+  },
+  {
+   "sec": 343,
+   "point": "קשה להגיד היום מה ספק ענן אחד עושה ואחר לא עושה, כי כולם מציעים גם PaaS וגם IaaS."
+  },
+  {
+   "sec": 361,
+   "point": "ארגונים גדולים כבר לא מתנגדים לענן, ולרוב הם יבנו private cloud או hybrid cloud, עם חלק קטן ב-public cloud."
+  },
+  {
+   "sec": 485,
+   "point": "המכשולים העיקריים של ארגונים גדולים הם אבטחה, רגולציה והשקעות קיימות ב-data center."
+  },
+  {
+   "sec": 621,
+   "point": "OpenStack הופך לאלטרנטיבה המובילה לבניית private cloud בארגונים, אף שהוא טכנולוגיה בת שלוש בלבד."
+  },
+  {
+   "sec": 731,
+   "point": "סקר של OpenStack מראה שיותר פרויקטים עוברים מ-development ו-QA ל-production, וכבר יש כ-30 ספקי ענן ציבורי שמבוססים עליו."
+  },
+  {
+   "sec": 869,
+   "point": "פתרונות native ל-OpenStack צפויים לקבל יותר תשומת לב, ופרויקט Solum של Rackspace מתוכנן להתחרות ב-Cloud Foundry."
+  },
+  {
+   "sec": 1076,
+   "point": "האוטומציה והאורקסטרציה של התשתית הם הבלוקר העיקרי למעבר לענן, ולכן צפויה התמקדות גדולה בכלים כאלה בשנה הקרובה."
+  },
+  {
+   "sec": 1277,
+   "point": "In-memory נתמך על ידי Flash, שמשלב ביצועים קרובים לזיכרון עם עלות קרובה לדיסק, ומתאים לניתוח Big Data בזמן אמת."
+  },
+  {
+   "sec": 1445,
+   "point": "כיום Flash משמש בעיקר כדיסק מהיר, והאפליקציות והשכבות מעליו עדיין מתייחסות אליו כדיסק, ולכן הוא לא מנוצל במלואו."
+  },
+  {
+   "sec": 1731,
+   "point": "ניתוח בזמן אמת הופך ל-feature מרכזי שכל המערכות תומכות בו, כפי שמוכח בכלים כמו Google Analytics, Mixpanel ו-Amazon Kinesis."
+  },
+  {
+   "sec": 1907,
+   "point": "Linux containers ממשיכים לצמוח, כי הם מאפשרים בידוד קל יותר מ-virtualization, וכך גם משמשים כ-packaging ל-continuous deployment."
+  }
+ ],
+ "takeaways": [
+  "ספקי הענן הגדולים מתחרים זה בזה, ו-Amazon שומר על נתח שוק גדול מאוד.",
+  "ארגונים גדולים עוברים לענן בעיקר דרך private cloud, ו-OpenStack נחשב לפלטפורמה המובילה לכך.",
+  "אוטומציה ואורקסטרציה הן הבסיס למעבר מוצלח לענן ולשיטות DevOps.",
+  "Flash ו-In-memory הופכים לפתרון חשוב לניתוח Big Data בזמן אמת, וכדאי לעקוב אחרי המגמה.",
+  "Linux containers הם כלי קל יותר מ-virtualization, והם מתאימים גם ל-continuous deployment."
+ ],
+ "technologies": [
+  "Bloom filter",
+  "Cassandra",
+  "Flash storage",
+  "Hadoop",
+  "In-memory data grid",
+  "Linux containers",
+  "MongoDB",
+  "NoSQL",
+  "Storm",
+  "memcached"
+ ],
+ "companies": [
+  "Amazon",
+  "Cisco",
+  "Gartner",
+  "GigaSpaces",
+  "Google",
+  "HP",
+  "IBM",
+  "Microsoft",
+  "Mixpanel",
+  "Rackspace",
+  "Red Hat",
+  "SUSE",
+  "Ubuntu",
+  "VMware"
+ ],
+ "tools_repos": [
+  "Amazon Kinesis",
+  "Chef",
+  "Cloud Foundry",
+  "CloudStack",
+  "Docker",
+  "Google Analytics",
+  "Hadoop YARN",
+  "OpenStack",
+  "Puppet",
+  "Solum",
+  "VMware"
+ ],
+ "books": [
+  "Jungle of Tools"
+ ],
+ "tags": [
+  "big-data",
+  "cloud",
+  "containers",
+  "devops",
+  "flash-storage",
+  "openstack",
+  "predictions",
+  "real-time-analytics"
+ ]
+}

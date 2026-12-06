@@ -1,0 +1,106 @@
+{
+ "id": "2010-01-057-2-nosqlcassandra",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "המנחים אורי להב ורן תבורי ממשיכים את הפרק הקודם על NoSQL, והפעם בלי אורחים. הם מסבירים עקרונות של consistency בבסיסי נתונים מבוזרים: הפרמטרים N, R ו-W, המשמעות של quorum והפשרה מול availability. בהמשך הם מתארים את מודל הנתונים של Cassandra, את ממשק Thrift ואת מנגנוני הפנים של המערכת: Gossip, consistent hashing ו-Bloom filter. לבסוף הם משווים את המודל לטבלאות SQL ומסבירים את ההבדלים.",
+ "key_points": [
+  {
+   "sec": 54,
+   "point": "תזכורת: בסיסי נתונים רלציוניים מתייקרים כשהנתונים גדלים ונדרש ביצועים גבוהים, ומכאן צמחה תנועת NoSQL."
+  },
+  {
+   "sec": 120,
+   "point": "משפט CAP קובע שמתוך consistency, availability ו-partition tolerance אפשר לקבל רק שניים."
+  },
+  {
+   "sec": 312,
+   "point": "N הוא מספר ה-replicas של כל פריט נתונים, ולא יכול להיות גדול ממספר המכונות בקלאסטר."
+  },
+  {
+   "sec": 458,
+   "point": "W הוא מספר ה-hosts שצריכים לאשר כתיבה, ו-R הוא מספר ה-hosts שצריכים לענות לקריאה."
+  },
+  {
+   "sec": 671,
+   "point": "כל כתיבה מקבלת timestamp, וה-timestamp קובע איזה ערך מעודכן יותר. בעיית ה-snapshot מסבכת את התהליך."
+  },
+  {
+   "sec": 903,
+   "point": "Cassandra נולדה ב-Facebook, והיא נשענת על מודל הנתונים של Bigtable ועל מודל ה-consistency של Dynamo."
+  },
+  {
+   "sec": 1021,
+   "point": "quorum מתקבל כש-R ו-W הם רוב ה-replicas, ואז יש חפיפה שמבטיחה consistency מלא."
+  },
+  {
+   "sec": 1373,
+   "point": "מודל הנתונים של Cassandra הוא column family, שבו row מזוהה על ידי key, וכל column הוא שם ותא."
+  },
+  {
+   "sec": 1648,
+   "point": "ה-columns ממוינים לפי סדר שנקבע, ולכן אפשר למשוך slices ולא רק את כל הערך."
+  },
+  {
+   "sec": 1900,
+   "point": "מדברים עם Cassandra דרך Thrift, פרוטוקול RPC שמקמפל קובץ IDL לשפות רבות."
+  },
+  {
+   "sec": 2143,
+   "point": "node חדש מתחבר לאחד מהאחרים ולומד את שאר המערכת בעזרת פרוטוקול Gossip, שמתכנס תוך שניות."
+  },
+  {
+   "sec": 2300,
+   "point": "consistent hashing ממפה את ה-keys ואת ה-nodes לטבעת, כך שהוספת node מזיזה רק חלק קטן מהנתונים."
+  },
+  {
+   "sec": 2491,
+   "point": "הוספת host מחייבת העברת כחמישית מהנתונים רק בקלאסטר של חמישה hosts, ולא את כל הנתונים."
+  }
+ ],
+ "takeaways": [
+  "consistency בבסיס נתונים מבוזר הוא פשרה, והוא נשלט על ידי הפרמטרים N, R ו-W.",
+  "ב-Cassandra אין סכמה קבועה, ו-column שערכו null פשוט לא נשמר.",
+  "Cassandra מהירה בכתיבות ובקריאות, כי המודל פשוט והפנים מתוכננים לפיזור.",
+  "לפני שעובדים עם Cassandra, צריך לשכוח את החשיבה של טבלאות SQL."
+ ],
+ "technologies": [
+  "Bigtable",
+  "C#",
+  "C++",
+  "CORBA",
+  "Cassandra",
+  "CouchDB",
+  "Dynamo",
+  "HBase",
+  "Haskell",
+  "JSON",
+  "Java",
+  "MySQL",
+  "PHP",
+  "Perl",
+  "Protocol Buffers",
+  "Python",
+  "REST",
+  "Riak",
+  "Ruby",
+  "SOAP",
+  "SQL",
+  "Thrift",
+  "UDP",
+  "Voldemort",
+  "XML"
+ ],
+ "companies": [
+  "Akamai"
+ ],
+ "tools_repos": [],
+ "books": [],
+ "tags": [
+  "cap-theorem",
+  "cassandra",
+  "consistency",
+  "databases",
+  "distributed-systems",
+  "nosql"
+ ]
+}

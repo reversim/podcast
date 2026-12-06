@@ -1,0 +1,32 @@
+{
+ "id": "2009-06-23",
+ "model": "claude-haiku-5-5",
+ "has_transcript": false,
+ "summary": "הפרק עוסק במערכות ניהול קוד (VCS). המנחים סקרו מערכות כמו CVS, SVN, VSS, Perforce, StarTeam, Git ו-Mercurial, והשוו ביניהן. הם דיברו גם על אירוח קוד פתוח, על code review, על גיבוי ועל אינטגרציה עם סביבת הפיתוח. הפרק מבוסס על תיאור התוכן בלבד (show notes), ללא תמלול.",
+ "key_points": [],
+ "takeaways": [
+  "Git ו-Mercurial הן מערכות מבוזרות.",
+  "VSS כוללת נעילות בלעדיות, ו-Perforce היא מערכת בתשלום.",
+  "אפשר לאכסן קוד פתוח בשירותים כמו Google Code, SourceForge ו-GitHub.",
+  "כדאי לבדוק את האינטגרציה עם סביבת הפיתוח בבחירת מערכת."
+ ],
+ "technologies": [],
+ "companies": [
+  "GitHub",
+  "Google Code",
+  "SourceForge"
+ ],
+ "tools_repos": [
+  "CVS",
+  "Git",
+  "Mercurial",
+  "StarTeam"
+ ],
+ "books": [],
+ "tags": [
+  "developer tools",
+  "git",
+  "source code management",
+  "version control"
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "id": "2013-08-189-bumpers-7",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "זהו פרק 7 של סדרת Bumpers, בהשתתפות רן, דותן ואבנר. הנושאים הם עדכונים בעולם הפיתוח: IE11 preview, הפסקת התמיכה ב-Ruby 1.8.7, והתרחקות מ-jQuery. נדונו גם כלי בדיקה ללא ממשק (headless) כמו PhantomJS ו-SlimerJS, סדרת הבדיקות Jepsen על מסדי נתונים מבוזרים, ו-Docker. בסיום הוצגו מאמרים על מעבר ל-Rails 4 והכנס DevOpsDays.",
+ "key_points": [
+  {
+   "sec": 65,
+   "point": "Microsoft הוציאה תצוגה מקדימה של IE11, שבה הוסרו קודים לא סטנדרטיים כמו document.all."
+  },
+  {
+   "sec": 176,
+   "point": "Ruby 1.8.7 יצאה מתמיכה רשמית, ורובי 2 נכנסת לשימוש."
+  },
+  {
+   "sec": 272,
+   "point": "דותן ממליץ על הספר The Tipping Point, שמנתח איך רעיונות ומוצרים הופכים לויראליים."
+  },
+  {
+   "sec": 437,
+   "point": "PhantomJS הוא כלי headless מוביל לבדיקות JavaScript, ו-SlimerJS מבצע את אותו דבר על מנוע Gecko במקום WebKit."
+  },
+  {
+   "sec": 644,
+   "point": "סדרת המאמרים Jepsen בוחנת מסדי נתונים מבוזרים, ומוצאת בעיות ב-Riak, MongoDB ו-Redis."
+  },
+  {
+   "sec": 793,
+   "point": "אבנר שוקל להשתמש ב-Riak, וזה מעורר דיון על החוויה עם Cassandra ועם Riak."
+  },
+  {
+   "sec": 908,
+   "point": "לפי רן, ל-Riak יש יתרון בפתרון קונפליקטים בגישה של client side, בעוד ש-Cassandra נחשבת לבשלה יותר מבחינת קהילה וכלים."
+  },
+  {
+   "sec": 964,
+   "point": "המאמר Getting Over jQuery מראה שרוב הפונקציות של jQuery ניתנות לכתיבה ב-JavaScript רגיל."
+  },
+  {
+   "sec": 1121,
+   "point": "Docker הוא container engine שנכתב ב-Go, ומאפשר הרצת סביבות קלות בשניות, כמו VM קל."
+  },
+  {
+   "sec": 1267,
+   "point": "Docker מאפשר לארוז אפליקציה עם התלויות שלה, וכך להפוך את ההתקנה לסטנדרטית."
+  },
+  {
+   "sec": 1408,
+   "point": "דותן מפנה לסדרת מאמרים על השינויים ב-Rails 4, כולל הערות של משתמשים."
+  },
+  {
+   "sec": 1499,
+   "point": "בדיקת ביצועים בין Unicorn ל-Puma מראה ש-threads מתאימים יותר מ-processes, בזכות התמיכה ב-threads ב-Ruby 2."
+  },
+  {
+   "sec": 1603,
+   "point": "wbench הוא כלי שורת פקודה שמריץ את האתר ב-Chrome ומחזיר נתוני ביצועים של ה-front-end."
+  },
+  {
+   "sec": 1800,
+   "point": "DevOpsDays יתקיים ב-30 בספטמבר וב-1 באוקטובר בתל אביב, במשרדי Google."
+  }
+ ],
+ "takeaways": [
+  "IE11 מסיר קוד לא סטנדרטי, וזה מקל על מפתחי אתרים.",
+  "כלי headless כמו PhantomJS מאפשרים בדיקות ו-snapshot בלי דפדפן מלא.",
+  "jQuery אינו הכרחי בכל מקרה, כי רבות מפונקציותיו קיימות ב-JavaScript רגיל.",
+  "Docker מאפשר לארוז אפליקציה עם התלויות שלה, ולהפוך את ההתקנה לאחידה."
+ ],
+ "technologies": [
+  "Cassandra",
+  "Gecko",
+  "Go",
+  "HTML5",
+  "Java",
+  "JavaScript",
+  "Linux",
+  "MongoDB",
+  "Node.js",
+  "Python",
+  "Redis",
+  "Riak",
+  "Ruby",
+  "Ruby on Rails",
+  "SpiderMonkey",
+  "Thrift",
+  "V8",
+  "WebKit"
+ ],
+ "companies": [
+  "Chrome",
+  "Firefox",
+  "Google",
+  "Heroku",
+  "New Relic",
+  "Thoughtbot",
+  "dotCloud"
+ ],
+ "tools_repos": [
+  "Bourbon",
+  "CasperJS",
+  "Chef",
+  "ChromeDriver",
+  "Docker",
+  "FactoryGirl",
+  "Neat",
+  "PhantomJS",
+  "Puma",
+  "RVM",
+  "Riemann",
+  "Selenium",
+  "SlimerJS",
+  "Unicorn",
+  "Vagrant",
+  "WebDriver",
+  "Webrat",
+  "Zepto",
+  "jQuery",
+  "rbenv",
+  "virtualenv",
+  "wbench"
+ ],
+ "books": [
+  "Outliers",
+  "The Tipping Point"
+ ],
+ "tags": [
+  "distributed-databases",
+  "docker",
+  "frontend",
+  "javascript",
+  "rails",
+  "ruby",
+  "testing"
+ ]
+}

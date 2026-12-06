@@ -1,0 +1,140 @@
+{
+ "id": "2020-07-393-bumpers-68",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "הפרק הוא באמפרס מספר 68, שבו המנחים מציגים סדרת קטעים קצרים על מה שקרה ברשת. הם מדברים על קוד הפתוח של GW-BASIC, על סקר Stack Overflow לשנת 2020 ועל הספר An Introduction to Machine Learning. הם דנים גם ב-MLOps עם GitHub Actions, בשפה Go+, בשינוי מונחים ב-Go, ובאפליקציות מעקב קורונה. בסוף הם סוקרים כלים ופרויקטים כמו Streamlit, mimalloc ו-Backstage.",
+ "key_points": [
+  {
+   "sec": 60,
+   "point": "Microsoft פרסמה את הקוד הפתוח של GW-BASIC, גרסה פופולרית של BASIC, והקוד נמצא ב-GitHub."
+  },
+  {
+   "sec": 203,
+   "point": "סקר Stack Overflow לשנת 2020 בולט בעיצוב הויזואלי שלו, ובו מידע דמוגרפי וטרנדים בתעשייה מ-65,000 מפתחים."
+  },
+  {
+   "sec": 267,
+   "point": "המנחים ממליצים על הספר An Introduction to Machine Learning, שכתוב בשפה טובה ומכיל תרגילים רבים."
+  },
+  {
+   "sec": 501,
+   "point": "בלוג של GitHub מתאר MLOps באמצעות GitHub Actions, כולל ניקוי data, feature engineering והרצת מודלים בתוך Pull Request."
+  },
+  {
+   "sec": 635,
+   "point": "השפה Go+ היא סופר-סט של Go עם תחביר דמוי סקריפט, ומיועדת למדעי הנתונים."
+  },
+  {
+   "sec": 887,
+   "point": "Go מחליפה מונחים כמו whitelist ו-blacklist ב-allowlist ו-blocklist, וחלק משינויי הקוד נמצא בקומיטים."
+  },
+  {
+   "sec": 1327,
+   "point": "בדיון על mocks ב-Go, המנחים אומרים שאפשר להסתדר עם interfaces רזים בלי framework, ולהשתמש ב-Mockery כשצריך."
+  },
+  {
+   "sec": 1621,
+   "point": "Apple פיתחה את Exposure Notification, ממשק סטנדרטי לאפליקציות מעקב אחרי חשיפה לקורונה."
+  },
+  {
+   "sec": 1721,
+   "point": "המנחים מסבירים את שתי הגישות למעקב קורונה: לפי Bluetooth ולפי מיקום, ואת ההבדלים ביניהן בדיוק ובטעויות."
+  },
+  {
+   "sec": 2031,
+   "point": "Streamlit היא ספרייה בפייתון שיוצרת ממשק אינטראקטיבי עם סליידרים, מתאימה למדעני נתונים וללימוד."
+  },
+  {
+   "sec": 2282,
+   "point": "Backstage של Spotify הוא פורטל למפתחים שמרכז מטריקות, קטלוג שירותים וחדשות, והמנחים מסתייגים ממנו קצת."
+  },
+  {
+   "sec": 2698,
+   "point": "mimalloc הוא allocator שפותח על ידי Microsoft ומציג ביצועים טובים מאוד לעומת glibc, והוא מתאים לשפות כמו C, C++ ו-Rust."
+  },
+  {
+   "sec": 3227,
+   "point": "HEY הוא שירות דואר של Basecamp, והמחלוקת עם Apple על מדיניות ה-in-app purchase עוררה דיון ציבורי גדול."
+  },
+  {
+   "sec": 3726,
+   "point": "Yid++ הוא קומפיילר שכותב קוד ב-C++ עם מילים ביידיש, והוא הוצג כהומור טכני."
+  }
+ ],
+ "takeaways": [
+  "GW-BASIC זמין כעת כקוד פתוח, וזו דרך טובה ללמוד את ההיסטוריה של התכנות.",
+  "MLOps הוא הרחבה של עקרונות CI לתהליכי למידת מכונה, ואפשר לממש אותו עם GitHub Actions.",
+  "Go עוברת שינויי מונחים, וכדאי לדעת שהם מתרחשים בכל הפרויקטים.",
+  "בבחירת כלי בדיקות ב-Go, כדאי להעדיף interfaces רזים ופחות mocks.",
+  "כלים כמו Streamlit ו-mimalloc מציעים דרכים פשוטות לשפר פיתוח, ביצועים או חוויית משתמש."
+ ],
+ "technologies": [
+  "Argo",
+  "Assembly",
+  "BASIC",
+  "Bluetooth",
+  "C++",
+  "Clojure",
+  "Docker",
+  "Git",
+  "Go",
+  "Go+",
+  "Java",
+  "MLOps",
+  "Machine Learning",
+  "Python",
+  "Rust",
+  "SQLite"
+ ],
+ "companies": [
+  "Apple",
+  "Basecamp",
+  "Crytek",
+  "Facebook",
+  "GitHub",
+  "Google",
+  "Here Mobility",
+  "Intel",
+  "Microsoft",
+  "Spotify",
+  "Springer",
+  "Stack Overflow"
+ ],
+ "tools_repos": [
+  "Argo",
+  "Backstage",
+  "CryEngine",
+  "Docker Cheat Sheet",
+  "EasyOCR",
+  "Exposure Notification",
+  "GW-BASIC",
+  "GitHub Actions",
+  "Go+",
+  "HEY",
+  "Kali Linux",
+  "Mockery",
+  "Rich",
+  "Streamlit",
+  "Testcontainers",
+  "TextHero",
+  "Yid++",
+  "binder",
+  "gitqlite",
+  "hackingtool",
+  "mimalloc",
+  "q"
+ ],
+ "books": [
+  "An Introduction to Machine Learning"
+ ],
+ "tags": [
+  "contact tracing",
+  "developer portal",
+  "developer tools",
+  "email",
+  "go",
+  "machine learning",
+  "open source",
+  "python"
+ ]
+}

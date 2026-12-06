@@ -1,0 +1,62 @@
+{
+ "id": "2010-12-088-final-class-2",
+ "model": "claude-haiku-5-5",
+ "has_transcript": false,
+ "summary": "זהו הפרק השני של סדרת 'המחלקה סגורה', עם רן תבורי, אורי להב והאורחים יונתן ממן, גילי נחום, ישי סמית ואורי לביא. הפרק דן בעתידה של Java, במלחמה בין Apache ל-Oracle ובתפקיד Google ו-IBM בה. בהמשך דנו בפטנטים בתוכנה, במרוב ליבות ובמקביליות, ובשירותי הענן של Amazon ו-Google. הפרק מבוסס על תיאור הפרק בלבד, ללא תמלול.",
+ "key_points": [],
+ "takeaways": [
+  "Oracle שולטת ב-TCK של Java, ולכן מימושים חלופיים כמו Harmony של Apache תלויים בה.",
+  "פטנטים בתוכנה קשים להצדקה, כי רוב הפתרונות נראים מובנים מאליהם למהנדסים.",
+  "מקביליות קשה מאוד, ולכן מפתחים משתמשים באבסטרקציות כמו Fork-Join, Actors ו-Map-Reduce.",
+  "Google AppEngine קל להתחלה ולזול, אבל מגביל מבחינת עיבודי batch וזמן בקשה.",
+  "שירותי הענן של Amazon מציעים חומרה לפי דרישה, והתעריפים שלהם עשויים להשתנות."
+ ],
+ "technologies": [
+  "Azure",
+  "Dalvik",
+  "Fork-Join",
+  "J2ME",
+  "Java",
+  "MPI",
+  "Map-Reduce",
+  "Multi-Core",
+  "SOA",
+  "Scala",
+  "Software Transactional Memory"
+ ],
+ "companies": [
+  "Amazon",
+  "Apache",
+  "Google",
+  "IBM",
+  "Microsoft",
+  "Oracle",
+  "Salesforce",
+  "Sun",
+  "WikiLeaks"
+ ],
+ "tools_repos": [
+  "Android",
+  "CloudFront",
+  "EC2",
+  "Elastic Map-Reduce",
+  "Google AppEngine",
+  "Harmony",
+  "Kinect",
+  "OpenJDK",
+  "S3",
+  "SimpleDB",
+  "TPL"
+ ],
+ "books": [],
+ "tags": [
+  "amazon",
+  "cloud",
+  "concurrency",
+  "google appengine",
+  "java",
+  "multi-core",
+  "open source",
+  "patents"
+ ]
+}

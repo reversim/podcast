@@ -1,0 +1,98 @@
+{
+ "id": "2010-02-058-software-security",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "האורח ארז מטולה, מומחה לאבטחת מידע, מסביר את אבטחת המידע ברמת האפליקציה ופיתוח קוד מאובטח. הוא מדבר על עיקרון ה-defense in depth, על ההבדל בין אבטחת רשת לאבטחת אפליקציות ועל בדיקות חדירה. אחר כך מוסבר על Cross-Site Scripting ועל תולעת MySpace, ואחריהם על SQL injection. בסוף מוצגות דרכי מניעה: אימות קלט מסוג whitelist, קידוד HTML ו-parameterized queries.",
+ "key_points": [
+  {
+   "sec": 52,
+   "point": "ארז מציג את עצמו ואת עבודתו בתחום אבטחת היישומים (AppSec)."
+  },
+  {
+   "sec": 298,
+   "point": "אין מערכת מאובטחת במאה אחוז, ולכן המטרה היא לצמצם את הסיכון ולא לבטל אותו."
+  },
+  {
+   "sec": 382,
+   "point": "עיקרון ה-defense in depth: כמה מעגלי הגנה, וכל הגנה צריכה לעמוד בעצמה."
+  },
+  {
+   "sec": 514,
+   "point": "אבטחת הרשת נגמרת במקום שבו מתחילה אבטחת האפליקציה, כי חומת אש בודקת רק כתובת IP ו-port."
+  },
+  {
+   "sec": 634,
+   "point": "סביבות managed code מונעות בעיות זיכרון כמו buffer overflow, אבל מביאות בעיות חדשות."
+  },
+  {
+   "sec": 994,
+   "point": "בעיות לוגיות קשות לאיתור אוטומטי, כי אין להן תבנית קלט מוגדרת."
+  },
+  {
+   "sec": 1258,
+   "point": "Cross-Site Scripting מתרחש כאשר קלט משתמש נשתל ב-HTML ללא קידוד ורץ בדפדפן של משתמשים אחרים."
+  },
+  {
+   "sec": 1635,
+   "point": "תולעת MySpace התפשטה באופן רקורסיבי והדביקה את החברים של החברים של המשתמש הראשון."
+  },
+  {
+   "sec": 1937,
+   "point": "הפתרון הגנרי הראשון הוא אימות קלט, ומומלץ להשתמש ב-whitelist ולא ב-blacklist."
+  },
+  {
+   "sec": 2123,
+   "point": "SQL injection מתרחש כאשר קלט המשתמש נשתל בתוך שאילתת SQL."
+  },
+  {
+   "sec": 2267,
+   "point": "תלוי ב-database, SQL injection יכול לאפשר הרצת פקודות מערכת או port scanning."
+  },
+  {
+   "sec": 2441,
+   "point": "הדרך הנכונה היא parameterized queries, או stored procedures שאינם בונים שאילתה דינמית."
+  }
+ ],
+ "takeaways": [
+  "הגנה אחת אינה מספיקה, ויש להוסיף כמה מעגלי הגנה.",
+  "אבטחת אפליקציה מתחילה במקום שבו חומת האש מסתיימת.",
+  "כל קלט מהמשתמש צריך אימות, וכל פלט ל-HTML צריך קידוד.",
+  "שאילתות SQL צריכות להיבנות עם פרמטרים ולא בשרשור מחרוזות."
+ ],
+ "technologies": [
+  ".NET",
+  "AJAX",
+  "ActiveRecord",
+  "Entity Framework",
+  "HTML",
+  "Hibernate",
+  "JSON",
+  "Java",
+  "JavaScript",
+  "LINQ",
+  "Oracle",
+  "PHP",
+  "SQL",
+  "SQL Server"
+ ],
+ "companies": [
+  "Acunetix",
+  "HP",
+  "IBM",
+  "Mercury",
+  "Microsoft",
+  "MySpace",
+  "SPI Dynamics",
+  "Watchfire"
+ ],
+ "tools_repos": [],
+ "books": [],
+ "tags": [
+  "application-security",
+  "secure-coding",
+  "security",
+  "sql-injection",
+  "web-security",
+  "xss"
+ ]
+}

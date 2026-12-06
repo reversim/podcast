@@ -1,0 +1,128 @@
+{
+ "id": "2021-06-411-bumpers-74",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "פרק 411 של רברס עם פלטפורמה הוא פרק \"באמפרס\" עם 74 לפי הסדרה, שבו המנחים מציגים קצרים על דברים מעניינים מהאינטרנט. בפתיחה הוזמנו המאזינים להגיש הצעות לכנס Reversim Summit 2021, שנערך באותה שנה באופן פיזי. בהמשך נדונו קורסים מקוונים בסטטיסטיקה וב-Machine Learning, סערה פוליטית בפרויקט GraphiQL, והסרת סרטון של Lemonade שעסק בשימוש ב-AI לזיהוי הונאה. הפרק כלל גם כלים למפתחים, אופטימיזציה ב-Go וב-Rust, ואבטחת שרשרת האספקה של תוכנה.",
+ "key_points": [
+  {
+   "sec": 46,
+   "point": "המנחים פותחים בהקראת קריאה להגשת הצעות (Call for Papers) לכנס Reversim Summit 2021."
+  },
+  {
+   "sec": 167,
+   "point": "המנחה רן ממליץ על קורס הסטטיסטיקה Statistics 110 של Harvard, שמופיע כהרצאות מצולמות."
+  },
+  {
+   "sec": 235,
+   "point": "המנחים ממליצים על אוסף הרצאות מבוא ל-Machine Learning מאוניברסיטת Cornell."
+  },
+  {
+   "sec": 424,
+   "point": "דותן מסביר שבפרויקט GraphiQL לא היה Code of Conduct, ולכן נכנס מסר פוליטי ל-README בלי תהליך סקירה."
+  },
+  {
+   "sec": 599,
+   "point": "חברת Lemonade פרסמה בטוויטר שהיא מנתחת הבעות פנים בסרטוני תביעה כדי לזהות שקר."
+  },
+  {
+   "sec": 655,
+   "point": "Lemonade התנצלה והסירה את ה-thread המקורי מטוויטר."
+  },
+  {
+   "sec": 737,
+   "point": "אורי טוען שאין AI לא מוסרי, יש בני אדם לא מוסריים שבונים אותו."
+  },
+  {
+   "sec": 765,
+   "point": "המנחים מזכירים את מקרה Amazon, שבו אלגוריתם לסינון קורות חיים הראה הטיה נגד נשים."
+  },
+  {
+   "sec": 1117,
+   "point": "אלון מציג את pprof++, שיפור של ה-profiler של Go עם ניטור חומרה, שנכנס ל-fork של Go."
+  },
+  {
+   "sec": 1466,
+   "point": "המנחים מתארים מאמר על כוונון מערכת הפעלה והגדרות תשתית להגיע ל-1.2 מיליון בקשות HTTP בשנייה."
+  },
+  {
+   "sec": 1670,
+   "point": "דותן ממליץ על quicktype, כלי שממיר דוגמת JSON למבני נתונים בשפות שונות כמו Go."
+  },
+  {
+   "sec": 1961,
+   "point": "דותן מציג את Rome, כלי אחד שמחליף linting, bundling ו-formatting ל-JavaScript ו-TypeScript בלי הגדרות."
+  },
+  {
+   "sec": 2064,
+   "point": "דותן מציג את The Rust Performance Book, ספר קצר על אופטימיזציה ב-Rust."
+  },
+  {
+   "sec": 2709,
+   "point": "המנחים מספרים על מכתב שהגיע בדואר לגבי גרסת Slackware 3.2, והם מחפשים את התשובה."
+  }
+ ],
+ "takeaways": [
+  "כנסים קהילתיים מזמינים הגשות מכל המאזינים, ותהליך הסקירה מתקיים אחרי ההגשה.",
+  "קורסים מצולמים מאוניברסיטאות כמו Harvard ו-Cornell זמינים בחינם לכל מי שרוצה ללמוד סטטיסטיקה ו-Machine Learning.",
+  "פרויקט בקוד פתוח צריך Code of Conduct ותהליך Review, כדי למנוע מסרים פוליטיים שלא עברו סקירה.",
+  "הטיה קיימת גם אצל בני אדם, וכשהיא מקודדת באלגוריתם קל יותר לזהות אותה ולתקן אותה.",
+  "כלים כמו quicktype ו-Rome יכולים לחסוך עבודה ידנית בכתיבת מבני נתונים ובתצורת פרויקטים."
+ ],
+ "technologies": [
+  "AI",
+  "Go",
+  "GraphQL",
+  "HTML",
+  "JSON",
+  "JavaScript",
+  "Linux",
+  "Machine Learning",
+  "Objective-C",
+  "RDP",
+  "Rust",
+  "TypeScript"
+ ],
+ "companies": [
+  "Amazon",
+  "Codecov",
+  "Cornell University",
+  "Datadog",
+  "Google",
+  "Harvard University",
+  "Lemonade",
+  "Twitter",
+  "Uber",
+  "Zoom"
+ ],
+ "tools_repos": [
+  "Comet Bomb",
+  "DBeaver",
+  "GraphiQL",
+  "Rome",
+  "RustDesk",
+  "Syncthing",
+  "The Update Framework",
+  "domevents.dev",
+  "iTerm2",
+  "in-toto",
+  "openpilot",
+  "pprof++",
+  "quicktype"
+ ],
+ "books": [
+  "Cornell Tech CS 5787 (Introduction to Machine Learning)",
+  "Extreme HTTP Performance Tuning",
+  "Statistics 110 (Harvard)",
+  "The Rust Performance Book"
+ ],
+ "tags": [
+  "ai ethics",
+  "go",
+  "javascript",
+  "machine learning",
+  "open source",
+  "rust",
+  "security",
+  "tooling"
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "id": "2020-02-383-bumpers-64",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "הפרק הוא חלק מסדרת הבאמפרס, סקירה קצרה של טכנולוגיות ודברים מעניינים מהזמן האחרון. המנחים מדברים על השפה CUE לקונפיגורציה, שמאפשרת להגדיר סכמה ולעשות ולידציה לקבצי קונפיגורציה. יש ויכוח על קונפיגורציה כטקסט לעומת קונפיגורציה כקוד, בהקשר של Kubernetes. בהמשך הפרק מוצגים ארכיון הקוד הפתוח של GitHub, תחזיות ל-Kubernetes ל-2020, כלים וספריות שונים, ודרמה בקהילת לינוקס.",
+ "key_points": [
+  {
+   "sec": 15,
+   "point": "המנחים פותחים בשפת הקונפיגורציה CUE, שמומשה ב-Go."
+  },
+  {
+   "sec": 147,
+   "point": "בעיות הקונפיגורציה הן שימוש חוזר בקוד חוזר, וולידציה של טיפוסים ושל היגיון."
+  },
+  {
+   "sec": 202,
+   "point": "CUE מאחדת את כל האילוצים והערכים מכמה קבצים בשיטה שנקראת graph unification, בדומה לתכנות לוגי."
+  },
+  {
+   "sec": 348,
+   "point": "אחד המנחים מתנגד לקונפיגורציה מבוססת טקסט ומעדיף configuration as code."
+  },
+  {
+   "sec": 464,
+   "point": "מנחה אחר טוען שיש מקרים שבהם צריך קונפיגורציה כטקסט, למשל כשעובדים עם אנשי Ops או עם מערכות שלא כתבנו, כמו Kubernetes."
+  },
+  {
+   "sec": 505,
+   "point": "GitHub Archive Program שומר פרויקטים בקוד פתוח לדורות הבאים, על מדיות שונות, בבונקר בסוואלברד."
+  },
+  {
+   "sec": 632,
+   "point": "תחזית של בלוגר אחד ל-Kubernetes ב-2020 היא התפשטות של CRD, הגדרות משאבים מותאמות אישית, עם Operators."
+  },
+  {
+   "sec": 861,
+   "point": "יש כבר CRD שמנהל buckets ב-S3 והרשאות עליהם, בדומה לכלים כמו Chef ו-Puppet."
+  },
+  {
+   "sec": 1078,
+   "point": "המנחים דנים בעדכוני אבטחה ב-Kubernetes מנוהל, בזמני תגובה ובחוזים מול לקוחות עם דרישות SLA."
+  },
+  {
+   "sec": 1504,
+   "point": "אתר שמרכז anti-patterns של Python מומלץ בעיקר למי שכותב Python לייצור."
+  },
+  {
+   "sec": 1626,
+   "point": "המאמר Seven Ways to Think Like a Programmer מציג עקרונות כמו It's all just data ו-Programming is about creating and composing abstractions."
+  },
+  {
+   "sec": 1849,
+   "point": "המנחים מספרים על דרמה בין מפתח ליבת לינוקס לבין צוות פיתוח שמעביר את spinlock ל-Rage 2 על Stadia."
+  },
+  {
+   "sec": 2087,
+   "point": "הצבא הקנדי הגיב לשחקני Pokemon GO שנכנסו לבסיסים צבאיים, לפי דוח על כך שפורסם."
+  },
+  {
+   "sec": 2390,
+   "point": "Devise היא ספריית authentication ל-Rails. האפשרות paranoid מונעת user enumeration."
+  }
+ ],
+ "takeaways": [
+  "CUE מאפשרת להגדיר סכמה ולעשות ולידציה לקונפיגורציה, בלי לכתוב קוד ביצועי.",
+  "יש ויכוח בין קונפיגורציה כטקסט לבין configuration as code, והמנחים מסכימים שיש מקרים לכל אחת מהגישות.",
+  "Kubernetes מתפתח לכיוון CRD ו-Operators, וזה משפיע על הדרך שבה מגדירים שירותי ענן.",
+  "בנייה של מודל נתונים טוב עוזרת מאוד בכתיבת Rust."
+ ],
+ "technologies": [
+  "C",
+  "CUE",
+  "Clojure",
+  "Docker",
+  "Elixir",
+  "Go",
+  "JSON",
+  "Java",
+  "Kafka",
+  "Kubernetes",
+  "Linux",
+  "Pokemon GO",
+  "Prolog",
+  "Prometheus",
+  "Pulsar",
+  "Python",
+  "Redis",
+  "Ruby",
+  "Ruby on Rails",
+  "Rust",
+  "Scala",
+  "XML",
+  "XSD",
+  "YAML"
+ ],
+ "companies": [
+  "Chef",
+  "GitHub",
+  "Google",
+  "Plataformatec",
+  "Puppet",
+  "Stadia",
+  "Tencent",
+  "Yahoo"
+ ],
+ "tools_repos": [
+  "CUE",
+  "Devise",
+  "Dhall",
+  "Graphviz",
+  "Passport",
+  "Skaffold",
+  "Swift REPL",
+  "buskill",
+  "tabulate",
+  "ujson"
+ ],
+ "books": [
+  "Seven Ways to Think Like a Programmer",
+  "Thinking in Systems"
+ ],
+ "tags": [
+  "bumpers",
+  "cloud",
+  "configuration",
+  "kubernetes",
+  "open source",
+  "python",
+  "rust",
+  "security"
+ ]
+}

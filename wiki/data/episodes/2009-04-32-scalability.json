@@ -1,0 +1,30 @@
+{
+ "id": "2009-04-32-scalability",
+ "model": "claude-haiku-5-5",
+ "has_transcript": false,
+ "summary": "הפרק עוסק בהרחבה (scalability) של מערכות, ובו מארח אורי את האורח ניר יפת, האחראי על scalability ב-shopping.com. השיחה עסקה בצרכי הגידול של מערכת, במתי אפשר לדעת שהמערכת יודעת להתרחב, ובסדר המשאבים שנגמרים קודם. נדונו גם הרחבה אנכית בבסיסי נתונים, רפליקציה, Hadoop, פתרונות הרחבה ל-MySQL, ותכנון ובניית Datacenter. התיאור מבוסס על דפי ההערות בלבד, ללא תמלול.",
+ "key_points": [],
+ "takeaways": [
+  "צרכי הגידול של מערכת כוללים נתונים, משתמשים ואלגוריתם.",
+  "הרחבה שאינה ליניארית עלולה להיות לא יעילה, גם אם המערכת נשארת מתרחבת.",
+  "לרפליקציה בבסיסי נתונים יש יתרונות וחסרונות, והשיחה סקרה את שניהם."
+ ],
+ "technologies": [
+  "Hadoop",
+  "MySQL"
+ ],
+ "companies": [
+  "shopping.com"
+ ],
+ "tools_repos": [
+  "Hadoop"
+ ],
+ "books": [],
+ "tags": [
+  "databases",
+  "datacenter",
+  "infrastructure",
+  "performance",
+  "scalability"
+ ]
+}

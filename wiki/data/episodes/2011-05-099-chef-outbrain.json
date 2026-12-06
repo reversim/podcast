@@ -1,0 +1,128 @@
+{
+ "id": "2011-05-099-chef-outbrain",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "האורח גיל פליקר, מצוות ה-Operations של Outbrain, מסביר איך החברה מנהלת מאות שרתים בשלושה data centers בעזרת Chef. הוא מדבר על העיקרון של Infrastructure as Code, על שמירת קונפיגורציות ב-source control ועל תהליך ה-bootstrap של שרת, מההתקנה הראשונית ועד שיוך ל-role. השיחה עוסקת גם ב-MogileFS, ב-Nagios ובהשוואה בין Chef לכלים כמו Puppet ו-CFEngine. בסוף המנחים מודיעים על גיוס למשרת Operations Engineer.",
+ "key_points": [
+  {
+   "sec": 29,
+   "point": "האורח מציג את צוות ה-Operations של Outbrain ואת השימוש ב-Chef לניהול התשתית."
+  },
+  {
+   "sec": 116,
+   "point": "סוגי הנתונים העיקריים הם MySQL, Cassandra, MogileFS ו-Hadoop, וכל מנוע מכיל בממוצע מאות גיגה-בייט."
+  },
+  {
+   "sec": 228,
+   "point": "MogileFS היא מערכת קבצים מבוזרת שנועדה לאחסן מיליוני קבצים קטנים ובינוניים, והחברה מנהלת בה מעל 300 מיליון קבצים."
+  },
+  {
+   "sec": 328,
+   "point": "Infrastructure as Code פירושו לנהל תשתית כמו תוכנה, כדי להפחית טעויות ידניות ולשמור היסטוריה."
+  },
+  {
+   "sec": 433,
+   "point": "שינוי ידני בקונפיגורציה מאפשר טעויות שאינן מתועדות ואי אפשר לחזור ממנו אחורה."
+  },
+  {
+   "sec": 610,
+   "point": "תהליך ההתקנה מתחיל ב-kickstart, שקובע את פריסת הדיסקים, מערכת ההפעלה והשם הבסיסי של המכונה."
+  },
+  {
+   "sec": 835,
+   "point": "Chef משמש בעיקר להבטחת אחידות, למשל שכל המכונות יריצו אותה גרסת Java."
+  },
+  {
+   "sec": 958,
+   "point": "Chef לא רק מפיץ הגדרות, אלא גם בודק כל הזמן שהמכונות תואמות להגדרה ומתקן סטיות."
+  },
+  {
+   "sec": 1026,
+   "point": "Chef מפותח על ידי חברת Opscode, שמציעה גם שירות מתארח, וחלק מהארגונים מתקינים רק את ה-agent."
+  },
+  {
+   "sec": 1200,
+   "point": "שרת Chef מרכזי אחד מנהל את שלושת ה-data centers, וה-agent על כל מכונה בודק את ה-roles שלה כל חצי שעה."
+  },
+  {
+   "sec": 1278,
+   "point": "הכתיבה ב-Chef נעשית ב-Ruby, באמצעות cookbooks שמכילים recipes שמתארים את המצב הרצוי של המערכת."
+  },
+  {
+   "sec": 1527,
+   "point": "האורח בחן את Puppet ואת CFEngine, והעדיף את Chef בזכות ה-API המלא שלו ומודל ההרצה הגמיש."
+  },
+  {
+   "sec": 1875,
+   "point": "לפריסת הקוד של החברה נעשה שימוש ב-Glu, שעובד במודל push ומתאים לפריסות תכופות."
+  },
+  {
+   "sec": 2051,
+   "point": "Chef פועל במודל pull, כלומר ה-agent שואל את השרת מתי יש עדכונים, ולכן הוא פחות מתאים לפעולות ad hoc."
+  }
+ ],
+ "takeaways": [
+  "ניהול קונפיגורציה בקוד ב-source control מאפשר לדעת מי שינה מה, ולחזור לגרסה קודמת.",
+  "Chef מבטיח אחידות בין השרתים, כי ה-agent מתקן כל סטייה מההגדרה.",
+  "Chef מתאים לשינויים איטיים בתשתית, ואילו כלים כמו Glu מתאימים לפריסת קוד תכופה.",
+  "כל כלי ניהול התשתית עושה בערך את אותו הדבר בדרכים שונות, ולכן יש לבחור לפי סוג המשימה."
+ ],
+ "technologies": [
+  "Bash",
+  "Cassandra",
+  "CentOS",
+  "Chef",
+  "CouchDB",
+  "DNS",
+  "Groovy",
+  "Hadoop",
+  "Java",
+  "LDAP",
+  "Memcached",
+  "MogileFS",
+  "MySQL",
+  "Perl",
+  "Python",
+  "RESTful API",
+  "RPM",
+  "RabbitMQ",
+  "Ruby",
+  "Solr",
+  "Tomcat",
+  "Ubuntu",
+  "yum"
+ ],
+ "companies": [
+  "Amazon",
+  "ControlTier",
+  "Danga",
+  "EC2",
+  "Etsy",
+  "Opscode",
+  "Outbrain",
+  "Puppet Labs"
+ ],
+ "tools_repos": [
+  "CFEngine",
+  "Capistrano",
+  "Chef",
+  "Chef Solo",
+  "ControlTier",
+  "Glu",
+  "MogileFS",
+  "Nagios",
+  "Puppet",
+  "kickstart",
+  "knife"
+ ],
+ "books": [],
+ "tags": [
+  "chef",
+  "configuration-management",
+  "devops",
+  "distributed-storage",
+  "infrastructure-as-code",
+  "monitoring",
+  "operations"
+ ]
+}

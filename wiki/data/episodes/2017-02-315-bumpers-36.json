@@ -1,0 +1,140 @@
+{
+ "id": "2017-02-315-bumpers-36",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "בפרק Bumpers 36 המנחים אלון נתיב, דותן נחום ורן תבורי מסקרים נושאים מעניינים מהחודש האחרון. בין הנושאים: Grumpy, runtime חדש ל-Python שנכתב ב-Go, ויכוח על עתיד Ruby ו-Node.js, Visual Studio ל-Mac, ונושאי אבטחה כמו פרצת GitHub Pages ופרצה ב-SendGrid. הפרק מסתיים בכלי Locust לבדיקות עומס, בקורס Calling Bullshit ובכמה דברים משעשעים מהאינטרנט.",
+ "key_points": [
+  {
+   "sec": 97,
+   "point": "ה-spec בשם SE4 מגדיר איך צריך להיראות endpoint לבדיקת בריאות של שירות, כדי לאפשר כלים אוטומטיים."
+  },
+  {
+   "sec": 247,
+   "point": "Grumpy הוא runtime חדש ל-Python שנכתב ב-Go, במטרה לשפר ביצועים, בעיקר בקוד מקבילי, כמו ב-YouTube."
+  },
+  {
+   "sec": 471,
+   "point": "Grumpy דומה ל-HipHop של Facebook, שמקמפל מראש קוד PHP, ולכן יש לו כנראה מגבלות על כיסוי השפה."
+  },
+  {
+   "sec": 724,
+   "point": "המאמר Why RethinkDB Failed מתאר טעויות של החברה, ובהן אופטימיזציה לנכונות ולעיצוב במקום ל-time to market."
+  },
+  {
+   "sec": 887,
+   "point": "Rax של Alibaba הוא מנוע רינדור אוניברסלי התואם ל-React, קטן וחדש יחסית."
+  },
+  {
+   "sec": 1142,
+   "point": "Invisible Captcha ל-Ruby on Rails מוסיף שדות שאסור למלא, כך שרובוטים נופלים ובני אדם עוברים בקלות."
+  },
+  {
+   "sec": 1205,
+   "point": "Google חשפה במאמר שיש לה שכבת חומרה ייעודית לאבטחת התקשורת בין השרתים."
+  },
+  {
+   "sec": 1324,
+   "point": "בדיון על עתיד Ruby, נתוני יצירת ה-gems יורדים מאז 2014, אבל המשתתפים לא חושבים שהוא מת."
+  },
+  {
+   "sec": 1661,
+   "point": "לפי אחד המנחים, קצב יצירת תוכן חדש בתוך stack הוא קריטריון חשוב לבריאותו, ולא רק השאלה אם הוא ימות."
+  },
+  {
+   "sec": 1985,
+   "point": "Locust הוא כלי load testing מבוסס Python, שמחליף את ה-XML של JMeter ומאפשר תרחישי עומס מורכבים."
+  },
+  {
+   "sec": 3010,
+   "point": "בפרצת GitHub Pages אפשר להעלות קובץ CNAME עם דומיין של חברה אחרת, אם היא לא העלתה קובץ כזה, ואין אימות."
+  },
+  {
+   "sec": 3723,
+   "point": "המפתחים של Go דנים ב-generics, ב-package management וב-linting, ונראה שיש רצון ללמוד מרעיונות של שפות אחרות."
+  },
+  {
+   "sec": 4364,
+   "point": "Kafka ממומש ב-Go ולא כ-driver, ומתאים לבדיקות אינטגרציה כי הוא קובץ בינארי קטן שאפשר להרים ולהרוג בקלות."
+  },
+  {
+   "sec": 4903,
+   "point": "חברה בבריטניה נרשמה בשם שמכיל קוד SQL injection, כבדיחה על בעיה מפורסמת באבטחת מסדי נתונים."
+  }
+ ],
+ "takeaways": [
+  "Python 3 קיים ועובד, אבל מעבר אליו איטי כי מערכות רבות עדיין משתמשות ב-2.7.",
+  "יש כלים קוד פתוח לבדיקות עומס ואבטחה, כמו Locust ו-goss, שפשוטים יותר מכלים ישנים.",
+  "כשבודקים אם stack טכנולוגי בריא, כדאי לבדוק את קצב יצירת התוכן החדש בו.",
+  "בבדיקות אבטחה כמו CSP, כדאי לוודא גם מה קורה כשתוכן מוזרק בתוך תגיות HTML."
+ ],
+ "technologies": [
+  ".NET Core",
+  "C#",
+  "Content Security Policy",
+  "Docker",
+  "Go",
+  "HTTP/2",
+  "Java",
+  "JavaScript",
+  "Kafka",
+  "Node.js",
+  "PHP",
+  "Python",
+  "React",
+  "Ruby",
+  "Ruby on Rails",
+  "SQL",
+  "WebRTC",
+  "ZooKeeper"
+ ],
+ "companies": [
+  "Alibaba",
+  "Amazon Web Services",
+  "Chef",
+  "Companies House",
+  "Facebook",
+  "GitHub",
+  "Google",
+  "Microsoft",
+  "MongoDB",
+  "RethinkDB",
+  "SendGrid",
+  "Twilio",
+  "Uber",
+  "Xamarin",
+  "YouTube"
+ ],
+ "tools_repos": [
+  "ApacheBench",
+  "Charles",
+  "Chef",
+  "Grumpy",
+  "InSpec",
+  "Invisible Captcha",
+  "JMeter",
+  "Locust",
+  "Rax",
+  "Serverspec",
+  "Visual Studio Code",
+  "Visual Studio for Mac",
+  "Weex",
+  "goss",
+  "wrk"
+ ],
+ "books": [
+  "A Pattern Language for Distributed Machine Control Systems",
+  "Clean Code",
+  "Enterprise Integration Patterns",
+  "The Visual Display of Quantitative Information",
+  "Why RethinkDB Failed"
+ ],
+ "tags": [
+  "go",
+  "javascript",
+  "programming-languages",
+  "python",
+  "ruby",
+  "security",
+  "tooling"
+ ]
+}

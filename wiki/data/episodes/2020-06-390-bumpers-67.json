@@ -1,0 +1,144 @@
+{
+ "id": "2020-06-390-bumpers-67",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "זהו באמפרס מספר 67, הפרק הראשון של הסדרה אחרי הפסקה ארוכה בזמן הקורונה. המנחים סוקרים דוח של GitLab על עבודה מרחוק, ספריית Diagrams לציור ארכיטקטורה בקוד, וחומרים על Data Science עם Keras. הם דנים גם ב-Deno 1.0, ב-npm ובמקרה ההעברה מ-CoffeeScript ל-TypeScript של Dropbox. בסוף הם מציגים כלים כמו TabNine, cdk8s של Amazon ו-Avatarify.",
+ "key_points": [
+  {
+   "sec": 121,
+   "point": "דוח The Remote Work Report של GitLab מראה שרוב העובדים מרחוק עושים זאת בשביל הנוחות, וגם שעבודה מרחוק מיטיבה עם אנשים עם מוגבלויות."
+  },
+  {
+   "sec": 321,
+   "point": "הספרייה Diagrams מאפשרת לכתוב קוד Python שמייצר דיאגרמות ארכיטקטורה, עם אפשרות להרחיב אותה באלמנטים משלכם."
+  },
+  {
+   "sec": 489,
+   "point": "המנחים ממליצים על שני מאמרים מבוא ל-Keras, אחד למהנדס שמשתמש בכלים הקיימים ואחד לחוקר שכותב שכבות מותאמות."
+  },
+  {
+   "sec": 746,
+   "point": "Deno הגיע לגרסה 1.0, נכתב ב-Rust, מתמקד ב-TypeScript ומציג שיפורים ביחס ל-Node.js."
+  },
+  {
+   "sec": 861,
+   "point": "המנחים מדברים על ה-ecosystem של החבילות, ועל ההבדל בין קהילה עם גרעין חזק לקהילה פתוחה מאוד."
+  },
+  {
+   "sec": 986,
+   "point": "האתר pkg.go.dev עוזר לבחור חבילה ב-Go, באמצעות דירוג וסיווג של ספריות בתחומים כמו logger ו-HTTP router."
+  },
+  {
+   "sec": 1398,
+   "point": "rust-analyzer הפך לגרסה סופית, והוא משפר משמעותית את ההשלמות ב-IDE עבור Rust."
+  },
+  {
+   "sec": 1535,
+   "point": "npm נרכשה על ידי GitHub, שנרכשה על ידי Microsoft, והמנחים מתארים את ההשלכות על העתיד של npm."
+  },
+  {
+   "sec": 1768,
+   "point": "המנחים מדברים על תכנות דקלרטיבי, שמגדיר מה רוצים לקבל, ועל הקשר שלו לתכנות פונקציונלי."
+  },
+  {
+   "sec": 2006,
+   "point": "Dropbox סיימה את המעבר מ-CoffeeScript ל-TypeScript אחרי שלוש שנים, והמנחים מתלבטים אם המעבר היה נחוץ."
+  },
+  {
+   "sec": 2225,
+   "point": "פוסט מציג איך פרויקט JavaScript צומח מאפס ל-13,000 dependencies, והמנחים מזהירים מהסיכון לאבטחה."
+  },
+  {
+   "sec": 2399,
+   "point": "TabNine הוא תוסף ל-IDE שמנבא קוד בעזרת machine learning, וההמלצה עליו חמה בפרק."
+  },
+  {
+   "sec": 2835,
+   "point": "cdk8s של Amazon מאפשר לכתוב הגדרות Kubernetes בשפת תכנות במקום YAML."
+  },
+  {
+   "sec": 3095,
+   "point": "Avatarify מחליף את התמונה והקול בשיחות Zoom בזמן אמת, ודורש GPU כדי לעבוד סביר."
+  }
+ ],
+ "takeaways": [
+  "GitLab מצא שרוב העובדים מרחוק עושים זאת בגלל הנוחות האישית, ולא בגלל נסיעות לחופים.",
+  "Deno 1.0 הוא runtime חדש ל-JavaScript וTypeScript שנכתב ב-Rust, והוא עדיין בתחילת הדרך.",
+  "כדאי להיזהר מ-dependencies רבות, כי הן מגדילות את הסיכון לאבטחה ולתחזוקה.",
+  "ספריות כמו Diagrams ו-cdk8s מאפשרות לנהל ארכיטקטורה וקונפיגורציה בקוד, במקום בכלים גרפיים או YAML."
+ ],
+ "technologies": [
+  "C#",
+  "Clojure",
+  "CoffeeScript",
+  "Conda",
+  "Data Science",
+  "Deepfake",
+  "Go",
+  "Java",
+  "JavaScript",
+  "Keras",
+  "Kubernetes",
+  "Lisp",
+  "Machine Learning",
+  "Node.js",
+  "Prolog",
+  "PyTorch",
+  "Python",
+  "React",
+  "Rust",
+  "Scala",
+  "TensorFlow",
+  "TypeScript",
+  "V8",
+  "Webpack",
+  "WordPress",
+  "YAML",
+  "jsii"
+ ],
+ "companies": [
+  "Azure",
+  "Codota",
+  "Databricks",
+  "Dropbox",
+  "GitHub",
+  "GitLab",
+  "Microsoft",
+  "Springer"
+ ],
+ "tools_repos": [
+  "Avatarify",
+  "Azure Static Web Apps",
+  "Codota",
+  "Conda",
+  "Deno",
+  "Diagrams",
+  "Gatsby",
+  "Hubot",
+  "Hugo",
+  "Jekyll",
+  "Keras",
+  "TabNine",
+  "Webpack",
+  "Yarn",
+  "cdk8s",
+  "jsii",
+  "npm",
+  "pkg.go.dev",
+  "rust-analyzer"
+ ],
+ "books": [
+  "The Art of Code"
+ ],
+ "tags": [
+  "data science",
+  "dependencies",
+  "developer tools",
+  "go",
+  "javascript",
+  "machine learning",
+  "remote work",
+  "rust",
+  "typescript"
+ ]
+}

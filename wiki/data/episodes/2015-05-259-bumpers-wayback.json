@@ -1,0 +1,128 @@
+{
+ "id": "2015-05-259-bumpers-wayback",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "הפרק הוא \"Wayback Machine\", סקירה היסטורית קלילה של עולם הטכנולוגיה מ-1976 עד 2006, שנערכה לכבוד 1 במאי במקום 1 באפריל. המנחים עוברים על עורכי טקסט, מערכות הפעלה, מודמים, מעבדים ודפדפנים, ומדברים על כלי פיתוח ושפות כמו Java, JavaScript ו-Visual Basic. הם מתארים גם את עליית מנועי החיפוש, את טכנולוגיות AJAX ו-Flash, ואת תחילתו של Amazon Web Services. בפרק יש גם הערות על Xamarin, שהוזכר בתגובה לפרק קודם.",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "הפרק הוא סקירה היסטורית מ-1976 עד 2006, שנערכה כפיצוי על פרק שלא הוקלט ב-1 באפריל."
+  },
+  {
+   "sec": 93,
+   "point": "Xamarin מאפשר לכתוב ב-.NET וב-C# ולהפיק אפליקציות native ל-iOS ול-Android, והוא ממשיך את פרויקט Mono."
+  },
+  {
+   "sec": 318,
+   "point": "Bash נולד ב-1989, והוא עדיין נפוץ במערכות Linux, אף שחלק מהמפתחים עברו ל-zsh."
+  },
+  {
+   "sec": 600,
+   "point": "בשנות ה-90 המודמים עברו מ-14.4k ל-28.8k ו-56k, ותהליך הדיאל-אפ שינה את דרך הגלישה."
+  },
+  {
+   "sec": 936,
+   "point": "הדפדפן Mosaic Netscape יצא ב-1994, ומאוחר יותר הפך ל-Netscape."
+  },
+  {
+   "sec": 1011,
+   "point": "שפת Java יצאה ב-1995 והתקבלה בהתלהבות, אך השפעתה בדפדפן הייתה מוגבלת."
+  },
+  {
+   "sec": 1024,
+   "point": "השפה Mocha, שנכתבה ב-1995, שונתה מאוחר יותר ל-JavaScript."
+  },
+  {
+   "sec": 1254,
+   "point": "ב-1996 Microsoft הציגה את ActiveX כתגובה ל-Java Applets, והביקורת הייתה שהוא עובד רק על מערכות Microsoft."
+  },
+  {
+   "sec": 1566,
+   "point": "DHTML היה האב של AJAX, וקריאות אסינכרוניות לשרת הובילו בהמשך לאפליקציות Single Page Applications."
+  },
+  {
+   "sec": 2037,
+   "point": "גוגל הביאה חדשנות באמצעות PageRank, שדירג אתרים לפי הקישורים אליהם, במקום לפי מילות מפתח בלבד."
+  },
+  {
+   "sec": 2152,
+   "point": "אינטל פיתחה את אסטרטגיית Tick-Tock, שמשלבת הקטנת תהליך הייצור ושינויים ארכיטקטוניים לסירוגין."
+  },
+  {
+   "sec": 2494,
+   "point": "Flash נכנס לדפדפנים ב-2005, והיה לטכנולוגיה המרכזית ליצירת תוכן אינטראקטיבי ווידאו באינטרנט."
+  },
+  {
+   "sec": 2583,
+   "point": "Apple הודיעה שפלאש לא ייכנס ל-iOS, וזה הוביל לירידה הדרגתית בשימוש בו לטובת HTML5."
+  },
+  {
+   "sec": 2718,
+   "point": "Amazon השיקה את AWS, שנחשב לצעד הראשון לעבר פיתוח מבוסס cloud, והמנחים מתארים את ההכנסות הראשונות שלו."
+  }
+ ],
+ "takeaways": [
+  "לכלים ולשפות רבים יש שורשים עמוקים, כמו Bash ו-vi, שעדיין משמשים את המפתחים.",
+  "מעברים טכנולוגיים גדולים, כמו AJAX, Flash ו-cloud, לקחו שנים עד שהתקבלו.",
+  "הדפדפן והרשת השתנו בעקבות מנועי חיפוש, מודמים מהירים וטכנולוגיות כמו JavaScript.",
+  "החלטות של חברות גדולות, כמו Apple ו-Microsoft, השפיעו על הכיוון של התעשייה."
+ ],
+ "technologies": [
+  ".NET",
+  "AJAX",
+  "ActiveX",
+  "Bash",
+  "C#",
+  "CSS",
+  "DHTML",
+  "Flash",
+  "HTML5",
+  "Java",
+  "JavaScript",
+  "Linux",
+  "OLE",
+  "PageRank",
+  "VBScript",
+  "Visual Basic",
+  "Visual Basic 6",
+  "Windows 95"
+ ],
+ "companies": [
+  "Adobe",
+  "AltaVista",
+  "Amazon",
+  "Apple",
+  "Ask Jeeves",
+  "DoubleClick",
+  "Google",
+  "Intel",
+  "Lycos",
+  "Macromedia",
+  "Microsoft",
+  "Netscape",
+  "Novell",
+  "Sun",
+  "Wix",
+  "Xamarin",
+  "Yahoo!"
+ ],
+ "tools_repos": [
+  "Mono",
+  "Slackware",
+  "Swiffy",
+  "Xamarin",
+  "ed",
+  "vi",
+  "vim",
+  "zsh"
+ ],
+ "books": [],
+ "tags": [
+  "browsers",
+  "cloud",
+  "hardware",
+  "history",
+  "programming languages",
+  "web"
+ ]
+}

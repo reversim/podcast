@@ -1,0 +1,31 @@
+{
+ "id": "2014-03-207-fogcast-05-selecting-technology",
+ "model": "claude-haiku-5-5",
+ "has_transcript": false,
+ "summary": "הפרק מבוסס על הערות התוכנית בלבד, ללא תמלול. ליאור, האורח, ורן ממשיכים לדבר על בחירת טכנולוגיות, והפעם על החברה שלו Overvyoo. החברה מפתחת מערכת לניהול צי עובדים ניידים, עם דיווחים בזמן אמת ותמיכה באופליין. הם מדברים על שיקולי הבחירה, כמו הוכחת היתכנות טכנולוגית, הימנעות מ-locked in ומעבר בין HTML5 ל-native.",
+ "key_points": [],
+ "takeaways": [
+  "לפני בחירת טכנולוגיה כדאי להוכיח גם היתכנות טכנולוגית, לא רק עסקית.",
+  "כדאי להשאיר תמיד אפשרות יציאה ולא להיות תלוי בספק אחד.",
+  "HTML5 מספיק לאפליקציות תוכן פשוטות, ולאפליקציות מורכבות עדיף native.",
+  "בחברה משתמשים במומחים חיצוניים לביצוע code review על מגוון הטכנולוגיות."
+ ],
+ "technologies": [
+  "HTML5",
+  "Native apps"
+ ],
+ "companies": [
+  "Overvyoo"
+ ],
+ "tools_repos": [],
+ "books": [],
+ "tags": [
+  "architecture",
+  "fleet-management",
+  "html5",
+  "mobile",
+  "native-apps",
+  "startup",
+  "technology-selection"
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "2010-08-074-startup-weekend",
+ "model": "claude-haiku-5-5",
+ "has_transcript": false,
+ "summary": "בפרק 74 של רברס עם פלטפורמה מוצגים פרויקטים שנוצרו באירוע Startup Weekend, שהתקיים במרכז פרס לשלום. המשתתפים הציגו מגוון מוצרים, כולל משחק שרץ על מספר פלטפורמות, אפליקציה לבחירת מושב בטיסה, משחק iPhone מבוסס קול לעיוורים, רשימת מטלות לפי מיקום גיאוגרפי ומערכת לשליחת מכתבי תלונה קבוצתיים. הפרק מבוסס על תיאור הפרויקטים בלבד, ללא תמלול.",
+ "key_points": [],
+ "takeaways": [
+  "Startup Weekend הוא אירוע שבו צוותים בונים מוצר חדש בזמן קצר.",
+  "הפרויקטים שהוצגו כוללים משחקים, אפליקציות לנייד ושירותי צרכנים.",
+  "אחד הפרויקטים נועד לעיוורים ומבוסס על ממשק קולי."
+ ],
+ "technologies": [],
+ "companies": [
+  "DoitThere",
+  "Peula",
+  "Presspectiva",
+  "Seat Genie",
+  "uxi.org.il"
+ ],
+ "tools_repos": [],
+ "books": [],
+ "tags": [
+  "accessibility",
+  "entrepreneurship",
+  "israel",
+  "mobile-apps",
+  "startup-weekend",
+  "startups"
+ ]
+}

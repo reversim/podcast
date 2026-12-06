@@ -1,0 +1,102 @@
+{
+ "id": "2019-05-368-kubernetes-and-dyploma-at-outbrain",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "אורי ורן מארחים את שחף ואת אלכס מ-Outbrain, להמשך סדרת הפרקים על החברה. השניים מסבירים למה Outbrain עברה ל-Kubernetes, ואיך המערכת הפנימית Dyploma מסתירה את Kubernetes מהמפתחים. הם מדברים על מספר האשכולות, על preemption, על לוגים תפעוליים, ועל ניהול Kubernetes עם Chef. בסוף הם מזכירים משרה פתוחה ל-DevOps בצוות.",
+ "key_points": [
+  {
+   "sec": 245,
+   "point": "אלכס מסביר שהמעבר ל-Kubernetes נועד להאיץ את הקצב של פיתוח ו-production, וכלל גם שיקול כלכלי."
+  },
+  {
+   "sec": 413,
+   "point": "שחף מתאר שלחברה שלושה data centers עם כמה אשכולות Kubernetes, וכל ה-stateless services רצים בהם."
+  },
+  {
+   "sec": 540,
+   "point": "שחף מציג את Dyploma, מערכת build and deploy פנימית שמעל Kubernetes, שנבנתה כשהצטרף לחברה."
+  },
+  {
+   "sec": 723,
+   "point": "המארחים דנים באיזו רמת הפשטה נכון לחשוף למפתחים, ושחף מציין שהמפתחים התרגלו לנוחות של המערכת."
+  },
+  {
+   "sec": 886,
+   "point": "Dyploma התחילה כ-CLI שמציג רק מידע חיוני למפתח, ואחר כך נוספו ממשק משתמש וצרכנים נוספים."
+  },
+  {
+   "sec": 957,
+   "point": "שחף מסביר ש-pipelines ב-Jenkins משתמשים ב-Dyploma כדי לבצע build and deploy."
+  },
+  {
+   "sec": 1243,
+   "point": "אלכס מסביר שהמפתח לא יודע על איזה אשכול הקוד שלו רץ, ושב-production יש אשכול אחד לכל data center."
+  },
+  {
+   "sec": 1350,
+   "point": "אלכס מציין שאשכולות משותפים ל-production ול-staging דורשים preemption, כדי לתעדף deployments."
+  },
+  {
+   "sec": 1501,
+   "point": "Dyploma מנהלת הרשאות, אירועים והיסטוריה של פעולות, ומציגה לוגים תפעוליים בלבד."
+  },
+  {
+   "sec": 1664,
+   "point": "אלכס מציין שהמערכת פועלת יותר כשער ל-production מאשר כמערכת deployment מעל Kubernetes."
+  },
+  {
+   "sec": 1876,
+   "point": "אלכס מציין ש-high availability ב-Kubernetes קשה, ושיש לדאוג לה במיוחד ל-API server ול-etcd."
+  },
+  {
+   "sec": 2269,
+   "point": "אלכס מסביר שהחברה לא מתכוונת לספק מכונות בלי לדאוג למשאבים, כי יש לה משאבים מוגבלים."
+  },
+  {
+   "sec": 2405,
+   "point": "שחף מסביר שהאשכולות נוצרים עם kubeadm ומנוהלים עם Chef, ומשתמשים ב-kube-state-metrics להתראות."
+  },
+  {
+   "sec": 2650,
+   "point": "אלכס מציין שמערכת usage-reports בפיתוח, כדי שמנהלים יוכלו לראות את עלות הקוד שלהם."
+  }
+ ],
+ "takeaways": [
+  "הסתרת Kubernetes מאחורי API פנימי קטן עוזרת למפתחים לעבוד מהר יותר.",
+  "אשכול production אחד לכל data center מפשט את התפעול.",
+  "אשכולות משותפים דורשים מנגנון preemption כדי לתעדף deployments.",
+  "High availability ב-Kubernetes דורש תכנון מראש, במיוחד ל-API server ול-etcd."
+ ],
+ "technologies": [
+  "Consul",
+  "Hadoop",
+  "Java",
+  "Kubernetes",
+  "Spark",
+  "etcd"
+ ],
+ "companies": [
+  "Amazon",
+  "Google",
+  "Google Cloud Platform",
+  "Outbrain"
+ ],
+ "tools_repos": [
+  "Chef",
+  "Dyploma",
+  "Helm",
+  "Jenkins",
+  "kube-state-metrics",
+  "kubeadm",
+  "usage-reports"
+ ],
+ "books": [],
+ "tags": [
+  "deployment",
+  "devops",
+  "infrastructure",
+  "kubernetes",
+  "outbrain",
+  "platform"
+ ]
+}

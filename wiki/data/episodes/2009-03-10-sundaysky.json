@@ -1,0 +1,28 @@
+{
+ "id": "2009-03-10-sundaysky",
+ "model": "claude-haiku-5-5",
+ "has_transcript": false,
+ "summary": "הפרק עוסק ב-SundaySky, חברת סטארטאפ שמייצרת וידאו בזמן אמת. האורח יניב אקסן, יזם ו-CTO של החברה, סיפר על המוצר ועל שפת VSML שהחברה פיתחה. הוא דיבר גם על שימוש ב-AWS, על CloudFront ועל SQS. מידע זה מבוסס על הערות התוכנית בלבד, ללא תמלול.",
+ "key_points": [],
+ "takeaways": [
+  "SundaySky פיתחה שפה בשם VSML ליצירת וידאו.",
+  "החברה השתמשה ב-AWS, ושירותים כמו CloudFront ו-SQS נדונו בפרק.",
+  "האורח דיבר על האתגר של ביצוע עבודה מהירה ובנפח גדול.",
+  "הפרק התייחס לשאלה עד כמה מערכת קשורה לספק שירות אחד."
+ ],
+ "technologies": [
+  "VSML",
+  "Windows"
+ ],
+ "companies": [
+  "SundaySky"
+ ],
+ "tools_repos": [],
+ "books": [],
+ "tags": [
+  "aws",
+  "cloud",
+  "startup",
+  "video"
+ ]
+}

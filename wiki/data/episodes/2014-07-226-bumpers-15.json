@@ -1,0 +1,125 @@
+{
+ "id": "2014-07-226-bumpers-15",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "זהו פרק Bumpers מספר 15, פרק של קצרצרים טכנולוגיים שבו המנחים רן תבורי, דותן נחום ואלון נתיב מציגים פוסטים, כלים ופרויקטים שעניינו אותם. הנושאים כוללים את OpenSSH, Vagrant 1.6 עם Docker, את השאלה האם TDD מת, וסדרת Call Me Maybe על Elasticsearch. נושא מרכזי נוסף הוא Go, כולל השוואה בין ספריות ומסגרות web והמקום שלה בין השפות האחרות.",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "זהו פרק Bumpers מספר 15, פרק של קצרצרים טכנולוגיים שבו המנחים מציגים פריטים שעניינו אותם."
+  },
+  {
+   "sec": 98,
+   "point": "Vagrant 1.6 הוסיף תמיכה בסביבות פיתוח מבוססות Docker, וזה מפשט את החיבור בין סביבת הפיתוח לפריסה."
+  },
+  {
+   "sec": 183,
+   "point": "המנחים דנים בסדרת שיחות בין מפתחים מוכרים על השאלה האם TDD מת, בעקבות הרצאה על חוסר שביעות רצון משיטת TDD."
+  },
+  {
+   "sec": 292,
+   "point": "דותן טוען שקשה לבדוק קוד ב-Go, וש-TDD קשה ליישום בשפה, בגלל חוסר תמיכה בסיסית כמו setup ו-teardown."
+  },
+  {
+   "sec": 486,
+   "point": "רן הציג שמונה כלי טרמינל שימושיים ל-Mac, כמו open, pbcopy, screencapture, say ו-brew."
+  },
+  {
+   "sec": 659,
+   "point": "Elasticsearch עלול לאבד מידע כשיש partition בתוך ה-cluster, לפי סדרת הבדיקות של Call Me Maybe."
+  },
+  {
+   "sec": 708,
+   "point": "דותן אומר שהוא משתמש ב-Elasticsearch כמאגר ראשי במקרים מסוימים, אבל מומלץ לשמור עותק מלא של המידע במקום אחר."
+  },
+  {
+   "sec": 786,
+   "point": "רן המליץ על ה-tour של Go כמקום טוב להתחלה, כי הוא אינטראקטיבי ומכיל תרגילים קטנים."
+  },
+  {
+   "sec": 884,
+   "point": "Awesome Go היא רשימה שמתעדכנת על ידי הקהילה, והיא עדיפה לדעת דותן על חיפוש באינדקסים של החבילות."
+  },
+  {
+   "sec": 946,
+   "point": "httprouter הוא נתב HTTP מהיר ב-Go, והוא מוביל את ה-benchmarks בין ה-frameworks."
+  },
+  {
+   "sec": 1009,
+   "point": "דותן מתאר את Tigertonic, framework שמנסה להביא את Dropwizard מ-Java ל-Go, ואת הבעיה של middleware שמשבש את ה-pipeline."
+  },
+  {
+   "sec": 1123,
+   "point": "דותן טוען שב-Go חסרים סטנדרטים ל-package management, ל-middleware ולהפשטות, והקהילה עדיין מחפשת את הדרך הנכונה."
+  },
+  {
+   "sec": 1213,
+   "point": "דותן מסביר שהוא אוהב את הביצועים והפשטות של Go, ושהוא היה עובר לשפה אחרת אם יהיה לה LLVM ותשתית טובה."
+  },
+  {
+   "sec": 1310,
+   "point": "אחד המפתחים המרכזיים של Node.js כתב שהוא עובר ל-Go ב-backend בגלל callback hell ובגלל ביצועים."
+  }
+ ],
+ "takeaways": [
+  "Vagrant 1.6 מאפשר להריץ סביבת פיתוח מבוססת Docker בלי הגדרות מסובכות.",
+  "Elasticsearch מצוין כמנוע חיפוש, אבל צריך לשמור גיבוי כדי להתמודד עם איבוד מידע במצבי partition.",
+  "ב-Go יש תשתיות טובות לביצועים, אבל חסרים סטנדרטים ל-middleware ול-package management.",
+  "Swift מתוארת כשפה מבטיחה, בעיקר אם תעבור ל-Linux ותהיה open source."
+ ],
+ "technologies": [
+  "ArnoldC",
+  "C++",
+  "Clojure",
+  "Docker",
+  "Elasticsearch",
+  "Go",
+  "Java",
+  "JavaScript",
+  "LLVM",
+  "Markdown",
+  "Node.js",
+  "Objective-C",
+  "OpenSSH",
+  "Ruby",
+  "Rust",
+  "Swift"
+ ],
+ "companies": [
+  "Apple",
+  "Dropbox",
+  "Google",
+  "ThoughtWorks"
+ ],
+ "tools_repos": [
+  "Angular",
+  "Awesome Go",
+  "Docker",
+  "Dropwizard",
+  "Express",
+  "Ionic",
+  "Koa",
+  "MacDown",
+  "Mocha",
+  "Mou",
+  "OpenSSH",
+  "Tigertonic",
+  "Vagrant",
+  "boot2docker",
+  "godropbox",
+  "httprouter"
+ ],
+ "books": [
+  "Is TDD Dead?"
+ ],
+ "tags": [
+  "bumpers",
+  "docker",
+  "elasticsearch",
+  "frontend",
+  "go",
+  "swift",
+  "tdd",
+  "terminal"
+ ]
+}

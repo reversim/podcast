@@ -1,0 +1,32 @@
+{
+ "id": "2010-10-082-scalebase",
+ "model": "claude-haiku-5-5",
+ "has_transcript": false,
+ "summary": "האורח לירן זילכה, מייסד חברת Scalebase, התארח לשיחה אחרי חופשה קצרה. הוא הציג את הפתרונות של Scalebase למסדי נתונים רלציונים. הם דיברו על sharding, על בדיקות ביצועים עם TPC-C, ועל פתרונות caching ובעיות ענן. נזכרו גם Amazon RDS ו-Google App Engine. הסיכום מבוסס על תיאור התכנית בלבד, כי אין תמלול.",
+ "key_points": [],
+ "takeaways": [
+  "Sharding לא צריך להיות נושא מפחיד.",
+  "בדיקות ביצועים כמו TPC-C עוזרות לבחון מערכות מסדי נתונים.",
+  "פתרונות caching ובעיות ענן הם חלק מהתמונה."
+ ],
+ "technologies": [
+  "Caching",
+  "Sharding"
+ ],
+ "companies": [
+  "Amazon RDS",
+  "Google App Engine",
+  "Scalebase"
+ ],
+ "tools_repos": [
+  "TPC-C"
+ ],
+ "books": [],
+ "tags": [
+  "cloud",
+  "databases",
+  "performance",
+  "scalability",
+  "sharding"
+ ]
+}

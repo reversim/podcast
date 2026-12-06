@@ -1,0 +1,116 @@
+{
+ "id": "2014-03-208-fogcast-06-many-ways-to-scale",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "הפרק עוסק בהבדל בין performance לבין scalability, ובדרכים שונות להגדיל את הקיבולת של מערכת. רן ודותן מדברים על שכבת ה-front end, על ה-data, על הפרדת מסלולי batch ו-real-time ועל פירוק מונוליט לשירותים. הם מדגישים שצריך למדוד לפני שמתקנים, ושאפשר לתכנן עיצוב שניתן להרחבה בלי לממש הכול מיד.",
+ "key_points": [
+  {
+   "sec": 113,
+   "point": "performance הוא מהירות של פעולה אחת עבור משתמש אחד, ו-scalability הוא היכולת לשמור על המהירות כשהעומס גדל."
+  },
+  {
+   "sec": 336,
+   "point": "אפשר להגדיל scale בכמה מימדים, כמו משתמשים, גודל data, ה-business עצמו, ולכן צריך לבחור מה ומתי להגדיל."
+  },
+  {
+   "sec": 441,
+   "point": "לפני שמתקנים ביצועים צריך מדידה ותוצאות אמפיריות שמראות איפה הבעיה."
+  },
+  {
+   "sec": 579,
+   "point": "הדוברים מזהירים מפני Twitter-driven development, שבו הבעיה מתגלה רק כשמשתמשים מתלוננים."
+  },
+  {
+   "sec": 600,
+   "point": "בשכבת ה-front end אפשר להריץ הרבה instances מאחורי load balancer, אבל state מסבך את העניין."
+  },
+  {
+   "sec": 768,
+   "point": "תוכן שאינו תלוי state אפשר לשים ב-cache או ב-CDN, ולהפריד בינו לבין שירותים שכן תלויים state."
+  },
+  {
+   "sec": 882,
+   "point": "load balancer של Amazon מגדיל קיבולת לאט, ולכן תנועה פרוצה עלולה להפיל חלק מהבקשות."
+  },
+  {
+   "sec": 944,
+   "point": "scale אנכי של database עוזר עד גבול מסוים, ואחר כך מפרקים את ה-database למערכות מתאימות לכל שימוש."
+  },
+  {
+   "sec": 1224,
+   "point": "בעיות locking יכולות להופיע רק בעומס גבוה, ולכן הבעיה לא תמיד נמצאת במקום שנראה."
+  },
+  {
+   "sec": 1395,
+   "point": "מפרידים בין מסלול batch למסלול real-time, ולכל מסלול טכנולוגיה מתאימה."
+  },
+  {
+   "sec": 1536,
+   "point": "פירוק מונוליט לשירותים נותן scale ו-reuse, אבל דורש monitoring, logging ותשתית רקע רבה."
+  },
+  {
+   "sec": 1627,
+   "point": "עבודות שלא חייבות להתבצע ב-request ניתנות לשליחה ל-job queue, וב-API אפשר להחזיר token ולבדוק סטטוס."
+  },
+  {
+   "sec": 1909,
+   "point": "צריך לחשוב על scale כשרואים בעיה, או כשיש ניסיון שמראה שהבעיה צפויה ושהתיקון זול מראש."
+  },
+  {
+   "sec": 2085,
+   "point": "כלל אצבע שמוזכר: לתכנן לפי פי 10 ולממש לפי פי 5, כדי שההרחבה הבאה לא תדרוש עיצוב מחדש."
+  }
+ ],
+ "takeaways": [
+  "לפני שמשפרים scale צריך מדידה, כי הבעיה לא תמיד נמצאת במקום שחושבים.",
+  "הפרדת state, caching ו-CDN הם צעדים פשוטים שנותנים תוצאה מהירה ל-front end.",
+  "הפרדת online ו-offline, ו-job queues, מפחיתה עומס על ה-request.",
+  "תכנון לפי פי 10 ומימוש לפי פי 5 נותן מרחב לגדול בלי לבנות הכול מחדש."
+ ],
+ "technologies": [
+  "ASP.NET",
+  "Cassandra",
+  "Django",
+  "HTML",
+  "Hadoop",
+  "JavaScript",
+  "Memcached",
+  "Meteor",
+  "MySQL",
+  "Redis",
+  "Ruby on Rails",
+  "SQL"
+ ],
+ "companies": [
+  "Amazon",
+  "Facebook",
+  "GitHub",
+  "Google",
+  "Twitter",
+  "WhatsApp"
+ ],
+ "tools_repos": [
+  "Atom",
+  "Bootstrap",
+  "Kinesis",
+  "Storm",
+  "Sublime Text",
+  "Vim",
+  "column",
+  "dailyjs.com",
+  "join",
+  "jot",
+  "paste",
+  "rs",
+  "tr"
+ ],
+ "books": [],
+ "tags": [
+  "architecture",
+  "caching",
+  "databases",
+  "microservices",
+  "performance",
+  "scalability"
+ ]
+}

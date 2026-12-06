@@ -1,0 +1,101 @@
+{
+ "id": "2014-04-213-fogcast-08-testing-cont",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "המנחים ורן ממשיכים את הדיון על בדיקות תוכנה מפרק קודם, והפעם על סוגי הבדיקות ועל הקשר שלהן ל-Continuous Integration. הם דנים בהבדל בין unit test ל-integration test, ובשאלה כמה מאמץ להשקיע בכל סוג. בהמשך הם מדברים על בדיקות שרצות בסביבת production, על ניטור, ועל הדוגמה של Netflix עם Chaos Monkey. בסוף מוזכר באג OpenSSL.",
+ "key_points": [
+  {
+   "sec": 100,
+   "point": "האורח מונה ארבעה סוגי בדיקות: unit, integration, black box, ו-performance ו-scale, כשכל אחד בודק היקף אחר."
+  },
+  {
+   "sec": 147,
+   "point": "האורח מתאר מקרה ביניים, בדיקה של controller עם REST, ושואל אם זו בדיקת unit או integration."
+  },
+  {
+   "sec": 266,
+   "point": "רן טוען שההגדרה של unit או integration פחות חשובה מהשאלה איזו דרך היא היעילה ביותר לבדוק את הקוד."
+  },
+  {
+   "sec": 329,
+   "point": "רן מסביר ש-black box הוא סוג של integration test, כי הבודק לא רואה אילו פונקציות רצו בפנים."
+  },
+  {
+   "sec": 379,
+   "point": "רן מציע כלל אצבע של 80% unit tests ו-20% integration tests, כי unit tests קלים לממש, רצים מהר, ומספקים כיסוי טוב."
+  },
+  {
+   "sec": 485,
+   "point": "רן מריץ בדרך כלל רק את הבדיקות הרלוונטיות מקומית, ואת כל הבדיקות רק ב-Continuous Integration, כי הן נעשות איטיות ככל שהחברה גדלה."
+  },
+  {
+   "sec": 538,
+   "point": "האורח מריץ unit tests לעיתים קרובות, ו-integration tests לפני pull request או לפני מיזוג ל-master."
+  },
+  {
+   "sec": 626,
+   "point": "רן מתאר מגמה שבה משקיעים יותר בבדיקות שרצות ב-production, כמו ניטור והתראות, ופחות בבדיקות סטטיות."
+  },
+  {
+   "sec": 816,
+   "point": "המנחים מסכימים שיש איזון, כי גילוי מוקדם חשוב, אך integration tests על סביבה שמשכפלת את ה-production יקרים לתחזוקה."
+  },
+  {
+   "sec": 904,
+   "point": "דותן טוען ש-performance ו-scale tests לא ניתנים להרצה ב-production, כי הם עלולים להפיל את המערכת."
+  },
+  {
+   "sec": 1083,
+   "point": "רן מזכיר ש-Chaos Monkey של Netflix רץ בסביבת production, ולא בסביבה מבודדת."
+  },
+  {
+   "sec": 1200,
+   "point": "דותן מציע לעקוב אחרי מדדים עסקיים, כמו מספר הרשמות משתמשים, ולהתריע כשהם יורדים אחרי deployment."
+  },
+  {
+   "sec": 1385,
+   "point": "רן מספר ש-Outbrain הריצה בדיקות integration על API ב-production כל כמה דקות, והן רצו על ידי רובוטים."
+  },
+  {
+   "sec": 1553,
+   "point": "רן מסכם שההחלטה תלויה ב-cost-effectiveness, ולפעמים הפתרון הקל ביותר הוא ניטור טוב יותר ולא בדיקה חדשה."
+  }
+ ],
+ "takeaways": [
+  "ההגדרה של unit ו-integration חשובה פחות מהשאלה איך לבדוק את הקוד בצורה יעילה.",
+  "unit tests זולים ומהירים, אך לא מכסים את הקשר בין הרכיבים.",
+  "בדיקות ב-production, ניטור והתראות יכולים לגלות בעיות שבדיקות סטטיות לא מגלות.",
+  "כשמטפלים בכשלים חשוב לקצר את זמן ההתאוששות, MTTR, ופחות לנסות למנוע כל כשל, MTBF."
+ ],
+ "technologies": [
+  "Black box testing",
+  "Continuous Integration",
+  "Integration testing",
+  "Java",
+  "OpenSSL",
+  "Performance testing",
+  "REST",
+  "Redis",
+  "Unit testing"
+ ],
+ "companies": [
+  "Netflix",
+  "Outbrain"
+ ],
+ "tools_repos": [
+  "Chaos Monkey",
+  "Conformity Monkey",
+  "Janitor Monkey",
+  "Simian Army"
+ ],
+ "books": [],
+ "tags": [
+  "continuous-integration",
+  "devops",
+  "integration-testing",
+  "monitoring",
+  "production",
+  "testing",
+  "unit-testing"
+ ]
+}

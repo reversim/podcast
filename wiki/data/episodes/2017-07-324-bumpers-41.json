@@ -1,0 +1,150 @@
+{
+ "id": "2017-07-324-bumpers-41",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "זהו פרק Bumpers מספר 41, שבו רן, דותן ואלון עוברים על החודש האחרון בעולם התוכנה. הם מדברים על מערכת הקבצים החדשה TFS שנכתבת ב-Rust, על השינויים ב-GitHub כולל API מבוסס GraphQL וסקר קוד פתוח, ועל כלי לוגים ל-AWS Lambda. בהמשך הם עוברים על ספריות ל-React וכלים ל-frontend, על Headless Chrome, על Kotlin שהפכה לשפה מועדפת לאנדרואיד, ועל כמה כלים קלילים ומשעשעים.",
+ "key_points": [
+  {
+   "sec": 131,
+   "point": "הצגה של Gallery of Programming Interfaces, סקירה היסטורית ארוכה של ממשקי תכנות, מ-IDEs ועד Vi ו-Emacs."
+  },
+  {
+   "sec": 283,
+   "point": "TFS היא מערכת קבצים חדשה שנכתבת עבור מערכת ההפעלה Redox OS ב-Rust, ומבקשת לתקן מגבלות של ZFS ומערכות אחרות."
+  },
+  {
+   "sec": 485,
+   "point": "GitHub כתבו מחדש את ה-API שלהם על בסיס GraphQL, והודיעו שה-REST API כבר אינו הגרסה המומלצת."
+  },
+  {
+   "sec": 559,
+   "point": "סקר הקוד הפתוח של GitHub מפרסם נתונים גולמיים לשימוש חופשי, ומראה שייצוג הנשים בקוד הפתוח נמוך מאוד."
+  },
+  {
+   "sec": 754,
+   "point": "המנחה רן פרסם פרויקט lambda-logger ב-Go, שמעביר את הלוגים של AWS Lambda ל-service לוגים נוח יותר."
+  },
+  {
+   "sec": 927,
+   "point": "ThoughtWorks פרסמו את Seismic Shifts, אוסף מאמרים על שינויים צפויים בטכנולוגיה, כמו ממשקים מרובי קלט ורובוטים בעבודה משפטית."
+  },
+  {
+   "sec": 1165,
+   "point": "מאמר על בסיסי נתונים מודרניים ממליץ להתרחק מ-MongoDB ולהתחיל עם PostgreSQL, ולעבור לבסיס מבוזר רק כשצריך."
+  },
+  {
+   "sec": 1308,
+   "point": "Spinnaker הוא כלי continuous deployment שנוצר ב-Netflix, וכיום Google מפתחים אותו בעיקר, והגיעו לגרסה 1.0."
+  },
+  {
+   "sec": 1556,
+   "point": "קבוצת העבודה של Node על diagnostics פרסמה הערות, ו-async_wrap הפך לממשק רשמי ב-Node 8 חודשים אחרי שנדון."
+  },
+  {
+   "sec": 1667,
+   "point": "מאמר טוען שאין להשתמש ב-JWT כברירת מחדל לאימות בין frontend ל-backend, כי קיימות דרכים פשוטות יותר."
+  },
+  {
+   "sec": 1877,
+   "point": "דותן הציג את react-flight, ספרייה לאנימציות ב-React שמתבססת על Velocity.js ומאפשרת לייצר אנימציות בלי לתכנת כל אחת."
+  },
+  {
+   "sec": 3600,
+   "point": "Headless Chrome מאפשר להפיק screenshots ו-PDF משורת הפקודה, בלי צורך ב-PhantomJS."
+  },
+  {
+   "sec": 4163,
+   "point": "Amazon Cloud Drive הפסיק להציע אחסון בלתי מוגבל, ואלון הציע את CrashPlan כחלופה לגיבוי."
+  },
+  {
+   "sec": 4365,
+   "point": "Google הפכה את Kotlin לשפה מועדפת (first-class) לפיתוח אנדרואיד, והמנחים ציינו שהשפה מתאימה גם לבקאנד."
+  }
+ ],
+ "takeaways": [
+  "GitHub עוברים ל-GraphQL ומתרחבים לפלטפורמה עם Marketplace לשילוב שירותים.",
+  "כלי לוגים ו-API של AWS אפשר לשלב כדי לקבל ניתוח נוח יותר של לוגים מ-Lambda.",
+  "Headless Chrome ו-Kotlin הם כיום בחירות טובות לאוטומציה ולפיתוח אנדרואיד, במקום כלים ישנים.",
+  "כשבוחרים טכנולוגיה, כדאי לבדוק אם היא מתאימה לצורך לפני שמאמצים אותה כברירת מחדל."
+ ],
+ "technologies": [
+  "AWS Lambda",
+  "CloudWatch Logs",
+  "GitHub",
+  "Go",
+  "GraphQL",
+  "JWT",
+  "Kotlin",
+  "Lisp",
+  "MongoDB",
+  "Node.js",
+  "REST",
+  "React",
+  "Rust",
+  "Swift",
+  "Vim",
+  "WebAssembly"
+ ],
+ "companies": [
+  "Amazon Web Services",
+  "Apple",
+  "CrashPlan",
+  "Facebook",
+  "GitHub",
+  "Google",
+  "JetBrains",
+  "Loggly",
+  "Logz.io",
+  "Microsoft",
+  "Netflix",
+  "Stackdriver",
+  "ThoughtWorks",
+  "Waze"
+ ],
+ "tools_repos": [
+  "AIY",
+  "After Effects",
+  "Bluebird",
+  "Bodymovin",
+  "Headless Chrome",
+  "Insomnia",
+  "Lodash",
+  "Obnoxious.css",
+  "Postman",
+  "Principle",
+  "Ramda",
+  "Redox OS",
+  "Spinnaker",
+  "TFS",
+  "The Terrible Deep Learning List",
+  "Thinking in Ramda",
+  "Underscore",
+  "Velocity.js",
+  "Vision API",
+  "Yarn",
+  "ZFS",
+  "create-react-app",
+  "lambda-logger",
+  "node-compiler",
+  "npm 5",
+  "react-app-rewire",
+  "react-flight",
+  "vim-galore"
+ ],
+ "books": [
+  "Effective Go",
+  "Gallery of Programming Interfaces",
+  "Seismic Shifts",
+  "The First 20 Hours"
+ ],
+ "tags": [
+  "databases",
+  "frontend",
+  "functional-programming",
+  "github",
+  "node",
+  "serverless",
+  "tooling",
+  "vim"
+ ]
+}

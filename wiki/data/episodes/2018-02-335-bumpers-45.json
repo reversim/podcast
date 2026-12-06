@@ -1,0 +1,147 @@
+{
+ "id": "2018-02-335-bumpers-45",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "זהו פרק Bumpers מספר 45, שבו אלון, דותן ורן סוקרים חדשות ומאמרים קצרים מהחודשים האחרונים. הנושאים המרכזיים הם GraphQL, שירותי AWS חדשים כמו Aurora Serverless ו-Pinpoint, והפרצות Meltdown ו-Spectre במעבדי Intel ו-ARM. בהמשך מוצגים כלים בנושא frontend, תקשורת בין שירותים, serverless ו-Docker, ובסוף כמה דברים משעשעים.",
+ "key_points": [
+  {
+   "sec": 76,
+   "point": "רן מציג את AWS AppSync, שירות GraphQL backend שהושק בגרסת Preview, ומשווה אותו לשירות Graphcool."
+  },
+  {
+   "sec": 131,
+   "point": "רן מציג את הוויקי Advanced GraphQL, שמתעד נושאים מתקדמים כמו Schema Stitching ו-Batching."
+  },
+  {
+   "sec": 364,
+   "point": "המנחים מסבירים את Aurora Serverless, שמאפשר לשלם לפי שאילתות ולא לפי זמן פעילות של שרת."
+  },
+  {
+   "sec": 498,
+   "point": "רן מציג את Amazon Pinpoint, שירות SMS דו-כיווני שמאפשר לקבל הודעות SMS, בניגוד ל-SNS."
+  },
+  {
+   "sec": 643,
+   "point": "המנחים מציגים את Parcel, כלי packaging ל-frontend שמתחרה ב-webpack ומתיימר להיות פשוט ומהיר יותר."
+  },
+  {
+   "sec": 722,
+   "point": "רן מתאר את הבאגים החמורים Meltdown ו-Spectre במעבדי Intel ו-ARM, ואת הירידה בביצועים שנבעה מהפאצ'ים."
+  },
+  {
+   "sec": 1230,
+   "point": "רן מציג את Twirp, מסגרת RPC של Twitch שמבוססת על Protocol Buffers ומתקמפלת ל-REST, ותומכת ב-HTTP/1."
+  },
+  {
+   "sec": 1380,
+   "point": "רן מציג את Rejoiner, כלי שמקמפל Protocol Buffers ו-gRPC לסכמה של GraphQL."
+  },
+  {
+   "sec": 1866,
+   "point": "אלון מציין שתמיכה רשמית ב-Go הגיעה ל-AWS Lambda, ושבנצ'מרק מסוים מראה ביצועים טובים יותר מ-Node.js."
+  },
+  {
+   "sec": 2199,
+   "point": "דותן מציג את Awesome Cold Showers, אוסף מאמרים שמפריכים תפיסות מוטעות בפיתוח."
+  },
+  {
+   "sec": 2440,
+   "point": "דותן מציג את Immer, ספרייה של היוצר של MobX, שעובדת עם immutable data structures ובודקת שינויים לפי reference."
+  },
+  {
+   "sec": 3120,
+   "point": "דותן מספר על Gatsby, שיוצר אתרים סטטיים מבוסס React, ועל Docusaurus ככלי לתיעוד ספריות קוד פתוח."
+  },
+  {
+   "sec": 3196,
+   "point": "דותן מציג את hygen, כלי ליצירת קוד (code generator) לפרויקטים של React ו-React Native."
+  },
+  {
+   "sec": 3960,
+   "point": "דותן מסביר את Fargate, שכבה מעל ECS שמאפשרת להריץ קונטיינרים ב-AWS בלי לנהל שרתים."
+  }
+ ],
+ "takeaways": [
+  "שירותי serverless ו-GraphQL של AWS מתפתחים מהר, ולכן כדאי לבדוק את ההשלכות על המחיר והביצועים.",
+  "פרצות חומרה כמו Meltdown ו-Spectre יכולות לפגוע בביצועים, וההתקנה של פאצ'ים אינה פתרון פשוט.",
+  "כלים רבים לפיתוח frontend ו-backend מציעים פתרונות פשוטים יותר לבעיות נפוצות, אבל כדאי לבחון אותם לפני השימוש.",
+  "Docker ממשיך להתפתח, והוא נשאר רלוונטי גם בעידן ה-serverless."
+ ],
+ "technologies": [
+  "ARM",
+  "AWS Lambda",
+  "Bootstrap",
+  "C#",
+  "Docker",
+  "Ethereum",
+  "Go",
+  "GraphQL",
+  "HTTP/1",
+  "HTTP/2",
+  "Intel",
+  "Java",
+  "JavaScript",
+  "Kubernetes",
+  "Meltdown",
+  "MobX",
+  "MySQL",
+  "Node.js",
+  "Protocol Buffers",
+  "Python",
+  "React",
+  "React Native",
+  "Ruby",
+  "Rust",
+  "Serverless",
+  "gRPC"
+ ],
+ "companies": [
+  "ARM",
+  "Amazon Web Services",
+  "Apollo",
+  "Facebook",
+  "Google",
+  "Graphcool",
+  "IBM",
+  "Instagram",
+  "Intel",
+  "Lemonade",
+  "Twitch"
+ ],
+ "tools_repos": [
+  "AWS AppSync",
+  "Amazon Pinpoint",
+  "Aurora Serverless",
+  "Bootstrap",
+  "CryptoZombies",
+  "Docker Compose",
+  "Docusaurus",
+  "Fargate",
+  "Gatsby",
+  "GitBook",
+  "Immer",
+  "MobX",
+  "Parcel",
+  "Parse",
+  "Product Graveyard",
+  "REX-Ray",
+  "Rejoiner",
+  "Twirp",
+  "dwitter",
+  "hygen",
+  "party parrot",
+  "principles.design",
+  "webpack"
+ ],
+ "books": [],
+ "tags": [
+  "aws",
+  "docker",
+  "frontend",
+  "go",
+  "graphql",
+  "rust",
+  "security",
+  "serverless"
+ ]
+}

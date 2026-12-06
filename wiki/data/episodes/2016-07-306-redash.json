@@ -1,0 +1,129 @@
+{
+ "id": "2016-07-306-redash",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "פרק 306 מתארח בו האורח אריק פראימוביץ', שהוביל את הפיתוח של Redash. Redash הוא כלי קוד פתוח שמאפשר לגשת למסדי נתונים, ליצור ויזואליזציות ולבנות דשבורדים לכל הארגון. האורח מתאר את התפתחות הפרויקט, את הארכיטקטורה שלו, את מודל ה-SaaS ואת הזכייה בתחרות הבוטים של Aleph. המנחים שואלים על השימוש בחברות ועל הכלכלה של פרויקט קוד פתוח.",
+ "key_points": [
+  {
+   "sec": 146,
+   "point": "Redash התחיל באוגוסט 2013 בהאקתון ב-Everything.me, אחרי שהנתונים הועברו ל-Redshift ולא נמצא כלי שמתאים לארגון."
+  },
+  {
+   "sec": 354,
+   "point": "חברות רבות, כמו Atlassian, Cloudflare ו-SoundCloud, משתמשות ב-Redash, והשימוש נע בין דרך ראשית לגישה לדאטה לבין תוספת ל-Tableau."
+  },
+  {
+   "sec": 444,
+   "point": "Redash תומך בכ-18 עד 20 מסדי נתונים, וכותבים שאילתה בשפה הטבעית של כל מסד נתונים."
+  },
+  {
+   "sec": 655,
+   "point": "Redash מאפשר דמוקרטיזציה של הדאטה: ברירת המחדל היא שכולם רואים את הנתונים ויכולים לבנות דשבורדים."
+  },
+  {
+   "sec": 915,
+   "point": "ה-backend כתוב ב-Python עם Flask וה-frontend ב-AngularJS 1.2."
+  },
+  {
+   "sec": 958,
+   "point": "Celery מפעיל את ה-workers שמריצים את השאילתות, לצד תהליכי ה-web."
+  },
+  {
+   "sec": 1161,
+   "point": "לאחר סגירת Everything.me הקים האורח חברה שתתמוך בפרויקט ותציע את Redash גם כ-SaaS, לצד הגרסה הפתוחה."
+  },
+  {
+   "sec": 1432,
+   "point": "חיבור ה-SaaS למסד הנתונים של הלקוח נעשה דרך IP יחיד שפותחים ב-firewall."
+  },
+  {
+   "sec": 1473,
+   "point": "החברה פועלת ב-bootstrap, והאורח מציין שה-SaaS מכניס כ-1,000 דולר בחודש."
+  },
+  {
+   "sec": 2020,
+   "point": "בתחרות הבוטים של Aleph השופטים הם המשתמשים, והציון נקבע לפי הסבירות להמליץ על הבוט לחבר."
+  },
+  {
+   "sec": 2132,
+   "point": "הבוט של Redash מחבר ל-Slack ומאפשר להביא תוצאות שאילתה או גרף לתוך השיחה."
+  },
+  {
+   "sec": 2305,
+   "point": "הבוט זכה במקום הראשון, והאורח מציין שהמדרגים היו משתמשים קיימים של Redash."
+  },
+  {
+   "sec": 2462,
+   "point": "תוכניות לעתיד כוללות הגדלת התפוצה, שירותים משלימים לגרסה הפתוחה, ושיקול לגבי מודל בסגנון Jetpack."
+  },
+  {
+   "sec": 2668,
+   "point": "קישור ל-Redash כולל גם את השאילתה ולא רק את הנתונים, וזה מאפשר לבדוק טעויות."
+  }
+ ],
+ "takeaways": [
+  "Redash הוא כלי קוד פתוח שמאפשר לכל הארגון לגשת לדאטה דרך SQL או JSON ולשתף שאילתות ודשבורדים.",
+  "שיתוף שאילתה עם קישור מאפשר לבדוק גם את הנתונים וגם את השאילתה שיצרה אותם.",
+  "מודל SaaS מעל פרויקט קוד פתוח מתאים לחברות שלא רוצות להריץ שרתים בעצמן, אך דורש זמן ניהול רב."
+ ],
+ "technologies": [
+  "AngularJS",
+  "Celery",
+  "Docker",
+  "DynamoDB",
+  "Elasticsearch",
+  "Flask",
+  "Hadoop",
+  "Hive",
+  "Impala",
+  "MongoDB",
+  "Presto",
+  "Python",
+  "Redis",
+  "Redshift",
+  "SQL",
+  "Spark SQL"
+ ],
+ "companies": [
+  "Aleph",
+  "Atlassian",
+  "Chartio",
+  "Cloudflare",
+  "Everything.me",
+  "Gett",
+  "HipChat",
+  "Mode Analytics",
+  "Mozilla",
+  "Nextpeer",
+  "Periscope Data",
+  "Rovio",
+  "Sentry",
+  "Slack",
+  "SoundCloud",
+  "Tableau",
+  "TheMarker",
+  "VentureBeat",
+  "Viber",
+  "Yellowfin",
+  "Yelp"
+ ],
+ "tools_repos": [
+  "Jetpack",
+  "Redash",
+  "Redash SaaS",
+  "Redash Slack bot",
+  "Tableau",
+  "Yellowfin"
+ ],
+ "books": [],
+ "tags": [
+  "bi",
+  "dashboards",
+  "data",
+  "open-source",
+  "python",
+  "saas",
+  "sql",
+  "startups"
+ ]
+}

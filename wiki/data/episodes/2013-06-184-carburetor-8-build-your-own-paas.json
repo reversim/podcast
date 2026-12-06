@@ -1,0 +1,128 @@
+{
+ "id": "2013-06-184-carburetor-8-build-your-own-paas",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "הפרק עוסק בבניית PaaS עצמי, כלומר פלטפורמה שבה מפתחים מעלים אפליקציות בלי לנהל את התשתית. המנחים מציגים את Docker, שמריץ תהליכים מבודדים מעל Linux containers, ואת Mesos, שמקצה משאבים לאפליקציות בשיטה שדומה ל-Borg של Google. הם משווים בין PaaS ציבורי, גישת DevOps עם Chef או Puppet, ו-OpenStack, ומסבירים מתי כל גישה מתאימה. בסוף הם מציגים את Cloudify, קטלוג שירותים בקוד פתוח, ואת האירועים DevOpsDays ו-IL TechTalks Week.",
+ "key_points": [
+  {
+   "sec": 33,
+   "point": "רן מציג את Docker, פרויקט קוד פתוח שפותח על ידי dotCloud, ומסביר שהוא מאפשר להריץ אפליקציות מבודדות זו מזו."
+  },
+  {
+   "sec": 72,
+   "point": "רן מסביר ש-Linux containers הם דרך קלה יותר מ-virtual machine לבודד תהליכים, בלי overhead גבוה."
+  },
+  {
+   "sec": 222,
+   "point": "רן מזכיר את AWSBox של מוזילה, פלטפורמה ל-Node.js שניתן להריץ על כל מכונה."
+  },
+  {
+   "sec": 297,
+   "point": "נתי מסביר שמטרת העל של PaaS היא להקטין את הזמן מפיתוח לייצור, ושאר הפרטים הם דרכים להשיג זאת."
+  },
+  {
+   "sec": 373,
+   "point": "נתי מסביר ש-PaaS ציבורי חולק עלות של מכונה בין אפליקציות רבות, ולכן נדרש בידוד חזק בין המשתמשים."
+  },
+  {
+   "sec": 526,
+   "point": "נתי מסביר ש-Docker שימושי גם בלי multi-tenancy, כי הוא מקטין overhead, מאיץ הרמה ומשפר את ניצול המשאבים."
+  },
+  {
+   "sec": 682,
+   "point": "נתי מתאר catalog של שירותים, שבו בוחרים database או שירות אחר בלחיצה, והאפליקציה רצה מחוץ לפלטפורמה."
+  },
+  {
+   "sec": 861,
+   "point": "נתי מסביר שיש שתי גישות מרכזיות: DevOps שבונה על Chef או Puppet, ו-PaaS קלאסי שמתחיל מה-container."
+  },
+  {
+   "sec": 1144,
+   "point": "רן מסביר את החזון של dotCloud: לאפשר לבנות פלטפורמות PaaS רבות על בסיס Docker, כמו מוכרי כלי חפירה בתקופת הזהב."
+  },
+  {
+   "sec": 1287,
+   "point": "אורי מציג את Mesos, פרויקט קוד פתוח שמממש רעיון דומה ל-Borg של Google, ומקצה משאבים בתוך דליים."
+  },
+  {
+   "sec": 1491,
+   "point": "אורי מציין ש-Mesos משמש את Twitter ואת Airbnb, ושהמפתח מגדיר את המשאבים ולא את המכונה."
+  },
+  {
+   "sec": 1808,
+   "point": "רן אומר ש-Mesos ו-OpenStack הם חלופיים ואינם מתאימים לשכבה מעל השנייה, ו-Mesos קרוב יותר ל-PaaS."
+  },
+  {
+   "sec": 2346,
+   "point": "נתי מציג את Cloudify, פרויקט קוד פתוח שמאפשר לבנות קטלוג שירותים בתוך הארגון."
+  },
+  {
+   "sec": 2431,
+   "point": "רן ואורי מזכירים את DevOpsDays בישראל, שפתוח ל-papers וספונסרים, ואת IL TechTalks Week ב-Outbrain."
+  }
+ ],
+ "takeaways": [
+  "Docker מספק בידוד קל ונוח בין אפליקציות, בלי להריץ VM מלא לכל אחת.",
+  "בחירה בין PaaS, DevOps ו-OpenStack או Mesos תלויה בכוח אדם, בדרישות ובמודל התפעול.",
+  "קטלוג שירותים מאפשר להשתמש בשירותים בלי לנהל את הקוד שמתקין אותם.",
+  "Mesos מקצה משאבים לפי צורך, אבל הוא דורש בגרות ארגונית גבוהה."
+ ],
+ "technologies": [
+  "Borg",
+  "Cassandra",
+  "Chef",
+  "DevOps",
+  "Docker",
+  "Elasticsearch",
+  "Go",
+  "Hadoop",
+  "IaaS",
+  "Linux containers",
+  "MySQL",
+  "Nginx",
+  "Node.js",
+  "Omega",
+  "PHP",
+  "PXE boot",
+  "PaaS",
+  "Puppet",
+  "Python",
+  "Ruby",
+  "Salt",
+  "Solaris",
+  "Tomcat"
+ ],
+ "companies": [
+  "Airbnb",
+  "Amazon Web Services",
+  "Berkeley",
+  "GigaSpaces",
+  "Google",
+  "Heroku",
+  "LivePerson",
+  "Outbrain",
+  "Twitter",
+  "dotCloud"
+ ],
+ "tools_repos": [
+  "AWSBox",
+  "Chef",
+  "Cloudify",
+  "Docker",
+  "HAProxy",
+  "Mesos",
+  "OpenStack",
+  "Puppet",
+  "Salt"
+ ],
+ "books": [],
+ "tags": [
+  "cloud",
+  "containers",
+  "devops",
+  "docker",
+  "infrastructure",
+  "mesos",
+  "paas"
+ ]
+}

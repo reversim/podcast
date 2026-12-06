@@ -1,0 +1,134 @@
+{
+ "id": "2015-07-269-analytics-and-big-data-with-google",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "פרק 269 בסדרת ספקי הענן עוסק באנליטיקה ובביג דאטה בסביבת Google Cloud. האורח, מומחה Google מחברת DoIT, מציג את השירותים BigQuery, Dataflow, Bigtable, Dataproc ו-Pub/Sub. המנחים שואלים על ההבדל בין שאילתות אינטראקטיביות לעיבוד batch ו-streaming, ועל נושא ה-vendor lock-in. בסוף הפרק נסקרים גם Prediction API ושירותי API נוספים של Google.",
+ "key_points": [
+  {
+   "sec": 237,
+   "point": "Google הייתה מהראשונות להתמודד עם כמויות מידע גדולות, וחשפה בהדרגה את הטכנולוגיות הפנימיות שלה כ-white papers ואחר כך כמוצרים."
+  },
+  {
+   "sec": 519,
+   "point": "לפי האורח, Google כבר לא משתמשת ב-Hadoop פנימית. במקומו היא משתמשת ב-Dremel, שהפך למוצר BigQuery."
+  },
+  {
+   "sec": 734,
+   "point": "BigQuery הוא מערכת אינטראקטיבית שמריצה שאילתות SQL תוך שניות, בניגוד ל-Hive שמתורגם ל-MapReduce ולכן פועל בצורה batch."
+  },
+  {
+   "sec": 960,
+   "point": "BigQuery הוא near real-time ולא real-time. לכן, לתגובה מיידית למשתמשים, כדאי להריץ את השאילתות מראש ולשמור את התוצאות."
+  },
+  {
+   "sec": 1076,
+   "point": "אפשר לשלוח עד 100 אלף רשומות בשנייה לטבלה דרך REST API, והמידע זמין לשאילתות מיד לאחר ההכנסה."
+  },
+  {
+   "sec": 1200,
+   "point": "Dataflow מאפשר לעבד מידע בזמן מעבר בצורת streaming, ומאותו קוד אפשר להריץ גם עיבוד offline. ה-SDK זמין ב-Java, Scala ו-Python."
+  },
+  {
+   "sec": 1616,
+   "point": "Bigtable הוא שירות NoSQL מנוהל שמבוסס על מאמר של Google מ-2004, ועליו רצים שירותים כמו Gmail ו-Google Search."
+  },
+  {
+   "sec": 2082,
+   "point": "ה-API של Bigtable תואם ל-HBase, כך שאפשר להעביר את הנתונים לפתרון אחר בעתיד ולהימנע מ-vendor lock-in."
+  },
+  {
+   "sec": 2161,
+   "point": "Google מכינה שירות RDBMS חדש בשם Spanner, שמספק scale של NoSQL על מידע רלציוני."
+  },
+  {
+   "sec": 2429,
+   "point": "Dataproc הוא Hadoop as a service. המערכת יוצרת cluster, מריצה את ה-job, וסוגרת את ה-cluster בסיום, כך שלא משלמים עליו אחר כך."
+  },
+  {
+   "sec": 2752,
+   "point": "Pub/Sub הוא message bus מנוהל שמעביר עד 100 אלף הודעות בשנייה למנוי ויכול להבטיח סדר הודעות."
+  },
+  {
+   "sec": 2898,
+   "point": "Prediction API הוא מנוע machine learning עם מודלים מוכנים, כגון זיהוי תמונות, פנים ושפה, וגם אפשר ללמד אותו מודלים משלנו."
+  }
+ ],
+ "takeaways": [
+  "BigQuery מתאים לשאילתות אינטראקטיביות על כמויות גדולות של נתונים, בלי צורך לנהל cluster.",
+  "Dataflow מתאים לעיבוד נתונים תוך כדי תנועה, ולא רק לשאילתות על נתונים שכבר נשמרו.",
+  "Dataproc מאפשר להריץ Hadoop או Spark על cluster זמני, ולשלם רק בזמן הריצה.",
+  "שירותים מנוהלים מפחיתים את עבודת התחזוקה, אבל יש לשים לב לתלות בספק."
+ ],
+ "technologies": [
+  "Avro",
+  "CSV",
+  "Cassandra",
+  "CouchDB",
+  "HBase",
+  "HDFS",
+  "Hadoop",
+  "Hive",
+  "JSON",
+  "Java",
+  "Kafka",
+  "Kubernetes",
+  "MapReduce",
+  "MySQL",
+  "NoSQL",
+  "OpenStack",
+  "Pig",
+  "Python",
+  "RDBMS",
+  "RabbitMQ",
+  "Redshift",
+  "SQL",
+  "SQS",
+  "Scala",
+  "Spark",
+  "Storm",
+  "Vertica",
+  "YARN"
+ ],
+ "companies": [
+  "Amazon",
+  "DoIT",
+  "Facebook",
+  "Google",
+  "Microsoft",
+  "Outbrain",
+  "Twitter",
+  "Yahoo"
+ ],
+ "tools_repos": [
+  "AdWords",
+  "BigQuery",
+  "Bigtable",
+  "Cloud SQL",
+  "Dataflow",
+  "Dataproc",
+  "Dremel",
+  "EMR",
+  "Gmail",
+  "Google Cloud Storage",
+  "Google Search",
+  "Kinesis",
+  "Prediction API",
+  "Pub/Sub",
+  "Spanner"
+ ],
+ "books": [
+  "Bigtable (white paper, 2004)",
+  "Dremel (white paper, 2007)",
+  "MapReduce (white paper, 2004)"
+ ],
+ "tags": [
+  "analytics",
+  "big-data",
+  "bigquery",
+  "cloud-vendors",
+  "google-cloud",
+  "machine-learning",
+  "nosql",
+  "streaming"
+ ]
+}

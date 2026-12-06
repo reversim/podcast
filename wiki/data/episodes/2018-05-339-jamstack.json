@@ -1,0 +1,118 @@
+{
+ "id": "2018-05-339-jamstack",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "הפרק עוסק ב-JAMstack, מתודולוגיית פיתוח לאתרים שבנויים על JavaScript, APIs ו-Markup. רן תבורי מציג את הרקע: אתרים סטטיים, אירוח זול ופתרונות כמו GitHub Pages. האורח מסביר איך Netlify פותרת את הבעיות של build ו-deployment של ה-frontend, ואיך פונקציות Lambda ממלאות את חלק ה-backend. בסוף הפרק המנחים משווים בין Netlify לבין Firebase ו-Wix Code, ומסכמים שפתרון כזה מתאים לרוב המקרים החדשים.",
+ "key_points": [
+  {
+   "sec": 315,
+   "point": "רן מציג את הצורך באירוח אתר סטטי פשוט, כמו אתר של כלב או חתול, ומזכיר את S3 ו-GitHub Pages."
+  },
+  {
+   "sec": 436,
+   "point": "האורח מסביר שראשי התיבות JAMstack הם JavaScript, APIs ו-Markup."
+  },
+  {
+   "sec": 528,
+   "point": "רן מסביר ש-single page apps, microservices ו-serverless הם מניעים מרכזיים למעבר לארכיטקטורה כזו."
+  },
+  {
+   "sec": 612,
+   "point": "הלוגיקה עברה ל-frontend, ולכן נדרשים כלים לבנייה ולפריסה של קוד ה-frontend."
+  },
+  {
+   "sec": 812,
+   "point": "האורח מספר שאתר WordPress שלו נפרץ שוב ושוב, ולכן הוא הפך לאתר סטטי על S3."
+  },
+  {
+   "sec": 1017,
+   "point": "Netlify מחברת את מאגר ה-GitHub, מריצה build ומפרסמת ל-CDN עם SSL ואפשרות rollback."
+  },
+  {
+   "sec": 1187,
+   "point": "לפי האורח, החלק החסר ב-JAMstack הוא ה-backend וה-API."
+  },
+  {
+   "sec": 1243,
+   "point": "Netlify תומכת ב-Functions שרצות על AWS Lambda, ומנגישה את עולם ה-backend למפתחי frontend."
+  },
+  {
+   "sec": 1371,
+   "point": "Firebase מציעה תכונות כמו נתונים וסנכרון, אבל לא עוזרת לבנות את אפליקציית ה-frontend."
+  },
+  {
+   "sec": 1532,
+   "point": "הפרק מציג את Wix Code ו-Firebase כפלטפורמות סגורות, שבהן המפתח נשאר תלוי בספק."
+  },
+  {
+   "sec": 1800,
+   "point": "האורח מספר שאתר של החברה שלו רץ על Netlify עם קבצי Markdown, והבנייה מתבצעת בכל push."
+  },
+  {
+   "sec": 1896,
+   "point": "רן מסביר שב-JAMstack יש כמה פתרונות, ומעבר ביניהם קל יחסית, בניגוד לפלטפורמות סגורות."
+  },
+  {
+   "sec": 2015,
+   "point": "רן מגדיר את ה-deployment כסטטי: אין קוד שרת שמייצר את התגובה למשתמש."
+  },
+  {
+   "sec": 2128,
+   "point": "האורח מסביר שמכירת כלים למפתחים קשה, אבל היום יש חברות רבות שמרוויחות מזה."
+  }
+ ],
+ "takeaways": [
+  "JAMstack משלב frontend סטטי, API ופונקציות שרת.",
+  "Netlify מטפלת ב-build, ב-deployment, ב-SSL וב-CDN בשביל המפתח.",
+  "אפשר להחליף בין פתרונות JAMstack בקלות יחסית.",
+  "לפי המנחה, פתרון כזה מתאים לרוב המקרים החדשים."
+ ],
+ "technologies": [
+  "AWS Lambda",
+  "Angular",
+  "Bootstrap",
+  "CORS",
+  "Git",
+  "Grunt",
+  "JAMstack",
+  "Jekyll",
+  "Markdown",
+  "PHP",
+  "React",
+  "Vue",
+  "Webpack",
+  "WordPress"
+ ],
+ "companies": [
+  "AppSharp",
+  "Atlassian",
+  "Chegg",
+  "Firebase",
+  "GitHub",
+  "Heavybit",
+  "Heroku",
+  "Incredibuild",
+  "MuleSoft",
+  "Netlify",
+  "StageOne",
+  "Wix"
+ ],
+ "tools_repos": [
+  "Cyberduck",
+  "GitHub Pages",
+  "Jekyll",
+  "Netlify CMS",
+  "Webpack",
+  "Wix Code"
+ ],
+ "books": [],
+ "tags": [
+  "developer-tools",
+  "frontend",
+  "hosting",
+  "jamstack",
+  "netlify",
+  "serverless",
+  "static-sites"
+ ]
+}

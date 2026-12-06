@@ -1,0 +1,129 @@
+{
+ "id": "2018-03-337-bumpers-47",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "זהו פרק הומוריסטי לאחד באפריל, ולפי הפתיחה של הפרק רוב מה שנאמר בו הוא המצאה. המנחים מציגים חדשות בדיוניות מעולם הטכנולוגיה, כמו Firewall as a Service של AWS ו-Check Point, Facebook Cloud Services, ו-Dart כשפת Android. בין הנושאים מוזכרות פרצות אבטחה כמו Meltdown, Spectre ו-AWS Lambda, וכן דיונים על IPv8, MongoDB, Scala, D4 ו-Flutter. המנחים מציגים את הדברים בטון קליל, ולכן אין לראות בהם מידע אמין.",
+ "key_points": [
+  {
+   "sec": 56,
+   "point": "רן מציג הכרזה מומצאת של AWS ו-Check Point על Firewall as a Service לסקייל גדול מאוד."
+  },
+  {
+   "sec": 352,
+   "point": "אחד המנחים מספר על Meltdown ו-Spectre ועל הצעה מומצאת של Apple להחליף MacBook בחינם."
+  },
+  {
+   "sec": 497,
+   "point": "רן מספר על הכרזה מומצאת של Azure על cloud functions עבור Excel ו-Microsoft Access, שרצות כרגע רק ב-Visual Basic."
+  },
+  {
+   "sec": 600,
+   "point": "רן מציג טיוטה מומצאת של IPv8 ומסביר שהמטרה העיקרית שלה היא תמיכה ב-IoT."
+  },
+  {
+   "sec": 846,
+   "point": "רן מספר על תמיכה מומצאת של MongoDB בממשק רלציוני, עם ACID מלא, בשלב alpha."
+  },
+  {
+   "sec": 984,
+   "point": "אחד המנחים מציג פרצת אבטחה מומצאת ב-AWS Lambda, שמאפשרת גישה לזיכרון של פונקציות אחרות."
+  },
+  {
+   "sec": 1068,
+   "point": "רן מסביר את המושג Objects as a Service, שבו אובייקטים עם מתודות מוצעים כחלופה ל-Lambda."
+  },
+  {
+   "sec": 1221,
+   "point": "אחד המנחים מספר על מעבר מומצא של Martin Odersky מ-Dotty לתפקיד בכיר ב-Java X."
+  },
+  {
+   "sec": 1465,
+   "point": "אחד המנחים מספר על הרחבה מומצאת של ה-Touch Bar למקשי ה-modifier במקלדת של Apple."
+  },
+  {
+   "sec": 1533,
+   "point": "אחד המנחים מציג הכרזה מומצאת על Facebook Cloud Services שמתחרה ב-AWS, Google Cloud ו-Azure."
+  },
+  {
+   "sec": 1680,
+   "point": "אחד המנחים מציין שפרסום ב-Facebook עשוי להחזיר חלק מהכסף לשירותי הענן, והמנחים מציינים שזה יכול להוזיל עלויות."
+  },
+  {
+   "sec": 1765,
+   "point": "אחד המנחים מציג טענה מומצאת ש-Netflix עוזבים את AWS ועוברים ל-Facebook Cloud Services."
+  },
+  {
+   "sec": 1834,
+   "point": "אחד המנחים מציג את D4 מומצא כגרסה חדשה של D3, עם תמיכה בכיווניות של גרפים."
+  },
+  {
+   "sec": 2092,
+   "point": "אחד המנחים מציג הכרזה מומצאת שלפיה Dart הופכת לשפת התכנות הרשמית של Android במקום Kotlin."
+  }
+ ],
+ "takeaways": [
+  "זה פרק הומוריסטי לאחד באפריל, ולכן המידע בו אינו אמין.",
+  "הפרק משתמש בחדשות בדיוניות כדי לדון בשאלות אמיתיות על אבטחה, ביצועים ותלות בספקים.",
+  "הפרק מציג את Visual Basic, Dart ו-Flutter כדוגמאות לשאלות על בחירת שפה ופלטפורמה."
+ ],
+ "technologies": [
+  "ACID",
+  "AWS Lambda",
+  "Android",
+  "Cassandra",
+  "Dart",
+  "DynamoDB",
+  "Function as a Service",
+  "GraphQL",
+  "IPv4",
+  "IPv6",
+  "IPv8",
+  "IoT",
+  "JSON",
+  "Java",
+  "Kotlin",
+  "Meltdown",
+  "MongoDB",
+  "SQL",
+  "Scala",
+  "Spectre",
+  "Visual Basic",
+  "iOS"
+ ],
+ "companies": [
+  "AMD",
+  "Amazon Web Services",
+  "Apple",
+  "Check Point",
+  "Facebook",
+  "Google",
+  "IETF",
+  "Intel",
+  "JetBrains",
+  "Lightbend",
+  "Microsoft",
+  "MongoDB",
+  "Netflix",
+  "Oracle",
+  "iDigital"
+ ],
+ "tools_repos": [
+  "Cassandra",
+  "D3",
+  "Dotty",
+  "DynamoDB",
+  "Excel",
+  "Flutter",
+  "Microsoft Access"
+ ],
+ "books": [],
+ "tags": [
+  "april-fools",
+  "cloud",
+  "databases",
+  "mobile",
+  "networking",
+  "programming-languages",
+  "security"
+ ]
+}

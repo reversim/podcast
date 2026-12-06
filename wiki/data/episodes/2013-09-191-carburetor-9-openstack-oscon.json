@@ -1,0 +1,110 @@
+{
+ "id": "2013-09-191-carburetor-9-openstack-oscon",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "הפרק עוסק בוויכוח שהתחיל בכנס OSCON, סביב פרויקט OpenStack ועתיד שוק ה-cloud. השאלה המרכזית היא האם מתחרה חדש צריך להיות תואם ל-AWS API או לחדש ולספק יכולות שונות. המשתתפים סוקרים את מצב שוק ה-public וה-private cloud, ואת מקומם של Amazon, Google, Microsoft, Oracle ו-VMware. בסוף הם דנים באסטרטגיה לחברות קטנות ובגישות ל-hybrid cloud.",
+ "key_points": [
+  {
+   "sec": 38,
+   "point": "הוויכוח התחיל בכנס OSCON, שבו הוכרז פרויקט OpenStack לראשונה."
+  },
+  {
+   "sec": 141,
+   "point": "השאלה היא אם OpenStack צריך להתחרות ב-Amazon דרך חדשנות, או דרך תאימות לממשקים שלו."
+  },
+  {
+   "sec": 261,
+   "point": "יש שני צדדים: תאימות ל-Amazon מול מתן API חדשים ויכולות שאינן קיימות ב-Amazon."
+  },
+  {
+   "sec": 333,
+   "point": "בגרסאות הראשונות של OpenStack הייתה נטייה לשמור על תאימות ל-AWS API."
+  },
+  {
+   "sec": 373,
+   "point": "אורי מציג דוגמה דומה מעולם המשרד: Microsoft Office לעומת OpenOffice, שבהם הפורמטים נשארו ייחודיים."
+  },
+  {
+   "sec": 600,
+   "point": "ניסיונות להיות תואמים לשחקן החזק, כמו Linux מול Windows, לא הצליחו, וגם CloudStack ו-Eucalyptus לא הצליחו עם תאימות ל-AWS API."
+  },
+  {
+   "sec": 736,
+   "point": "בשוק ה-private cloud עובר שינוי מ-VMware ל-OpenStack, ואילו ב-public cloud השליטה נשארת אצל Amazon ו-Google."
+  },
+  {
+   "sec": 901,
+   "point": "לפי הנתונים שהוצגו, OpenStack מוביל בהרבה על שאר פרויקטי הקוד הפתוח לענן."
+  },
+  {
+   "sec": 995,
+   "point": "VMware מחבקת את OpenStack באסטרטגיה כפולה, והשאלה היא כמה הצעד הזה יהיה מוצלח."
+  },
+  {
+   "sec": 1342,
+   "point": "לחברה קטנה מותר להיצמד לספק אחד ולקבל נעילה, במחיר של מעבר עתידי."
+  },
+  {
+   "sec": 1371,
+   "point": "יש שלוש גישות להיברידיות: סטנדרטים, תאימות API, ואבסטרקציה שמצמצמת את הבעיה בלי לפתור אותה."
+  },
+  {
+   "sec": 1567,
+   "point": "בגישת האבסטרקציה, co-location נחשב כעוד ענן, כי מבחינת האפליקציה זה pool של מכונות."
+  },
+  {
+   "sec": 1692,
+   "point": "הודעה על כנס OpenStack ישראל ועל Call for Papers, אחרי ראש השנה."
+  },
+  {
+   "sec": 1711,
+   "point": "כנס DevOpsDays ישראל יתקיים בסוף חודש ספטמבר, והכרטיסים כבר נמכרו."
+  }
+ ],
+ "takeaways": [
+  "תאימות מלאה ל-API של מתחרה יכולה ליצור בעיות, כי ההתנהגות בפועל שונה.",
+  "חברה קטנה יכולה לבחור ספק אחד ולקבל נעילה, כל עוד היא מודעת למחיר.",
+  "אבסטרקציה לא פותרת את בעיית הניידות, אבל היא מצמצמת אותה.",
+  "לפי הפרק, OpenStack מוביל בתחום הקוד הפתוח של private cloud."
+ ],
+ "technologies": [
+  "AWS API",
+  "Java",
+  "MySQL",
+  "OpenStack"
+ ],
+ "companies": [
+  "Amazon",
+  "Android",
+  "Apple",
+  "Citrix",
+  "CloudStack",
+  "Eucalyptus",
+  "Google",
+  "Linux",
+  "Microsoft",
+  "Microsoft Azure",
+  "Nicira",
+  "Office",
+  "OpenOffice",
+  "Oracle",
+  "Rackspace",
+  "RightScale",
+  "VMware",
+  "Windows"
+ ],
+ "tools_repos": [
+  "Chef",
+  "Puppet"
+ ],
+ "books": [],
+ "tags": [
+  "cloud",
+  "hybrid-cloud",
+  "open-source",
+  "openstack",
+  "private-cloud",
+  "public-cloud",
+  "vendor-lock-in"
+ ]
+}

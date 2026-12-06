@@ -1,0 +1,129 @@
+{
+ "id": "2022-01-430-bumpers-78",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "פרק 78 של סדרת הבאמפרס ברברס עם פלטפורמה, מכסה את Reversim Summit 2021 ואת הסיכום שלו, כולל כ-60 הרצאות ו-2,000 משתתפים. המנחים ממליצים על הספר Weapons of Math Destruction על אתיקה של בינה מלאכותית. הם דנים בפרצת אבטחה שבה הודעת iMessage עם קובץ PDF הפעילה מחשב Turing-complete על iPhone, ובפגיעות Log4j בספריית לוגים נפוצה ב-Java. בחלק הנוסף הם מציגים כמה כלים וספריות, כמו Tetra3D, Redis OM, Salsa ו-CUE.",
+ "key_points": [
+  {
+   "sec": 57,
+   "point": "Reversim Summit 2021 התקיים בגני התערוכה, עם כ-60 הרצאות, כ-2,000 משתתפים ונוכחות נשים של כ-30 אחוז."
+  },
+  {
+   "sec": 281,
+   "point": "הספר Weapons of Math Destruction עוסק באתיקה של מערכות AI ומראה איך הטיות במערכות כאלה פוגעות באנשים."
+  },
+  {
+   "sec": 393,
+   "point": "בלוג פוסט של Google תיאר פרצת zero-click ב-iMessage, שבה קובץ PDF הפעיל קוד על ה-iPhone בלי פעולה מצד המשתמש."
+  },
+  {
+   "sec": 524,
+   "point": "החוקרים בנו מחשב Turing-complete משערי NAND בתוך קובץ PDF, באמצעות אלגוריתם OCR."
+  },
+  {
+   "sec": 828,
+   "point": "המנחים ממליצים לכל מי שמריץ Java לבדוק מיד אם יש בקוד שלו את Log4j."
+  },
+  {
+   "sec": 899,
+   "point": "בגרסאות הפגיעות של Log4j, הגדרה של כתובת JNDI גרמה להורדה והרצה של קוד מרחוק."
+  },
+  {
+   "sec": 1074,
+   "point": "לפי המנחה, מדובר ב-misuse של פיצ'ר קיים, ולא בבאג קלאסי, ולכן ניתן למצוא פגיעויות כאלה עם יצירתיות."
+  },
+  {
+   "sec": 1211,
+   "point": "Tetra3D הוא מנוע משחקים תלת-ממדי בשפת Go, שמתאים למי שאוהב משחקים בסגנון רטרו."
+  },
+  {
+   "sec": 1299,
+   "point": "Redis OM היא ספריית mapping מובנית מטעם Redis, שממפה אובייקטים לתוך Redis בלי שכבה רלציונית."
+  },
+  {
+   "sec": 1550,
+   "point": "מדריך קצר ב-Go מסביר את הבסיס של load balancer, כולל round robin ו-health checks."
+  },
+  {
+   "sec": 1723,
+   "point": "Salsa היא ספרייה ב-Rust לחישוב incremental, שמשתמשת ב-cache על פונקציות ללא side effects."
+  },
+  {
+   "sec": 2162,
+   "point": "Chalk, שמשמש ב-compiler של Rust, פותר constraints על ידי רדוקציה לשפה בסגנון Prolog."
+  },
+  {
+   "sec": 2253,
+   "point": "הרעיון של Prolog והפתרון של constraints הוא מעין AI של פעם, שמתאים פחות לנתונים סטטיסטיים."
+  },
+  {
+   "sec": 2337,
+   "point": "CUE היא שפת קונפיגורציה עם מערכת constraints דומה ל-Prolog, שמשמשת בעולמות Kubernetes."
+  }
+ ],
+ "takeaways": [
+  "ספריית לוגים עם יכולת לטעון קוד מרחוק יכולה לפתוח פרצת אבטחה גם אם זה פיצ'ר מתועד.",
+  "פרצות zero-click יכולות לנצל מנגנוני עיבוד קבצים רגילים, ולכן יש לעדכן מערכות הפעלה בזמן.",
+  "ספריות קטנות ופשוטות לרוב קלות יותר לתחזוקה ופחות חשופות לבעיות אבטחה.",
+  "כלים כמו Salsa ו-CUE פותרים בעיות של חישוב חוזר ו-constraints בצורה מובנית."
+ ],
+ "technologies": [
+  "CORBA",
+  "Elasticsearch",
+  "Go",
+  "JNDI",
+  "JVM",
+  "Java",
+  "Kotlin",
+  "Kubernetes",
+  "Log4j",
+  "NAND gates",
+  "Node.js",
+  "OCR",
+  "PDF",
+  "Prolog",
+  "Python",
+  "Redis",
+  "RedisJSON",
+  "Ruby on Rails",
+  "Rust",
+  "SOAP",
+  "Spark",
+  "iOS"
+ ],
+ "companies": [
+  "Apache",
+  "Google",
+  "NASA",
+  "Redis",
+  "Xerox"
+ ],
+ "tools_repos": [
+  "CUE",
+  "Chalk",
+  "Ebiten",
+  "Gradle",
+  "Hacker Laws",
+  "Notflix",
+  "Pyxel",
+  "Redis OM",
+  "RedisJSON",
+  "Salsa",
+  "Tetra3D",
+  "The Little Book of Rust Books",
+  "tabled"
+ ],
+ "books": [
+  "Weapons of Math Destruction"
+ ],
+ "tags": [
+  "ai-ethics",
+  "go",
+  "java",
+  "log4j",
+  "redis",
+  "reversim-summit",
+  "rust",
+  "security"
+ ]
+}

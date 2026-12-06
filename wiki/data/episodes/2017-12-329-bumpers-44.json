@@ -1,0 +1,134 @@
+{
+ "id": "2017-12-329-bumpers-44",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "המנחים רן, אלון ודותן סוקרים כמה פריטים שעניינו אותם בחודש האחרון, בפורמט Bumpers. הנושאים כוללים הכרזות מכנס AWS re:Invent, דוח המגמות של ThoughtWorks Radar, React 16 וכלים לעבודה עם Git ו-Rust. בסיום יש כמה פריטים מצחיקים וקישור לסרטוני הכנס.",
+ "key_points": [
+  {
+   "sec": 166,
+   "point": "AWS הכריזה על Neptune, מסד נתונים גרפי מנוהל, והמנחים מציינים שיש לו תמיכה בשפות שאילתה לגרפים."
+  },
+  {
+   "sec": 389,
+   "point": "AWS הכריזה על תמיכה מקורית ב-Go בפונקציות Lambda, במקום מעטפת דרך Node.js."
+  },
+  {
+   "sec": 445,
+   "point": "ThoughtWorks Radar מציין את Apex, ספריית כלים ל-Lambda, כטכנולוגיה שכדאי לנסות."
+  },
+  {
+   "sec": 879,
+   "point": "Chaos engineering הוא המשך של Chaos Monkey, ומטרתו לבדוק כשלים במערכות לפני שהם קורים."
+  },
+  {
+   "sec": 911,
+   "point": "Micro Frontends מאפשר לצוותים עצמאיים לעבוד על חלקים שונים של אותו דף בלי להפריע זה לזה."
+  },
+  {
+   "sec": 1018,
+   "point": "ThoughtWorks Radar מציין את Ethereum כפלטפורמה מרכזית לאפליקציות מבוזרות, והמנחים מופתעים מהמהירות."
+  },
+  {
+   "sec": 1223,
+   "point": "באג באבטחה ב-macOS High Sierra אפשר להיכנס למחשב עם משתמש root בלי סיסמה, והפאץ' נמחק בעדכון מערכת."
+  },
+  {
+   "sec": 1424,
+   "point": "SageMaker הוא שירות חדש של AWS שמאפשר לאמן ולהפעיל מודלים של למידת מכונה דרך ממשק גרפי."
+  },
+  {
+   "sec": 1507,
+   "point": "S3 Select מאפשר לשלוף חלק מתוך קובץ ב-S3 בלי להוריד את כל הקובץ."
+  },
+  {
+   "sec": 1667,
+   "point": "EKS הוא שירות Kubernetes מנוהל של AWS, והוא מיישר את ההשוואה מול Google."
+  },
+  {
+   "sec": 2097,
+   "point": "git-flight-rules הוא מדריך של צ'קליסטים לפתרון מצבים מסובכים ב-Git."
+  },
+  {
+   "sec": 2906,
+   "point": "React 16 מציג את מנוע Fiber, Fragment, Error Boundary ו-Portals, והמנחים מדווחים שהמעבר היה חלק."
+  },
+  {
+   "sec": 3436,
+   "point": "מסמך של NASA מתאר כשלים בחשיבה ובמערכות, וקיים מאמר על תפקיד התוכנה בתאונות חלל."
+  },
+  {
+   "sec": 3734,
+   "point": "בפינת המצחיקים: cron שנכשל והודעה מוזרה שמקורה בשיר של ABBA."
+  }
+ ],
+ "takeaways": [
+  "שירותי ענן חדשים כמו Neptune, SageMaker ו-EKS מתחרים ישירות בפתרונות קיימים.",
+  "Chaos engineering ו-Micro Frontends הם שיטות עבודה שכדאי להכיר לצוותים גדולים.",
+  "לפני שדרוג מערכת, כדאי לבדוק אם באגים אבטחה מתוקנים בפועל.",
+  "מדריכים ו-linters קטנים עוזרים לעבוד נכון עם Git, JavaScript ו-React."
+ ],
+ "technologies": [
+  ".NET Core",
+  "C#",
+  "C++",
+  "Docker",
+  "Ethereum",
+  "Flow",
+  "Git",
+  "Go",
+  "JavaScript",
+  "Kotlin",
+  "Kubernetes",
+  "Linux",
+  "Neo4j",
+  "Node.js",
+  "Python",
+  "React",
+  "React Native",
+  "Ruby",
+  "Rust",
+  "Scala",
+  "TypeScript"
+ ],
+ "companies": [
+  "Airbnb",
+  "Discord",
+  "Facebook",
+  "GitHub",
+  "Google",
+  "Heroku",
+  "IBM",
+  "Netflix",
+  "Tesla",
+  "ThoughtWorks"
+ ],
+ "tools_repos": [
+  "Apex",
+  "Babel",
+  "Container Diff",
+  "DockerSlim",
+  "Heroku Dataclips",
+  "Pytudes",
+  "Redash",
+  "Scrollama",
+  "Sketch",
+  "commitlint",
+  "git-flight-rules",
+  "milksnake"
+ ],
+ "books": [
+  "Machine Learning for Software Engineers (learning path)",
+  "Software Design Bias (article)"
+ ],
+ "tags": [
+  "aws",
+  "bumpers",
+  "chaos-engineering",
+  "devops",
+  "git",
+  "javascript",
+  "micro-frontends",
+  "react",
+  "rust"
+ ]
+}

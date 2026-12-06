@@ -1,0 +1,111 @@
+{
+ "id": "2014-01-201-fogcast-01",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "זהו פרק הניסיון הראשון של פודקאסט חדש של המנחים, שמדבר על טכנולוגיות שהמנחים באמת השתמשו בהן. הפרק עוסק בהפרדה בין צד לקוח ל-Rails, כולל שימוש ב-Yeoman, Bower ו-Grunt לבניית אפליקציית Angular. המנחים דנים גם בבעיות CORS, בשירותים נפרדים ובדרכים לפתח בלי backend. בסוף הם מדברים על Rails API ועל המעבר לפלטפורמות כמו Node.",
+ "key_points": [
+  {
+   "sec": 40,
+   "point": "המנחים מסבירים שהפודקאסט ידון בטכנולוגיות מתוך ניסיון אישי ולא מתוך מה שנקרא באינטרנט."
+  },
+  {
+   "sec": 273,
+   "point": "פיתוח Angular בתוך ה-asset pipeline של Rails נותן דחיסה, מזעור וגרסאות עם שמות קבצים לפי hash."
+  },
+  {
+   "sec": 402,
+   "point": "Yeoman מורכב משלושה כלים: Yo ליצירת שלד פרויקט, Bower לניהול ספריות צד לקוח, ו-Grunt להרצת משימות."
+  },
+  {
+   "sec": 600,
+   "point": "אחד המנחים מעלה את קבצי ה-HTML וה-JavaScript ל-S3 ומגיש אותם דרך CloudFront."
+  },
+  {
+   "sec": 667,
+   "point": "כאשר דומיין הלקוח שונה מדומיין ה-API, נוצרת בעיית CORS שהדפדפן חוסם."
+  },
+  {
+   "sec": 726,
+   "point": "את CORS פותרים בהגדרת headers בשרת, למשל ב-NGINX, ויש לשים לב גם ל-headers מותאמים אישית."
+  },
+  {
+   "sec": 967,
+   "point": "הפרדה לדומיינים ולמאגרי קוד נפרדים עלולה לגרום לשכפול קבועים בין ה-front-end ל-back-end."
+  },
+  {
+   "sec": 1388,
+   "point": "לפיתוח מקומי יש שלוש דרכים לפתור את בעיית ה-CORS: NGINX מקומי, proxy של צד שלישי כמו Charles, או הגדרה דינמית של הדומיינים."
+  },
+  {
+   "sec": 1620,
+   "point": "API discovery מאפשר ל-client למצוא את כתובות ה-API מנקודת כניסה אחת, בדומה למה ש-GitHub עשה."
+  },
+  {
+   "sec": 1754,
+   "point": "המנחים דנים באפליקציות בלי backend, כמו Hoodie ו-nobackend.org, ובשאלה מי שולט בנתונים."
+  },
+  {
+   "sec": 1928,
+   "point": "אחד המנחים בנה את אתר כנס Reversim Summit 2013 כ-front-end בלבד, עם Google Spreadsheet כמאגר נתונים דרך JSONP."
+  },
+  {
+   "sec": 1984,
+   "point": "אחד המנחים בנה מציאת מקלטים לפי מיקום בזמן אמת, בלי שרת, עם Google Spreadsheet ו-Google Maps."
+  },
+  {
+   "sec": 2120,
+   "point": "המנחים משווים בין Rails לבין Sinatra ו-Node, וטוענים ש-Rails כבד מדי ל-API בלבד."
+  },
+  {
+   "sec": 2237,
+   "point": "אחד המנחים מספר שהוא עבר מ-Node פשוט ל-Express כשהצורך בקוד HTML ו-API גדל."
+  }
+ ],
+ "takeaways": [
+  "הפרדה בין ה-front-end לבין ה-back-end מפשטת פיתוח, אבל יוצרת בעיות CORS ותחזוקה.",
+  "Yeoman, Bower ו-Grunt יוצרים דרך עבודה אחידה לפיתוח צד לקוח.",
+  "שירות סטטי ב-S3 עם CloudFront הוא פתרון פשוט ומהיר להגשת front-end.",
+  "אפשר לבנות אתר קטן בלי backend, עם Google Spreadsheet כמאגר נתונים לקריאה."
+ ],
+ "technologies": [
+  "AngularJS",
+  "CORS",
+  "CoffeeScript",
+  "Express",
+  "Flask",
+  "JSONP",
+  "Meteor",
+  "NGINX",
+  "Node.js",
+  "Rails",
+  "Rails API",
+  "Ruby",
+  "Sass",
+  "Sinatra",
+  "Swagger"
+ ],
+ "companies": [
+  "Google",
+  "Overview"
+ ],
+ "tools_repos": [
+  "Bower",
+  "Charles",
+  "Foreman",
+  "Grunt",
+  "Guard",
+  "Hoodie",
+  "Yeoman"
+ ],
+ "books": [],
+ "tags": [
+  "angular",
+  "architecture",
+  "cors",
+  "front-end",
+  "podcast-first-episode",
+  "rails",
+  "serverless",
+  "yeoman"
+ ]
+}

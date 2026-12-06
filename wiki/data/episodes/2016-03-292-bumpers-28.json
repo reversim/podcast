@@ -1,0 +1,127 @@
+{
+ "id": "2016-03-292-bumpers-28",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "זהו פרק Bumpers, סדרת קצרצרים שבה המנחים מדברים על כלים, פוסטים וחדשות טכנולוגיות מהחודש האחרון. הנושאים המרכזיים הם AWS Lambda ועבודה איתו בעזרת Apex, ספריית D3 Shape, כלי למניעת דליפת סודות ב-GitHub, ועדכוני Meteor ו-Swift. נושא נוסף הוא סגירת השירות Parse על ידי Facebook, והחיפוש אחר אלטרנטיבות. בסיום המנחים מציגים כלים נוספים, כמו Wekan ו-Rclone, ודוגמאות משעשעות.",
+ "key_points": [
+  {
+   "sec": 49,
+   "point": "Amazon השיקו את CloudWatch Events, שמאפשר לקבל אירועים על שינויי מצב של שרתי EC2."
+  },
+  {
+   "sec": 120,
+   "point": "רן חיבר את האירועים ל-Slack באמצעות Lambda, כפרויקט קטן וקל."
+  },
+  {
+   "sec": 189,
+   "point": "דותן טוען ש-Lambda יקר מאוד בעומסים גדולים, ולכן לא הגיוני לבנות עליו ארכיטקטורה ענקית."
+  },
+  {
+   "sec": 229,
+   "point": "Lambda מתאים לדברים קטנים שאין צורך להחזיק עבורם שרת, ו-Apex מקל על העבודה איתו."
+  },
+  {
+   "sec": 356,
+   "point": "D3 Shape היא ספרייה חדשה מיוצר D3, שמקלה על ציור חצים, ריבועים ומעגלים ב-SVG."
+  },
+  {
+   "sec": 483,
+   "point": "AWS הוציאו כלי git-secrets שסורק קוד ומזהיר ממפתחות AWS לפני commit."
+  },
+  {
+   "sec": 623,
+   "point": "GitHub אספו אוסף גדול של קובצי dotfiles, כדי לשפר את ה-CLI, ה-vim וה-shell."
+  },
+  {
+   "sec": 839,
+   "point": "Facebook הודיעו על סגירת Parse, שאיפשרה לפתח אפליקציות מובייל בלי שרת."
+  },
+  {
+   "sec": 963,
+   "point": "אחרי סגירת Parse, הופיעו אלטרנטיבות כמו Parse Server, Kinto ו-Backand."
+  },
+  {
+   "sec": 1332,
+   "point": "ביטול console.log משפר את הביצועים של npm install ב-React Native, לפי תגובות בדיון על הבעיה, השיפור מגיע ל-70% עד 80%."
+  },
+  {
+   "sec": 1514,
+   "point": "Apple מתכננת לתקן חריגות בין Swift ל-Objective-C, והשפה עדיין מרוכזת ב-iOS."
+  },
+  {
+   "sec": 1980,
+   "point": "Skadi ו-Wekan הם כלי ניהול משימות בסגנון Trello, שניתן להתקין מקומית, וWekan נכתב ב-Meteor."
+  },
+  {
+   "sec": 2256,
+   "point": "Rclone הוא כלי שורת פקודה לסנכרון בין ענני אחסון שונים, ונכתב ב-Go."
+  },
+  {
+   "sec": 2602,
+   "point": "במדור המשעשע מוצגים gist עם defines מוזרים ב-C, וקובץ CSV עם שמות בדויים מסרטים."
+  }
+ ],
+ "takeaways": [
+  "Lambda זול לעומסים קטנים, אבל יקר מאוד בעומסים גדולים.",
+  "כדאי להשתמש בכלי סריקה כמו git-secrets כדי למנוע דליפת מפתחות.",
+  "Parse נסגר, ולכן כדאי לבדוק אלטרנטיבות לשירותי backend למובייל.",
+  "ישנם כלים רבים לתחזוק ול-README, אבל יש להיזהר מיותר מדי badges."
+ ],
+ "technologies": [
+  "C",
+  "ES6",
+  "Go",
+  "GraphQL",
+  "Java",
+  "Linux",
+  "Meteor",
+  "Node.js",
+  "Objective-C",
+  "Python",
+  "React Native",
+  "Ruby",
+  "SVG",
+  "Swift"
+ ],
+ "companies": [
+  "Amazon Web Services",
+  "Apple",
+  "Facebook",
+  "GitHub",
+  "Google",
+  "Microsoft",
+  "Mozilla",
+  "Synology",
+  "Twitter"
+ ],
+ "tools_repos": [
+  "Apex",
+  "Banshee",
+  "Crashlytics",
+  "D3",
+  "D3 Shape",
+  "DataFactory",
+  "Fabric",
+  "Kinto",
+  "Material Design",
+  "Parse Server",
+  "Rclone",
+  "Seesaw",
+  "Serverless Framework",
+  "Shields.io",
+  "Skadi",
+  "Wekan",
+  "git-secrets"
+ ],
+ "books": [],
+ "tags": [
+  "aws-lambda",
+  "github",
+  "go",
+  "javascript",
+  "mobile-backend",
+  "react-native",
+  "serverless",
+  "tools"
+ ]
+}

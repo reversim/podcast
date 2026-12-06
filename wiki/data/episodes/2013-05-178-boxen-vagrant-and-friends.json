@@ -1,0 +1,122 @@
+{
+ "id": "2013-05-178-boxen-vagrant-and-friends",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "בפרק 178 דיברו רן תבורי וליאור הראל על Boxen, כלי של GitHub שמקנפג את תחנת העבודה של המפתח באמצעות Puppet. ליאור הסביר איך Kenshoo בנתה פתרון דומה לאובונטו, כולל סקריפטים להתנעה ופרויקט מפתח עם הכלים של החברה. השניים דיברו על המגבלות של Boxen, שעובד רק על Mac, ועל Vagrant שמריץ מכונות וירטואליות לפיתוח ולבדיקות. בסוף הם דיברו על המעבר של החברה מ-SVN ל-GitHub וכיצד ה-pull request משפר את איכות הקוד.",
+ "key_points": [
+  {
+   "sec": 6,
+   "point": "רן פותח את הפרק ומציין שהנושא הוא Boxen וכלים דומים לאוטומציה של תחנת העבודה."
+  },
+  {
+   "sec": 64,
+   "point": "ליאור הראל מציג את עצמו כארכיטקט ב-Kenshoo, חברה ישראלית שעוזרת לחברות לנהל קמפייני SEM."
+  },
+  {
+   "sec": 213,
+   "point": "Boxen הוא כלי של GitHub שמטרתו להתקין ולקנפג את תחנת העבודה של המפתח, בדומה ל-Chef ו-Puppet בשרתים."
+  },
+  {
+   "sec": 287,
+   "point": "ליאור מסביר שמטרת Boxen היא שמפתח חדש יקבל מכונה עובדת תוך חצי שעה, וההגדרות ניתנות להתאמה לפרויקט ולאדם."
+  },
+  {
+   "sec": 382,
+   "point": "רן מציין שמגבלה של Boxen היא שהוא עובד רק על Mac ורק על הגרסה האחרונה של מערכת ההפעלה."
+  },
+  {
+   "sec": 442,
+   "point": "ליאור מספר שב-Kenshoo פיתחו פתרון דומה לאובונטו, מבוסס Puppet, בתור פרויקט בזמן Hackathon."
+  },
+  {
+   "sec": 570,
+   "point": "ליאור מציין שהחברה משתמשת ב-Puppet בפרודקשן כבר כשנתיים, ולכן המעבר ל-Puppet במכונות פיתוח היה טבעי."
+  },
+  {
+   "sec": 727,
+   "point": "ליאור מספר שמפתחים חדשים עוברים בהדרגה לאובונטו, והחברה לא מכריחה אף אחד."
+  },
+  {
+   "sec": 820,
+   "point": "ליאור מסביר שכל שירותי ה-datacenter של החברה רצים ב-VirtualBox דרך Vagrant, כך שמפתחי Windows יכולים להשתמש בהם."
+  },
+  {
+   "sec": 940,
+   "point": "רן מסביר ש-Vagrant הוא מעטפת שמעל VirtualBox עם ממשק שורת פקודה ו-provisioning באמצעות Chef או Puppet."
+  },
+  {
+   "sec": 1167,
+   "point": "ליאור מספר שהצוות מריץ Vagrant boxes שתואמים למכונות הפרודקשן, כדי לבדוק את סקריפטי ה-Puppet."
+  },
+  {
+   "sec": 1277,
+   "point": "ליאור מתאר שה-continuous build מרים מכונות Vagrant דרך תוסף של Jenkins ומריץ עליהן בדיקות."
+  },
+  {
+   "sec": 1651,
+   "point": "ליאור מספר שהחברה עברה מ-SVN ל-GitHub לפני כחצי שנה, וה-pull request העלה את איכות הקוד שנכנס."
+  },
+  {
+   "sec": 1760,
+   "point": "ליאור מסביר שפותחים pull request בתחילת העבודה עם רשימת משימות, כדי לקבל הערות מוקדם."
+  }
+ ],
+ "takeaways": [
+  "Boxen וכלים דומים מאפשרים להקים תחנת עבודה חדשה בצורה אוטומטית ועקבית.",
+  "Vagrant מאפשר להריץ מכונות וירטואליות לפיתוח ולבדיקה, כולל Windows כמערכת מארחת.",
+  "Puppet וChef יכולים לשמש גם לתחנות עבודה, לא רק לשרתי פרודקשן.",
+  "pull request עם רשימת משימות בתחילת העבודה מאפשר לקבל משוב מוקדם."
+ ],
+ "technologies": [
+  "Chef",
+  "Git",
+  "Java",
+  "MySQL",
+  "Puppet",
+  "Python",
+  "RSpec",
+  "RabbitMQ",
+  "Ruby",
+  "Ubuntu",
+  "Windows"
+ ],
+ "companies": [
+  "Amazon",
+  "Baidu",
+  "Bing",
+  "DotCloud",
+  "Facebook",
+  "GitHub",
+  "Google",
+  "Kenshoo",
+  "Oracle",
+  "Rackspace",
+  "Sun",
+  "VMware",
+  "Yandex"
+ ],
+ "tools_repos": [
+  "Boxen",
+  "Graylog",
+  "Homebrew",
+  "Hub",
+  "IntelliJ IDEA",
+  "Jenkins",
+  "RVM",
+  "Vagrant",
+  "VirtualBox",
+  "Xcode",
+  "rbenv"
+ ],
+ "books": [],
+ "tags": [
+  "automation",
+  "chef",
+  "devops",
+  "github",
+  "puppet",
+  "vagrant",
+  "virtualization",
+  "workstation"
+ ]
+}

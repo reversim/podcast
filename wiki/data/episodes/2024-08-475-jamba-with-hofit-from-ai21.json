@@ -1,0 +1,105 @@
+{
+ "id": "2024-08-475-jamba-with-hofit-from-ai21",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "האורחת, חופית בטא מ-AI21 Labs, מסבירה את עבודתה על מודלי שפה גדולים עם context ארוך. היא מתארת את מגבלות ה-Transformer בזיכרון ובמהירות, ואת הרעיון של מודלים לא מבוססי self-attention כמו Mamba. הפרק מתאר את Jamba, מודל היברידי של Mamba ו-Transformer עם MoE, ששוחרר בקוד פתוח. המנחים שואלים על שימושים כמו רטרייבל, קוד והיסטוריה רפואית.",
+ "key_points": [
+  {
+   "sec": 52,
+   "point": "האורחת מספרת על רקע שלה: תכנות מגיל 14, מדעי המחשב ומתמטיקה, ומחקר ב-Mobileye."
+  },
+  {
+   "sec": 111,
+   "point": "לפני שהצטרפה ל-AI21, היא עבדה בתזה שעסקה בטרנספורמרים ו-NLP במעבדה אקדמית."
+  },
+  {
+   "sec": 370,
+   "point": "AI21 מאמנת מודלי שפה מאפס, כולל שלב ה-pre-train, ובארץ זו החברה היחידה שעושה זאת."
+  },
+  {
+   "sec": 506,
+   "point": "הבדיקה של מודל שפה קשה, כי ב-LLM אין תמיד ground truth שאפשר לבדוק מולו."
+  },
+  {
+   "sec": 557,
+   "point": "self-attention יוצר מטריצה שמודדת אינטראקציה בין כל token לכל token אחר בסדרה."
+  },
+  {
+   "sec": 784,
+   "point": "ב-inference, שמירת ה-KV cache צורכת הרבה זיכרון GPU כשהקונטקסט ארוך."
+  },
+  {
+   "sec": 887,
+   "point": "Context ארוך מאפשר למודל לקרוא היסטוריה רפואית שלמה או ריפו קוד שלם לפני שהוא עונה."
+  },
+  {
+   "sec": 1081,
+   "point": "ב-RNN ו-LSTM המודל שוכח מהר את ה-tokens הראשונים, ולכן ההקשר הרחוק אובד."
+  },
+  {
+   "sec": 1350,
+   "point": "Jamba מהיר פי שלושה בערך מ-transformer בלבד על קונטקסט ארוך, בלי לאבד דיוק."
+  },
+  {
+   "sec": 1434,
+   "point": "Jamba משלב שבע שכבות Mamba ושכבת attention אחת, כי attention צורך הרבה זיכרון ב-long context."
+  },
+  {
+   "sec": 1515,
+   "point": "למודל יש כ-50 מיליארד פרמטרים בסך הכל, אבל כ-12 מיליארד פרמטרים פעילים לכל token."
+  },
+  {
+   "sec": 1711,
+   "point": "ה-KV cache של Jamba בגודל כ-8GB בהשוואה ל-32GB למודל transformer בלבד, באורך של 256K."
+  },
+  {
+   "sec": 1800,
+   "point": "שכבת MoE מופיעה בכל שכבה שנייה, והראוטר מחליט לאיזה expert ישלח כל token."
+  },
+  {
+   "sec": 2078,
+   "point": "Jamba שוחרר בקוד פתוח ב-Hugging Face, כדי שהקהילה תנסה אותו ותמשיך לאמן אותו."
+  }
+ ],
+ "takeaways": [
+  "Context ארוך מאפשר למודל לעבוד עם מסמכים, קוד והיסטוריה ארוכה, אבל הוא דורש זיכרון רב.",
+  "שילוב של Mamba ו-attention נותן איזון בין זיכרון, מהירות ודיוק.",
+  "Mixture of Experts מפחית את העומס בזמן ה-inference, גם כשהמודל גדול מאוד.",
+  "מודלים היברידיים הם כיוון חדש, ו-Jamba פתוח לשימוש של כל מי שרוצה לנסות."
+ ],
+ "technologies": [
+  "BERT",
+  "GPU",
+  "KV cache",
+  "LSTM",
+  "MLP",
+  "Mixture of Experts",
+  "RNN",
+  "Transformer",
+  "self-attention"
+ ],
+ "companies": [
+  "AI21 Labs",
+  "Amazon",
+  "Mobileye",
+  "OpenAI"
+ ],
+ "tools_repos": [
+  "Hugging Face",
+  "Jamba",
+  "Mamba"
+ ],
+ "books": [
+  "Attention Is All You Need"
+ ],
+ "tags": [
+  "inference",
+  "llm",
+  "long-context",
+  "mamba",
+  "mixture-of-experts",
+  "nlp",
+  "open-source",
+  "transformers"
+ ]
+}

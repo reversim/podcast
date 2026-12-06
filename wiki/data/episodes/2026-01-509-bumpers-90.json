@@ -1,0 +1,128 @@
+{
+ "id": "2026-01-509-bumpers-90",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "זהו פרק Bumpers מספר 90, סדרה של קצרצרים וחדשות מרחבי האינטרנט, עם רן, דותן ואלון. נסקרים מתקפת סייבר על Anthropic שבוצעה בעזרת Claude Code, מחקר של METR על אורך המשימות שמודלים מבצעים, וכלי הפיתוח החדשים כמו Google Antigravity. המנחים דנים גם בשאלה איך AI משנה את עבודת התוכנה, מה קורה ל-Code Review, ובאילו כלים בקוד פתוח כדאי להשתמש. הפרק מוסיף גם דעות אישיות וסקפטיות לגבי ההייפ.",
+ "key_points": [
+  {
+   "sec": 155,
+   "point": "מתקפת סייבר גדולה נגד Anthropic בוצעה ככל הנראה על ידי גורם מדינתי, והשתמשה ב-Claude Code כדי לעקוף הגנות."
+  },
+  {
+   "sec": 250,
+   "point": "מחקר של METR מראה שאורך המשימות שמודלים מסוגלים לסיים בהצלחה גדל בצורה אקספוננציאלית."
+  },
+  {
+   "sec": 384,
+   "point": "המנחים מתארים את הקצב כ\"חוק מור\" של AI, שבו אורך המשימות מוכפל בערך כל שבעה חודשים."
+  },
+  {
+   "sec": 497,
+   "point": "Google השיקה את Antigravity, IDE חדש שמבוסס על Gemini 3, ונראה שהוא עדיין לא בשל לעבודה על פרויקטים גדולים."
+  },
+  {
+   "sec": 600,
+   "point": "סיכום 2025 מציין את RLVR, טכניקת אימון שמבוססת על תגמולים מאומתים."
+  },
+  {
+   "sec": 727,
+   "point": "הדיון מציג שתי גישות לפיתוח: הרצת Agents על המחשב המקומי, או הרצה בענן בלילה, והמנחים מעדיפים מודל היברידי."
+  },
+  {
+   "sec": 806,
+   "point": "לפי המנחים, Human in the Loop הוא מודל פשטני, וייתכן שהאנשים יהפכו לתפקיד דומה למנהלי מוצר."
+  },
+  {
+   "sec": 1344,
+   "point": "המנחים רואים במגמות התוכנה גל או ספירלה, ודנים אם צפוי משבר תוכנה בגלל כמות הקוד שנכתבת."
+  },
+  {
+   "sec": 1778,
+   "point": "לפי אחד המנחים, AI לא החליף מתכנתים אלא החליף את שפות התכנות שבהן הם משתמשים."
+  },
+  {
+   "sec": 1880,
+   "point": "MCP הוא פרוטוקול שכבר נחשב מיינסטרים, ועכשיו הוא חלק מ-Agentic AI Foundation תחת Linux Foundation."
+  },
+  {
+   "sec": 1968,
+   "point": "פוסט של מהנדס ותיק טוען ש-Code Review הפך לצוואר בקבוק בעידן ה-AI, והמנחים לא מסכימים עם הפתרון המוצע."
+  },
+  {
+   "sec": 2791,
+   "point": "Chatterbox הוא מודל Text-to-Speech בקוד פתוח עם יכולת שכפול קול מקובץ קצר."
+  },
+  {
+   "sec": 3029,
+   "point": "Sim מוצג כחלופה בקוד פתוח ל-n8n, עם ממשק דומה ונבנה מאפס."
+  },
+  {
+   "sec": 3275,
+   "point": "AGENTS.md הוא ניסיון לייצר פורמט אחיד בתיקיית הפרויקט עבור כל כלי ה-Coding Agents."
+  }
+ ],
+ "takeaways": [
+  "מחקרים מראים שמודלי AI מסוגלים לבצע משימות ארוכות יותר בכל תקופה.",
+  "Code Review נהיה צוואר בקבוק, ולכן צריך לחשוב מחדש על התהליך.",
+  "כלי AI חדשים צצים מהר, ולכן כדאי לבחור כלים לפי צורך ולא לפי ההייפ.",
+  "תקני פורמט כמו AGENTS.md ו-MCP הופכים לחלק מהתשתית של פיתוח עם Agents."
+ ],
+ "technologies": [
+  "JavaScript",
+  "RLVR",
+  "React",
+  "Rust",
+  "Silverlight",
+  "Terminal UI",
+  "Text-to-Speech",
+  "Visual Basic",
+  "WPF"
+ ],
+ "companies": [
+  "AWS",
+  "Anthropic",
+  "Basecamp",
+  "Block",
+  "Cloudflare",
+  "Cursor",
+  "DeepSeek",
+  "Google",
+  "Ivrit.ai",
+  "Linux Foundation",
+  "METR",
+  "Microsoft",
+  "OpenAI",
+  "Riverside",
+  "Timescale",
+  "Windsurf"
+ ],
+ "tools_repos": [
+  "AGENTS.md",
+  "Chatterbox",
+  "Claude Code",
+  "CocoIndex",
+  "CodeRabbit",
+  "Draw.io",
+  "Fizzy",
+  "Google Antigravity",
+  "Goose",
+  "Kiro",
+  "MCP",
+  "Sim",
+  "VS Code",
+  "n8n",
+  "next-ai-draw-io",
+  "pg_ai_guide"
+ ],
+ "books": [
+  "Critical Chain"
+ ],
+ "tags": [
+  "ai",
+  "ai-agents",
+  "developer-tools",
+  "llm",
+  "news",
+  "software-engineering"
+ ]
+}

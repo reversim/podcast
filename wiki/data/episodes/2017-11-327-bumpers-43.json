@@ -1,0 +1,152 @@
+{
+ "id": "2017-11-327-bumpers-43",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "זהו פרק Bumpers מספר 43, פרק קצר שבו המנחים אלון נתיב, דותן נחום ורן תבורי מספרים על מה שקרה להם לאחרונה. הם פותחים בסיכום של כנס רברסים 2017, ואז עוברים על כלי פיתוח, ספריות ומאמרים שמצאו. בין הנושאים: WTF Python, התפתחות ה-release ב-Facebook, VS Code לעומת Atom, React Native, מסדי נתונים מסוג document, Airflow, וויכוח קצר על ביטקוין.",
+ "key_points": [
+  {
+   "sec": 52,
+   "point": "רן מסכם את כנס רברסים 2017, שהתקיים באוקטובר במכללה למינהל בראשון לציון, עם כ-1,000 משתתפים ושלושה tracks במקביל."
+  },
+  {
+   "sec": 139,
+   "point": "רן ממליץ על המאגר WTF Python, שמפרט התנהגויות מפתיעות של השפה, ומציע לכל מי שעובד עם Python לעבור עליו."
+  },
+  {
+   "sec": 287,
+   "point": "המאמר Rapid release at massive scale מתאר את האבולוציה של ה-release ב-Facebook, מ-release שבועי לשלושה releases ביום במודל quasi-continuous deployment."
+  },
+  {
+   "sec": 495,
+   "point": "רן מזכיר מאמר על הרצאה בכנס שמתארת שליטה בדף אינטרנט באמצעות פעילות מוחית שנמדדת במכשיר EEG פשוט."
+  },
+  {
+   "sec": 572,
+   "point": "אלון עבר מ-Atom ל-VS Code בהמלצת דותן, ורן ניסה להשתמש בו עם הרחבת Vim אך חזר ל-vi."
+  },
+  {
+   "sec": 1008,
+   "point": "אלון מציג את StackBlitz, עורך VS Code שרץ בדפדפן, עם תצוגה חיה ואפשרות לשיתוף קוד."
+  },
+  {
+   "sec": 1200,
+   "point": "הפרויקט Electrode Native של Walmart מאפשר להוסיף רכיבי React Native לאפליקציית מובייל קיימת."
+  },
+  {
+   "sec": 1634,
+   "point": "רן מזכיר ש-RethinkDB, מסד נתונים מסוג document שהחברה שלו נסגרה, ממשיך להתפתח כפרויקט open source."
+  },
+  {
+   "sec": 1878,
+   "point": "דותן ממליץ על אוסף cheat sheets של מפתח front end, שמרכז טריקים ופקודות בשפות ובכלים שונים."
+  },
+  {
+   "sec": 2258,
+   "point": "מאמר Kaizen of Programming מציג כיצד ספריות נכתבו מחדש שוב ושוב עד שקוד הליבה התכווץ בצורה משמעותית."
+  },
+  {
+   "sec": 2403,
+   "point": "דותן מתאר את Airflow, כלי workflow שנולד ב-Airbnb ומכיל מודלים מובנים כמו backfill ותזמון תאריכים, אך יש בו באגים רבים."
+  },
+  {
+   "sec": 2942,
+   "point": "בשיחה על ביטקוין ומטבעות, הם משווים את הערך של המטבע לאמון בו, ומציינים שקשה לשלם משכורות בביטקוין כיום."
+  },
+  {
+   "sec": 3230,
+   "point": "Pipenv הוא כלי ניהול חבילות ל-Python שמביא Pipfile ו-Pipfile.lock, בדומה ל-Bundler ול-Yarn."
+  },
+  {
+   "sec": 3695,
+   "point": "גרסה 1.8 של HAProxy מאפשרת zero downtime deploy בעזרת הפרוקסי, בלי צורך בחיבורים מיותרים בין pools."
+  }
+ ],
+ "takeaways": [
+  "כנס רברסים 2017 היה הצלחה גדולה, עם כ-1,000 משתתפים.",
+  "Facebook מפרסם שלושה releases ביום עם שלושה שלבי שחרור, ולא רק deployment רציף.",
+  "כלים כמו Airflow ו-Pipenv מציעים פתרונות לבעיות workflow וניהול חבילות ב-Python.",
+  "שפות וספריות מתפתחות בכיוון של פשטות, ומדריכים וכלי פיתוח חדשים משפרים את עבודת המפתחים."
+ ],
+ "technologies": [
+  "Angular",
+  "Bitcoin",
+  "C",
+  "C++",
+  "Firestore",
+  "Go",
+  "GraphQL",
+  "Hadoop",
+  "Ionic",
+  "Java",
+  "JavaScript",
+  "Kotlin",
+  "MapReduce",
+  "MongoDB",
+  "Node.js",
+  "Python",
+  "Rails",
+  "React",
+  "React Native",
+  "RethinkDB",
+  "Scala",
+  "Spark",
+  "blockchain"
+ ],
+ "companies": [
+  "Airbnb",
+  "App Annie",
+  "Bing",
+  "Facebook",
+  "Firebase",
+  "Google",
+  "Graphcool",
+  "HackerNoon",
+  "JetBrains",
+  "Medium",
+  "Microsoft",
+  "Netflix",
+  "SimilarWeb",
+  "StackBlitz",
+  "Walmart"
+ ],
+ "tools_repos": [
+  "Airflow",
+  "Apollo Client",
+  "Atom",
+  "Chalk",
+  "Electrode Native",
+  "HAProxy",
+  "HTTPie",
+  "Hapi",
+  "Jekyll",
+  "Jekyll Now",
+  "Luigi",
+  "Matcha",
+  "Napa.js",
+  "Nuklear",
+  "Oozie",
+  "Pipenv",
+  "VS Code",
+  "Vim",
+  "ZeroMQ",
+  "glances",
+  "libmill"
+ ],
+ "books": [
+  "Every programmer should know",
+  "Kaizen of Programming",
+  "Rapid release at massive scale",
+  "Reactive Brainwaves",
+  "WTF Python"
+ ],
+ "tags": [
+  "bumpers",
+  "conference",
+  "data engineering",
+  "devops",
+  "javascript",
+  "python",
+  "release engineering",
+  "tooling"
+ ]
+}

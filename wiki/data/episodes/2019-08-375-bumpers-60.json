@@ -1,0 +1,128 @@
+{
+ "id": "2019-08-375-bumpers-60",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "פרק Bumpers מספר 60 של הפודקאסט, שבו המנחים סוקרים חדשות טכנולוגיה קצרות. בפרק מדברים על Rust מול Go, על Ignite שמריץ microVM בחוויית שימוש דומה ל-Docker, ועל שוק הענן שבו AWS מוביל. יש גם דיונים על ההתפצלות של Kubernetes, על TensorFlow Data Validation, על Vector כחלופה ל-Logstash, ועל תקלת Cloudflare שנגרמה מ-regex. הפרק מסתיים בקטעי הומור על מהנדסי 10x.",
+ "key_points": [
+  {
+   "sec": 38,
+   "point": "קומודור 64 חוזר כקונסולת משחקים ארכאית, עם משחקים ישנים מהמחשב המקורי."
+  },
+  {
+   "sec": 112,
+   "point": "הרשימה awesome-scalability ב-GitHub מרכזת מאמרים, בלוגים, סרטונים ו-whitepapers על scalability."
+  },
+  {
+   "sec": 292,
+   "point": "ראיון נדיר עם אחד ממייסדי Stack Overflow ב-Software Engineering Radio, והמנחים ממליצים להאזין לו."
+  },
+  {
+   "sec": 498,
+   "point": "Microsoft Security Response Center ממליץ לכתוב תשתיות ב-Rust בזכות תכונות האבטחה של השפה."
+  },
+  {
+   "sec": 645,
+   "point": "מפתח עצמאי השווה את אותה ספריית השוואת תמונות ב-Python, ב-Go וב-Rust, ופרסם את מסקנותיו."
+  },
+  {
+   "sec": 796,
+   "point": "Weaveworks הציגה את Ignite, microVM מבוסס Firecracker עם חוויית שימוש דומה ל-Docker."
+  },
+  {
+   "sec": 1020,
+   "point": "לפי פוסט על שוק הענן, AWS מחזיק בכ-41% מהשוק, Azure בכמעט 30% ו-Google Cloud בכ-3%, והמספרים הפתיעו את המנחים."
+  },
+  {
+   "sec": 1157,
+   "point": "Facebook נחקרה בסנאט האמריקאי בנושא מטבע Libra, וקיבלה שאלות טכניות על Git ועל Rust."
+  },
+  {
+   "sec": 1279,
+   "point": "לפי TechEmpower, Rust עלתה לראש טבלת ה-benchmark של web frameworks."
+  },
+  {
+   "sec": 1655,
+   "point": "נמצא גיליון אלקטרוני עם כ-150 גרסאות שונות של Kubernetes, והמנחים חוששים מהתפצלות השוק."
+  },
+  {
+   "sec": 1889,
+   "point": "TensorFlow Data Validation בודק נתונים: ערכים חסרים, אפסים, null והתפלגויות, בלי צורך ב-GPU."
+  },
+  {
+   "sec": 2096,
+   "point": "Vector, שנכתב ב-Rust, מוצג כחלופה ל-Logstash עם ביצועים גבוהים יותר לפי ה-benchmark שהוצג."
+  },
+  {
+   "sec": 2941,
+   "point": "Cloudflare חוותה הפסקת שירות שנגרמה מ-regex בעייתי ב-Web Application Firewall."
+  },
+  {
+   "sec": 3195,
+   "point": "המנחים מלגלגים על הציוץ של משקיע הודי על 'מהנדס 10x' ועל התגובות לציוץ באינטרנט."
+  }
+ ],
+ "takeaways": [
+  "Rust מקבלת הכרה גוברת לתשתיות ולאבטחה, וגם מובילה ב-benchmark של web frameworks.",
+  "לכל שפה יש יתרון: Go פשוטה ללמידה, Rust דורשת סבלנות ולימוד מוקדם, ו-Python נוחה לבד ולפרויקטים קטנים.",
+  "Kubernetes מתפצל להפצות שונות, וההבדלים בפרטים יכולים להשפיע על העבודה.",
+  "regex לא מבוקר יכול להפיל מערכת שלמה, ולכן כדאי לתכנן תקציב זמן לביטויים כאלה.",
+  "Vector הוא אלטרנטיבה ל-Logstash שכדאי לבדוק, במיוחד אם הביצועים חשובים."
+ ],
+ "technologies": [
+  "C++",
+  "Docker",
+  "Filebeat",
+  "Firecracker",
+  "Git",
+  "Go",
+  "JavaScript",
+  "Kubernetes",
+  "Logstash",
+  "Python",
+  "React",
+  "Ruby",
+  "Rust",
+  "TensorFlow",
+  "TypeScript",
+  "regex"
+ ],
+ "companies": [
+  "Amazon Web Services",
+  "Apple",
+  "Chef",
+  "Cloudflare",
+  "Facebook",
+  "Google Cloud",
+  "Lemonade",
+  "Microsoft",
+  "Microsoft Azure",
+  "Mozilla",
+  "Splunk",
+  "Stack Overflow",
+  "TechEmpower",
+  "Timber.io",
+  "Weaveworks"
+ ],
+ "tools_repos": [
+  "Deep Learning Drizzle",
+  "Filebeat",
+  "Ignite",
+  "TensorFlow Data Validation",
+  "Vector",
+  "awesome-scalability"
+ ],
+ "books": [
+  "Hidden Technical Debt in Machine Learning",
+  "Measure What Matters",
+  "The Pragmatic Programmer"
+ ],
+ "tags": [
+  "cloud",
+  "devops",
+  "humor",
+  "kubernetes",
+  "programming languages",
+  "rust",
+  "tech news"
+ ]
+}

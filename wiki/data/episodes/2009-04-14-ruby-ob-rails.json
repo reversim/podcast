@@ -1,0 +1,30 @@
+{
+ "id": "2009-04-14-ruby-ob-rails",
+ "model": "claude-haiku-5-5",
+ "has_transcript": false,
+ "summary": "הפרק עוסק בשפת Ruby ובמסגרת Ruby on Rails, ונערך עם האורחים ויטלי ובוריס מחברת Astrails. השיחה מתארת את מקורה של Ruby ומה מייחד אותה, את הקשר ל-37signals וליצירת Rails, ואת הדרך להתחיל לפתח בה. המנחים שאלו גם על חולשות השפה, על אפשרויות לשיפור ביצועים, על עלויות אירוח, ועל מה שקרה ל-Twitter עם Ruby. התיאור מבוסס על דפי ההערות בלבד, ללא תמלול.",
+ "key_points": [],
+ "takeaways": [
+  "Ruby on Rails נולדה בתוך 37signals ומתוארת בפרק כמסגרת מרכזית לפיתוח אתרים.",
+  "בפרק נסקרות החוזקות והחולשות של Ruby, ואפשרויות לשיפור הביצועים שלה.",
+  "הפרק כולל גם דיון על עלויות אירוח של אתרים שנכתבו ב-Rails."
+ ],
+ "technologies": [
+  "Ruby",
+  "Ruby on Rails"
+ ],
+ "companies": [
+  "37signals"
+ ],
+ "tools_repos": [
+  "Ruby on Rails"
+ ],
+ "books": [],
+ "tags": [
+  "frameworks",
+  "hosting",
+  "ruby",
+  "ruby-on-rails",
+  "web-development"
+ ]
+}

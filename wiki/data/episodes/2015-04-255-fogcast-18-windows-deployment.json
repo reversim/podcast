@@ -1,0 +1,120 @@
+{
+ "id": "2015-04-255-fogcast-18-windows-deployment",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "הפרק עוסק בפריסת תוכנה (deployment) בעולם Windows, והאורח, איתי, מספר על המערכת של Sarine. Sarine מפתחת מוצרי חומרה ותוכנה לתעשיית היהלומים, והמערכת שלה רצה על AWS עם טכנולוגיות Microsoft. האורח מתאר את שלבי הפריסה, את השימוש ב-AMI ואת שיקולי זמינות ועדכוני אבטחה. בסוף הפרק נדונים Azure, Docker ב-Windows ו-Release Management.",
+ "key_points": [
+  {
+   "sec": 142,
+   "point": "האורח, איתי, עובד 12 שנה בתחום, בעיקר עם טכנולוגיות Microsoft, וכיום הוא ארכיטקט בחברת Sarine."
+  },
+  {
+   "sec": 258,
+   "point": "המוצר של Sarine כולל יחידת חומרה ו-agent מקומי על מחשב הלקוח, והדפדפן מתקשר איתם דרך WCF."
+  },
+  {
+   "sec": 304,
+   "point": "המערכת בנויה מעשרות שירותים, חלקם על IIS, חלקם Windows services ו-workers, וחלקם דפי אינטרנט סטטיים ב-S3."
+  },
+  {
+   "sec": 417,
+   "point": "בסביבת הייצור יש כעשרה שרתים, והפריסה לייצור מתבצעת אחת לחודש או אחת לשבועיים."
+  },
+  {
+   "sec": 527,
+   "point": "האורח מסביר את ההבחנה בין configuration management לבין deployment, ומקפיא את התצורה ב-AMI."
+  },
+  {
+   "sec": 666,
+   "point": "לפי האורח, עדיף להתחיל כל פריסה משרת נקי, כי שרת שחי זמן רב צובר שינויים שלא מתועדים."
+  },
+  {
+   "sec": 761,
+   "point": "AMI baking הוא גישה שבה התוכנה עצמה נכללת ב-AMI, והיא מתאימה למערכות עם מספר רב של שרתים."
+  },
+  {
+   "sec": 877,
+   "point": "המערכת פרוסה על שתי availability zones, עם שרת אחד בכל zone, ו-RDS עם mirror לבסיס הנתונים."
+  },
+  {
+   "sec": 1025,
+   "point": "האורח מודה שעדכוני אבטחה לא מתבצעים תמיד מיד, כי עדכון יכול לשבור את האפליקציה, והבדיקות בחלקן ידניות."
+  },
+  {
+   "sec": 1218,
+   "point": "במקום כתובות IP, המערכת משתמשת ב-DNS ובמנגנון search domain שמוגדר על כל מכונה."
+  },
+  {
+   "sec": 1357,
+   "point": "Release Management של Microsoft פועל במצב agent-based או במצב vNext שמשתמש ב-PowerShell כדי לדחוף התקנות לשרתים."
+  },
+  {
+   "sec": 1447,
+   "point": "vNext נועד לדחוף התקנות ל-Azure, ו-Azure הוא PaaS, ולכן אין בו VM שאפשר להתקין עליו agent."
+  },
+  {
+   "sec": 1545,
+   "point": "לדברי המנחים, בזמן שהפרויקט הוקם Azure לא היה אופציה אמיתית, והמעבר ל-Azure היה דורש השקעה בטווח הקצר."
+  },
+  {
+   "sec": 1654,
+   "point": "לפי ההערכה, Docker על Windows תלוי ב-vNext, והמנחים משערים שהתמיכה תתבסס על שכבה כמו Mono."
+  }
+ ],
+ "takeaways": [
+  "בסביבת Windows אפשר לבנות AMI שמקפיא תצורה, ואז לפרוס עליו את התוכנה.",
+  "הרמה של שרת חדש בכל פריסה מפחיתה סטייה של השרתים, אבל דורשת זמן רב יותר.",
+  "עדכוני אבטחה דורשים תכנון, כי הם עלולים לשבור את האפליקציה.",
+  "Microsoft מציעה כלים משלה לפריסה, כמו MSDeploy ו-Release Management."
+ ],
+ "technologies": [
+  ".NET",
+  "ASP.NET",
+  "CLR",
+  "Docker",
+  "IIS",
+  "Linux",
+  "MS SQL",
+  "Mono",
+  "PowerShell",
+  "WCF",
+  "Web API",
+  "Windows"
+ ],
+ "companies": [
+  "Amazon Web Services",
+  "Azure",
+  "Bringg",
+  "HashiCorp",
+  "Microsoft",
+  "Netflix",
+  "New Relic",
+  "Outbrain",
+  "SanDisk",
+  "Sarine"
+ ],
+ "tools_repos": [
+  "Chef",
+  "CloudFormation",
+  "Consul",
+  "Docker",
+  "MSDeploy",
+  "Mono",
+  "New Relic",
+  "Puppet",
+  "Release Management",
+  "Terraform",
+  "Vagrant",
+  "etcd"
+ ],
+ "books": [],
+ "tags": [
+  "aws",
+  "azure",
+  "configuration management",
+  "deployment",
+  "devops",
+  "microsoft",
+  "windows"
+ ]
+}

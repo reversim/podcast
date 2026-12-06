@@ -1,0 +1,154 @@
+{
+ "id": "2013-10-192-bumbers-8-take-2",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "זהו פרק Bumpers שמכיל מגוון פריטים מהחודשיים האחרונים, בקטעים של דקה או שתיים. הפריטים עוסקים בביצועי web ובדיונים על responsive design מול single-page applications. בנוסף מוצגים כלים כמו Naught, Sixpack, Bower, Bootstrap 3, Ember.js 1.0 ו-Summingbird, וכן כלי Vim ו-tmux. הפרק מסתיים בכמה המלצות על ספרים, אתרים וספריות חדשות.",
+ "key_points": [
+  {
+   "sec": 161,
+   "point": "רן מזכיר סדרת פוסטים על בדיקת databases מול network partitions, וסרטון מ-RICON East 2013 שמציג אותה."
+  },
+  {
+   "sec": 277,
+   "point": "הדוברים מתארים ויכוח ברשת בין responsive design לבין single-page applications כבדות ב-JavaScript."
+  },
+  {
+   "sec": 488,
+   "point": "הפריט הוא הרצאה של מפתח מוכר, שמציגה את הדברים שאנחנו מקובעים עליהם בתכנות."
+  },
+  {
+   "sec": 600,
+   "point": "אלון מציג את Naught, שמאפשר לעשות deployment של Node.js בלי זמן השבתה, בדומה ל-Unicorn."
+  },
+  {
+   "sec": 637,
+   "point": "רן ממליץ על GitHub Trending, שמציג את ה-repositories והמפתחים הפופולריים ביום או בחודש האחרון."
+  },
+  {
+   "sec": 710,
+   "point": "דותן מציג את shop של Stripe, דף קניות לדוגמה שנפתח כקוד פתוח ומעוצב עם אנימציות ב-client."
+  },
+  {
+   "sec": 977,
+   "point": "דותן מציג את Sixpack, שירות A/B testing בפייתון שפותח על ידי SeatGeek, ואפשר להתקין אותו בבית."
+  },
+  {
+   "sec": 1033,
+   "point": "רן מציג את homecontrol.js, מערכת אוטומציה לבית שנכתבה ב-Node.js ורצה על Raspberry Pi."
+  },
+  {
+   "sec": 1149,
+   "point": "אלון טוען ש-JavaScript תופסת מקום גדול מאוד בזכות תזמון נכון ולא בגלל יתרונות ייחודיים."
+  },
+  {
+   "sec": 1260,
+   "point": "אבנר מתאר את httparchive.org, שאוסף נתוני ביצועים מאתרים רבים לאורך זמן."
+  },
+  {
+   "sec": 1456,
+   "point": "אבנר מציג את Bower כ-package manager לפרונטאנד, שמנהל ספריות כמו jQuery ו-CSS בגרסאות מוגדרות."
+  },
+  {
+   "sec": 1586,
+   "point": "רן מציג את Bootstrap 3, שהוא mobile first, קל יותר, ומעוצב בסגנון flat UI."
+  },
+  {
+   "sec": 1800,
+   "point": "הדוברים מציגים את React של Facebook ואת Ractive.js, ספריות לתכנות ריאקטיבי ב-JavaScript."
+  },
+  {
+   "sec": 2267,
+   "point": "דותן מציין ש-Ember.js הגיע לגרסה 1.0 אחרי שנים של שינויים שוברים בין גרסאות."
+  }
+ ],
+ "takeaways": [
+  "Naught ו-Bower הם כלים פשוטים לתפעול Node.js ולניהול ספריות פרונטאנד.",
+  "Summingbird מאפשר לכתוב לוגיקת עיבוד נתונים פעם אחת ולהריץ אותה גם ב-batch וגם ב-real time.",
+  "Ember.js 1.0 מבטיח יציבות API עד גרסה 2.",
+  "כלים כמו GitHub Trending ו-httparchive.org עוזרים לעקוב אחרי מה חדש ומה משתנה בעולם הפיתוח."
+ ],
+ "technologies": [
+  ".NET",
+  "ASP.NET",
+  "CSS",
+  "Cassandra",
+  "Clojure",
+  "CoffeeScript",
+  "Git",
+  "HTML5",
+  "Hadoop",
+  "JavaScript",
+  "LESS",
+  "MongoDB",
+  "Node.js",
+  "Raspberry Pi",
+  "Ruby",
+  "SPDY",
+  "Scala",
+  "Storm",
+  "Web Components",
+  "WebSockets"
+ ],
+ "companies": [
+  "BBC News",
+  "Facebook",
+  "Google",
+  "Heroku",
+  "Mozilla",
+  "Parse",
+  "SeatGeek",
+  "Square",
+  "Stripe",
+  "Thoughtbot",
+  "Twitter"
+ ],
+ "tools_repos": [
+  "Angular",
+  "Backbone",
+  "Bootstrap",
+  "Bower",
+  "Datomic",
+  "Ember.js",
+  "GitHub Trending",
+  "Knockout.js",
+  "Maximum Awesome",
+  "Mayday",
+  "Meteor",
+  "Nancy",
+  "Naught",
+  "Nina",
+  "Polymer",
+  "Precog",
+  "Ractive.js",
+  "React",
+  "Riemann",
+  "Sinatra",
+  "Sixpack",
+  "Summingbird",
+  "TasteJS",
+  "TodoMVC",
+  "Unicorn",
+  "VersionEye",
+  "Vim",
+  "WTF",
+  "Wraith",
+  "daux.io",
+  "homecontrol.js",
+  "localtunnel",
+  "tmux",
+  "ungit"
+ ],
+ "books": [
+  "The Lean Startup"
+ ],
+ "tags": [
+  "big data",
+  "bumpers",
+  "deployment",
+  "frontend frameworks",
+  "javascript",
+  "open source",
+  "tools",
+  "web performance"
+ ]
+}

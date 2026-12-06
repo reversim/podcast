@@ -1,0 +1,136 @@
+{
+ "id": "2017-09-325-bumpers-42",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "זהו פרק Bumpers, פרק קצר שבו רן, אורי, אלון ודותן מסכמים כלים, מאמרים וחדשות מהחודש האחרון, אחרי הפסקה של כחודשיים. הם מדברים על כלים חדשים לשיתוף קבצים ולשידור הטרמינל, על כלי ה-Up ועל Zappa לפיתוח ב-Lambda, ועל השוואה בין Apex ל-Up. בהמשך הם עוברים על חדשות על React 16, ZEIT, Uber, NGINX Unit ו-Timescale, ועל מאמרים על בסיסי נתונים, Clean Code ו-Headless Chrome. בסוף הפרק הם מדברים על הקריאה שלהם ב-Haskell ועל משחק ב-Vim, ומזכירים את כנס Reversim.",
+ "key_points": [
+  {
+   "sec": 101,
+   "point": "transfer.sh הוא כלי שורת פקודה לשליחת קבצים גדולים, והוא מחזיר קישור להורדה."
+  },
+  {
+   "sec": 156,
+   "point": "cshells.io מאפשר לשדר את הטרמינל שלכם לדף web בזמן אמת, כולל תוכנות אינטראקטיביות כמו htop."
+  },
+  {
+   "sec": 209,
+   "point": "Side Project Checklist הוא רשימה ארוכה של דרכים לקדם פרויקט צד, בעיקר בתחום השיווק."
+  },
+  {
+   "sec": 272,
+   "point": "Up הוא כלי deploy שמאפשר להעלות web app סטנדרטי ל-AWS Lambda בלי להכיר את Lambda, בדומה ל-Heroku."
+  },
+  {
+   "sec": 545,
+   "point": "Zappa הוא framework ל-Python מעל AWS Lambda, ונוח במיוחד ליצירת משימות מתוזמנות."
+  },
+  {
+   "sec": 949,
+   "point": "React 16 צפוי לאפשר attributes מותאמים אישית ב-DOM ולשפר את טיפול השגיאות."
+  },
+  {
+   "sec": 1036,
+   "point": "ZEIT, היוצרים של now.sh, הרחיבו את ה-deploy לענני נוספים, אבל הייתה להם הפסקה ארוכה בלי פוסט-מורטם."
+  },
+  {
+   "sec": 1428,
+   "point": "Databasology הוא מאגר מאמרים על בסיסי נתונים, ומומלץ להתחיל מהמאמרים הבסיסיים."
+  },
+  {
+   "sec": 1541,
+   "point": "המאמר Clean Code Isn't Actually Clean טוען שהעקרונות של Clean Code ו-TDD הפכו לדת ושוכחים את המטרה."
+  },
+  {
+   "sec": 1828,
+   "point": "NGINX מוציא את Unit, שרת אפליקציות שתומך בשפות רבות ומאחד את תפקיד ה-front end וה-application server."
+  },
+  {
+   "sec": 2417,
+   "point": "Timescale היא הרחבה ל-PostgreSQL שהופכת אותו לבסיס נתונים לסדרות זמן, בלי לבנות מערכת חדשה."
+  },
+  {
+   "sec": 3224,
+   "point": "Puppeteer הוא API של Google ל-Headless Chrome, וספריות רבות אחרות נבנו מעליו במקום PhantomJS."
+  },
+  {
+   "sec": 3389,
+   "point": "המגיש דותן סיפר שקרא את Learn You a Haskell, ושהשפה תורמת חשיבה פונקציונלית מעמיקה."
+  },
+  {
+   "sec": 3964,
+   "point": "VimGameCodeBreak הוא תוסף ל-Vim שמאפשר לשחק משחק שבירת לבנים על הקוד שלכם."
+  }
+ ],
+ "takeaways": [
+  "כלים כמו Up ו-Zappa מאפשרים לפרוס אפליקציה ל-Lambda בלי לכתוב קוד ייעודי ל-AWS.",
+  "כלים חדשים רבים עדיין צעירים, ולכן כדאי לבדוק אותם לפני שימוש בפרודקשן.",
+  "PostgreSQL עם הרחבות יכול לשמש גם כבסיס נתונים לסדרות זמן.",
+  "Headless Chrome הוא הבחירה המומלצת כיום לאוטומציה של דפדפן, במקום PhantomJS."
+ ],
+ "technologies": [
+  "AWS Lambda",
+  "Docker",
+  "Erlang",
+  "Go",
+  "Haskell",
+  "Kotlin",
+  "Node.js",
+  "OCaml",
+  "Python",
+  "React",
+  "Scala",
+  "Vim"
+ ],
+ "companies": [
+  "Airbnb",
+  "Amazon Web Services",
+  "CNN",
+  "Dropbox",
+  "Facebook",
+  "Google",
+  "Heroku",
+  "JetBrains",
+  "NGINX",
+  "Uber",
+  "ZEIT"
+ ],
+ "tools_repos": [
+  "Apex",
+  "Casper",
+  "Chalice",
+  "Databasology",
+  "Headless Chrome",
+  "Lottie",
+  "Mirage",
+  "NGINX Unit",
+  "PhantomJS",
+  "Puppeteer",
+  "Quokka",
+  "Timescale",
+  "Up",
+  "VimGameCodeBreak",
+  "Visual Studio Code",
+  "Vulcand",
+  "Zappa",
+  "cshells.io",
+  "transfer.sh"
+ ],
+ "books": [
+  "Clean Code Isn't Actually Clean",
+  "Functional Programming with C++",
+  "Functional Programming with Scala",
+  "Learn You a Haskell",
+  "Optimizing web servers for high throughput and low latency",
+  "Practical Guide to SQL Transaction Isolation",
+  "The Art of Overengineering Your Side Projects"
+ ],
+ "tags": [
+  "aws-lambda",
+  "databases",
+  "devops",
+  "frontend-tooling",
+  "functional-programming",
+  "news",
+  "serverless"
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "id": "2013-04-174-angularjs",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "בפרק זה המנחים משוחחים עם האורח שי רזניק, יזם ומתכנת, על AngularJS. Angular הוא פריימוורק JavaScript שנכתב בידי מהנדס מ-Google, ונועד לפתור בעיות של פיתוח צד לקוח, במיוחד בדיקות. האורח מסביר את מבנה האפליקציה ב-Angular, כולל תבניות, controllers, services והזרקת תלויות. הוא משווה את Angular ל-Ember ול-Backbone, ומדבר על ה-binding ועל כלי הבדיקה Karma ו-Jasmine. בסוף הפרק מוצגים הכלים Yeoman, Bower ו-Grunt.",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "הפרק עוסק ב-AngularJS, והאורח הוא שי רזניק."
+  },
+  {
+   "sec": 55,
+   "point": "שי רזניק הוא יזם ומתכנת, ומארגן את קבוצת JavaScript Israel ב-Meetup."
+  },
+  {
+   "sec": 337,
+   "point": "AngularJS נכתב בידי מהנדס מ-Google עם רקע ב-Java, ופותח בסביבות 2009."
+  },
+  {
+   "sec": 416,
+   "point": "גרסה 1.0 של AngularJS יצאה בסביבות יולי-אוגוסט, אחרי כמה חודשים של בטא."
+  },
+  {
+   "sec": 523,
+   "point": "הסלוגן הישן של Angular היה Teaching HTML new tricks, והרעיון היה להרחיב את HTML בתגים חדשים."
+  },
+  {
+   "sec": 599,
+   "point": "בניגוד ל-Backbone, Angular הוא פריימוורק הוליסטי, עם דגש חזק על בדיקות ועל הזרקת תלויות."
+  },
+  {
+   "sec": 922,
+   "point": "שכבת ה-services היא המקום שבו נמצאת הלוגיקה העסקית של האפליקציה."
+  },
+  {
+   "sec": 1105,
+   "point": "ה-controller מחובר ל-template, וה-services מוזרקים אליו בעזרת dependency injection."
+  },
+  {
+   "sec": 1899,
+   "point": "Angular בודק אם המידע השתנה בכל מחזור digest, ואילו Ember מעדכן לפי השינוי במידע."
+  },
+  {
+   "sec": 2090,
+   "point": "לדעת שי, Angular עדיף על Ember לצוותים גדולים, בעיקר בגלל נוחות הבדיקות."
+  },
+  {
+   "sec": 2207,
+   "point": "Angular מתבסס על Jasmine ומוסיף כלים לבדיקות, וכן יש בו פריימוורק ל-end-to-end tests וכלי Karma."
+  },
+  {
+   "sec": 2418,
+   "point": "Yeoman, שנקרא כעת Yo, מפורק לשלושה כלים: Yo, Bower ו-Grunt."
+  },
+  {
+   "sec": 2522,
+   "point": "Grunt הוא כלי שנבנה על Node.js, ומבצע קומפילציה, אופטימיזציה והרצת שרת עם live reload."
+  }
+ ],
+ "takeaways": [
+  "AngularJS נועד לפתור את רוב הבעיות של פיתוח צד לקוח, ובעיקר את הבדיקות.",
+  "בחירה בין Angular, Ember ו-Backbone תלויה בגודל הצוות ובהעדפות הבדיקה.",
+  "ארגון האפליקציה ל-templates, controllers ו-services הוא מרכזי בפריימוורק הזה.",
+  "הכלים Yo, Bower ו-Grunt מאיצים את תהליך הפיתוח והבנייה."
+ ],
+ "technologies": [
+  "AngularJS",
+  "Ember.js",
+  "Flex",
+  "Jasmine",
+  "JavaScript",
+  "Less",
+  "Node.js",
+  "RequireJS",
+  "Sass",
+  "jQuery"
+ ],
+ "companies": [
+  "Adobe",
+  "JetBrains",
+  "Meetup",
+  "Twitter"
+ ],
+ "tools_repos": [
+  "Bower",
+  "Grunt",
+  "HTML5 Boilerplate",
+  "Karma",
+  "Sublime Text",
+  "Twitter Bootstrap",
+  "WebStorm",
+  "Yeoman",
+  "Yo"
+ ],
+ "books": [
+  "Running Lean"
+ ],
+ "tags": [
+  "angularjs",
+  "dependency-injection",
+  "frontend",
+  "javascript",
+  "meetup",
+  "mvc",
+  "testing",
+  "tooling"
+ ]
+}

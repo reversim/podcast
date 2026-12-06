@@ -1,0 +1,125 @@
+{
+ "id": "2011-11-117-google-developer-day",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "הפרק הוקלט בכנס המפתחים של Google בישראל, יחד עם שני מפתחים מ-Google, עידו גרין וריאן. השיחה סקרה את ארבעת המסלולים של הכנס: ווב, Android, cloud ו-social. בין הנושאים שנדונו: HTML5 ודפדפני Chrome ו-Chromium, OpenID, App Engine עם SQL, Google Apps Script, וההשקעה בסטארטאפים בישראל. בסוף דובר על ההבדל בין Chrome ל-Chromium.",
+ "key_points": [
+  {
+   "sec": 109,
+   "point": "Google Developer Day הוא כנס שנתי שמתקיים בערים שונות בעולם, והאורח מסביר שהוא מטרתו לפגוש מפתחים מקומיים ולקבל משוב."
+  },
+  {
+   "sec": 227,
+   "point": "האורח מציג את Google Apps Script כדרך לאוטומציה של תהליכים בין מוצרי Google, ומביא דוגמה של מערכת לסינון קורות חיים."
+  },
+  {
+   "sec": 284,
+   "point": "הכנס כלל ארבעה מסלולים: ווב, Android, cloud ו-social, והפרק התמקד בעיקר במסלול הווב."
+  },
+  {
+   "sec": 317,
+   "point": "האורח מסביר ש-Google אינה הבעלים של HTML5, ושדפדפני Chrome מיישמים את התקנים החדשים לפני דפדפנים אחרים."
+  },
+  {
+   "sec": 424,
+   "point": "Google TV פועל עם Android ומכיל דפדפן Chrome, ולכן ניתן לפתח עבורו אפליקציות web."
+  },
+  {
+   "sec": 693,
+   "point": "המארחים מזכירים את תחרות הדפדפנים, והאורח מציין שגם Microsoft הודיעה על גרסת IE חדשה מדי שנה."
+  },
+  {
+   "sec": 787,
+   "point": "השאלה איזה חלק של הלוגיקה לשים בצד הלקוח ואיזה בשרת נותרה פתוחה, והאורח אומר שזה תלוי בבעיה ושניתן לעבד הרבה ב-Web Workers."
+  },
+  {
+   "sec": 1015,
+   "point": "OpenID לא מת, והגרסה החדשה OpenID Connect בנויה על OAuth 2 ומשתמשת ב-REST ו-JSON."
+  },
+  {
+   "sec": 1313,
+   "point": "App Engine תומך כעת ב-SQL לצד ה-Datastore, והמארחים דנים בשאלה אם מדובר במעטפת מעל אותה תשתית."
+  },
+  {
+   "sec": 1430,
+   "point": "במהלך הסיור של האורח התברר שיש הרבה יותר מפתחי Java מאשר מפתחי Python, ולכן App Engine הוסיף תמיכה ב-Java וב-SQL."
+  },
+  {
+   "sec": 1496,
+   "point": "האורח מדגים את Google Apps Script עם דוגמה של מנגנון Gmail snooze שמחזיר הודעות לתיבה אחרי כמה ימים."
+  },
+  {
+   "sec": 1738,
+   "point": "לפי אחד הפאנלים בכנס, יש מחסור בסבבי גיוס מסוג Round A בישראל, בעוד שגיוס בשלב seed קל יותר."
+  },
+  {
+   "sec": 1842,
+   "point": "Google Israel הכריזה על אינקובטור לכ-20 סטארטאפים בשנת 2012, עם תמיכה ומנטורינג מ-Google."
+  },
+  {
+   "sec": 2185,
+   "point": "Chrome ו-Chromium הם שני פרויקטים שמבוססים על אותו קוד, כאשר Chromium הוא קוד פתוח, ו-Chrome OS ניתן להרצה ב-VirtualBox או VMware."
+  }
+ ],
+ "takeaways": [
+  "HTML5 היא מערכת של תקנים פתוחים, ו-Google היא רק אחד השחקנים שמקדמים אותם.",
+  "OpenID Connect מאפשר התחברות דרך כפתור פשוט ונשען על OAuth 2 ו-JSON.",
+  "Google Apps Script מאפשר לאוטומט תהליכים בין מוצרי Google בלי שרת משלכם.",
+  "סטארטאפים בישראל יכולים להיעזר במנטורינג של Google ובמימון שלב seed, אבל גיוס Round A קשה יותר."
+ ],
+ "technologies": [
+  "Android",
+  "Atom",
+  "Bigtable",
+  "CSS3",
+  "Flash",
+  "HTML5",
+  "JSON",
+  "Java",
+  "JavaScript",
+  "OAuth 2",
+  "OpenID",
+  "OpenID Connect",
+  "Python",
+  "REST",
+  "SQL",
+  "Web Workers",
+  "WebSockets",
+  "XML"
+ ],
+ "companies": [
+  "Apple",
+  "Google",
+  "Microsoft",
+  "Mozilla",
+  "Outbrain",
+  "PixScout",
+  "Webshed"
+ ],
+ "tools_repos": [
+  "Chrome",
+  "Chrome DevTools",
+  "Chrome OS",
+  "Chromium",
+  "Discovery",
+  "Google App Engine",
+  "Google Apps Script",
+  "Google Chart Tools",
+  "Google Geo API",
+  "Google Hangouts API",
+  "Google TV",
+  "Google+ APIs",
+  "VMware",
+  "VirtualBox"
+ ],
+ "books": [],
+ "tags": [
+  "android",
+  "cloud",
+  "developer conference",
+  "google",
+  "html5",
+  "openid",
+  "startups"
+ ]
+}

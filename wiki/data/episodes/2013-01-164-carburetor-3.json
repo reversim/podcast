@@ -1,0 +1,139 @@
+{
+ "id": "2013-01-164-carburetor-3",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "הפרק הוא תחזית למגמות ענן ל-2013, שנבנתה על פוסט שכתב אחד המנחים. הדוברים דנים בכניסה של Google לשוק ה-IaaS, בתחרות של Microsoft ושל קוד פתוח כמו OpenStack, ובתפקיד של SDN בניהול רשת דינמי. הם מסבירים גם את השינוי ב-PaaS, את הדרישה ל-real-time ב-Big Data, ואת הכניסה של ארגונים גדולים לענן.",
+ "key_points": [
+  {
+   "sec": 103,
+   "point": "לפי המנחים, Infrastructure-as-a-Service הוא התחום שצפוי לעבור את השינויים המשמעותיים ביותר ב-2013."
+  },
+  {
+   "sec": 139,
+   "point": "כניסת Google ל-IaaS נחשבת למשמעותית, כי היא יכולה להציע חלופה ל-Amazon עם ניסיון בתשתיות בקנה מידה גדול."
+  },
+  {
+   "sec": 235,
+   "point": "בעבר Google הציעה רק PaaS, ועכשיו היא מציעה גישה ישירה למכונות וירטואליות בדומה ל-Amazon."
+  },
+  {
+   "sec": 317,
+   "point": "Amazon הורידה מחירים כמה פעמים, לפי המנחים בגלל התחרות הצפויה מ-Google."
+  },
+  {
+   "sec": 600,
+   "point": "Microsoft נחשבת למתחרה שלישית, והיא תומכת כעת ב-Linux, ב-Java, ב-PHP וב-Node.js."
+  },
+  {
+   "sec": 667,
+   "point": "לפי המנחים, Microsoft התחילה מ-PaaS, ופספסה את שלב ה-IaaS שהשוק היה צריך."
+  },
+  {
+   "sec": 774,
+   "point": "Zynga בנתה ענן היברידי עם CloudStack, כדי להוזיל עלויות ולנצל את ה-workload הצפוי שלה."
+  },
+  {
+   "sec": 854,
+   "point": "Software-Defined Networking (SDN) הופך את הרשת לניתנת לתכנות דרך API, במקום להיות סטטית."
+  },
+  {
+   "sec": 978,
+   "point": "שני שימושים עיקריים ל-SDN הם disaster recovery ו-cloud bursting, כשהניהול נעשה לפי SLA ולא לפי IP."
+  },
+  {
+   "sec": 1446,
+   "point": "ההגדרה של PaaS משתנה, ומופיעים פתרונות כמו Cloud Foundry ו-OpenShift שמחברים בין הפשטה לשליטה ב-infrastructure."
+  },
+  {
+   "sec": 1655,
+   "point": "לפי המנחים, Netflix עשויה להיות שחקן משמעותי ב-PaaS מעל Amazon, בעיקר דרך פרויקטים בקוד פתוח."
+  },
+  {
+   "sec": 1757,
+   "point": "בתחום ה-Big Data הדרישה ל-real-time הולכת וגוברת, בעוד ש-Hadoop עבד עד כה בעיקר במודל batch."
+  },
+  {
+   "sec": 2147,
+   "point": "Storm של Twitter נחשב לפתרון open source מוביל ל-real-time event processing, עם DSL ייעודי."
+  },
+  {
+   "sec": 2545,
+   "point": "לפי הסקרים שהוצגו, ארגונים גדולים מוכנים יותר לעבור לענן, ו-enterprise הופך לשחקן מרכזי בשוק."
+  }
+ ],
+ "takeaways": [
+  "ב-2013 שוק הענן יהיה תחרותי יותר, עם כניסה של Google ושל ספקי OpenStack.",
+  "SDN מאפשר לנהל רשת לפי SLA, וזה מפשט disaster recovery ו-cloud bursting.",
+  "הגבול בין PaaS ל-IaaS מיטשטש, וכלים חדשים מנסים לחבר בין הפשטה לשליטה.",
+  "בתחום ה-Big Data יש ביקוש גובר ל-real-time, ולכן מתפתחים פתרונות חדשים מעל Hadoop."
+ ],
+ "technologies": [
+  "Cassandra",
+  "Chef",
+  "HDFS",
+  "Hadoop",
+  "IaaS",
+  "Java",
+  "Linux",
+  "MapReduce",
+  "Node.js",
+  "PHP",
+  "PaaS",
+  "Puppet",
+  "in-memory database",
+  "real-time stream processing"
+ ],
+ "companies": [
+  "Alcatel",
+  "Amazon",
+  "Cisco",
+  "CloudBand",
+  "Cloudera",
+  "DataStax",
+  "EMC",
+  "Google",
+  "HP",
+  "Hortonworks",
+  "IBM",
+  "MapR",
+  "Microsoft",
+  "Netflix",
+  "Nicira",
+  "Piston Cloud",
+  "Rackspace",
+  "Red Hat",
+  "RightScale",
+  "Salesforce",
+  "Twilio",
+  "Twitter",
+  "VMware",
+  "Yahoo",
+  "Zynga"
+ ],
+ "tools_repos": [
+  "BigQuery",
+  "Chef",
+  "Cloud Foundry",
+  "CloudStack",
+  "Cloudify",
+  "Google App Engine",
+  "Heroku",
+  "Impala",
+  "OpenShift",
+  "OpenStack",
+  "Puppet",
+  "Quantum",
+  "Redshift",
+  "Storm"
+ ],
+ "books": [],
+ "tags": [
+  "big-data",
+  "cloud",
+  "enterprise",
+  "iaas",
+  "paas",
+  "predictions",
+  "sdn"
+ ]
+}

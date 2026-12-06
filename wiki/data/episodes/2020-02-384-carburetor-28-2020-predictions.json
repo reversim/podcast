@@ -1,0 +1,133 @@
+{
+ "id": "2020-02-384-carburetor-28-2020-predictions",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "זהו פרק קרבורטור 28, שבו האורח, איש תשתיות וענן, מציג את התחזיות שלו ל-2020. הוא מדבר על מעבר של ארגונים מסורתיים לענן הציבורי, על סוף עידן ה-private cloud ועל מקומם של VMware ו-OpenStack. הדיון עובר גם על Kubernetes מול Docker, על multi-cloud ו-hybrid cloud, על הפיכת הענן לרשת, ועל CI/CD כקו ייצור ארגוני. הפרק מסתיים בהזמנה לכנס רברסים 2020.",
+ "key_points": [
+  {
+   "sec": 23,
+   "point": "המנחים מציגים את האורח, שמתמקד בתשתיות, ענן ורשתות, ומתחילים את הפרק עם התחזיות לשנת 2020."
+  },
+  {
+   "sec": 161,
+   "point": "לדברי האורח, כל הארגונים הגדולים שהוא מדבר איתם רוצים לעבור לענן הציבורי, והשאלה היא רק כמה מהר."
+  },
+  {
+   "sec": 254,
+   "point": "האורח מסביר ש-VMware מנסה להיות שותף של הענן הציבורי, ומשקיע ב-Kubernetes."
+  },
+  {
+   "sec": 305,
+   "point": "לפי האורח, AWS מציעה להריץ VMware API על תשתית AWS, כדי לשמר לקוחות שכבר מכירים את VMware."
+  },
+  {
+   "sec": 425,
+   "point": "האורח טוען שאין Game Over לטכנולוגיה, וששינוי מתמיד הוא המצב הטבעי בתחום."
+  },
+  {
+   "sec": 494,
+   "point": "לדברי האורח, Google עברה לקונטיינרים בלי צורך ב-hypervisor, ו-AWS מנסה לדחוף Serverless כדי להתחרות."
+  },
+  {
+   "sec": 622,
+   "point": "האורח מסביר שארגונים שניסו להקים private cloud נכשלו, ושרבים מהם לא מרוצים מהתשתית הקיימת."
+  },
+  {
+   "sec": 751,
+   "point": "לפי האורח, multi-cloud הוא מציאות שנכפית על ארגונים דרך רכישות ובחירות טכנולוגיות, ולא החלטה מתוכננת."
+  },
+  {
+   "sec": 852,
+   "point": "האורח מסביר שרכישות הן סיבה נוספת למצב של multi-cloud, ושהמצב הזה דורש תכנון מראש."
+  },
+  {
+   "sec": 1017,
+   "point": "לדברי האורח, הענן הפך לרשת, כי כל ספק ענן מציע נקודות נוכחות קרובות ורכיבי רשת נגישים דרך API."
+  },
+  {
+   "sec": 1260,
+   "point": "האורח מתאר את AWS Wavelength, שמביא יכולות מחשוב לתוך רשתות סלולריות, בעיקר לאפליקציות עם latency נמוך."
+  },
+  {
+   "sec": 1415,
+   "point": "לפי האורח, Walmart מתכננת להשתמש בחנויותיה כתשתית Edge, כדי לתמוך ברכבים אוטונומיים."
+  },
+  {
+   "sec": 1894,
+   "point": "האורח מסביר ש-CI/CD הופך לקו הייצור של הארגון, ולכן כל תהליך חייב להיות חלק ממנו כדי להיות Agile."
+  },
+  {
+   "sec": 2524,
+   "point": "האורח מציג את Environment as a Service, כלומר כלים לבניית סביבות PaaS פנימיות במקום פלטפורמה סגורה אחת."
+  }
+ ],
+ "takeaways": [
+  "ארגונים מסורתיים נמדדים כיום לפי מהירות המעבר לענן הציבורי.",
+  "Kubernetes הוא הסטנדרט המוביל בקונטיינרים, אבל הטכנולוגיות בתחום משתנות מהר.",
+  "רשת נתפסת יותר ויותר כשירות ענן שמנוהל דרך API, ופחות כחומרה פיזית.",
+  "CI/CD הופך לתשתית של כל הארגון, ולא רק של צוותי הפיתוח."
+ ],
+ "technologies": [
+  "5G",
+  "Ansible",
+  "BigQuery",
+  "Docker",
+  "Docker Swarm",
+  "GitOps",
+  "Jenkins",
+  "KVM",
+  "Kubernetes",
+  "OpenStack",
+  "Oracle",
+  "PaaS",
+  "Ruby on Rails",
+  "SD-WAN",
+  "Serverless",
+  "Terraform"
+ ],
+ "companies": [
+  "AT&T",
+  "AWS",
+  "Cato Networks",
+  "Check Point",
+  "CircleCI",
+  "Cloudify",
+  "Google Cloud",
+  "Heptio",
+  "Heroku",
+  "Microsoft Azure",
+  "Morgan Stanley",
+  "Red Hat",
+  "Telecom Italia",
+  "VMware",
+  "Verizon",
+  "Volkswagen",
+  "Walmart"
+ ],
+ "tools_repos": [
+  "AWS Outposts",
+  "AWS Wavelength",
+  "Ansible",
+  "Azure Stack",
+  "Chaos Monkey",
+  "CircleCI",
+  "GovCloud",
+  "Heroku",
+  "Jenkins",
+  "OpenShift",
+  "Spinnaker",
+  "Terraform"
+ ],
+ "books": [
+  "The Phoenix Project"
+ ],
+ "tags": [
+  "ci-cd",
+  "cloud",
+  "enterprise",
+  "kubernetes",
+  "multi-cloud",
+  "networking",
+  "predictions"
+ ]
+}

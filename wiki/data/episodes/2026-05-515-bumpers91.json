@@ -1,0 +1,143 @@
+{
+ "id": "2026-05-515-bumpers91",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "פרק 515 של רברס, שהוקלט כ-Bumpers מספר 91, הוא סקירה של חדשות טכנולוגיה ו-AI. המנחים מדברים על הירידה בשאלות ב-Stack Overflow, על סקילים לסוכני פיתוח, על MCP Apps ועל כלים חדשים כמו ora.run. הם דנים גם על פיטורי AI, על פלטפורמות להרצת סוכנים, על פריצה ל-Vercel ועל בעיות היציבות של GitHub. בסוף הם ממליצים על פרויקטים בקוד פתוח ומסווגים אותם ל'אש' ו'בוץ'.",
+ "key_points": [
+  {
+   "sec": 54,
+   "point": "גרף השאלות ב-Stack Overflow מראה ירידה חדה, והוא כמעט מגיע לאפס ב-2025."
+  },
+  {
+   "sec": 128,
+   "point": "הירידה ב-Stack Overflow החלה כבר ב-2016, וה-AI רק האיץ אותה."
+  },
+  {
+   "sec": 291,
+   "point": "סקילים הפכו לנושא המרכזי בכל סוכן פיתוח, ויש אתרים שמאפשרים לחפש אותם ולהתקין אותם."
+  },
+  {
+   "sec": 400,
+   "point": "המנחים מציגים כמה אתרים לגילוי סקילים, ביניהם skills.sh, Context7 ו-skillsmp."
+  },
+  {
+   "sec": 464,
+   "point": "MCP Apps מאפשר להעביר ממשק HTML אינטראקטיבי דרך פרוטוקול MCP, ולא רק טקסט ונתונים."
+  },
+  {
+   "sec": 572,
+   "point": "ora.run בודק עד כמה אתר או עסק מוכנים לקריאה על ידי סוכני AI, למשל לפי robots.txt ו-llms.txt."
+  },
+  {
+   "sec": 937,
+   "point": "החברות הגדולות, ביניהן Anthropic, OpenAI, AWS, Google ו-Microsoft, מציעות פלטפורמות להרצת סוכנים."
+  },
+  {
+   "sec": 1378,
+   "point": "חברות כמו Block ו-Coinbase מצמצמות כוח אדם, ויש גם חברות ששוכרות מתכנתים ג'וניורים במקום להשתמש בכלי AI יקרים."
+  },
+  {
+   "sec": 1552,
+   "point": "אחד המנחים ממליץ על Zellij כטרמינל עם טאבים אנכיים, ומנחה אחר מספר על בעיית האטיות שלו."
+  },
+  {
+   "sec": 1847,
+   "point": "Vercel דיווחה על פריצה, ונראה שמפתחות API של לקוחות נמכרו ברשת האפלה, ולכן כדאי להחליף מפתחות."
+  },
+  {
+   "sec": 1961,
+   "point": "המנחים מציגים פרויקטים חדשים בגיטהאב ומסווגים אותם כ'אש' לפרויקטים שימושיים וכ'בוץ' לפרויקטים מוגזמים."
+  },
+  {
+   "sec": 2368,
+   "point": "פרויקט financial-services של Anthropic נחשב ל'אש', כי הוא מציג פרומפטים וסקילים לייעוץ פיננסי."
+  },
+  {
+   "sec": 2676,
+   "point": "המנחים טוענים שפחות צריך פריימוורקים כבדים, ואפשר לממש לעיתים חלק קטן ממה שצריך בעצמנו."
+  },
+  {
+   "sec": 3051,
+   "point": "GitHub סובלת מתקלות ומעומס רב, בין השאר בגלל סוכני AI, ומופיעות חלופות חדשות לאחסון git."
+  }
+ ],
+ "takeaways": [
+  "שאלות ב-Stack Overflow ירדו מאוד, ובמקום זה אנשים שואלים סוכני AI וסקילים.",
+  "סקילים וסוכנים הם הכלי המרכזי בפיתוח כיום, ויש להם אתרי גילוי והתקנה.",
+  "הרצת סוכנים בסביבה מאובטחת דורשת פלטפורמה ייעודית, כי סוכנים עלולים לדלוף מפתחות או לגרום נזק.",
+  "כדאי להחליף מפתחות API אם הם הוחזקו ב-Vercel, בעקבות הפריצה.",
+  "לא כל פרויקט פופולרי בגיטהאב מתאים לכל אחד, ואפשר ללמוד מכל פרויקט רק חלק ממנו."
+ ],
+ "technologies": [
+  "Bash",
+  "Express.js",
+  "Go",
+  "HTML",
+  "MCP",
+  "Manim",
+  "Markdown",
+  "Minecraft",
+  "Python",
+  "Rust",
+  "TypeScript",
+  "Zig",
+  "Zsh"
+ ],
+ "companies": [
+  "Amazon Web Services",
+  "Anthropic",
+  "Bitwarden",
+  "Block",
+  "ByteDance",
+  "Coinbase",
+  "Ghostty",
+  "GitHub",
+  "Google",
+  "OpenAI",
+  "Salesforce",
+  "Stack Overflow",
+  "Vercel",
+  "monday.com"
+ ],
+ "tools_repos": [
+  "Amethyst",
+  "BAML",
+  "Context7",
+  "DeepSeek-TUI",
+  "Embassy",
+  "Fish shell",
+  "Ghostty",
+  "Gog",
+  "Google Workspace CLI",
+  "MCP Apps",
+  "Manim",
+  "Pumpkin",
+  "RTK",
+  "Rectangle",
+  "Vaultwarden",
+  "Zellij",
+  "agent-skills",
+  "brush",
+  "cmux",
+  "deer-flow",
+  "financial-services",
+  "free-llm-api-resources",
+  "mcp-porter",
+  "ora.run",
+  "skills.sh",
+  "skillsmp"
+ ],
+ "books": [
+  "Claude Cycles"
+ ],
+ "tags": [
+  "agents",
+  "ai",
+  "mcp",
+  "open-source",
+  "rust",
+  "security",
+  "skills",
+  "terminal"
+ ]
+}

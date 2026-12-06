@@ -1,0 +1,113 @@
+{
+ "id": "2024-12-487-bumpers-85",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "זהו פרק באמפרס מספר 85, שבו המנחים עוברים על קצרצרים שאספו בתקופה האחרונה, בלוגים, פרויקטים מ-GitHub ודברים מעניינים מהרשת. הנושאים כוללים את פרוטוקול LSP, כלי AI ו-code assistants, שירותי ענן, כלי שורת פקודה ומסדי נתונים. בין הפריטים יש גם כלי לניהול מקלדת וכלי לאבחון רשת. חלק גדול מהשיחה הוא משחק ובדיחות, ולכן הפרק קליל במיוחד.",
+ "key_points": [
+  {
+   "sec": 54,
+   "point": "המנחים דנים בפרוטוקול LSP ובשאלה אם הוא הומצא ב-VS Code או ב-Vim."
+  },
+  {
+   "sec": 125,
+   "point": "LSP מפריד בין ה-front end, כמו IDE, לבין השרת שמספק את התמיכה בשפה."
+  },
+  {
+   "sec": 324,
+   "point": "המנחים מציינים ש-GitHub Copilot הפך לחינמי לכולם, ודנים בהשפעה על שוק ה-code assistants."
+  },
+  {
+   "sec": 560,
+   "point": "Koyeb מוצגת כשירות דומה ל-Heroku, עם GPUs, Postgres ו-Redis."
+  },
+  {
+   "sec": 806,
+   "point": "rsql מוצג ככלי שמאפשר לשאול מסדי נתונים ופורמטים שונים בשאילתות, והוא כתוב ב-Rust."
+  },
+  {
+   "sec": 995,
+   "point": "הכלי q משתמש ב-SQLite כדי לשאול קבצים שנמצאים בדיסק."
+  },
+  {
+   "sec": 1263,
+   "point": "Fair Animated Drawings מוצג ככלי שמנפיש ציורים, והמנחים בודקים אותו בהומור."
+  },
+  {
+   "sec": 1374,
+   "point": "Trippy מוצג ככלי שמאחד traceroute ו-ping, והוא כתוב ב-Rust."
+  },
+  {
+   "sec": 1384,
+   "point": "Kanata מוצג ככלי לקונפיגורציה מחדש של המקלדת, עם דוגמאות ממקלדות שונות."
+  },
+  {
+   "sec": 1782,
+   "point": "System76 מוצגת כחברה שבונה מחשבי Linux, ומזוהה עם סביבת השולחן Cosmic."
+  },
+  {
+   "sec": 1977,
+   "point": "Steampipe מוצג ככלי שמאפשר לשאול API של שירותים ב-SQL, כולל דוחות חיוב."
+  },
+  {
+   "sec": 2163,
+   "point": "GitHub Copilot מאפשר לבחור בין מודלים של Claude ל-GPT."
+  },
+  {
+   "sec": 2252,
+   "point": "Genesis מוצג כפרויקט שמנסה לדמות physics בעזרת AI, והמנחים מציינים שהתוצאות עדיין לא אמינות."
+  },
+  {
+   "sec": 2551,
+   "point": "Aurora DSQL מוצג כמסד נתונים מבוזר שדומה ברעיון ל-Spanner."
+  }
+ ],
+ "takeaways": [
+  "כלי פיתוח רבים עוברים לתמחור חינמי, ולכן השוק של code assistants משתנה במהירות.",
+  "LSP מאפשר להפריד בין עורך הקוד לבין התמיכה בשפה.",
+  "כלים רבים שנכתבים ב-Rust מציעים ביצועים טובים ושימוש פשוט, כמו rsql ו-Trippy.",
+  "מסדי נתונים מבוזרים כמו Aurora DSQL מנסים להתמודד עם בעיות שמוכרות מ-Spanner."
+ ],
+ "technologies": [
+  "Docker",
+  "LSP",
+  "Linux",
+  "Neovim",
+  "Parquet",
+  "Redis",
+  "Rust",
+  "SQLite",
+  "Spanner"
+ ],
+ "companies": [
+  "AWS",
+  "Cursor",
+  "GitHub",
+  "Google",
+  "Heroku",
+  "Koyeb",
+  "Microsoft",
+  "OpenAI",
+  "System76",
+  "Windsurf"
+ ],
+ "tools_repos": [
+  "Cosmic",
+  "Fair Animated Drawings",
+  "GitHub Copilot",
+  "Kanata",
+  "Steampipe",
+  "Trippy",
+  "q",
+  "rsql"
+ ],
+ "books": [],
+ "tags": [
+  "ai",
+  "cloud",
+  "code assistants",
+  "developer tools",
+  "linux",
+  "rust",
+  "sql"
+ ]
+}

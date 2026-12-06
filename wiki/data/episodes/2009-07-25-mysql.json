@@ -1,0 +1,32 @@
+{
+ "id": "2009-07-25-mysql",
+ "model": "claude-haiku-5-5",
+ "has_transcript": false,
+ "summary": "הפרק עוסק ב-MySQL. המנחה אורי להב אירח לבד את האורח שלומי, מומחה ויועץ ל-MySQL. הנושאים כללו את מנוע האחסון (storage engine), אפשרויות הגידול של המערכת, מודל הקוד הפתוח והרקע העסקי של הרכישות של החברה. הפרק נקטע בגלל תקלה טכנית. הפרק מבוסס על תיאור התוכן בלבד (show notes), ללא תמלול.",
+ "key_points": [],
+ "takeaways": [
+  "MySQL הוא מסד נתונים קל להתקנה וקוד פתוח, שנרכש על ידי Sun.",
+  "למנוע האחסון יש תפקיד מיוחד ב-MySQL.",
+  "MySQL מציע אפשרויות גידול כמו sharding ו-clustering.",
+  "הבעלות על MySQL עברה מ-Sun ל-Oracle."
+ ],
+ "technologies": [
+  "MySQL"
+ ],
+ "companies": [
+  "Oracle",
+  "Percona",
+  "Sleepycat"
+ ],
+ "tools_repos": [
+  "OurDelta"
+ ],
+ "books": [],
+ "tags": [
+  "databases",
+  "mysql",
+  "open source",
+  "scalability",
+  "storage engine"
+ ]
+}

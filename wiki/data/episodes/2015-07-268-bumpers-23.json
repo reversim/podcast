@@ -1,0 +1,166 @@
+{
+ "id": "2015-07-268-bumpers-23",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "פרק 268 הוא פרק Bumpers מיוחד שבו המנחים מציגים חידושים, כלים ומאמרים מהחודשיים האחרונים. בין הנושאים: כלי שורת פקודה, Git, מסדי נתונים כמו MongoDB, שירותי ענן של AWS וGoogle, והשפות Go ו-Node.js. הפרק כולל גם סעיפים משעשעים בסוף. הפרק מסתיים בהזמנה לקבוצת הפייסבוק של הפודקאסט.",
+ "key_points": [
+  {
+   "sec": 75,
+   "point": "HTTPie הוא כלי בפייתון שמחליף את curl, ומאפשר לכתוב בקשות HTTP בתחביר פשוט וקריא."
+  },
+  {
+   "sec": 121,
+   "point": "בכתבה לרגל עשור ל-Git מסופר על יוצר Git ש חשב על מבני הנתונים כמה חודשים, ולפי הכתבה כתב את הגרסה הראשונה תוך 24 עד 48 שעות."
+  },
+  {
+   "sec": 329,
+   "point": "סקר המפתחים של Stack Overflow לשנת 2014 מראה שישראל במקום הרביעי מבחינת אחוז המתכנתים ביחס לאוכלוסייה."
+  },
+  {
+   "sec": 497,
+   "point": "AWS Lambda יצא מגרסת הבטא, אבל התמיכה המקורית בו עדיין מבוססת על JavaScript ו-Node.js."
+  },
+  {
+   "sec": 600,
+   "point": "Shireframe הוא framework מבוסס Angular ליצירת wireframes, שמאפשר להרחיב אותו ברכיבים משלכם."
+  },
+  {
+   "sec": 713,
+   "point": "Parse הראתה איך להריץ MongoDB עם מנוע האחסון RocksDB, ודיווחה על שיפור בביצועים ובאמינות."
+  },
+  {
+   "sec": 801,
+   "point": "Borg היא מערכת הייצור של Google, ו-Google פרסמה מאמר שמסביר את מבנה המערכת מבפנים."
+  },
+  {
+   "sec": 961,
+   "point": "Google מציעה את Bigtable כשירות ענן, והוא דומה ל-Cassandra, HBase ו-DynamoDB במאפיינים שלו."
+  },
+  {
+   "sec": 1145,
+   "point": "Electron, שהיה בעבר Atom Shell, מאפשר לבנות אפליקציות שולחן עבודה ב-JavaScript. Microsoft בנתה על בסיסו את Visual Studio Code."
+  },
+  {
+   "sec": 1441,
+   "point": "מאמר על שנתיים של פיתוח ב-Node.js מציין מלכודות נפוצות, ובסופו המחבר עובר ל-Go."
+  },
+  {
+   "sec": 1634,
+   "point": "Cold storage מאפשר לשמור כמויות גדולות של מידע בעלות נמוכה, עם זמן שליפה איטי. Nearline של Google מבטיח זמן שליפה של עד שלוש שניות."
+  },
+  {
+   "sec": 1917,
+   "point": "Amazon CloudFront תומך כעת ב-invalidation של אובייקטים לפי pattern, אבל התהליך לוקח כ-15 עד 20 דקות."
+  },
+  {
+   "sec": 2324,
+   "point": "Go מקבל תמיכה בקימפול ל-iOS ול-Android, ולכן הוא עשוי להתאים לפיתוח משחקים במקום C++."
+  },
+  {
+   "sec": 2679,
+   "point": "לפי מאמר שהוזכר בפרק, כדאי לבנות קודם מונוליט ורק אחר כך לפרק למיקרו-שירותים, כי מקרים שבהם הפוך נכשלו לעיתים קרובות."
+  }
+ ],
+ "takeaways": [
+  "כלים כמו HTTPie ו-thefuck מקצרים עבודה יומיומית בשורת הפקודה.",
+  "Go ו-Node.js מתפתחים מהר, וכדאי לעקוב אחרי מגבלות ההשוואה בין השפות.",
+  "ספקי הענן מוסיפים שירותי NoSQL, cold storage ו-invalidation ל-CDN, והבדלי העלות והביצועים חשובים.",
+  "לפי המנחים, ארכיטקטורת מונוליט שמתפצל בזמן עדיפה על מיקרו-שירותים מוקדמים מדי."
+ ],
+ "technologies": [
+  "ASP.NET",
+  "ActionScript 3",
+  "Angular",
+  "C++",
+  "Cassandra",
+  "Cocos2d-x",
+  "DynamoDB",
+  "Git",
+  "Go",
+  "HBase",
+  "HTML",
+  "Java",
+  "JavaScript",
+  "Linux",
+  "Mesos",
+  "MongoDB",
+  "Node.js",
+  "Objective-C",
+  "Python",
+  "Rails",
+  "React",
+  "RocksDB",
+  "Ruby",
+  "Rust",
+  "SOAP",
+  "SQL",
+  "Swift",
+  "XML"
+ ],
+ "companies": [
+  "Amazon Web Services",
+  "Clearbit",
+  "Facebook",
+  "Factual",
+  "Google",
+  "Google Analytics",
+  "Joyent",
+  "LinkedIn",
+  "Microsoft",
+  "Mixpanel",
+  "Outbrain",
+  "Parse",
+  "Segment",
+  "Square",
+  "Stack Overflow",
+  "Twitter",
+  "Wix"
+ ],
+ "tools_repos": [
+  "AWS Lambda",
+  "Amazon CloudFront",
+  "Amazon Glacier",
+  "Amazon Machine Learning",
+  "Atom",
+  "Balsamiq",
+  "Borg",
+  "Chrome HAR View",
+  "Electron",
+  "Git Flow",
+  "GitHub Flow",
+  "Google Cloud Bigtable",
+  "Google Cloud Nearline",
+  "Google Trace Viewer",
+  "HTTPie",
+  "PromiseKit",
+  "Segment",
+  "Shireframe",
+  "Switch Tabs Fast",
+  "Visual Studio Code",
+  "curl",
+  "nginx",
+  "q",
+  "termsql",
+  "thefuck",
+  "wit.ai"
+ ],
+ "books": [
+  "Borg (white paper)",
+  "Call Me Maybe (blog series)",
+  "Developer Survey 2015 (Stack Overflow)",
+  "Facebook Cold Storage (paper)",
+  "MonolithFirst",
+  "State of Go (talk, 2015)",
+  "What comes after MVC (RailsConf 2015 talk)"
+ ],
+ "tags": [
+  "bumpers",
+  "cloud-vendors",
+  "git",
+  "golang",
+  "infrastructure",
+  "javascript",
+  "nosql",
+  "tools"
+ ]
+}

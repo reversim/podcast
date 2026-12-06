@@ -1,0 +1,111 @@
+{
+ "id": "2018-09-350-bumpers-51-for-kids",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "פרק Bumpers מספר 51 מוקדש לילדים, ובו המנחים ממליצים על כלים ומשחקים לימודיים לתכנות, לאלקטרוניקה ולמוזיקה. הם מציגים אפליקציות כמו CodeMonkey ו-Move the Turtle, סביבות כמו Swift Playgrounds ו-PICO-8, ופרויקטים עם Arduino ו-Raspberry Pi. חלק מהמשחקים מתאימים לגילאי ארבע ומעלה, וחלק לילדים גדולים יותר. בסוף מוזכר כנס רברסים 2018 והרצאה משותפת של אבא ובתו על Arduino.",
+ "key_points": [
+  {
+   "sec": 71,
+   "point": "CodeMonkey הוא משחק ישראלי ללימוד תכנות, שבו הקוף צריך להגיע לבננה בעזרת קוד ב-CoffeeScript."
+  },
+  {
+   "sec": 306,
+   "point": "PICO-8 היא סביבת משחקים רטרו עם עורך קוד, גרפיקה וסאונד במקום אחד, ומגבלות מובנות של 16 צבעים ורזולוציה של 128x128."
+  },
+  {
+   "sec": 433,
+   "point": "TIC-80 היא חלופה חינמית וקלה ל-PICO-8, בגודל של כ-2 מגה."
+  },
+  {
+   "sec": 552,
+   "point": "מקלדת MIDI של Akai מחברת בין כלי נגינה למחשב, ומאפשרת ליצור חוויות סאונד."
+  },
+  {
+   "sec": 599,
+   "point": "הפרויקטים של Raspberry Pi ו-Arduino לבניית קונטרולר MIDI יכולים להודפס בתלת מימד או להיבנות מחלקים זולים."
+  },
+  {
+   "sec": 703,
+   "point": "Sonus הוא ספרייה ל-Node.js לזיהוי דיבור, והיא פועלת כיום רק עם Google Cloud Speech."
+  },
+  {
+   "sec": 830,
+   "point": "Tone.js היא ספרייה לסינתיסייזר ב-JavaScript שרצה בדפדפן, ו-Sonic Pi היא סביבת live coding למוזיקה על Raspberry Pi."
+  },
+  {
+   "sec": 995,
+   "point": "ערכה לבניית מעגלים חשמליים דומה ללגו, ומתאימה לילדים מגיל ארבע עד חמש."
+  },
+  {
+   "sec": 1109,
+   "point": "ערכת רובוט עם Arduino מאפשרת לבנות רובוט ולתכנת אותו עם בלוקים ויזואליים."
+  },
+  {
+   "sec": 1255,
+   "point": "Robotizen הוא משחק פשוט לילדים צעירים מאוד, שבו מזיזים את הצב עם הוראות ויזואליות."
+  },
+  {
+   "sec": 1336,
+   "point": "Move the Turtle מתאים לגילאי שמונה ומעלה, והוא מתקדם מפקודות בודדות ללולאות, פונקציות ורקורסיה."
+  },
+  {
+   "sec": 1405,
+   "point": "Code.org מציע מסלול בלוקים או JavaScript, ומבוסס על הזזת דמות ממקום למקום."
+  },
+  {
+   "sec": 1468,
+   "point": "בכנס רברסים 2018 תהיה הרצאה של אבא ובתו על פרויקטים שהם עשו עם Arduino."
+  }
+ ],
+ "takeaways": [
+  "יש כלים לימודיים לתכנות וחשמל שמתאימים לילדים בגילאים שונים.",
+  "בחירת הכלי תלויה בגיל הילד ובהיכרות שלו עם תכנות.",
+  "כלים חומרה כמו Arduino ו-Raspberry Pi מאפשרים לשלב תכנות עם בנייה פיזית.",
+  "משחקים ויזואליים מתאימים להתחלה, ובהמשך מומלץ לעבור לקוד."
+ ],
+ "technologies": [
+  "Arduino",
+  "CoffeeScript",
+  "Google Cloud Speech",
+  "JavaScript",
+  "Jupyter Notebook",
+  "MIDI",
+  "Node.js",
+  "Raspberry Pi",
+  "Ruby",
+  "Swift"
+ ],
+ "companies": [
+  "Akai",
+  "Apple",
+  "CodeMonkey",
+  "Google",
+  "LEGO",
+  "Parrot"
+ ],
+ "tools_repos": [
+  "Cargo-Bot",
+  "Code.org",
+  "CodeMonkey",
+  "Jupyter",
+  "Mini OONTZ",
+  "Move the Turtle",
+  "PICO-8",
+  "Robotizen",
+  "Sonic Pi",
+  "Sonus",
+  "Swift Playgrounds",
+  "TIC-80",
+  "Tone.js"
+ ],
+ "books": [],
+ "tags": [
+  "arduino",
+  "education",
+  "electronics",
+  "games",
+  "kids",
+  "music",
+  "programming"
+ ]
+}

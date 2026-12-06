@@ -1,0 +1,111 @@
+{
+ "id": "2013-04-173-carburetors-6",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "בפרק זה המנחים ואחד המשתתפים דנים בכנסים Cloud Connect ו-DeployCon, שנערכו בסנטה קלרה. מרכז הדיון הוא מקרה המבחן של Intel IT, שבנתה ענן פנימי על OpenStack ומתבססת על Cloud Foundry כ-PaaS. הפרק עוסק בחשיבות החינוך והתרבות הארגונית במעבר ל-DevOps, ובשינויים ב-VMware ובהפיכתה של Cloud Foundry לחלק מ-Pivotal. בסוף הפרק מוזכרת סאגה סביב PayPal ו-OpenStack, וההודעה על כנס OpenStack בישראל.",
+ "key_points": [
+  {
+   "sec": 58,
+   "point": "DeployCon הוא כנס שמתמקד ב-PaaS, והוא התקיים במסגרת הכנס Cloud Connect."
+  },
+  {
+   "sec": 160,
+   "point": "מקרה המבחן שנדון הוא Intel IT, שהציג את אסטרטגיית ה-cloud וה-PaaS שלו."
+  },
+  {
+   "sec": 348,
+   "point": "Intel תרמה במידה רבה לפיתוח מושג ה-grid computing, לצורך סימולציות ותכנון שבבים."
+  },
+  {
+   "sec": 448,
+   "point": "לפי המצגת, כ-70% מהמחשוב של Intel הם יחידות וירטואליות, והארגון מונה כ-95 אלף עובדים."
+  },
+  {
+   "sec": 564,
+   "point": "Intel בחרה ב-OpenStack, למרות שהיא לקוח גדול של VMware."
+  },
+  {
+   "sec": 664,
+   "point": "OpenStack הוא בעיקר שכבת orchestration, שיכולה לרוץ על VMware, KVM או Hyper-V."
+  },
+  {
+   "sec": 816,
+   "point": "קשה יותר למכור PaaS לארגון כשהמוטיבציה היא עלות, וקל יותר כשהמטרה היא מהירות פיתוח."
+  },
+  {
+   "sec": 935,
+   "point": "Intel מתבססת על Cloud Foundry כ-PaaS."
+  },
+  {
+   "sec": 1060,
+   "point": "Intel השקיעה בהכשרת מפתחים בפלטפורמה, וארגנה האקתונים עם פרסים."
+  },
+  {
+   "sec": 1223,
+   "point": "לדעת המשתתפים, מי ששולט בתשתית צריך גם לשאת באחריות, וזה משנה את היחס בין IT למפתחים."
+  },
+  {
+   "sec": 1754,
+   "point": "Pivotal הוקמה ב-spin-off של VMware ו-EMC, ומאחדת את ה-software stack של שתיהן."
+  },
+  {
+   "sec": 2110,
+   "point": "הסאגה על PayPal ו-OpenStack התחילה מפוסט שהגזים במספר השרתים, ולפי הדובר המניה של VMware ירדה בעקבותיו בכ-2 מיליארד דולר."
+  },
+  {
+   "sec": 2496,
+   "point": "כנס OpenStack ייערך בישראל ב-27 במאי, וה-call for papers פתוח."
+  }
+ ],
+ "takeaways": [
+  "ארגונים גדולים מעבירים תשתית לענן ומאמצים PaaS כדי לקצר את זמן הפיתוח.",
+  "המעבר ל-DevOps דורש חינוך, תרבות ומיומנויות, ולא רק כלים.",
+  "לפי הדיון, OpenStack מהווה איום גדול יותר ל-VMware מאשר ל-Amazon.",
+  "מידע מוגזם על מספרי שרתים יכול להזיז את שוק המניות."
+ ],
+ "technologies": [
+  "Cloud Foundry",
+  "Hadoop",
+  "Hyper-V",
+  "KVM",
+  "OpenStack",
+  "VMware vSphere",
+  "grid computing"
+ ],
+ "companies": [
+  "Amazon",
+  "EMC",
+  "GigaSpaces",
+  "Greenplum",
+  "HP",
+  "IBM",
+  "Intel",
+  "LivePerson",
+  "Mirantis",
+  "NASA",
+  "Netflix",
+  "PayPal",
+  "Pivotal",
+  "Rackspace",
+  "SpringSource",
+  "Sun",
+  "VMware",
+  "eBay"
+ ],
+ "tools_repos": [
+  "CloudStack",
+  "Elastic Beanstalk",
+  "Pivotal Tracker"
+ ],
+ "books": [],
+ "tags": [
+  "cloud",
+  "conferences",
+  "devops",
+  "infrastructure",
+  "intel",
+  "openstack",
+  "paas",
+  "vmware"
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "id": "2016-04-297-fogcast-24-lambda",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "הפרק עוסק ב-AWS Lambda, שירות של Amazon שמריץ פונקציות בלי שרתים לניהול. רן תבורי מספר על הניסיון שלו בבניית web crawler מעל Lambda. האורח והמנחים דנים במודל הפונקציות, בחיבור בין פונקציות באמצעות אירועים ותורים, ובכלים כמו Apex ו-Terraform. בסיום הם דנים בסיכון של תלות בספק, בעלות לעומסים גבוהים ובהמלצה להשתמש ב-Lambda לשירותים פנימיים בלבד.",
+ "key_points": [
+  {
+   "sec": 95,
+   "point": "רן מספר שבנה web crawler מעל AWS Lambda כניסוי, עם צרכים ייחודיים לחברה שלו."
+  },
+  {
+   "sec": 393,
+   "point": "ההבדל מ-Platform as a Service כמו Heroku הוא שהיחידה האטומית ב-Lambda היא פונקציה קטנה ולא שרת שלם."
+  },
+  {
+   "sec": 465,
+   "point": "הסוד הוא חיבור של יחידות קטנות בעזרת כלים כמו תורי הודעות ו-streams, בגישה של UNIX."
+  },
+  {
+   "sec": 569,
+   "point": "הפונקציות חסרות מצב, הדיסק המקומי נמחק בסוף הריצה, והנתונים נטענים מאירוע, מ-S3 או ממסד נתונים."
+  },
+  {
+   "sec": 731,
+   "point": "הפונקציות מופעלות באירועים, כמו הודעה בתור, שינוי במסד נתונים או קובץ חדש ב-S3."
+  },
+  {
+   "sec": 838,
+   "point": "בעזרת API Gateway אפשר לחשוף פונקציה כ-HTTP endpoint שמחזיר תשובה."
+  },
+  {
+   "sec": 897,
+   "point": "Google הכריזה על Google Cloud Functions כחלופה בשלב מוקדם, שתומכת ב-Node.js בלבד."
+  },
+  {
+   "sec": 977,
+   "point": "הסיכון המרכזי הוא vendor lock-in, כי החיבורים בין הפונקציות תלויים בשירותי הספק."
+  },
+  {
+   "sec": 1413,
+   "point": "אפשר לכתוב ב-Node.js, Python ו-Java, ו-Go דרך shim שמריץ תהליך חיצוני."
+  },
+  {
+   "sec": 1487,
+   "point": "Apex הוא framework שמנהל העלאה, גרסאות ו-rollback, ותומך ב-Go."
+  },
+  {
+   "sec": 1671,
+   "point": "Apex משתמש ב-Terraform לניהול התשתית כקוד, וזה דורש ללמוד עוד כלי."
+  },
+  {
+   "sec": 1893,
+   "point": "ניהול התשתית הוא נקודת חיכוך משמעותית, ו-AWS Lambda עדיין בגרסה 0.7."
+  },
+  {
+   "sec": 2523,
+   "point": "העלות נמוכה לעומסים קטנים, אבל גבוהה לעומסים כבדים לפי זיכרון וזמן ריצה."
+  },
+  {
+   "sec": 2718,
+   "point": "ההמלצה היא להשתמש ב-Lambda בשירותים פנימיים שאינם חלק מליבת המוצר."
+  }
+ ],
+ "takeaways": [
+  "Lambda מריץ פונקציה בודדת, בלי צורך לנהל שרתים.",
+  "פונקציות חסרות מצב, לכן נתונים נשמרים בשירותים חיצוניים.",
+  "יש סיכון של תלות בספק, והתשתית דורשת כלים נוספים כמו Terraform.",
+  "העלות תלויה בעומס, ולכן מתאים במיוחד למשימות קטנות ופנימיות."
+ ],
+ "technologies": [
+  "AWS Lambda",
+  "Amazon Kinesis",
+  "Amazon S3",
+  "Amazon SQS",
+  "DynamoDB",
+  "Go",
+  "Java",
+  "Node.js",
+  "Python",
+  "Terraform"
+ ],
+ "companies": [
+  "Amazon Web Services",
+  "Bringg",
+  "Google",
+  "HashiCorp",
+  "Heroku",
+  "Iron.io",
+  "Segment"
+ ],
+ "tools_repos": [
+  "Apex",
+  "Serverless Framework"
+ ],
+ "books": [],
+ "tags": [
+  "aws-lambda",
+  "cloud",
+  "devops",
+  "event-driven",
+  "infrastructure-as-code",
+  "serverless",
+  "vendor-lock-in"
+ ]
+}

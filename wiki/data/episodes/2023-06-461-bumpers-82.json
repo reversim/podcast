@@ -1,0 +1,121 @@
+{
+ "id": "2023-06-461-bumpers-82",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "הפרק הוא חלק מהסדרה באמפרס, שבה המנחים מספרים על חדשות ודברים שעניינו אותם בחודש האחרון. הנושאים המרכזיים הם כלי בינה מלאכותית שכותבים קוד, כמו GPT-Engineer ו-GitHub Copilot Chat, וסיכון אבטחה שנובע מחבילות שהמודל ממציא. בהמשך המנחים סוקרים פרויקטים בתחום מסדי הנתונים, כמו redb ו-pgcat, וכלי קוד פתוח כמו Plane ו-Flowise. הפרק נכתב כמעט כולו בטון הומוריסטי.",
+ "key_points": [
+  {
+   "sec": 219,
+   "point": "מוצג סשן של שעה וחצי שבו נבנתה תוספת Chrome לתזמון הודעות ב-WhatsApp, בעזרת ChatGPT וכלי בינה מלאכותית בלבד."
+  },
+  {
+   "sec": 307,
+   "point": "GPT-Engineer מקבל משימה מורכבת אחת ומייצר את כל בסיס הקוד של האפליקציה."
+  },
+  {
+   "sec": 427,
+   "point": "שיטת העבודה היעילה היא שהמודל שואל שאלות הבהרה, והמפתח מזין לו את השגיאות כדי שישפר את הקוד."
+  },
+  {
+   "sec": 599,
+   "point": "GitHub Copilot Chat מאפשר לשוחח עם המודל בתוך VS Code בלי לעזוב את העורך."
+  },
+  {
+   "sec": 635,
+   "point": "מודלים ממציאים שמות של חבילות שלא קיימות, ותוקפים יכולים ליצור חבילות זדוניות בשמות האלה."
+  },
+  {
+   "sec": 751,
+   "point": "ספריית Go בשם conc מפשטת עבודה עם goroutines ומטפלת בשגיאות ובדפוסי concurrency נפוצים."
+  },
+  {
+   "sec": 1113,
+   "point": "קורס Comprehensive Rust, שפותח על ידי צוות Android של Google, פתוח לקוד ומתאים למי שמכיר תכנות."
+  },
+  {
+   "sec": 1258,
+   "point": "redb הוא מסד נתונים key-value משובץ שנכתב ב-Rust, עם ביצועים גבוהים ותיעוד טוב של התכנון הפנימי."
+  },
+  {
+   "sec": 1466,
+   "point": "המנחים משווים את redb ל-RocksDB, ומציינים ש-Dragonfly הוא פתרון עצמאי של חברה ישראלית."
+  },
+  {
+   "sec": 1510,
+   "point": "Plane הוא חלופה קוד פתוח ל-Jira, שאפשר לאכסן לבד או להשתמש בגרסה מאוחסנת בתשלום."
+  },
+  {
+   "sec": 1603,
+   "point": "gpt4free הוא פרויקט שמנצל ממשקים לא רשמיים של מודל GPT-4 כדי לקרוא לו בחינם, והמנחים מדגישים שמדובר בפעולה לא חוקית."
+  },
+  {
+   "sec": 1946,
+   "point": "Flowise ו-Langflow הם ממשקי גרירה ושחרור לבניית זרימות LangChain בצורה ויזואלית."
+  },
+  {
+   "sec": 2085,
+   "point": "Quivr מאפשר להעלות קבצים ולקבל עוזר אישי שמבוסס על חיפוש וקטורי, בלי לכתוב קוד."
+  },
+  {
+   "sec": 2492,
+   "point": "pgcat הוא מאזן עומסים וחיבורים ל-PostgreSQL שנכתב ב-Rust, כמו PgBouncer."
+  }
+ ],
+ "takeaways": [
+  "כלי בינה מלאכותית יכולים לייצר קוד, אבל הקוד צריך בדיקה.",
+  "מודלים ממציאים שמות חבילות, ולכן יש לבדוק כל חבילה לפני ההתקנה.",
+  "כלי קוד פתוח רבים מציעים חלופות לכלים מסחריים כמו Jira ו-Airtable.",
+  "קריאת קוד של פרויקטים צעירים עוזרת להבין את התכנון שלהם."
+ ],
+ "technologies": [
+  "ChatGPT",
+  "GPT-4",
+  "Generative AI",
+  "Go",
+  "LangChain",
+  "Python",
+  "React",
+  "Redis",
+  "RocksDB",
+  "Rust"
+ ],
+ "companies": [
+  "Airtable",
+  "Dragonfly",
+  "GitHub",
+  "Google",
+  "OpenAI",
+  "Quora",
+  "Riverside",
+  "Stability AI"
+ ],
+ "tools_repos": [
+  "APITable",
+  "Comprehensive Rust",
+  "Flowise",
+  "GPT-Engineer",
+  "GitHub Copilot Chat",
+  "Langflow",
+  "Motion Canvas",
+  "Plane",
+  "Quivr",
+  "StableStudio",
+  "VS Code",
+  "conc",
+  "gocron",
+  "gpt4free",
+  "pgcat",
+  "redb"
+ ],
+ "books": [],
+ "tags": [
+  "databases",
+  "developer-tools",
+  "generative-ai",
+  "go",
+  "llm",
+  "open-source",
+  "rust",
+  "security"
+ ]
+}

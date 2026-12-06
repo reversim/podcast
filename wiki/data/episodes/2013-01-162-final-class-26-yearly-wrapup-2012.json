@@ -1,0 +1,176 @@
+{
+ "id": "2013-01-162-final-class-26-yearly-wrapup-2012",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "זהו פרק הסיכום השנתי לשנת 2012. המנחים והאורחים מסכמים את מה שעשו בשנה זו, בצורה אישית ולא כסקירה של תעשיית התוכנה. כל אחד מתאר את שפות התכנות, ה-frameworks, מסדי הנתונים, התשתיות, החברות והפרויקטים שעבד עליהם. בפרק יש גם דיון על ORM במסדי נתונים לא רלציוניים, על TDD ועל המעבר ל-GitHub. בסוף מוזכרים כנסים לשנת 2013, כולל Reversim Summit ו-DevOpsCon.",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "הפרק הוא סיכום אישי של השנה 2012, ולא סקירה כללית של התעשייה."
+  },
+  {
+   "sec": 121,
+   "point": "המשתתפים מונים את שפות התכנות שעבדו בהן, בעיקר Java, Ruby, Python, JavaScript ו-Clojure."
+  },
+  {
+   "sec": 786,
+   "point": "המשתתפים מונים את מסדי הנתונים שהשתמשו בהם, כולל MongoDB, Cassandra, DynamoDB, MySQL ו-Lucene."
+  },
+  {
+   "sec": 1246,
+   "point": "דיון על ORM: יש משתתפים שמעדיפים שכבת הפשטה מעל בסיס נתונים, ודותן מציין שהיא שימושית בעיקר כשיש סכמה קשיחה."
+  },
+  {
+   "sec": 1732,
+   "point": "אחד המשתתפים מתאר הפעלה וכיבוי של שרתי EC2 לפי הצורך בעזרת שירות קטן על App Engine, כדי לחסוך בעלויות."
+  },
+  {
+   "sec": 1825,
+   "point": "רן מתאר את TDD כשיטה שלוקחת זמן רב ללמוד, ומציין ששפות דינמיות כמו Ruby מקלות על יישומה."
+  },
+  {
+   "sec": 2010,
+   "point": "אורי מזכיר את הדיון על שפות דינמיות מול סטטיות, ולפיו שפות דינמיות מקלות על הבדיקות."
+  },
+  {
+   "sec": 2355,
+   "point": "אחד המשתתפים מתאר את GitHub כחלק מתהליך הפיתוח, עם pull requests ודיון על commits."
+  },
+  {
+   "sec": 2552,
+   "point": "רן מספר שהחברה החדשה שלו עברה מ-Unfuddle ו-SVN ל-GitHub."
+  },
+  {
+   "sec": 2649,
+   "point": "המשתתפים מסכמים את החברות שבהן עבדו, כמו Invi, Outbrain, Totango, Netflix ו-NetWallet."
+  },
+  {
+   "sec": 2789,
+   "point": "המשתתפים מספרים על פרויקטים צדדיים, למשל Thriftify, שירות קומפילציה של Thrift בענן."
+  },
+  {
+   "sec": 2871,
+   "point": "רן מציג את Hubot-Yammer, תוסף ל-Hubot שמחבר אותו לחדרי צ'אט של Yammer."
+  },
+  {
+   "sec": 3216,
+   "point": "המשתתפים מציגים תוכניות ל-2013, כמו מעבר לענן ו-Agile בחברה אחת, ולימוד Haskell על ידי אחד המשתתפים."
+  },
+  {
+   "sec": 3782,
+   "point": "רן מציג את Reversim Summit שייערך ב-18 וב-19 בפברואר, עם ששה נושאים מרכזיים."
+  }
+ ],
+ "takeaways": [
+  "שפות דינמיות כמו Ruby מקלות על TDD, כי mocking פשוט יותר ומחזורי הפיתוח קצרים יותר.",
+  "ORM עוזר במסד נתונים עם סכמה קשיחה. במסד עם סכמה רופפת, השימוש בו פחות הכרחי.",
+  "GitHub משמש לא רק לביקורת קוד, אלא גם לדיון על שינויים, וזה משפר את הנראות בצוות.",
+  "שירותי ענן כמו Sauce Labs מאפשרים לבדוק JavaScript בדפדפנים ובמערכות הפעלה רבות."
+ ],
+ "technologies": [
+  "ASP.NET MVC",
+  "AWS",
+  "AngularJS",
+  "Bash",
+  "C#",
+  "Cassandra",
+  "Clojure",
+  "CoffeeScript",
+  "CouchDB",
+  "Couchbase",
+  "DB2",
+  "Ember.js",
+  "Erlang",
+  "Flask",
+  "Git",
+  "Groovy",
+  "Haskell",
+  "Hibernate",
+  "Jackson",
+  "Java",
+  "JavaScript",
+  "Knockout",
+  "LESS",
+  "Lucene",
+  "MongoDB",
+  "MySQL",
+  "Neo4j",
+  "Node.js",
+  "Perforce",
+  "Play 2",
+  "Python",
+  "Ruby",
+  "Ruby on Rails",
+  "Sass",
+  "Scala",
+  "Sinatra",
+  "Titan",
+  "Tornado",
+  "TypeScript",
+  "localStorage"
+ ],
+ "companies": [
+  "42",
+  "Amazon Web Services",
+  "Apple",
+  "Box.net",
+  "BrowserStack",
+  "Cloudant",
+  "Couchbase",
+  "Coursera",
+  "Etsy",
+  "GigaSpaces",
+  "GitHub",
+  "Google",
+  "IBM",
+  "Invi",
+  "Microsoft",
+  "NetWallet",
+  "Netflix",
+  "Outbrain",
+  "PicScout",
+  "Sauce Labs",
+  "Social Studios",
+  "Totango",
+  "Unfuddle",
+  "Waze",
+  "Yammer"
+ ],
+ "tools_repos": [
+  "Chef",
+  "Chutzpah",
+  "Compass",
+  "CopperEgg",
+  "EC2",
+  "Fabric",
+  "Graphite",
+  "H2",
+  "Hubot",
+  "JUnit",
+  "Jasmine",
+  "Jenkins",
+  "Logstash",
+  "Nagios",
+  "New Relic",
+  "PhantomJS",
+  "RSpec",
+  "RVM",
+  "Testacular",
+  "Thrift",
+  "Thriftify",
+  "Yeoman",
+  "Yesod",
+  "mctop"
+ ],
+ "books": [],
+ "tags": [
+  "aws",
+  "cloud",
+  "databases",
+  "devops",
+  "github",
+  "programming-languages",
+  "tdd",
+  "year-in-review"
+ ]
+}

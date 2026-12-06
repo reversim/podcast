@@ -1,0 +1,45 @@
+{
+ "id": "2015-02-248-bumpers-20",
+ "model": "claude-haiku-5-5",
+ "has_transcript": false,
+ "summary": "הפרק מבוסס על הערות התוכנית בלבד, ללא תמלול. המנחים מכריזים על כנס Reversim Summit 2015, שייערך ב-11 עד 12 במרץ בטכניון בחיפה. לאחר מכן הם מציגים רשימת קישורים מעניינים בנושאי פיתוח, כמו Node.js, React, Angular, GitHub ו-Chrome. הפרק כולל גם נושאים קלים, כמו המלצות וצחוקים.",
+ "key_points": [],
+ "takeaways": [
+  "כנס Reversim Summit 2015 נערך ב-11 עד 12 במרץ בטכניון בחיפה.",
+  "אפשר לבנות אפליקציות שולחן עבודה עם Node.js.",
+  "Swagger הוא כלי לתיאור API וליצירת קוד.",
+  "כדאי להימנע משימוש ב-XML בבניית UI, לפי אחד הקישורים בפרק."
+ ],
+ "technologies": [
+  "Angular",
+  "CSS",
+  "Elasticsearch",
+  "Go",
+  "Node.js",
+  "React",
+  "XML"
+ ],
+ "companies": [
+  "Evernote",
+  "GitHub",
+  "NASA",
+  "Square"
+ ],
+ "tools_repos": [
+  "Awesome React",
+  "LibreBoard",
+  "Slate",
+  "rbkit"
+ ],
+ "books": [],
+ "tags": [
+  "angular",
+  "career",
+  "conferences",
+  "frontend",
+  "github",
+  "nodejs",
+  "react",
+  "resources"
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "id": "2011-12-120-android",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "המנחה רן תבורי מארח את רועי בן יוסף, מפתח Android ממוביל הקהילה בישראל, שעובד כעת בחברת VidMind. השניים מדברים על הרקע המקצועי של האורח, על פרויקטים שבהם השתמש ב-Push ו-Drupal, ועל קהילת מפתחי Android בישראל ובפרט על הקנטינה ו-GTUG. בהמשך נדונים הבדלים טכניים בין Android ל-iOS, כולל fragments, Dalvik ותאימות מכשירים. הפרק מסתיים בדיון על פיתוח native מול פיתוח cross-platform ו-web.",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "הפרק הוא הראשון שמוקדש כולו ל-Android, והמנחה מארח את האורח רועי בן יוסף דרך Skype."
+  },
+  {
+   "sec": 155,
+   "point": "האורח מתאר פרויקט לניהול צי מוניות בפריז, שבו נהגים שלחו מיקום ונתונים לשרת דרך אפליקציית iPhone."
+  },
+  {
+   "sec": 291,
+   "point": "בפרויקט השתמשו בשירות Pusher, והמנחה מציין שהשירות נרכש על ידי חברה אחרת."
+  },
+  {
+   "sec": 373,
+   "point": "הקהילה הישראלית של מפתחי Android פעילה מאוד, בעיקר בתל אביב, ומאורגנת סביב GTUG והקנטינה."
+  },
+  {
+   "sec": 437,
+   "point": "בכנס Google Developer Day נרשמו כמעט 1,000 איש למסלול Android מתוך כ-2,500 משתתפים."
+  },
+  {
+   "sec": 489,
+   "point": "האורח סבור שלפלטפורמת iOS יש עדיין יתרון בישראל, אבל הפער הולך ומצטמצם."
+  },
+  {
+   "sec": 669,
+   "point": "fragments הוא רכיב קטן יותר מ-activity, והוא מאפשר להתאים את ממשק המשתמש לגדלי מסך שונים."
+  },
+  {
+   "sec": 758,
+   "point": "הרצאה על task management ב-Android עזרה למפתחים להבין התנהגויות לא צפויות של flags."
+  },
+  {
+   "sec": 1172,
+   "point": "האורח מסביר ש-Android רץ על Dalvik virtual machine מעל קרנל לינוקס, ושרוב המפתחים לא צריכים לדאוג לניהול הזיכרון."
+  },
+  {
+   "sec": 1272,
+   "point": "מכשירים שלא עברו את מבחני ה-compatibility suite של Google אינם מקבלים גישה ל-Google Market."
+  },
+  {
+   "sec": 1351,
+   "point": "לפי האורח, Android מאפשר חופש רב יותר למפתחים, אבל iOS מניב בדרך כלל מוצר מלוטש יותר."
+  },
+  {
+   "sec": 1420,
+   "point": "לפי הדוגמה שהמנחה מביא, אנימציות ב-iOS נראות טוב יותר בדרך כלל, וגוגל בנתה מחדש את מנוע האנימציות ב-Android 4."
+  },
+  {
+   "sec": 1633,
+   "point": "Appcelerator Titanium מאפשר לכתוב קוד ב-JavaScript שמתקמפל לממשק native בכל פלטפורמה."
+  },
+  {
+   "sec": 1819,
+   "point": "לפי הדיון, Facebook עברה מאפליקציות native לאפליקציית HTML5, ודיון נוסף מציין שאפליקציות web מתאימות לתוכן פשוט."
+  }
+ ],
+ "takeaways": [
+  "קהילת מפתחי Android בישראל פעילה, ומתקיימים בה מפגשים חודשיים והאקתונים.",
+  "מכשירי Android שלא עברו סרטיפיקציה של Google אינם מקבלים את Google Market.",
+  "פיתוח native נותן ליטוש וביצועים טובים יותר, אבל פיתוח cross-platform או web מקצר זמן פיתוח.",
+  "בחירה בין native ל-web תלויה בקהל היעד ובציפיות המשתמשים."
+ ],
+ "technologies": [
+  "Android",
+  "Dalvik",
+  "Drupal",
+  "Facebook Graph API",
+  "HTML5",
+  "Java",
+  "JavaScript",
+  "Objective-C",
+  "OpenGL",
+  "PHP",
+  "Push notifications",
+  "iOS",
+  "jQuery"
+ ],
+ "companies": [
+  "Apple",
+  "Facebook",
+  "Google",
+  "Linnovate",
+  "Microsoft",
+  "Pusher",
+  "Resume Bear",
+  "VidMind"
+ ],
+ "tools_repos": [
+  "Appcelerator Titanium",
+  "PhoneGap",
+  "Pusher",
+  "Sencha"
+ ],
+ "books": [],
+ "tags": [
+  "android",
+  "community",
+  "cross-platform",
+  "developers",
+  "ios",
+  "israel",
+  "mobile"
+ ]
+}

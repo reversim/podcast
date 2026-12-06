@@ -1,0 +1,132 @@
+{
+ "id": "2010-03-060",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "פרק 60 הוא פרק שאלות ותשובות ללא נושא מרכזי, שנבנה מהשאלות והתגובות שהצטברו מהמאזינים. המנחים עונים על שאלות בנושא String.intern ב-Java, על כלי ה-build Maven מול Ant, ועל מסדי נתונים מסוג NoSQL כמו Cassandra ו-Voldemort. הם מדברים גם על איכות ההקלטה, על אפשרות לפורום לתגובות, ועל הניסיון של FriendFeed עם שינויי סכמה במסד נתונים. בסוף מזכירים סרטונים מ-YouTube וכלים כמו TeamCity ו-Mercurial.",
+ "key_points": [
+  {
+   "sec": 8,
+   "point": "הפרק הוא פרק שאלות ותשובות, שנועד לענות על השאלות שהצטברו בפרקים האחרונים."
+  },
+  {
+   "sec": 164,
+   "point": "String.intern ב-Java חוסך זיכרון על ידי שימוש חוזר במחרוזות זהות, ובעבר זה מומש באזור ה-permgen."
+  },
+  {
+   "sec": 229,
+   "point": "אחד המאזינים הפנה למאמר שמבקר את Maven בחריפות, והמנחים דנים בו."
+  },
+  {
+   "sec": 266,
+   "point": "Maven הוא כלי build דקלרטיבי שמסתמך על מוסכמות, ומאפשר ניהול נוח של הרבה פרויקטים ותלויות."
+  },
+  {
+   "sec": 574,
+   "point": "מאזין מציין שאיכות הקול טובה, אך המיקרופון של רן קרוב יותר מזה של אורי."
+  },
+  {
+   "sec": 736,
+   "point": "המנחים מסבירים שאין פורום כללי, ושאפשר להשאיר הערות כלליות בכל פוסט."
+  },
+  {
+   "sec": 920,
+   "point": "המנחים מציגים סרטון של שתי שיחות על NoSQL ו-Cassandra, שפורסם ב-YouTube."
+  },
+  {
+   "sec": 1031,
+   "point": "שרת continuous integration בודק את הקוד ומריץ בדיקות אחרי כל שינוי, ומוזכרים TeamCity ו-Hudson."
+  },
+  {
+   "sec": 1144,
+   "point": "Mercurial היא מערכת ניהול קוד מבוזרת, דומה ל-Git, שחברת Fog Creek משתמשת בה."
+  },
+  {
+   "sec": 1362,
+   "point": "בפתרונות NoSQL אי אפשר לבצע join בין טבלאות, כי הטבלה לא נמצאת כולה בשרת אחד."
+  },
+  {
+   "sec": 1506,
+   "point": "מסדי נתונים מבוססי מסמכים כמו CouchDB ו-MongoDB מאפשרים מבנה עץ וללא סכמה קבועה."
+  },
+  {
+   "sec": 1824,
+   "point": "המנחים מתארים את FriendFeed, שבנה מסד נתונים מסוג NoSQL מעל MySQL, כדי לפתור בעיות של שינויי סכמה."
+  },
+  {
+   "sec": 2010,
+   "point": "הבעיה העיקרית של FriendFeed הייתה שינויי סכמה, שדרשו השבתה של כל ה-shards."
+  },
+  {
+   "sec": 2233,
+   "point": "Voldemort הוא מסד נתונים מסוג key-value, ולכן אין בו שאילתות טווח, בעוד Cassandra מממש מודל של עמודות."
+  }
+ ],
+ "takeaways": [
+  "Maven מפשט ניהול תלויות בפרויקטים גדולים, אך יש בו חסרונות.",
+  "NoSQL מתאים לעבודה על פני שרתים רבים, אבל מוותר על יכולות כמו join.",
+  "בחירת מסד נתונים תלויה במודל הנתונים ובצורך בקנה מידה.",
+  "כלי ניהול קוד ו-continuous integration משפרים את איכות הפיתוח."
+ ],
+ "technologies": [
+  "Bigtable",
+  "Cassandra",
+  "CouchDB",
+  "Dynomite",
+  "Git",
+  "HBase",
+  "Hadoop",
+  "Hypertable",
+  "Java",
+  "Mercurial",
+  "MongoDB",
+  "MySQL",
+  "NoSQL",
+  "Protocol Buffers",
+  "Python",
+  "Riak",
+  "Ruby",
+  "Solr",
+  "Subversion",
+  "Thrift",
+  "Voldemort"
+ ],
+ "companies": [
+  "Amazon",
+  "Cloudera",
+  "Facebook",
+  "Fog Creek",
+  "FriendFeed",
+  "GigaSpaces",
+  "Google",
+  "LinkedIn",
+  "Oracle",
+  "Outbrain",
+  "Red Hat",
+  "YouTube"
+ ],
+ "tools_repos": [
+  "Ant",
+  "Apache Tiles",
+  "CruiseControl",
+  "Hudson",
+  "Ivy",
+  "Kiln",
+  "Levelator",
+  "Maven",
+  "StringTemplate",
+  "Struts",
+  "TeamCity",
+  "Tokyo Tyrant",
+  "Velocity"
+ ],
+ "books": [],
+ "tags": [
+  "build-tools",
+  "databases",
+  "java",
+  "nosql",
+  "qa",
+  "scaling",
+  "version-control"
+ ]
+}

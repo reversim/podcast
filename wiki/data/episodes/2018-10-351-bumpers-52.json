@@ -1,0 +1,161 @@
+{
+ "id": "2018-10-351-bumpers-52",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "פרק Bumpers מספר 52, שבו המנחים עוברים על כמה עשרות פרויקטים וחדשות מהחודשים האחרונים. בין השאר: Istio 1.0, Serverless Docker, Go Cloud, Ballerina, שינויי רישוי ב-Redis וב-Java, ו-Microsoft שחושפת פטנטים וקוד של MS-DOS. יש גם כלים קטנים ופרויקטים משעשעים, כמו Git בשפת יידיש ו-Rockstar. הפרק מוקלט אחרי כנס רברסים 2018.",
+ "key_points": [
+  {
+   "sec": 150,
+   "point": "Go Cloud היא ספרייה רשמית של Go שמציעה ממשק אחיד למספר ספקי ענן."
+  },
+  {
+   "sec": 269,
+   "point": "Istio הגיע לגרסה 1.0, וחלק גדול מהפיתוח נעשה במעבדות IBM בחיפה."
+  },
+  {
+   "sec": 321,
+   "point": "Serverless Docker מאפשר להריץ קונטיינרים בלי להכיר פלטפורמה חדשה, עם עלייה של עד שנייה אחת."
+  },
+  {
+   "sec": 431,
+   "point": "Ballerina היא שפה לפיתוח APIs ו-microservices בענן, עם מבנים מובנים ל-deployment ול-build."
+  },
+  {
+   "sec": 885,
+   "point": "Microsoft מצטרפת ל-Open Invention Network ומשחררת כ-60,000 פטנטים שהיו שלה."
+  },
+  {
+   "sec": 1018,
+   "point": "Microsoft פרסמה את קוד המקור של MS-DOS תחת רישיון MIT, וביטלה פטנטים שכלולים בו."
+  },
+  {
+   "sec": 1456,
+   "point": "Redis שינתה את הרישיון שלה, וזה עורר ויכוח בקהילה. למשתמשים רגילים אין השפעה."
+  },
+  {
+   "sec": 1537,
+   "point": "Oracle מפסיקה את העדכונים החינמיים של Java SE 8 לשימוש מסחרי, ומ-Java 11 יש רישיון כפול."
+  },
+  {
+   "sec": 1714,
+   "point": "TypeScript ו-Babel 7 מאפשרים לקמפל TypeScript דרך Babel, וכך הנעילה לשפה פוחתת."
+  },
+  {
+   "sec": 1915,
+   "point": "CLI Improved הוא אוסף כלי שורת פקודה משופרים, כמו bat במקום cat, שאפשר להחליף בעזרת alias."
+  },
+  {
+   "sec": 2268,
+   "point": "המארחים מסבירים שה-cold start של Lambda הוא נקודת כאב, ומשווים בין AWS, Google ו-Azure."
+  },
+  {
+   "sec": 2912,
+   "point": "Sourcegraph פותחת את הקוד שלה. המנוע מאנדקס קוד ומשתמש ב-AST לחיפוש חזק, והצוות כותב ב-Go וב-TypeScript."
+  },
+  {
+   "sec": 3169,
+   "point": "Git-shabis הוא קובץ aliases שמתרגם פקודות Git ליידיש, למשל git shlep במקום git pull."
+  },
+  {
+   "sec": 3468,
+   "point": "סטטוס HTTP 418 נשאר מבדיחה מ-1 באפריל 1998, והוא מחזיר I'm a teapot."
+  }
+ ],
+ "takeaways": [
+  "כלים חדשים מבטיחים פורטביליות בין ענני ציבור, אבל הניסיונות הקודמים בתחום לא הצליחו במיוחד.",
+  "שינויי רישוי ב-Redis וב-Java משפיעים בעיקר על מי שבונה מוצר או תשתית על בסיסם.",
+  "Microsoft מציגה צעדים משמעותיים לקוד פתוח, כולל פטנטים וקוד של MS-DOS.",
+  "כלי ה-CLI וה-Serverless החדשים מציעים דרכים קלות לשפר את העבודה היומיומית."
+ ],
+ "technologies": [
+  "AWS Lambda",
+  "Apache Airflow",
+  "Apache Superset",
+  "AutoML",
+  "Azure Functions",
+  "Babel",
+  "Ballerina",
+  "Basic",
+  "Beacon API",
+  "Docker",
+  "Go",
+  "Google Cloud Functions",
+  "Headless Chrome",
+  "Istio",
+  "Java",
+  "JavaScript",
+  "Knative",
+  "Kubernetes",
+  "Node.js",
+  "Python",
+  "QBasic",
+  "Redis",
+  "Rust",
+  "SSL",
+  "Serverless",
+  "TLS",
+  "TypeScript",
+  "Vim",
+  "WebAssembly"
+ ],
+ "companies": [
+  "Airbnb",
+  "Azul",
+  "DNSimple",
+  "DigitalOcean",
+  "Elastic",
+  "Google",
+  "IBM",
+  "Linux Foundation",
+  "Lyft",
+  "Microsoft",
+  "Mozilla",
+  "MuleSoft",
+  "Oracle",
+  "Redis Labs",
+  "Sourcegraph",
+  "Volkswagen",
+  "WSO2",
+  "ZEIT"
+ ],
+ "tools_repos": [
+  "Babel",
+  "Ballerina",
+  "Browsh",
+  "Day.js",
+  "Dumper",
+  "Fider",
+  "Go Cloud",
+  "Hacktoberfest",
+  "Istio",
+  "Knative",
+  "Pyxel",
+  "Rockstar",
+  "Rustlings",
+  "Serverless Docker",
+  "Superset",
+  "Vim",
+  "Volkswagen plugin",
+  "WWWBasic",
+  "Warp",
+  "bat",
+  "d3-dag",
+  "date-fns",
+  "fzf",
+  "git-shabis",
+  "prettyping"
+ ],
+ "books": [
+  "Build an OS from scratch",
+  "Reverse Engineering for Beginners"
+ ],
+ "tags": [
+  "cloud",
+  "developer-tools",
+  "fun",
+  "kubernetes",
+  "licensing",
+  "open-source",
+  "serverless"
+ ]
+}

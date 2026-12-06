@@ -1,0 +1,44 @@
+{
+ "id": "2016-03-293-d-with-shahar-shemesh",
+ "model": "claude-haiku-5-5",
+ "has_transcript": false,
+ "summary": "הפרק מבוסס על הערות התוכנית בלבד, ללא תמלול. האורח שחר שמש מדבר על שפת התכנות D, שנועדה לתכנות מערכות עם ביצועים גבוהים ומונחית עצמים. הוא מסביר את ההבדל בינה לבין ++C, ואת הסיבות שבגללן חברת Weka.io בחרה בה. השיחה עוסקת גם בהיסטוריית השפה, בכלי העריכה שתומכים בה ובמערכת הזיכרון שלה. בסוף הפרק מוצגת החברה ודרכי הגיוס שלה.",
+ "key_points": [],
+ "takeaways": [
+  "D היא שפה מונחית עצמים שנועדה לתכנות מערכות עם ביצועים גבוהים.",
+  "D נועדה לסגור את הפער בין היכולת לכתוב ב-++C לבין היכולת להפעיל אותה נכון.",
+  "בחירה ב-D נעשתה בגלל אפשרות לוותר על Garbage Collection.",
+  "Weka.io בונה פתרון אחסון Software Defined Storage שרץ על חומרה סטנדרטית."
+ ],
+ "technologies": [
+  "C",
+  "C++",
+  "D",
+  "Ethernet",
+  "Garbage Collection",
+  "Java",
+  "Rust",
+  "SSD",
+  "Software Defined Storage"
+ ],
+ "companies": [
+  "Eclipse",
+  "Outbrain",
+  "Weka.io",
+  "XIV"
+ ],
+ "tools_repos": [
+  "Eclipse",
+  "SSH Pass"
+ ],
+ "books": [],
+ "tags": [
+  "c++",
+  "d-language",
+  "garbage-collection",
+  "interview",
+  "startup",
+  "storage",
+  "systems-programming"
+ ]
+}

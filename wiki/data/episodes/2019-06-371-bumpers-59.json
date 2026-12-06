@@ -1,0 +1,126 @@
+{
+ "id": "2019-06-371-bumpers-59",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "פרק Bumpers מספר 59 של רברס עם פלטפורמה, שהוקלט לקראת כנס רברסים 2019. המארחים סוקרים כמה נושאים מהזמן האחרון: Kubernetes על חומרה חלשה, GitHub Sponsors, תקלה בענן גדול, ומאמרים על PostgreSQL ו-React hooks. בהמשך הם דנים בכלים כמו Argo ו-ChaosKube, ובמצב של שפת Python אחרי פרישת המייסד שלה. בסוף הם מדברים על כלי אוטומציה שנקרא רובוטי, וצוחקים על השם.",
+ "key_points": [
+  {
+   "sec": 138,
+   "point": "הפרק פותח בשאלת הראיון הקלאסית על מה קורה כשמחפשים ב-Google, בגרסת Kubernetes."
+  },
+  {
+   "sec": 235,
+   "point": "Rancher הוציאה מערכת הפעלה בקוד פתוח בשם K3s, שמכילה רק את מה ש-Kubernetes צריך."
+  },
+  {
+   "sec": 335,
+   "point": "היתרון של K3s על חומרה חלשה הוא ניהול אחיד להרבה מכשירי קצה במקומות שונים, גם בלי צורך בקנה מידה גדול."
+  },
+  {
+   "sec": 527,
+   "point": "GitHub השיקה את GitHub Sponsors, תוכנית שמאפשרת לתמוך בכסף בפרויקטים של קוד פתוח."
+  },
+  {
+   "sec": 877,
+   "point": "המארחים דנים אם כסף תאגידי בסכומים גדולים ייכנס לפרויקטים של קוד פתוח, ומה זה ישנה לתחזוקה שלהם."
+  },
+  {
+   "sec": 1878,
+   "point": "לפי הדיון, המעבר של Tinder ל-Kubernetes לקח שנתיים, וההשקעה לא הייתה פרופורציונלית לכמות הבעיות שהמערכת הקודמת יצרה."
+  },
+  {
+   "sec": 2322,
+   "point": "תקלה בענן גדול נמשכה כארבע שעות, ו-Google Drive ו-Gmail נפלו איתה, אבל החיפוש המשיך לעבוד."
+  },
+  {
+   "sec": 2399,
+   "point": "מאמר על הרחבת מסד הנתונים PostgreSQL לעיבוד 1.2 מיליארד רשומות בחודש, כולל השוואה בין הענן של Google ל-AWS."
+  },
+  {
+   "sec": 2638,
+   "point": "אלון מציג את Argo, ספרייה לניהול workflows, ומציין שהגדרות YAML גדולות קשות לתחזוקה."
+  },
+  {
+   "sec": 2749,
+   "point": "המארחים מציינים שמערכות רבות, כמו Airflow, Luigi ו-TensorFlow, נבנות מעל Kubernetes."
+  },
+  {
+   "sec": 2947,
+   "point": "ChaosKube הוא כלי שמשבש את Kubernetes בכוונה, כדי לבדוק את החוסן של המערכת."
+  },
+  {
+   "sec": 3637,
+   "point": "דותן מציג את הכנס Python Language Summit 2019, שבו עלה נושא השימוש ב-Python בעולם הארגוני."
+  },
+  {
+   "sec": 3730,
+   "point": "המייסד של Python פרש מההנהגה, ולכן עולה השאלה איך מקבלים החלטות בשפה, והתשובה היא הצבעה בין חמישה אנשים כשיש מחלוקת."
+  },
+  {
+   "sec": 4177,
+   "point": "כלי האוטומציה שהוצג הוא שיבוט של Selenium שמבוסס על ChromeDriver, והמארחים מתלוצצים על השם רובוטי."
+  }
+ ],
+ "takeaways": [
+  "אפשר להריץ Kubernetes גם על חומרה חלשה, כדי לנהל הרבה מכשירי קצה מממשק אחד.",
+  "מעבר ל-Kubernetes דורש השקעה גדולה, והוא לא פותר את כל הבעיות.",
+  "GitHub Sponsors מאפשר לתמוך בפרויקטים של קוד פתוח, אבל חלוקת הכסף נשארת שאלה פתוחה.",
+  "המונח רובוטי לאוטומציה אינו חדש, וכלי כמו Selenium מבוססים על אוטומציה של דפדפן."
+ ],
+ "technologies": [
+  "CoffeeScript",
+  "Docker",
+  "Flutter",
+  "Go",
+  "JavaScript",
+  "Kubernetes",
+  "PostgreSQL",
+  "Python",
+  "React",
+  "React Native",
+  "Rust",
+  "TensorFlow"
+ ],
+ "companies": [
+  "Amazon Web Services",
+  "DigitalOcean",
+  "Forescout",
+  "GitHub",
+  "Google",
+  "Klarna",
+  "Linux Foundation",
+  "Rancher",
+  "Tinder"
+ ],
+ "tools_repos": [
+  "Airflow",
+  "Argo",
+  "ChaosKube",
+  "ChromeDriver",
+  "Deis Workflow",
+  "Draft",
+  "FromJS",
+  "K3s",
+  "Luigi",
+  "Neovim",
+  "Selenium",
+  "Trello",
+  "VS Code",
+  "VSVim",
+  "bliss"
+ ],
+ "books": [
+  "Clean Code",
+  "Clean Coder"
+ ],
+ "tags": [
+  "automation",
+  "bumpers",
+  "career",
+  "devops",
+  "javascript",
+  "kubernetes",
+  "open-source",
+  "python"
+ ]
+}

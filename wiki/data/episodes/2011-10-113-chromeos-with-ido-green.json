@@ -1,0 +1,123 @@
+{
+ "id": "2011-10-113-chromeos-with-ido-green",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "האורח עידו גרין מ-Google מסביר את Chrome OS, מערכת הפעלה שנבנתה עבור אנשים שעובדים בעיקר בדפדפן. הוא מתאר את המחשב Chromebook, את הסנכרון, את העדכונים כל שישה שבועות ואת מודל ההשכרה לארגונים. השיחה עוברת לפיתוח אפליקציות web, להבדל בין hosted app ל-packaged app, ול-Chrome Frame, WebRTC ו-HTML5 בכלל. הפרק הוא המשך לפרק 111 שעסק ב-HTML5.",
+ "key_points": [
+  {
+   "sec": 318,
+   "point": "Chrome OS היא מערכת הפעלה שנבנתה מהתחלה עבור אנשים שמבלים את רוב זמנם בדפדפן."
+  },
+  {
+   "sec": 363,
+   "point": "המערכת מבוססת על דפדפן Chrome עם מנוע V8, ומוסיפה מעט מאוד APIs כדי לתת יכולות נוספות."
+  },
+  {
+   "sec": 404,
+   "point": "ה-less is more הוא עיקרון תכנון, והנתונים החשובים נשמרים בענן ולא על ה-SSD הקטן."
+  },
+  {
+   "sec": 430,
+   "point": "מפתחים לא צריכים ללמוד טכנולוגיה חדשה, כי אפליקציות web עם JavaScript, CSS ו-HTML5 עובדות על Chrome OS."
+  },
+  {
+   "sec": 538,
+   "point": "ה-Chromebook תמיד מחובר ל-Wi-Fi או 3G, והסוללה מספיקה לכ-8.5 שעות עבודה."
+  },
+  {
+   "sec": 600,
+   "point": "ארגונים יכולים לשכור את ה-Chromebook, והמערכת מתעדכנת אוטומטית כל שישה שבועות."
+  },
+  {
+   "sec": 720,
+   "point": "לפי הדיון, עלות הבעלות הכוללת לארגונים יורדת בין 60 ל-70 אחוז."
+  },
+  {
+   "sec": 874,
+   "point": "המשתתפים שואלים מה השתנה למפתחים, ומציינים שהשאלה בין native ל-HTML5 לא נפתרת בתשובה אחת."
+  },
+  {
+   "sec": 1200,
+   "point": "חברות גדולות כמו Netflix ו-Facebook בוחרות בחלק מהמקרים ב-HTML5 כאסטרטגיה, בגלל הטשטוש בין web ל-native."
+  },
+  {
+   "sec": 1322,
+   "point": "יתרון של web apps הוא פריסה מהירה ועדכון מיידי, בלי תהליך אישור של חנויות כמו App Store."
+  },
+  {
+   "sec": 1565,
+   "point": "אפליקציה ל-Chrome מוגדרת בקובץ manifest שמציין הרשאות, כמו גישה ל-file system ו-unlimited storage."
+  },
+  {
+   "sec": 1641,
+   "point": "hosted app הוא כתובת URL במניפסט, ו-packaged app הוא קבצים שנשמרים מקומית על הדיסק."
+  },
+  {
+   "sec": 1909,
+   "point": "Chrome Frame מאפשר למשתמשי Internet Explorer ליהנות מיכולות דפדפן מודרני באמצעות plugin."
+  },
+  {
+   "sec": 2028,
+   "point": "WebRTC מאפשר תקשורת קול ווידאו בזמן אמת בתוך הדפדפן, בלי plugin."
+  }
+ ],
+ "takeaways": [
+  "Chrome OS מיועד למשתמשים שעובדים בעיקר בענן ובדפדפן, והנתונים נשמרים בענן.",
+  "מפתח שכותב אפליקציית web עם JavaScript, CSS ו-HTML5 יכול להריץ אותה על Chrome OS ללא טכנולוגיה חדשה.",
+  "ההבחנה בין hosted app ל-packaged app וה-manifest קובעת את הפריסה וההרשאות של האפליקציה.",
+  "HTML5 עדיין נמצא בתהליך פיתוח, ולכן יש לבדוק תמיכה בדפדפנים לפני השימוש בפיצ'רים חדשים."
+ ],
+ "technologies": [
+  "CSS",
+  "Chrome",
+  "Chrome OS",
+  "Firefox",
+  "Flex",
+  "HTML5",
+  "Java",
+  "JavaScript",
+  "PhoneGap",
+  "Prototype",
+  "Safari",
+  "Scriptaculous",
+  "V8",
+  "WebRTC",
+  "WebSockets",
+  "XUL",
+  "YUI",
+  "jQuery"
+ ],
+ "companies": [
+  "Acer",
+  "Amazon",
+  "Apple",
+  "Evernote",
+  "Gojee",
+  "Google",
+  "Netflix",
+  "New York Times",
+  "Samsung"
+ ],
+ "tools_repos": [
+  "Appmator",
+  "CanIUse",
+  "Chrome DevTools",
+  "Chrome Frame",
+  "Chromium",
+  "Firebug",
+  "Modernizr",
+  "Mozilla Developer Network",
+  "Web Intents",
+  "html5rocks"
+ ],
+ "books": [],
+ "tags": [
+  "browser",
+  "chrome-os",
+  "chromebook",
+  "google",
+  "html5",
+  "javascript",
+  "web-development"
+ ]
+}

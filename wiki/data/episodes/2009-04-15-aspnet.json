@@ -1,0 +1,33 @@
+{
+ "id": "2009-04-15-aspnet",
+ "model": "claude-haiku-5-5",
+ "has_transcript": false,
+ "summary": "הפרק עוסק ב-ASP.NET ובסביבת .NET של מיקרוסופט, והאורח יוסי תאגורי הוא זה שמספר עליהם. השיחה סוקרת את התפתחות הטכנולוגיה מ-NT 4 ו-Active Server Pages ועד ASP.NET MVC. המנחים שאלו גם על קוד פתוח ב-.NET, על שרת האינטרנט IIS, ועל עלויות הפיתוח והתיקון של באגים. התיאור מבוסס על דפי ההערות בלבד, ללא תמלול.",
+ "key_points": [],
+ "takeaways": [
+  "ASP.NET נבנה על גבי ASP ועל סביבת .NET שאינה תלויה בשפת התכנות.",
+  "ASP.NET MVC הוא מודל ארכיטקטורה שמוצג בפרק כחלק מהטכנולוגיה.",
+  "הפרק מעלה את השאלה מה עלות הפיתוח על סביבת מיקרוסופט עבור סטארטאפים."
+ ],
+ "technologies": [
+  ".NET",
+  "AJAX",
+  "ASP",
+  "ASP.NET",
+  "ASP.NET MVC",
+  "C#",
+  "MVC"
+ ],
+ "companies": [],
+ "tools_repos": [
+  "IIS"
+ ],
+ "books": [],
+ "tags": [
+  "asp.net",
+  "dotnet",
+  "history",
+  "microsoft",
+  "web-development"
+ ]
+}

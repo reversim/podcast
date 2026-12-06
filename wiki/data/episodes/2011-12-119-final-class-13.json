@@ -1,0 +1,137 @@
+{
+ "id": "2011-12-119-final-class-13",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "הפרק הוא המחזור ה-13 של המחלקה הסגורה, והוא מוקדש לאוטומציה של תהליך ה-build, לכלים שבהם משתמשים המשתתפים ולמה כדאי לאטמט עבודה. המשתתפים משווים בין Ant, Maven, Gradle, Rake ו-TeamCity, ומספרים על בעיות שנתקלו בהן עם תלויות, בדיקות וסביבות פיתוח שונות. בהמשך נדונים כלי build פנימיים בגוגל ו-IBM, ובסוף הפרק מוצגים שורטס על Scala, Kent Beck, Pivotal Tracker, HipHop VM של פייסבוק ו-webOS של HP.",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "הנושא המרכזי של הפרק, שנבחר בהצבעה בטוויטר, הוא כלי build ואוטומציה."
+  },
+  {
+   "sec": 104,
+   "point": "Play Framework 2.0 נכנס לחבילה של Typesafe, והוא נחשב framework טוב לכתיבת אפליקציות web ב-Scala ובג'אווה."
+  },
+  {
+   "sec": 382,
+   "point": "Yammer פרסמה הודעה שבה הסבירה מדוע היא עוזבת את Scala, והדבר עורר דיון רחב בקהילה."
+  },
+  {
+   "sec": 463,
+   "point": "המשתתפים דנים בביצועים של Scala, ומציינים שלולאות for מסוימות עשויות להיות איטיות מאוד."
+  },
+  {
+   "sec": 801,
+   "point": "Maven מצטיין בניהול תלויות ובפרויקטים סטנדרטיים, אבל קשה להרחיב אותו מעבר לתבנית שהוגדרה."
+  },
+  {
+   "sec": 873,
+   "point": "Ant הוא כלי גמיש שמאפשר הכול, אבל הניהול של התלויות בו דורש משמעת רבה, ואין לו מבנה אחיד."
+  },
+  {
+   "sec": 1070,
+   "point": "TeamCity משמש בחלק מהחברות גם לבניית build וגם ל-continuous integration, ומאפשר hooks לכלי source control."
+  },
+  {
+   "sec": 1320,
+   "point": "בגוגל רוב הקוד נמצא במאגר אחד, וכלי build פנימי מקמפל תלויות מקוד מקור או מחבילות מוכנות לפי הצורך."
+  },
+  {
+   "sec": 1724,
+   "point": "המשתתפים מתארים את Xcode כמערכת build קשה, במיוחד בניהול תלויות וספריות צד שלישי."
+  },
+  {
+   "sec": 1984,
+   "point": "Gradle נחשב לחוויה מתקנת אחרי Maven, כי הוא כתוב ב-Groovy ותומך בתלויות בין מודולים."
+  },
+  {
+   "sec": 3000,
+   "point": "STAF ו-STAX הם כלי אוטומציה ותיק בסביבה מבוזרת, שמריצים פקודות על מספר מכונות במקביל."
+  },
+  {
+   "sec": 3762,
+   "point": "Kent Beck פרסם Software Design Glossary, שמגדיר מונחים משותפים כמו coupling, cohesion ו-latency."
+  },
+  {
+   "sec": 3980,
+   "point": "פייסבוק פרסמה את HipHop VM, שמריץ קוד PHP בלי לקמפל אותו ל-C++, ולפי הדיווח משפר את הביצועים ב-60%."
+  },
+  {
+   "sec": 4088,
+   "point": "HP הודיעה על מעבר לתוכנה בלבד ופתיחת webOS לקוד פתוח."
+  }
+ ],
+ "takeaways": [
+  "כלי build צריך לנהל תלויות בצורה אחידה, אחרת הפרויקטים נעשים קשים לתחזוקה.",
+  "אוטומציה לא תמיד חוסכת זמן, אבל היא מפחיתה טעויות אנוש ומתעדת את התהליך.",
+  "הרחבה של כלי build דורשת לעיתים הרבה עבודה, ולכן כדאי לבחור כלי שמתאים לצרכי הפרויקט.",
+  "בדיקות שלא רצות יכולות להישאר מוסתרות כשה-build נראה ירוק, ולכן חשוב לוודא שכל הבדיקות מופעלות."
+ ],
+ "technologies": [
+  ".NET",
+  "C++",
+  "Git",
+  "Groovy",
+  "JUnit",
+  "Java",
+  "MySQL",
+  "PHP",
+  "Python",
+  "Ruby",
+  "Ruby on Rails",
+  "Scala",
+  "Spring",
+  "XML"
+ ],
+ "companies": [
+  "Amazon",
+  "Apple",
+  "Foursquare",
+  "Google",
+  "HP",
+  "IBM",
+  "LinkedIn",
+  "Netflix",
+  "Outbrain",
+  "Pivotal Labs",
+  "SourceForge",
+  "Twitter",
+  "Typesafe",
+  "Yammer"
+ ],
+ "tools_repos": [
+  "Buildr",
+  "Eclipse",
+  "FindBugs",
+  "Gradle",
+  "HipHop VM",
+  "Jenkins",
+  "Lotus Automator",
+  "Mantis",
+  "Maven",
+  "PMD",
+  "Pivotal Tracker",
+  "Play Framework",
+  "Rake",
+  "Rational Functional Tester",
+  "Rational Team Concert",
+  "STAF",
+  "STAX",
+  "TeamCity",
+  "Visual Build",
+  "Xcode",
+  "webOS"
+ ],
+ "books": [
+  "Software Design Glossary"
+ ],
+ "tags": [
+  "automation",
+  "build-tools",
+  "continuous-integration",
+  "developer-tools",
+  "maven",
+  "performance",
+  "scala"
+ ]
+}

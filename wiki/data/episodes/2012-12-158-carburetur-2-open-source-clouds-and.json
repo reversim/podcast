@@ -1,0 +1,124 @@
+{
+ "id": "2012-12-158-carburetur-2-open-source-clouds-and",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "בפרק השני של הקרבורטור, המנחים דנים בענני קוד פתוח, ובעיקר ב-OpenStack ו-CloudStack, כחלופה לענן הציבורי של Amazon. הם בוחנים אם חברות יעדיפו לבנות ענן פרטי עם קוד פתוח ואם הדומיננטיות של Amazon תישבר. בפרק נדונים גם הפער בביצועי I/O בענני וירטואליזציה, ענני Bare Metal, ההבדל בין IaaS ל-PaaS, ואירועי הכנס של השנה. בסוף מוזכר כנס Reversim Summit שייערך בפברואר.",
+ "key_points": [
+  {
+   "sec": 84,
+   "point": "הפתיחה בנושא ענני קוד פתוח, אחרי ההשקה הגדולה של Amazon, ושאלה האם המשחק כבר הוכרע."
+  },
+  {
+   "sec": 273,
+   "point": "הסבר על OpenStack, פרויקט שהחל מ-Rackspace ו-NASA, ושחברות גדולות כמו HP ו-Dell הן חברות בו."
+  },
+  {
+   "sec": 347,
+   "point": "האנלוגיה בין OpenStack ל-Linux, ו-Amazon כ-Windows, כשהאימוץ של OpenStack מהיר בהרבה."
+  },
+  {
+   "sec": 445,
+   "point": "הטיעון שקוד פתוח עשוי לשמור על פתיחות ושליטה, גם אם יש פחות פיצ'רים מ-Amazon, כפי שקרה ב-LivePerson."
+  },
+  {
+   "sec": 677,
+   "point": "הערכה שההכנסות של Amazon מענן הן מיליארד דולר בשנה, עם צמיחה גבוהה במספר הלקוחות ולא בגודלם."
+  },
+  {
+   "sec": 761,
+   "point": "המחשבה שחלופות קוד פתוח עלולות דווקא לחזק את המונופול של Amazon, והתשובה שחברות בוחרות ספק לפי מערך ה-data center שלהן."
+  },
+  {
+   "sec": 894,
+   "point": "CloudStack, שנדחף על ידי Citrix ונמצא כיום בתוך Apache Foundation, לעומת OpenStack שהוא יותר קונסורציום."
+  },
+  {
+   "sec": 1130,
+   "point": "Bare Metal Cloud מאפשר להקצות מכונות ללא וירטואליזציה, ומוצע על ידי Piston ו-SoftLayer ואחרים."
+  },
+  {
+   "sec": 1234,
+   "point": "אובדן של כ-30 עד 50 אחוז בביצועי I/O במכונות וירטואליות, והפתרונות של offloading לחומרה."
+  },
+  {
+   "sec": 1425,
+   "point": "אירוע ה-AWS הראשון שהיה גדול, שלפי הדיווחים הוזכר כאירוע של Netflix, ואירועי HP ו-Citrix שהמנחים השתתפו בהם."
+  },
+  {
+   "sec": 1506,
+   "point": "ההגדרות של IaaS ו-PaaS: IaaS מספק רשת, חישוב ואחסון, ו-PaaS מטפל בשכבת האפליקציה."
+  },
+  {
+   "sec": 1709,
+   "point": "הטענה שאוטומציה ותשתיות ה-orchestration של IaaS ו-PaaS עשויות להתמזג ולהיות זהות."
+  },
+  {
+   "sec": 1800,
+   "point": "הקווים בין IaaS ל-PaaS הולכים ומיטשטשים ככל שספקי IaaS עולים בשכבות המערכת."
+  },
+  {
+   "sec": 1871,
+   "point": "הכרזה על Reversim Summit בפברואר בתל אביב, עם נושאים כמו DevOps, Agile, Web, Mobile ו-Lean Startup."
+  }
+ ],
+ "takeaways": [
+  "OpenStack הוא קוד פתוח שחברות גדולות תומכות בו, ומשמש בסיס לענן פרטי שאפשר להעביר לענן ציבורי.",
+  "וירטואליזציה גורמת לפגיעה משמעותית בביצועי I/O, ולכן ענני Bare Metal מתאימים לעבודות עתירות נתונים.",
+  "ההבדל בין IaaS ל-PaaS הולך ונעלם, כי ספקי התשתית מוסיפים שירותי פלטפורמה.",
+  "Amazon נשאר דומיננטי בשוק הענן, עם נתח שוק גדול מאוד לעומת המתחרים."
+ ],
+ "technologies": [
+  "Bare Metal",
+  "CloudStack",
+  "Hadoop",
+  "IaaS",
+  "Linux",
+  "OpenStack",
+  "PXE",
+  "PaaS",
+  "PostgreSQL",
+  "RabbitMQ",
+  "Windows"
+ ],
+ "companies": [
+  "Amazon Web Services",
+  "Apache Software Foundation",
+  "Cisco",
+  "Citrix",
+  "Cloudera",
+  "Dell",
+  "Google",
+  "HP",
+  "Heroku",
+  "IBM",
+  "LivePerson",
+  "Microsoft",
+  "Netflix",
+  "Outbrain",
+  "Piston",
+  "Rackspace",
+  "Red Hat",
+  "RightScale",
+  "SoftLayer",
+  "VMware"
+ ],
+ "tools_repos": [
+  "CloudStack",
+  "Elastic Beanstalk",
+  "Google App Engine",
+  "Hadoop",
+  "Heroku",
+  "OpenStack"
+ ],
+ "books": [],
+ "tags": [
+  "amazon-web-services",
+  "cloud",
+  "cloudstack",
+  "iaas",
+  "open-source",
+  "openstack",
+  "paas",
+  "virtualization"
+ ]
+}

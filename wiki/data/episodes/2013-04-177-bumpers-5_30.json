@@ -1,0 +1,144 @@
+{
+ "id": "2013-04-177-bumpers-5_30",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "זה פרק 177, החמישי בסדרת Bumpers. רן תבורי, אורי להב ואבנר עוברים על כתבות, כלים וחדשות מחודש האחרון בתחומי פיתוח תוכנה ומובייל. הם דיברו על שפות שנבנות מעל JavaScript, על מעבר של LinkedIn מ-HTML5 ל-native, ועל השוואת web frameworks. הם סקרו גם כלים כמו Sinon.JS ו-Yeoman, frameworks חדשים כמו Sails.js ו-Hoodie, את Google Glass ואת Ruby 2.0. בסוף דיברו על המנועים של WebKit ו-Blink, על Opera ו-Servo.",
+ "key_points": [
+  {
+   "sec": 6,
+   "point": "רן פותח את הפרק ומציין שזה הפרק החמישי של Bumpers, עם אבנר ואורי."
+  },
+  {
+   "sec": 87,
+   "point": "אבנר מציג את Dart, TypeScript ו-CoffeeScript כשפות שנבנו מעל JavaScript, ומסביר את ההבדלים ביניהן."
+  },
+  {
+   "sec": 170,
+   "point": "אבנר מסכם פוסט על Heroku, שלפיו שינוי בנתב הפנימי פגע בביצועים של אפליקציות Ruby on Rails בעשרות אחוזים."
+  },
+  {
+   "sec": 339,
+   "point": "רן מציג השוואת ביצועים רחבה של כ-20 web frameworks, ומדגיש שיש להתייחס אליה בזהירות."
+  },
+  {
+   "sec": 509,
+   "point": "אורי מספר ש-LinkedIn זנחה את אפליקציית ה-HTML5 שלה, והסיבות כללו חוסר בכלים וביצועי אנימציה."
+  },
+  {
+   "sec": 669,
+   "point": "אורי טוען שהכלים ל-HTML5 כבר טובים מספיק, ושכל מי שיש לו סיבות טובות צריך להמשיך עם HTML5."
+  },
+  {
+   "sec": 788,
+   "point": "רן מציג רשימה של שירותי monitoring ו-logging שמוצעים כשירות, מסודרת לפי סוגים."
+  },
+  {
+   "sec": 874,
+   "point": "רן ממליץ על Sinon.JS, ספריית mocking ל-JavaScript שיודעת גם לדמות בקשות XHR."
+  },
+  {
+   "sec": 922,
+   "point": "רן מתאר את Yeoman כ-pipeline לפיתוח front-end, שמשלב Bower ו-Grunt, ומציין את הגרסה 1.0 שלו."
+  },
+  {
+   "sec": 1064,
+   "point": "רן מציג את Sails.js, framework מעל Node.js, ואבנר מתקן שהדגש של Hoodie הוא על אפליקציות front-end בלבד."
+  },
+  {
+   "sec": 1257,
+   "point": "אורי מספר ש-Google פרסמה את ה-SDK של Google Glass, והאפליקציות שלה נקראות Glassware."
+  },
+  {
+   "sec": 1382,
+   "point": "אבנר מסביר ש-Ruby 2.0 לא הביא שינויים גדולים, אבל הוסיף DTrace ו-UTF-8 מובנה."
+  },
+  {
+   "sec": 1593,
+   "point": "אבנר מספר ש-Opera עברה ל-WebKit, ושבעקבות כך Google הכריזה על Blink כ-fork של WebKit."
+  },
+  {
+   "sec": 1844,
+   "point": "אבנר מספר ש-Mozilla הכריזה על Servo, מנוע דפדפן חדש שנכתב ב-Rust ומפותח יחד עם Samsung."
+  }
+ ],
+ "takeaways": [
+  "בעולם ה-JavaScript יש כמה שפות שנבנו מעליו, וכל אחת מוסיפה דברים אחרים.",
+  "שירותים חיצוניים לניטור ולוגים יכולים לחסוך הקמה עצמית של מערכות כאלה.",
+  "כלי פיתוח front-end, כמו Yeoman, ממשיכים להשתפר ומפשטים את העבודה.",
+  "ב-Ruby 2.0 יש שינויים מועטים לעומת הגרסאות הקודמות, והמעבר בדרך כלל חלק."
+ ],
+ "technologies": [
+  "Blink",
+  "C++",
+  "Clojure",
+  "CoffeeScript",
+  "Dart",
+  "Gecko",
+  "Go",
+  "HTML5",
+  "Java",
+  "JavaScript",
+  "Netty",
+  "Node.js",
+  "PHP",
+  "Ruby",
+  "Ruby on Rails",
+  "Rust",
+  "Scala",
+  "TypeScript",
+  "Vert.x",
+  "WebKit"
+ ],
+ "companies": [
+  "Apple",
+  "BlackBerry",
+  "Capriza",
+  "Fiverr",
+  "Google",
+  "Heroku",
+  "JetBrains",
+  "LinkedIn",
+  "Mozilla",
+  "New Relic",
+  "Opera",
+  "Samsung",
+  "Social Studios",
+  "Twitter"
+ ],
+ "tools_repos": [
+  "Airbrake",
+  "Boundary",
+  "Bower",
+  "Boxen",
+  "Can I Use",
+  "DTrace",
+  "DataDog",
+  "Google Glass",
+  "Grunt",
+  "Hoodie",
+  "Loggly",
+  "Logstash",
+  "Nagios",
+  "Papertrail",
+  "RubyMine",
+  "Sails.js",
+  "Servo",
+  "Sinon.JS",
+  "Splunk",
+  "Sublime Text",
+  "TextMate",
+  "Yeoman",
+  "vi"
+ ],
+ "books": [],
+ "tags": [
+  "frameworks",
+  "javascript",
+  "mobile",
+  "monitoring",
+  "news",
+  "ruby",
+  "tools",
+  "web"
+ ]
+}

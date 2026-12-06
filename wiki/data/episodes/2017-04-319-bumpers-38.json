@@ -1,0 +1,111 @@
+{
+ "id": "2017-04-319-bumpers-38",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "פרק Bumpers מספר 38 פורסם ב-1 באפריל 2017, והוא פרק מיוחד שמרכז חדשות מכמה כנסים, כמו ReactConf, Google Next ו-Microsoft Developer Conference. המנחים מציגים הכרזות על Dart בדפדפן Chrome, על React Native עם Go, על S4 של Microsoft ועל מעבר של Microsoft ל-Vim. בפרק יש גם שמועות וחדשות שנשמעות כבדיחה, ולכן כדאי לבדוק כל פריט לפני שמאמינים לו.",
+ "key_points": [
+  {
+   "sec": 23,
+   "point": "הפרק הוא פרק מיוחד ליום 1 באפריל, ובו עדכונים מכמה כנסים טכנולוגיים שנערכו לאחרונה."
+  },
+  {
+   "sec": 67,
+   "point": "ההכרזה מ-Google Next: Dart אמורה להחליף את JavaScript בגרסאות הבאות של Chrome, ו-Firefox הודיעה שתצטרף למהלך."
+  },
+  {
+   "sec": 122,
+   "point": "המנחים מסבירים ש-Dart היא שפה נפרדת, ואפשר להשתמש בה בהתחלה דרך transpilation ל-JavaScript."
+  },
+  {
+   "sec": 160,
+   "point": "לפי הפרק, ה-CTO של AWS התפטר בעקבות התקלה הגדולה ב-S3, ויש שמועות שהוא עובר ל-Microsoft."
+  },
+  {
+   "sec": 190,
+   "point": "Microsoft הכריזה על S4 כגרסה משופרת של S3, והמנחים צוחקים על השם."
+  },
+  {
+   "sec": 239,
+   "point": "Google ו-Facebook מחליטות לפתח את React Native עם תשתית חדשה בשם Flutter בשפת Go במקום JavaScript."
+  },
+  {
+   "sec": 370,
+   "point": "שמועה שגרסה 3 של Angular תהיה תואמת לאחור ל-Angular 1, אבל לא ל-Angular 2."
+  },
+  {
+   "sec": 455,
+   "point": "פרוטוקול SHA-1.1 מוסיף ספרה בסוף SHA-1 כדי למנוע התנגשויות, והמנחים רוצים לראות את המתמטיקה."
+  },
+  {
+   "sec": 512,
+   "point": "Python מצטרפת ל-Node.js, ומאמצת את npm כמנהל החבילות שלה."
+  },
+  {
+   "sec": 654,
+   "point": "Microsoft שכרה את מפתח Vim לצוות VS Code, ו-Vim תומכת עכשיו בתמיכה אמיתית ב-.NET."
+  },
+  {
+   "sec": 805,
+   "point": "שם הפקודה cat ביוניקס נובע מהחתול של מפתח Unix, והמנחים מציעים לקרוא למשתנים על שם חתולים."
+  },
+  {
+   "sec": 892,
+   "point": "שמועה ש-MacBook Pro הבא יהיה בלי מקלדת פיזית, עם מסך מגע מלא בדומה ל-Surface של Microsoft."
+  }
+ ],
+ "takeaways": [
+  "פרק 1 באפריל מציג חדשות שחלקן בדיחות, ולכן כדאי לבדוק את המקור לפני שמאמינים להן.",
+  "המנחים רואים בעקביות של Google ו-Facebook סימן לשינוי בכיוון של React Native.",
+  "ההתנגשויות בחתימות SHA-1 נפתרות בדרך פשוטה, אך דורשות הבנה של המתמטיקה."
+ ],
+ "technologies": [
+  "Angular",
+  "C#",
+  "CLR",
+  "Dart",
+  "F#",
+  "Go",
+  "JavaScript",
+  "Node.js",
+  "Python",
+  "React",
+  "React Native",
+  "SHA-1",
+  "V8",
+  "Vim",
+  "VimL",
+  "Visual Basic",
+  "Yarn",
+  "async/await",
+  "npm"
+ ],
+ "companies": [
+  "Amazon",
+  "Chrome",
+  "Facebook",
+  "Firefox",
+  "Google",
+  "Microsoft"
+ ],
+ "tools_repos": [
+  "Chrome",
+  "Flutter",
+  "S3",
+  "S4",
+  "Surface",
+  "T4",
+  "VS Code",
+  "Vim"
+ ],
+ "books": [],
+ "tags": [
+  "april-fools",
+  "bumpers",
+  "cloud",
+  "conferences",
+  "javascript",
+  "news",
+  "react-native",
+  "vim"
+ ]
+}

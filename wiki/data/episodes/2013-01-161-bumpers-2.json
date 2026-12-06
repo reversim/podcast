@@ -1,0 +1,143 @@
+{
+ "id": "2013-01-161-bumpers-2",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "בפרק השני של Bumpers מדברים המנחים והאורחים על כלים, ספריות ומאמרים מהחודשים האחרונים. בפרק נדונים Flask מול Tornado, תור המשימות Python RQ, ספריית ה-spinner של spin.js ושירות המפות Mapbox. יש גם דיון על אסטרטגיה של mobile-first מול web-first, והצגה של פרויקט שכתב את אפליקציית פייסבוק ב-HTML5. בסוף מוזכרים שינויים צפויים ב-Django 1.5, ב-CoffeeScript 2 וב-ES6, וכנסים כמו Reversim Summit ו-DevCon.",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "הפרק הוא השני בסדרת Bumpers, ובו המשתתפים מציגים כל אחד נושאים שמצא לאחרונה, בזמן של כדקה לכל נושא."
+  },
+  {
+   "sec": 238,
+   "point": "אחד האורחים מסביר ש-Flask מתאים לאפליקציה קטנה ומהירה, ואילו Tornado מתאים יותר לבקשות מקבילות ולזמן אמת."
+  },
+  {
+   "sec": 377,
+   "point": "Python RQ הוא תור משימות קל, שמשתמש ב-Redis בלבד, בניגוד ל-Celery שהוא מורכב יותר."
+  },
+  {
+   "sec": 581,
+   "point": "ספריית spin.js מאפשרת להתאים אישית ספינר באמצעות style sheets, והיא קלה משקל ונתמכת בדפדפנים ישנים."
+  },
+  {
+   "sec": 691,
+   "point": "Google Play Services מנהל את ה-APIs של גוגל לאנדרואיד, ומשפר את תמיכת Google Maps API באפליקציות אנדרואיד."
+  },
+  {
+   "sec": 879,
+   "point": "האורח ממליץ על Mapbox כשירות מיפוי שמספק רכיבים ל-web ולמובייל, כחלופה ל-Google Maps."
+  },
+  {
+   "sec": 996,
+   "point": "אחד המשתתפים מציג את השאלה אם סטארטאפ צריך להיות mobile-first או web-first, ומסביר שאין כלל אצבע אחד."
+  },
+  {
+   "sec": 1082,
+   "point": "פרויקט Fastbook מממש חלק גדול מאפליקציית פייסבוק ב-HTML5, ותוצאתו מהירה וחלקה."
+  },
+  {
+   "sec": 1254,
+   "point": "האורח ממליץ על שני ספרים של O'Reilly בתחום ה-data analysis וה-dataviz, שנכתבו בידי כותבים מוערכים."
+  },
+  {
+   "sec": 1390,
+   "point": "רן מציג את Reversim Summit, שייערך ב-18 וב-19 בפברואר בתל אביב, עם הרצאות בנושאי תוכנה ומוצר."
+  },
+  {
+   "sec": 1606,
+   "point": "האורחים ממליצים על Emmet ו-Origami, שני תוספים ל-Sublime Text שמזרזים כתיבת HTML ועבודה עם חלונות."
+  },
+  {
+   "sec": 1746,
+   "point": "אחד האורחים מציג את CSS Ratiocinator, כלי שמזהה אילו כללי CSS באמת בשימוש בדף, ועוזר לנקות קבצי CSS."
+  },
+  {
+   "sec": 1993,
+   "point": "CoffeeScript 2 הוא כתיבה מחדש של השפה כדי לאפשר פיתוח עתידי, בלי פיצ'רים חדשים בשלב זה."
+  },
+  {
+   "sec": 2113,
+   "point": "יהודה כץ מציג ב-ES6 את הפתרונות לבעיות של ES5, כמו דליפת משתנים גלובליים."
+  }
+ ],
+ "takeaways": [
+  "Flask מתאים לאפליקציה קטנה ומהירה. Tornado מתאים לבקשות מקבילות רבות.",
+  "Python RQ הוא פתרון קל לתור משימות, שמתבסס על Redis.",
+  "ההחלטה בין mobile-first ל-web-first תלויה במקרה, ואין לה כלל אצבע אחד.",
+  "כלי עזר כמו CSS Ratiocinator עוזרים לנקות CSS לא בשימוש בפרויקט גדול."
+ ],
+ "technologies": [
+  "AMQP",
+  "Android",
+  "Backbone",
+  "CSS",
+  "Celery",
+  "CoffeeScript",
+  "D3",
+  "Django",
+  "ES6",
+  "Flask",
+  "Google Maps API",
+  "HTML5",
+  "JavaScript",
+  "Node.js",
+  "Pandas",
+  "Python",
+  "R",
+  "RabbitMQ",
+  "Redis",
+  "Resque",
+  "Ruby",
+  "Ruby on Rails",
+  "Sinatra",
+  "Tornado",
+  "Twisted",
+  "iOS",
+  "jQuery"
+ ],
+ "companies": [
+  "Capriza",
+  "Facebook",
+  "Fiverr",
+  "Google",
+  "Hacker News",
+  "Heroku",
+  "Mapbox",
+  "Muzeitrack",
+  "O'Reilly",
+  "Sencha",
+  "Social Studios",
+  "Twilio",
+  "Y Combinator"
+ ],
+ "tools_repos": [
+  "CSS Ratiocinator",
+  "Chef",
+  "Emmet",
+  "Fastbook",
+  "Google Play Services",
+  "Origami",
+  "Pandas",
+  "PhantomJS",
+  "Python RQ",
+  "Requests",
+  "Sublime Text",
+  "oauthlib",
+  "spin.js"
+ ],
+ "books": [
+  "Interactive Data Visualization for the Web",
+  "Python for Data Analysis",
+  "Why We're Pivoting From Mobile-First To Web-First"
+ ],
+ "tags": [
+  "data-visualization",
+  "developer-tools",
+  "frameworks",
+  "javascript",
+  "mobile",
+  "python",
+  "web-development"
+ ]
+}

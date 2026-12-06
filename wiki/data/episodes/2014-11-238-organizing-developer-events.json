@@ -1,0 +1,28 @@
+{
+ "id": "2014-11-238-organizing-developer-events",
+ "model": "claude-haiku-5-5",
+ "has_transcript": false,
+ "summary": "הפרק מבוסס על הערות התוכנית בלבד, ללא תמלול, והמנחים מציגים רשימת קישורים בלבד. הם מבקשים עזרה מהקהילה בתקצור הפרקים. הנושא המרכזי הוא כנס devopsdays שנערך בתל אביב ב-2014. הפרק מזכיר גם קבוצת Devops Israel בפלטפורמת Meetup.",
+ "key_points": [],
+ "takeaways": [
+  "devopsdays הוא כנס על DevOps, ונערך בתל אביב ב-2014.",
+  "לפי הפרק, היה אפשר לזכות בכרטיס חינם לכנס באמצעות ציוץ בטוויטר.",
+  "קבוצת Devops Israel פועלת בפלטפורמת Meetup."
+ ],
+ "technologies": [
+  "DevOps"
+ ],
+ "companies": [
+  "Meetup",
+  "Twitter"
+ ],
+ "tools_repos": [],
+ "books": [],
+ "tags": [
+  "community",
+  "conferences",
+  "devops",
+  "events",
+  "israel"
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "id": "2012-05-140-dart-with-ido-green",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "בפרק 140 של רברס עם פלטפורמה, המנחים רן תבורי ואורי להב משוחחים עם האורח, עידו גרין מ-Google. הנושא הוא Dart, שפה וסביבת פיתוח בקוד פתוח ש-Google השיקה באוקטובר 2011 כדי לאפשר בניית אפליקציות web מורכבות. הם דנים בחסרונות של JavaScript, בקומפילציה של Dart ל-JavaScript, ב-VM של Dart, בשימוש בשפה גם בשרת וגם בלקוח, ובשאלה אם Dart תתפשט בדפדפנים. האורח מספר גם על פרויקטים שנבנו ב-hackathon בישראל, ומציין שהשפה עדיין במצב pre-alpha.",
+ "key_points": [
+  {
+   "sec": 85,
+   "point": "Dart היא פרויקט קוד פתוח של Google, שהושק באוקטובר 2011, ומטרתו לאפשר בניית אפליקציות web מודרניות ומורכבות."
+  },
+  {
+   "sec": 128,
+   "point": "לפי האורח, ל-JavaScript חסרים יכולות בסיסיות לאפליקציות גדולות, כמו scoping, annotations ותפיסת שגיאות מוקדם."
+  },
+  {
+   "sec": 205,
+   "point": "Dart היא מערכת שלמה הכוללת שפה, כלים, ספריות, קומפיילר ל-JavaScript ו-virtual machine."
+  },
+  {
+   "sec": 478,
+   "point": "Dart כוללת שפה, editor, virtual machine וחבילה אחת שמיועדת להגביר את הפרודוקטיביות של המפתחים."
+  },
+  {
+   "sec": 501,
+   "point": "Dart מתקמפלת ל-JavaScript, כדי שתרוץ בדפדפנים שאינם תומכים בה ישירות."
+  },
+  {
+   "sec": 600,
+   "point": "הקומפיילר dart2js מייצר JavaScript שרץ בביצועים טובים בדפדפנים מודרניים."
+  },
+  {
+   "sec": 667,
+   "point": "בזכות Source Maps אפשר לדבג את קוד המקור של Dart ולא את קוד ה-JavaScript המקומפל."
+  },
+  {
+   "sec": 687,
+   "point": "Dart היא שפה מבוססת מחלקות ועצמים, עם single inheritance, interfaces, typing סטטי אופציונלי ותכנות single-threaded."
+  },
+  {
+   "sec": 1089,
+   "point": "ה-VM של Dart מפותח על ידי מי שבנה את V8, וכל יצרן דפדפן יכול לאמץ אותו, כי הפרויקט פתוח."
+  },
+  {
+   "sec": 1281,
+   "point": "סטארטאפים משתמשים כבר ב-Dart, בעיקר באפליקציות פנימיות, ונערך hackathon עולמי של Dart."
+  },
+  {
+   "sec": 1379,
+   "point": "בhackathon בישראל נבנו משחק מחשבה, אפליקציית DJ בדפדפן וספריית תלת-מימד ב-Dart."
+  },
+  {
+   "sec": 1524,
+   "point": "Dart רצה גם בלקוח, עם Dart HTML, וגם בשרת, עם Dart IO, ואפשר להשתמש באותה שפה בשני הצדדים."
+  },
+  {
+   "sec": 1571,
+   "point": "שפה משותפת ללקוח ולשרת מעלה שאלות, והמנחים והאורח מסכימים שאין תשובה חד-משמעית לכך."
+  }
+ ],
+ "takeaways": [
+  "Dart נועדה לפתור בעיות של פיתוח אפליקציות web גדולות, שקשה לבנות ב-JavaScript.",
+  "Dart מורכבת מכמה חלקים: שפה, כלים, VM וקומפיילר ל-JavaScript.",
+  "Dart עדיין במצב pre-alpha, ולכן מפתחים צריכים לצפות לבאגים ולשינויים.",
+  "Dart יכולה לרוץ גם בשרת וגם בלקוח, אך מתחם התמיכה בדפדפנים ובמובייל עדיין מוגבל."
+ ],
+ "technologies": [
+  "CSS",
+  "CoffeeScript",
+  "DOM",
+  "Dart",
+  "ECMAScript 6",
+  "HTML5",
+  "Java",
+  "JavaScript",
+  "Less",
+  "Node.js",
+  "Sass",
+  "Source Maps",
+  "V8"
+ ],
+ "companies": [
+  "Apple",
+  "Facebook",
+  "Google",
+  "Google App Engine",
+  "Heroku",
+  "LinkedIn",
+  "Mozilla"
+ ],
+ "tools_repos": [
+  "Chrome DevTools",
+  "Dart Editor",
+  "Dart VM",
+  "Firebug",
+  "JSFiddle",
+  "Novim",
+  "dart2js"
+ ],
+ "books": [],
+ "tags": [
+  "client-server",
+  "dart",
+  "google",
+  "javascript",
+  "open-source",
+  "programming-language",
+  "web"
+ ]
+}

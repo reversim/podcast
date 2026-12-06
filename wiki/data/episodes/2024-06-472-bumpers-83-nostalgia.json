@@ -1,0 +1,139 @@
+{
+ "id": "2024-06-472-bumpers-83-nostalgia",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "זהו פרק נוסטלגיה של סדרת Bumpers, שבו המנחים עוברים על כלים, ספרים ורעיונות מפרקים ישנים ובודקים מה תפס ומה לא. הם מדברים על טרמינלים ו-shells, על כלי AI לכתיבת קוד, על Infrastructure as Code ועל Terraform מול Pulumi. בחלק השני הם בוחנים שפות, frameworks, מסדי נתונים וטכנולוגיות שתפסו או נשכחו, כמו Postgres, Scala, Microservices ו-Kubernetes.",
+ "key_points": [
+  {
+   "sec": 145,
+   "point": "ראן מתקין iTerm ו-zsh כדבר ראשון בכל Mac חדש, ומעדיף את הפיצ'רים הבסיסיים של הטרמינל."
+  },
+  {
+   "sec": 327,
+   "point": "דותן עבר ל-fish shell וכתב בו את רוב ההגדרות במקום ב-Oh My Zsh, בגלל איטיות וטקס הקונפיגורציה."
+  },
+  {
+   "sec": 387,
+   "point": "ראן משתמש ב-Copilot הרבה, ומרגיש שהוא לומד ממנו דרכים חדשות לכתוב קוד ותיעוד."
+  },
+  {
+   "sec": 484,
+   "point": "דותן מזהיר שקוד שנוצר על ידי AI עלול להכיל באגים עדינים, ולכן הוא מבקש מ-ChatGPT לשפר קוד שכתב בעצמו."
+  },
+  {
+   "sec": 542,
+   "point": "אלון ממליץ להשתמש ב-Copilot לכתיבת טסטים, וב-ChatGPT לכתיבת קוד בסיסי לאלגוריתמים."
+  },
+  {
+   "sec": 580,
+   "point": "אחד המנחים מספר שבשיחה של כשעתיים עם ChatGPT נוצר קוד עובד לאלגוריתם מורכב, שחסך שבועות של מחקר."
+  },
+  {
+   "sec": 636,
+   "point": "ראן מתאר איטרציות מול Copilot, כמו שינוי תיעוד או חתימת פונקציה, כדי לקבל השלמה טובה יותר. הוא מזהיר מהזיות, במיוחד בשפות לא מוקלדות."
+  },
+  {
+   "sec": 715,
+   "point": "ראן ממליץ על jq ככלי שורת פקודה לניתוח JSON, והוא מתקין אותו מוקדם בכל מחשב."
+  },
+  {
+   "sec": 757,
+   "point": "ראן ממליץ על The Google SRE Book, בעיקר בגלל המושגים כמו תקציב שגיאות והגדרת Uptime."
+  },
+  {
+   "sec": 853,
+   "point": "ראן מעדיף את Pulumi על Terraform, כי Pulumi נכתב בשפת תכנות אמיתית כמו Python או Go, בלי שפה דקלרטיבית חדשה."
+  },
+  {
+   "sec": 986,
+   "point": "דותן שונא את Terraform, כי אי אפשר לבדוק אותו בקלות ורק בפרודקשן רואים אם משהו נשבר."
+  },
+  {
+   "sec": 1077,
+   "point": "דותן טוען שב-Pulumi הקומפיילר של Go תופס משתנים שלא בשימוש, ואילו ב-Terraform שגיאות כאלה עוברות בשקט."
+  },
+  {
+   "sec": 1107,
+   "point": "אורי מסביר שהגישה הדקלרטיבית של כלים כמו Ansible ו-Chef נתפסה כחיובית, כי אין בה לוגיקה ולכן אין באגים, אבל זה לא תמיד נכון."
+  },
+  {
+   "sec": 1471,
+   "point": "ראן מציג את הקיצור שמפעיל VS Code בדפדפן בתוך GitHub, ואומר שהוא שימושי לקריאת קוד ולחיפוש בין פונקציות."
+  },
+  {
+   "sec": 2588,
+   "point": "דותן טוען ש-Microservices הובטחו יותר מדי, ושלעיתים מספיק כמה שירותים פשוטים, בגלל שהחומרה השתפרה מהר."
+  }
+ ],
+ "takeaways": [
+  "כלי פיתוח ותשתית רבים השתפרו, וכדאי לבדוק מחדש בחירות ישנות כמו טרמינל, shell או כלי IaC.",
+  "כלי AI עוזרים בכתיבת טסטים, תיעוד וקוד בסיסי, אבל קוד שנוצר על ידם צריך בדיקה קפדנית.",
+  "שפה דקלרטיבית פחות מסוכנת מבחינת לוגיקה, אבל הבאגים שלה מתגלים מאוחר יותר.",
+  "Postgres נשאר בחירה בטוחה למסד נתונים כללי, גם כשמופיעים כלים חדשים.",
+  "שפות ו-frameworks עם קהילה גדולה קלים יותר לעבודה עם כלי AI."
+ ],
+ "technologies": [
+  ".NET",
+  "Ansible",
+  "C#",
+  "Chef",
+  "Elasticsearch",
+  "Flutter",
+  "Go",
+  "Istio",
+  "Java",
+  "Kotlin",
+  "Kubernetes",
+  "Linux",
+  "Microservices",
+  "OpenSearch",
+  "Polars",
+  "Python",
+  "React",
+  "React Native",
+  "Redis",
+  "Rust",
+  "Scala",
+  "Terraform",
+  "pgvector"
+ ],
+ "companies": [
+  "Docker",
+  "Elastic",
+  "Google",
+  "HashiCorp",
+  "Hugging Face",
+  "Microsoft",
+  "Nvidia",
+  "Twitter"
+ ],
+ "tools_repos": [
+  "Alacritty",
+  "Atom",
+  "ChatGPT",
+  "GitHub Copilot",
+  "GitHub1s",
+  "Nuclide",
+  "Oh My Zsh",
+  "Pulumi",
+  "Riverside",
+  "VS Code",
+  "Vim",
+  "Warp",
+  "fish shell",
+  "jq"
+ ],
+ "books": [
+  "The Google SRE Book"
+ ],
+ "tags": [
+  "ai-coding-assistants",
+  "databases",
+  "frontend-frameworks",
+  "infrastructure-as-code",
+  "microservices",
+  "nostalgia",
+  "terminal",
+  "tooling"
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "id": "2012-03-130-windows-8",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "בפרק זה מארח אחד המנחים את גיא בורשטיין, Developer Evangelist ב-Microsoft ישראל, ומדבר על Windows 8. הדובר מסביר את WinRT, שכבה אחידה לשירותי מערכת ההפעלה שנגישה מ-JavaScript, C++ ו-C#. השיחה עוסקת גם בממשק Metro, בחוזים (contracts) בין אפליקציות, בשירותי הענן של Microsoft ובשאלה האם מפתחי web ומפתחי native צריכים לבחור טכנולוגיה שונה. בסוף נדונים עדכוני הדפדפן, תוכנית האצה למפתחים ישראלים והמועד הצפוי לשחרור.",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "האורח מציג את תפקיד ה-developer evangelist ב-Microsoft ישראל, והפרק עוסק ב-Windows 8 בגרסת Developer Preview ו-Consumer Preview."
+  },
+  {
+   "sec": 402,
+   "point": "WinRT הוא שכבה אחת שחושפת את שירותי מערכת ההפעלה בצורה זהה ל-JavaScript, C++ ו-C#."
+  },
+  {
+   "sec": 505,
+   "point": "Windows 8 נועד לרוץ על מחשבים וטאבלטים, והמטרה היא מערכת הפעלה אחת לכל המכשירים."
+  },
+  {
+   "sec": 614,
+   "point": "ב-Windows 8 יש שני סוגי ממשק: שולחן העבודה הרגיל וממשק Metro שמיועד ל-touch."
+  },
+  {
+   "sec": 642,
+   "point": "אפליקציה שנכתבה ב-HTML5 ו-JavaScript היא אפליקציה native ב-Windows 8, ולא ניתן להבדיל אותה מאפליקציה ב-XAML מבחינת ביצועים."
+  },
+  {
+   "sec": 769,
+   "point": "הכלל המוצע: אם האפליקציה צריכה DirectX כדאי לבחור C++, ואחרת אפשר לבחור HTML5 ו-JavaScript לפי הניסיון של הצוות."
+  },
+  {
+   "sec": 894,
+   "point": "אפשר לכתוב רכיב בשפה אחת ולצרוך אותו מכל שפה אחרת, כמו רכיב פרסום שמותקן דרך מנהל חבילות."
+  },
+  {
+   "sec": 1013,
+   "point": "מבחינת היכולות אין הבדל בין השפות, פרט ל-DirectX, ולכן הבחירה תלויה במיומנות הצוות."
+  },
+  {
+   "sec": 1061,
+   "point": "Windows 8 מאפשר להמשיך תהליך בין מכשירים דרך השירות roaming to the cloud, וכן לשמור קבצים ב-SkyDrive."
+  },
+  {
+   "sec": 1260,
+   "point": "חוזים (contracts) מאפשרים לאפליקציות לתקשר עם מערכת ההפעלה ועם אפליקציות אחרות, למשל לשיתוף תוכן או לחיפוש."
+  },
+  {
+   "sec": 1446,
+   "point": "נכון לעכשיו Windows Phone נשאר נפרד, ולכן הפרק מדבר בעיקר על טאבלטים ו-desktop."
+  },
+  {
+   "sec": 1533,
+   "point": "Metro הוא ממשק עם מעט צבעים וטיפוגרפיה בולטת, והוא נולד מאותו עיצוב של Windows Phone."
+  },
+  {
+   "sec": 1595,
+   "point": "מפתח צריך להחליט אם לתת חוויה ייחודית לכל פלטפורמה או חוויה אחידה בין פלטפורמות."
+  },
+  {
+   "sec": 2031,
+   "point": "תוכנית האצה למפתחים ישראלים מתחילה, וחלק מהיזמים ילוו ממעבדת הסרטיפיקציה לפני פתיחת החנות."
+  }
+ ],
+ "takeaways": [
+  "WinRT נותן ממשק אחיד לשירותי Windows 8, בלי קשר לשפת התכנות.",
+  "בחירת השפה תלויה בצורך בגרפיקה מתקדמת כמו DirectX ובניסיון הצוות.",
+  "Windows 8 מאפשר לשתף נתונים בין אפליקציות דרך חוזים, ולשמור מצב בענן.",
+  "מפתחים צריכים להחליט אם הם רוצים חוויה ייחודית לכל פלטפורמה או חוויה אחידה."
+ ],
+ "technologies": [
+  ".NET",
+  "C#",
+  "C++",
+  "COM",
+  "Canvas",
+  "DirectX",
+  "HTML5",
+  "JavaScript",
+  "SVG",
+  "WebSockets",
+  "Win32 API",
+  "WinRT",
+  "XAML",
+  "media queries"
+ ],
+ "companies": [
+  "Dropbox",
+  "Facebook",
+  "Flickr",
+  "Google",
+  "Microsoft",
+  "Picasa",
+  "Twitter"
+ ],
+ "tools_repos": [
+  "Internet Explorer 10",
+  "Puzzle Touch",
+  "SkyDrive SDK",
+  "Windows 8 Consumer Preview"
+ ],
+ "books": [],
+ "tags": [
+  "developer-platform",
+  "html5",
+  "javascript",
+  "metro",
+  "microsoft",
+  "mobile-and-tablet",
+  "windows-8",
+  "winrt"
+ ]
+}

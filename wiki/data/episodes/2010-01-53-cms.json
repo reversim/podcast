@@ -1,0 +1,36 @@
+{
+ "id": "2010-01-53-cms",
+ "model": "claude-haiku-5-5",
+ "has_transcript": false,
+ "summary": "האורחים ארז וולף מהבלוג we-cms וליאור קיסוס מחברת Linnovate התארחו לשיחה על מערכות ניהול תוכן (CMS). ארז סקר את תולדות ה-CMS ואת השחקנים המובילים בשוק. הם דיברו על בחירת כלי מתאים, על הגלגול של Mambo ל-Joomla, ועל היתרונות והחסרונות של Drupal. ליאור סיפר על קהילת Drupal בישראל. הסיכום מבוסס על תיאור התכנית בלבד, כי אין תמלול.",
+ "key_points": [],
+ "takeaways": [
+  "לכל מערכת CMS יש יתרונות וחסרונות, והבחירה תלויה בצורך.",
+  "WordPress, Joomla ו-Drupal הם השחקנים המובילים.",
+  "קוד פתוח הוא לא בהכרח חינם.",
+  "ליאור סיפר על קהילת Drupal בישראל."
+ ],
+ "technologies": [
+  "PHP"
+ ],
+ "companies": [
+  "Linnovate"
+ ],
+ "tools_repos": [
+  "Drupal",
+  "Joomla",
+  "Mambo",
+  "PHP-Nuke",
+  "WordPress",
+  "phpBB"
+ ],
+ "books": [],
+ "tags": [
+  "cms",
+  "drupal",
+  "joomla",
+  "open-source",
+  "php",
+  "wordpress"
+ ]
+}

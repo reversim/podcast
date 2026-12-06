@@ -1,0 +1,50 @@
+{
+ "id": "2020-08-394-rancher-with-lior-kesos",
+ "model": "claude-haiku-5-5",
+ "has_transcript": false,
+ "summary": "הפרק מבוסס על תקציר התוכנית בלבד, כי אין לו תמלול. אורי ורן מארחים שוב את ליאור קיסוס, ה-CTO של חברת Linnovate. האורח מספר על המעבר של החברה מפרויקטים של Open Source ו-Drupal אל מערכות ענן ו-Kubernetes. הוא מתאר את הפרויקט mean.io ואת הלקחים ממנו, וגם את הקשר של החברה למגזר הביטחוני. הפרק עוסק גם ב-Rancher ובמערכת Stacksight.",
+ "key_points": [],
+ "takeaways": [
+  "ניהול פרויקט Open Source הוא עבודה מלאה, וקשה לעשות אותו לצד עבודה אחרת.",
+  "בחירה במחסנית טכנולוגית כמו MEAN עלולה ליצור מערכת איטית ולא מתאימה לייצור.",
+  "ארכיטקטורה פתוחה וסטנדרטים כמו Kubernetes ו-OpenStack חשובים גם במגזר הביטחוני.",
+  "חברת שירותים יכולה לבנות מוצר משלה כשהיא מזהה צורך בשוק."
+ ],
+ "technologies": [
+  "Angular",
+  "Docker",
+  "Elasticsearch",
+  "GraphQL",
+  "Kubernetes",
+  "Linux",
+  "Meteor",
+  "MongoDB",
+  "Node.js",
+  "OpenStack"
+ ],
+ "companies": [
+  "Automattic",
+  "Canonical",
+  "Google",
+  "Israel Hayom",
+  "Linnovate"
+ ],
+ "tools_repos": [
+  "Drupal",
+  "Ionic",
+  "Rancher",
+  "Stacksight",
+  "WordPress",
+  "mean.io"
+ ],
+ "books": [],
+ "tags": [
+  "cloud-native",
+  "defense",
+  "devops",
+  "kubernetes",
+  "open-source",
+  "rancher",
+  "startups"
+ ]
+}

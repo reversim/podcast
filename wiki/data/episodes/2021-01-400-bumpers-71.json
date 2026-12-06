@@ -1,0 +1,133 @@
+{
+ "id": "2021-01-400-bumpers-71",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "פרק 400 הוא פרק מסדרת Bumpers, שבה המנחים מספרים על דברים שקראו, עשו או ראו בחודש האחרון. הנושאים כוללים מיפוי בין שמות טכנולוגיות פנימיות של Google ו-Facebook לשמות החיצוניים, את מודל DALL-E של OpenAI, והמרת שאילתות SQL Server ל-Aurora של AWS. בהמשך הם מדברים על LLVM, על שפת התכנות בעברית חווה סקריפט, ועל כלים רבים שנכתבו ב-Rust. הפרק כולל גם המלצות על קורס, על ספר ועל סרטונים משעשעים.",
+ "key_points": [
+  {
+   "sec": 39,
+   "point": "המנחים מציגים מאגר GitHub שממפה טכנולוגיות פנימיות של Google לשמות החיצוניים שלהן, למשל Borg ל-Kubernetes."
+  },
+  {
+   "sec": 93,
+   "point": "יש מיפוי דומה עבור טכנולוגיות פנימיות של Facebook, למשל Buck ו-Configerator."
+  },
+  {
+   "sec": 204,
+   "point": "Hive פותח ב-Facebook, והגרסה החיצונית שלו שונה מהגרסה הפנימית."
+  },
+  {
+   "sec": 280,
+   "point": "OpenAI פרסמה בלוג מחקר בשם DALL-E, שיוצר תמונות לפי תיאור טקסטואלי."
+  },
+  {
+   "sec": 410,
+   "point": "המחקר מציין שהתוצאות אינן מושלמות, ושינוי קל בתיאור יכול לשנות את התמונה."
+  },
+  {
+   "sec": 534,
+   "point": "המנחים רואים שימושים אפשריים ל-DALL-E, למשל יצירת mock-ים, ספרי ילדים ותמונות לפי דרישה."
+  },
+  {
+   "sec": 599,
+   "point": "מאזין המליץ על קורס Coursera בשם Agile Analytics, שמיועד לאנשי מוצר ומסביר מה עושה Data Scientist."
+  },
+  {
+   "sec": 631,
+   "point": "המנחים מסכמים את הספר The Effective Manager, ואת ארבעת השלבים לתת משוב."
+  },
+  {
+   "sec": 766,
+   "point": "AWS הציגה Babelfish, שמתרגם את שאילתות T-SQL ל-Aurora, אך ייתכנו בעיות ביצועים ותאימות."
+  },
+  {
+   "sec": 885,
+   "point": "המנחים ממליצים על מדריך LLVM ליוצרי שפות תכנות, כי LLVM הוא מנוע חזק לבניית שפות."
+  },
+  {
+   "sec": 1047,
+   "point": "המנחים מציגים את חווה סקריפט, שפת תסריט בעברית שמתורגמת ל-JavaScript."
+  },
+  {
+   "sec": 1286,
+   "point": "המנחים מציגים את horse, גרסה ב-Rust של הכלי howdoi, שמביא דוגמאות קוד מ-Stack Overflow אל הטרמינל."
+  },
+  {
+   "sec": 1553,
+   "point": "המנחים מתארים את syntect-server של Sourcegraph, שמבוסס על syntect, ספרייה ב-Rust לצביעת קוד."
+  },
+  {
+   "sec": 1696,
+   "point": "המנחים מציגים את Depix, כלי שמנסה לשחזר טקסט שהוסתר בפיקסלים."
+  }
+ ],
+ "takeaways": [
+  "מיפוי של טכנולוגיות פנימיות למקבילות חיצוניות יכול לעזור למי שעבד בחברות גדולות.",
+  "DALL-E יוצר תמונה מתוך משפט, אבל התוצאה משתנה כשמשנים את התיאור.",
+  "כלי המרה של SQL בין מנועים שונים עלול להיתקל בבעיות ביצועים ותאימות.",
+  "LLVM הוא בסיס מתאים לבניית שפות תכנות, ו-Rust מופיעה בהרבה כלים חדשים."
+ ],
+ "technologies": [
+  "BigQuery",
+  "DALL-E",
+  "GPT-3",
+  "Go",
+  "Hive",
+  "JavaScript",
+  "Kubernetes",
+  "LLVM",
+  "Markdown",
+  "PostgreSQL",
+  "Protocol Buffers",
+  "Rust",
+  "T-SQL",
+  "TensorFlow",
+  "gRPC"
+ ],
+ "companies": [
+  "AWS",
+  "Apple",
+  "Chrome",
+  "Coursera",
+  "Facebook",
+  "Goldman Sachs",
+  "Google",
+  "Microsoft",
+  "Mozilla",
+  "OpenAI",
+  "Sourcegraph",
+  "Stack Overflow",
+  "Telegram"
+ ],
+ "tools_repos": [
+  "Babelfish",
+  "Dear ImGui",
+  "Depix",
+  "Freqtrade",
+  "Hugo",
+  "ImHex",
+  "Jekyll",
+  "PhotoPrism",
+  "Redoc",
+  "Selenium",
+  "Zola",
+  "amp-rs",
+  "horse",
+  "howdoi",
+  "mdcat",
+  "syntect",
+  "tabfs"
+ ],
+ "books": [
+  "The Effective Manager"
+ ],
+ "tags": [
+  "ai",
+  "databases",
+  "developer-tools",
+  "llvm",
+  "open-source",
+  "rust",
+  "tech-news"
+ ]
+}

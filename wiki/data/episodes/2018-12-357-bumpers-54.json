@@ -1,0 +1,136 @@
+{
+ "id": "2018-12-357-bumpers-54",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "בפרק 357, שהוא באמפרס מספר 54, המנחים רן, אלון ודותן סוקרים טכנולוגיות ומאמרים מהזמן האחרון. הנושאים המרכזיים הם מוצרי ענן חדשים מ-AWS re:Invent, פרוטוקולי הרשת HTTP/3 ו-gRPC-Web, והקמת GraphQL Foundation. בפרק גם מוזכרים חבילת event-stream ב-npm שהכילה קוד זדוני, ותוכנה פנימית של Facebook שמתקנת באגים אוטומטית. בסוף יש המלצות לכלים, לספריות ולקריאה קלה.",
+ "key_points": [
+  {
+   "sec": 123,
+   "point": "CNCF Landscape הוא עמוד ויזואלי שממפה את טכנולוגיות ה-Cloud Native והחברות שפועלות בתחום, וניתן למיין אותו לפי פופולריות."
+  },
+  {
+   "sec": 220,
+   "point": "CNAB (Cloud-Native Application Bundle) הוא יוזמה לפורמט אחיד לתיאור שירותי Cloud Native, שלא תלוי בתשתית."
+  },
+  {
+   "sec": 453,
+   "point": "Open MCT הוא framework בקוד פתוח מ-NASA לבניית תחנת שליטה מהקרקע לחלליות ולוויינים, ו-Amazon הכריזה על Ground Station כשירות מנוהל."
+  },
+  {
+   "sec": 600,
+   "point": "gRPC-Web מאפשר ל-gRPC לעבוד בדפדפן דרך proxy של Envoy, והוא אלטרנטיבה ל-REST או ל-GraphQL."
+  },
+  {
+   "sec": 669,
+   "point": "Getafix הוא כלי של Facebook שלומד מ-commits קודמים ומתקן באגים מסוגים מוכרים, והתוצאה היא pull request שנבדק על ידי אדם."
+  },
+  {
+   "sec": 841,
+   "point": "Amazon Corretto יספק תמיכה ארוכת טווח (LTS) ל-OpenJDK, אחרי שהחברה Oracle הודיעה שלא תספק אותה."
+  },
+  {
+   "sec": 891,
+   "point": "HTTP/3 מבוסס על QUIC, שהתחיל אצל Google, ועובד על UDP במקום TCP, וכולל שיפור בעלות של SSL."
+  },
+  {
+   "sec": 1035,
+   "point": "GraphQL הועבר מ-Facebook ל-GraphQL Foundation, שהוא חלק מה-Linux Foundation, כדי שהטכנולוגיה תהיה ניטרלית יותר."
+  },
+  {
+   "sec": 1200,
+   "point": "AWS Firecracker הוא טכנולוגיה בין container למכונה וירטואלית, שכתובה ב-Rust ומבוססת על KVM, ומשמשת את Lambda ו-Fargate."
+  },
+  {
+   "sec": 1340,
+   "point": "החבילה event-stream ב-Node.js נמצאה עם קוד זדוני, ששהה בה כשלושה חודשים בלי שמישהו שם לב, והעניין עורר דיון על אחריות בקוד פתוח."
+  },
+  {
+   "sec": 1938,
+   "point": "AWS Outposts מאפשר להריץ תשתית של Amazon בתוך data center של הלקוח, בשלב ראשוני עם EC2 ו-S3."
+  },
+  {
+   "sec": 2021,
+   "point": "API Gateway של Amazon תומך כעת ב-WebSockets, ולכן אפשר לכתוב פונקציות Lambda שמדברות עם WebSockets."
+  },
+  {
+   "sec": 2384,
+   "point": "Cloudflare Workers רצים על ה-edge, כתובים ב-V8, ולפי החברה יש להם cold start של עשרות מילישניות ועלות נמוכה."
+  },
+  {
+   "sec": 3636,
+   "point": "המנחים מתארים את ההפרדה בין data scientists למהנדסים, ומציעים שה-data scientist יקבל כלים שיאפשרו לו לעבוד בעצמו, בלי שמהנדסים יכתבו ETL עבורו."
+  }
+ ],
+ "takeaways": [
+  "בתחום ה-Cloud Native יש הרבה טכנולוגיות, ו-CNCF Landscape עוזר להבין את הקטגוריות ואת השחקנים.",
+  "HTTP/3 וגרסת gRPC-Web חדשה מראים שינוי בדרך שבה פרוטוקולי רשת עובדים ב-web.",
+  "קוד זדוני בחבילה פופולרית נשאר בלי זיהוי זמן רב, ולכן קוד פתוח לא מבטיח אבטחה לבד.",
+  "שירותי Serverless כמו Lambda מתקדמים, ובהם זמן cold start וזיכרון הם נושאים מרכזיים."
+ ],
+ "technologies": [
+  "Docker",
+  "Go",
+  "GraphQL",
+  "HTTP/3",
+  "Java",
+  "JavaScript",
+  "KVM",
+  "Kubernetes",
+  "Lambda",
+  "Node.js",
+  "OpenJDK",
+  "QUIC",
+  "React",
+  "Rust",
+  "TypeScript",
+  "UDP",
+  "Vue",
+  "WebSockets",
+  "gRPC"
+ ],
+ "companies": [
+  "AWS",
+  "Amazon",
+  "Bitnami",
+  "Cloudflare",
+  "Deis",
+  "Embark Studios",
+  "Facebook",
+  "Google",
+  "HashiCorp",
+  "Lemonade",
+  "Linux Foundation",
+  "Microsoft",
+  "NASA",
+  "Netflix",
+  "Oracle"
+ ],
+ "tools_repos": [
+  "AWS Firecracker",
+  "AWS Lambda Power Tuning",
+  "Alacritty",
+  "CNCF Landscape",
+  "Dashbird",
+  "DevHub",
+  "Envoy",
+  "Getafix",
+  "Lighthouse",
+  "NES.css",
+  "Open MCT",
+  "ProcDump for Linux",
+  "dive"
+ ],
+ "books": [
+  "Open source is not about you"
+ ],
+ "tags": [
+  "cloud native",
+  "devops",
+  "javascript",
+  "networking",
+  "open source",
+  "rust",
+  "security",
+  "serverless"
+ ]
+}

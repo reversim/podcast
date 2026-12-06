@@ -1,0 +1,117 @@
+{
+ "id": "2012-04-132-sasson",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "הפרק מתארח במשרדי Linnovate בפרדס חנה, חברה ישראלית שעושה אתרי דרופל, ועוסק בעיקר בערכת העיצוב Sasson. האורחים מספרים על לקוחות החברה, כמו ישראל היום ו-under.me, ועל הבחירה של ממשלת ישראל בדרופל לאתר gov.il. הם מסבירים ש-Sasson היא ערכת base theme לדרופל שמשתמשת ב-Sass ו-Compass ותומכת ב-responsive design וב-RTL. בסוף הפרק הם מדברים על המודל העסקי של החברה, שמבוסס על שירותים וקוד פתוח.",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "הפרק מתארח במשרדי Linnovate, שעושה אתרי דרופל, ועוסק בערכת העיצוב Sasson."
+  },
+  {
+   "sec": 292,
+   "point": "האורחים מסבירים שהחברה נותנת שירות מקצה לקצה: אפיון, עיצוב, פיתוח, hosting, תמיכה ובדיקות ביצועים ואבטחה."
+  },
+  {
+   "sec": 363,
+   "point": "האורחים מספרים שדרופל התחילה כמערכת פורומים פשוטה, והפכה למערכת רחבה עם מודולים למסחר ולשירותי web."
+  },
+  {
+   "sec": 545,
+   "point": "ממשלת ישראל בחרה בדרופל כתשתית לאתר gov.il הבא, במקום מערכות כמו SharePoint."
+  },
+  {
+   "sec": 918,
+   "point": "Sasson היא ערכת base theme לדרופל, שנולדה מהצרכים של החברה, ושמה נובע מ-Sass."
+  },
+  {
+   "sec": 1074,
+   "point": "האורחים מסבירים את ההבדל בין Sass ו-LESS, ואת הספרייה Compass שמספקת mixins ופונקציות מוכנים."
+  },
+  {
+   "sec": 1411,
+   "point": "לפי דיווח האורחים, כמה מאות אתרים כבר משתמשים ב-Sasson, מחודשיים מאז השחרור הרשמי."
+  },
+  {
+   "sec": 1455,
+   "point": "האורחים מסבירים ש-responsive design הוא התאמה של האתר לרוחב המסך, ושזה הפתרון הזול ביותר לנוכחות במובייל."
+  },
+  {
+   "sec": 1769,
+   "point": "Sasson משתמשת במערכת הגריד 960 עם רוחבים באחוזים, כך שהתוכן מתאים למסכים קטנים."
+  },
+  {
+   "sec": 1898,
+   "point": "Sasson תומכת ב-RTL, והמעבר בין עברית לאנגלית נעשה בשורת קוד אחת לפי הגדרות התבנית."
+  },
+  {
+   "sec": 2477,
+   "point": "החברה מרוויחה משירותים ולא מהקניין הרוחני, והקוד של המוצר שלה, OpenIdeaL, הוא קוד פתוח."
+  },
+  {
+   "sec": 2619,
+   "point": "האורחים מזכירים מוצרים מבוססי דרופל, כמו OpenPublic ו-OpenPublish, ופלטפורמות כמו Pantheon ו-Acquia."
+  },
+  {
+   "sec": 2718,
+   "point": "האורחים מסבירים שלדרופל יש פתרונות real-time רק באמצעות מודולים חיצוניים או שילוב עם מערכות אחרות."
+  }
+ ],
+ "takeaways": [
+  "Sasson היא ערכת עיצוב לדרופל שמשתמשת ב-Sass ו-Compass כדי להפחית חזרות בקוד CSS.",
+  "ערכת העיצוב תומכת ב-responsive design ובכיווניות RTL, ולכן מתאימה לאתרים בעברית.",
+  "דרופל משמשת גם לאתרי ממשל ולאתרי מסחר אלקטרוני, ולא רק לבלוגים ולפורומים.",
+  "החברה מרוויחה משירותים, ומפתחת מוצרים שהקוד שלהם פתוח."
+ ],
+ "technologies": [
+  "CSS",
+  "Compass",
+  "Drupal",
+  "HTML5",
+  "JavaScript",
+  "LESS",
+  "Node.js",
+  "PHP",
+  "PhoneGap",
+  "Ruby",
+  "Sass"
+ ],
+ "companies": [
+  "Acquia",
+  "Israel Hayom",
+  "Linnovate",
+  "Linode",
+  "Microsoft",
+  "Pantheon",
+  "SharePoint",
+  "Twitter",
+  "Vignette",
+  "WebEnabled",
+  "under.me"
+ ],
+ "tools_repos": [
+  "960 Grid System",
+  "Bidi",
+  "Bootstrap",
+  "Chrome Frame",
+  "Compass",
+  "Drupal Commons",
+  "DrupalCommerce",
+  "HTML5 Boilerplate",
+  "Open Atrium",
+  "OpenIdeaL",
+  "OpenPublic",
+  "OpenPublish",
+  "Sasson"
+ ],
+ "books": [],
+ "tags": [
+  "css",
+  "drupal",
+  "open-source",
+  "responsive-design",
+  "rtl",
+  "sass",
+  "theming"
+ ]
+}

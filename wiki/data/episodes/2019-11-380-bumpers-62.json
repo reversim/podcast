@@ -1,0 +1,138 @@
+{
+ "id": "2019-11-380-bumpers-62",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "פרק באמפרס, סדרת קצרצרים שבה המנחים סוקרים בלוגים, כלים ודברים מעניינים מהאינטרנט. נושאים עיקריים הם תקן השאילתות GQL לגרף, אחריות משפטית על לוגים ועל מידע על משתמשים, והשוואה בין מסדי נתונים כמו PostgreSQL ו-MongoDB. בהמשך מוצגים כלים בשורת הפקודה, Dapr של Microsoft, גרסה חדשה של TypeScript, ומשחק של Twilio ללימוד תכנות. הפרק כולל גם מקורות הומור וכמה הערות על הערכת זמנים.",
+ "key_points": [
+  {
+   "sec": 21,
+   "point": "המנחים פותחים את הפרק עם סקירה של דברים מעניינים מהזמן האחרון, בסדרת הבאמפרס."
+  },
+  {
+   "sec": 64,
+   "point": "GQL הוא תקן שאילתות טקסטואלי לגרף מסדי נתונים, שנמצא בתהליך קבלה ל-ANSI, והוא שונה מ-GraphQL."
+  },
+  {
+   "sec": 166,
+   "point": "גרסה 10.0 של תוכנת הרכב של Tesla נראית כמו עדכון של מערכת הפעלה לטלפון, עם דגש על בידור."
+  },
+  {
+   "sec": 268,
+   "point": "ספריית chart.xkcd מציירת גרפים בסגנון הקריקטורות של xkcd, והם רצים בדפדפן."
+  },
+  {
+   "sec": 342,
+   "point": "The Art of Command Line מציג טיפים שימושיים ל-bash, כמו Alt+B ו-Alt+F למעבר בין מילים בשורת הפקודה."
+  },
+  {
+   "sec": 425,
+   "point": "לוגים ומידע על משתמשים הופכים מנכס לאחריות משפטית, בגלל רגולציה, ולכן כדאי לצמצם אותם, לצבור ולעשות אנונימיזציה."
+  },
+  {
+   "sec": 763,
+   "point": "פודקאסט Stack Overflow חוזר אחרי תקופה של שקט, והמנחים ממליצים עליו."
+  },
+  {
+   "sec": 1201,
+   "point": "הדילמה בין מסד נתונים מונוליטי לבין מסדי נתונים רבים דומה לדילמה בין מונוליט לבין microservices, ואין תשובה אחת נכונה."
+  },
+  {
+   "sec": 1280,
+   "point": "מסד נתונים יחסי הוא ברירת המחדל בפרויקט חדש, כי יש לו קהילה גדולה ופתרונות מוכרים."
+  },
+  {
+   "sec": 1349,
+   "point": "PostgreSQL 12 יצא, עם שיפורי ביצועים משמעותיים."
+  },
+  {
+   "sec": 1396,
+   "point": "Dapr הוא פרויקט קוד פתוח של Microsoft לבניית microservices על Kubernetes, והוא עדיין לא מיועד לייצור."
+  },
+  {
+   "sec": 1495,
+   "point": "TwilioQuest הוא משחק שמלמד תכנות ואת השימוש ב-API של Twilio."
+  },
+  {
+   "sec": 1577,
+   "point": "TypeScript 3.7 כולל null coalescing ו-optional chaining, והגרסה הסופית צפויה בשבוע או שבועיים."
+  }
+ ],
+ "takeaways": [
+  "GQL הוא תקן שאילתות לגרף, ולא GraphQL, והוא עדיין בתהליך.",
+  "לוגים ומידע על משתמשים דורשים זהירות, בגלל רגולציה והסיכון של דליפה.",
+  "מסד נתונים יחסי הוא בדרך כלל נקודת התחלה טובה, כי יש לו ecosystem בריא.",
+  "כלי בשורת הפקודה ו-Dapr הם דוגמאות לכלים שמקלים על העבודה, גם אם חלקם עדיין בשלבים מוקדמים."
+ ],
+ "technologies": [
+  "Android",
+  "Angular",
+  "Bash",
+  "C",
+  "C++",
+  "GQL",
+  "Go",
+  "GraphQL",
+  "Java",
+  "JavaScript",
+  "Kubernetes",
+  "Linux",
+  "MongoDB",
+  "NoSQL",
+  "Objective-C",
+  "PostGIS",
+  "PostgreSQL",
+  "Python",
+  "React",
+  "React Native",
+  "Redis",
+  "Rust",
+  "SQL",
+  "Swift",
+  "TypeScript",
+  "XML",
+  "YAML",
+  "iOS",
+  "vi"
+ ],
+ "companies": [
+  "Astropad",
+  "Azure",
+  "Facebook",
+  "Google",
+  "Instagram",
+  "Ionic",
+  "Microsoft",
+  "Mozilla",
+  "Neo4j",
+  "Stack Overflow",
+  "Twilio",
+  "Wix"
+ ],
+ "tools_repos": [
+  "Astropad Studio",
+  "Dapr",
+  "Email Marketing Regulations",
+  "GitHub Actions",
+  "GitHub Packages",
+  "Ionic",
+  "PostGIS",
+  "React Navigation",
+  "React VR",
+  "The Art of Command Line",
+  "TwilioQuest",
+  "chart.xkcd",
+  "onefetch",
+  "sudo"
+ ],
+ "books": [],
+ "tags": [
+  "bumpers",
+  "databases",
+  "developer tools",
+  "graph",
+  "kubernetes",
+  "privacy",
+  "rust",
+  "typescript"
+ ]
+}

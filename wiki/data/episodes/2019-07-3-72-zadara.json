@@ -1,0 +1,128 @@
+{
+ "id": "2019-07-3-72-zadara",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "בפרק 372 מארח הפודקאסט את יאיר הרשקו, אחד ממייסדי Zadara. החברה נוסדה ב-2011 ומציעה אחסון כשירות, גם בענן הציבורי וגם בתוך מרכזי הנתונים של הלקוח. בשיחה נדונים הפער בין אחסון ארגוני לענן, סוגי האחסון block, file ו-object, ומגמות כמו hybrid cloud ו-as-a-service. השיחה כוללת גם הסברים טכניים על NVMe ועל הפרדה בין לקוחות.",
+ "key_points": [
+  {
+   "sec": 121,
+   "point": "האורח מציג את עצמו, ומספר שהוא עוסק באחסון כ-20 שנה, החל מ-StoreAge ו-LSI."
+  },
+  {
+   "sec": 221,
+   "point": "החברה נוסדה ב-2011 בתאריך העברי ז' באדר א', ומשם השם Zadara."
+  },
+  {
+   "sec": 306,
+   "point": "בשנות ה-2010 היה פער גדול בין יכולות האחסון בארגונים לבין מה שהענן הציבורי הציע, בעיקר AWS."
+  },
+  {
+   "sec": 358,
+   "point": "אחסון היה אחד החסמים העיקריים למעבר ארגונים לענן, כי הם היו רגילים לביצועים ולשליטה שמערכות on-prem נותנות."
+  },
+  {
+   "sec": 474,
+   "point": "חברות רבות לא רצו לכתוב את היישומים מחדש לענן, ולכן מעבר lift and shift נשאר האתגר הגדול."
+  },
+  {
+   "sec": 605,
+   "point": "Zadara מציעה אחסון כשירות גם בתוך מרכז הנתונים של הלקוח, והלקוח משלם רק על השימוש ולא קונה ציוד."
+  },
+  {
+   "sec": 721,
+   "point": "Zadara מריצה את הענן שלה במרכזי נתונים מסוג co-location ליד ספקי הענן הגדולים, עם חיבור Direct Connect ל-AWS."
+  },
+  {
+   "sec": 830,
+   "point": "אותה מערכת אחסון יכולה להיות נגישה בו-זמנית מ-AWS, מ-Google Cloud, מ-Azure ומ-on-premise."
+  },
+  {
+   "sec": 899,
+   "point": "סוגי המדיה העיקריים הם HDD, שמגיעים לקיבולת של כ-14TB, ו-SSD, עם ביצועים של תת-מילישנייה."
+  },
+  {
+   "sec": 1246,
+   "point": "ב-AWS, EBS היה block בלבד, וכל volume חובר לשרת אחד, מה שמנע שיתוף אחסון בין שרתים לפתרונות כמו SQL Server."
+  },
+  {
+   "sec": 1403,
+   "point": "הפער של הענן ההיברידי הוא בערך חצי מילישנייה, והוא זניח לרוב העומסים שאינם רגישים ל-latency."
+  },
+  {
+   "sec": 1694,
+   "point": "מגמות האחסון הן קיבולת הולכת וגדלה, בעיקר בשביל machine learning ו-big data, ותשתיות כמו QLC."
+  },
+  {
+   "sec": 1930,
+   "point": "מגמה חזקה היא ש-כל דבר יהפוך לשירות, כדי שהארגון ישלם לפי שימוש ולא יקנה קיבולת מראש."
+  },
+  {
+   "sec": 2365,
+   "point": "Zadara משתמשת ב-erasure coding מסוג 9+3, כך שהמערכת שורדת עד שלוש נפילות של שרתים או דיסקים."
+  }
+ ],
+ "takeaways": [
+  "אחסון הוא לעתים חסם מרכזי למעבר לענן, במיוחד כשצריך ביצועים ושליטה ברמה של on-prem.",
+  "Hybrid cloud דורש לשמור את הנתונים קרוב לספק הענן, כי מהירות האור מגבילה את ה-latency.",
+  "מודל as-a-service מאפשר לשלם לפי שימוש במקום לקנות קיבולת מראש לפי תחזית.",
+  "בחירת סוג המדיה והפרוטוקול, כמו NVMe, משפיעה מאוד על הביצועים."
+ ],
+ "technologies": [
+  "3D XPoint",
+  "Block storage",
+  "Cassandra",
+  "EBS",
+  "Hadoop",
+  "Machine learning",
+  "Microsoft SQL Server",
+  "NFS",
+  "NVMe",
+  "NVMe over Fabrics",
+  "Object storage",
+  "Oracle",
+  "PCIe",
+  "QLC",
+  "RAID",
+  "S3",
+  "SMB",
+  "Storage virtualization",
+  "erasure coding"
+ ],
+ "companies": [
+  "Amazon Web Services",
+  "Cisco",
+  "Cloudera",
+  "Dell",
+  "EMC",
+  "Equinix",
+  "Google",
+  "Huawei",
+  "IBM",
+  "Intel",
+  "LSI",
+  "Micron",
+  "Microsoft Azure",
+  "NetApp",
+  "Netflix",
+  "Nvidia",
+  "Pure Storage",
+  "StoreAge",
+  "Supermicro",
+  "VMware",
+  "Zadara"
+ ],
+ "tools_repos": [
+  "Zadara Cloud on-premise",
+  "Zadara VPSA"
+ ],
+ "books": [],
+ "tags": [
+  "as-a-service",
+  "cloud",
+  "hybrid cloud",
+  "israeli startups",
+  "multi-cloud",
+  "nvme",
+  "storage"
+ ]
+}

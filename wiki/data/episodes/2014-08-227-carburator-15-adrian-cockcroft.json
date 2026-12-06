@@ -1,0 +1,37 @@
+{
+ "id": "2014-08-227-carburator-15-adrian-cockcroft",
+ "model": "claude-haiku-5-5",
+ "has_transcript": false,
+ "summary": "הפרק מבוסס על הערות התוכנית בלבד, ללא תמלול. המנחים דנים בהרצאה של הדובר בכנס IGT, על שינויים טכנולוגיים משמעותיים. ההרצאה עוסקת באימוץ הענן בארגונים, במודל אחסון חדש, ב-Docker וב-Microservices. לפי הפרק, השינויים האלה משפיעים על ניטור ועל אופן ההפצה של שירותים.",
+ "key_points": [],
+ "takeaways": [
+  "Disruption בתעשייה גורם לתהליך הכחשה ואחריו להשלמת פערים מואצת.",
+  "Docker מממש containers על ידי הפרדת processes, בלי ה-overhead של virtualization מלא.",
+  "Microservices מקלים על בדיקה, עדכון ו-deployment, אבל מסבכים דיבוג וניטור.",
+  "בעולם של שרתים דינמיים, מערכות ניטור שרתים מסורתיות פחות רלוונטיות."
+ ],
+ "technologies": [
+  "Docker",
+  "Microservices",
+  "Virtualization"
+ ],
+ "companies": [
+  "Dropbox",
+  "Netflix",
+  "Sun",
+  "eBay"
+ ],
+ "tools_repos": [
+  "Docker"
+ ],
+ "books": [],
+ "tags": [
+  "cloud",
+  "devops",
+  "disruption",
+  "docker",
+  "microservices",
+  "monitoring",
+  "storage"
+ ]
+}

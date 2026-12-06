@@ -1,0 +1,131 @@
+{
+ "id": "2011-10-112-net-with-ido-ran",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "האורח עידו רן מספר על דרכו המקצועית, מההתחלה בתוכנות משרד ו-Access ועד עבודה יומיומית עם Java ו-.NET. השיחה עוסקת ב-WPF, ובהבדל בינו לבין WinForms, ובמודל ה-assemblies של .NET שמפתור את בעיית DLL hell. המשתתפים דנים גם ב-AppDomain, ב-yield return ובגנרטורים, ובשאלה אם קל יותר לגייס מפתחי .NET בישראל. הפרק נשען על רשימת הנושאים שהמנחים הכינו מראש.",
+ "key_points": [
+  {
+   "sec": 5,
+   "point": "המנחים מציגים את הפרק, שעוסק בעיקר ב-.NET עם אורח שעובד יומיומית עם Java ו-.NET."
+  },
+  {
+   "sec": 201,
+   "point": "האורח מספר שבצבא למד תכנות ב-C++ ו-MFC, והצליח להכניס את .NET ואת WPF בגרסת Beta 2."
+  },
+  {
+   "sec": 286,
+   "point": "החברה B-Virtual מפתחת כלי למיפוי תהליכים עסקיים, עם שרת ב-Java ולקוח ב-.NET 4 עם WPF."
+  },
+  {
+   "sec": 308,
+   "point": "ClickOnce מאפשר התקנה כמעט כמו כניסה לאתר, וזה נוח מאוד בארגונים שמריצים Windows."
+  },
+  {
+   "sec": 354,
+   "point": "WPF מנצל את DirectX, ולכן אפשר ליצור אנימציות וממשקים חלקים ומהירים."
+  },
+  {
+   "sec": 406,
+   "point": "האורח ממליץ להתחיל את הלמידה מהמודל של קוד ו-markup, ולא מ-XAML שהוא החלק הדקלרטיבי."
+  },
+  {
+   "sec": 467,
+   "point": "WPF שונה מאוד מ-WinForms, ולכן צריך לשכוח את WinForms לפני שמתחילים ללמוד WPF."
+  },
+  {
+   "sec": 531,
+   "point": "לדברי האורח, WPF כבר בוגר בערך שבע או שמונה שנים, ו-Windows 8 שילב את היכולות שלו במערכת ההפעלה."
+  },
+  {
+   "sec": 696,
+   "point": "ב-Java קשה לנהל תלויות בין JAR-ים עם גרסאות שונות, והבעיה דומה ל-DLL hell של Windows."
+  },
+  {
+   "sec": 819,
+   "point": "ב-.NET assembly יכול לקבל strong name עם חתימה דיגיטלית, שמבטיחה שלא ישתנה ושהמפרסם מזוהה."
+  },
+  {
+   "sec": 964,
+   "point": "ב-.NET אפשר לטעון שתי גרסאות של אותו assembly במקביל, כך שכל חלק בתוכנה משתמש בגרסה שלו."
+  },
+  {
+   "sec": 1063,
+   "point": "AppDomain מאפשר להריץ כמה דומיינים מבודדים בתוך process אחד, עם הרשאות שונות ובעלות נמוכה יחסית."
+  },
+  {
+   "sec": 1331,
+   "point": "yield return מוסיף לשפת .NET יכולת ליצור סדרה שנבנית לפי דרישה, בלי לכתוב מחלקה ידנית לשמירת המצב."
+  },
+  {
+   "sec": 1486,
+   "point": "ההבדל בין iterator ל-generator הוא שהגנרטור יוצר את האיברים לפי דרישה, והמנחים מציינים ש-C# הולכת לכיוון פונקציונלי."
+  }
+ ],
+ "takeaways": [
+  "ב-.NET ה-assemblies והגרסאות מנוהלים מהבסיס, ולכן בעיות גרסאות נפתרות בקלות יחסית.",
+  "WPF מציע ממשק עשיר שמנצל את החומרה, אבל דורש חשיבה שונה מ-WinForms.",
+  "yield return מפשט יצירת סדרות ורשימות אינסופיות ללא קוד מצב ידני.",
+  "מפתח טוב יכול לעבור בין Java ל-.NET, וההבדלים העיקריים הם בכלים ובסביבת ההרצה."
+ ],
+ "technologies": [
+  ".NET",
+  "APL",
+  "ASM",
+  "ASP.NET",
+  "Access",
+  "C#",
+  "C++",
+  "ClickOnce",
+  "Clojure",
+  "DataTable",
+  "DirectX",
+  "Flash",
+  "Flex",
+  "Hibernate",
+  "IIS",
+  "Java",
+  "Java DB",
+  "JavaFX",
+  "Jigsaw",
+  "LINQ",
+  "Lisp",
+  "MFC",
+  "MySQL",
+  "OSGi",
+  "Python",
+  "SQL Server",
+  "Scala",
+  "WPF",
+  "WinForms",
+  "Windows",
+  "XAML"
+ ],
+ "companies": [
+  "B-Virtual",
+  "Facebook",
+  "Microsoft",
+  "Oracle",
+  "Soluto"
+ ],
+ "tools_repos": [
+  "CodePlex",
+  "Eclipse",
+  "GlassFish",
+  "Maven",
+  "NetBeans",
+  "SQL Server Express",
+  "Visual Studio"
+ ],
+ "books": [
+  "Applications = Code + Markup"
+ ],
+ "tags": [
+  "appdomain",
+  "assemblies",
+  "desktop-development",
+  "dotnet",
+  "java",
+  "wpf",
+  "yield-return"
+ ]
+}

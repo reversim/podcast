@@ -1,0 +1,141 @@
+{
+ "id": "2015-01-247-carburetor-19-devopsdays",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "זהו פרק סיכום של כנס DevOpsDays שנערך בתל אביב בנובמבר 2014. המשתתפים בפרק הם רן תבורי, אורי להב, שרון מ-GigaSpaces ואחד המשתתפים הנוספים, והם מדברים על מספר המשתתפים, על ההרכב שלהם ועל הדוברים החדשים. הם מתארים את הפורמטים החדשים, כמו ראיונות על הבמה ו-Ignites, ואת הסיפורים מהשטח, כולל החברות שהשתתפו. בסוף הפרק הם דנים בשאלה אם הכנס מתמקד יותר מדי בכלים ופחות בתרבות.",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "הפרק מסכם את כנס DevOpsDays, והמשתתפים מציגים את עצמם ואת תפקידם בארגון ובקהילה."
+  },
+  {
+   "sec": 102,
+   "point": "הכנס משך כמעט 300 משתתפים, והפעם הכנס היה בתשלום, מה שהוביל לנשירה קטנה בין יום לשני."
+  },
+  {
+   "sec": 176,
+   "point": "הכנס נערך ביומיים ביפו, ומשתתפים הגיעו מרקעים מגוונים, מסטארטאפים ועד ארגונים גדולים."
+  },
+  {
+   "sec": 216,
+   "point": "בין המשתתפים עלה חלק אנשי ה-ops, ובאירוע הקודם היו רוב המשתתפים מפתחים."
+  },
+  {
+   "sec": 321,
+   "point": "הפורמט כלל ראיונות על הבמה, והאורחים כללו אנשים מתחומי ייצור וחלל מחוץ להייטק."
+  },
+  {
+   "sec": 555,
+   "point": "ההכרזה על Reversim Summit הבא נאמרה לראשונה בפרק, ותאריך עוד לא נקבע."
+  },
+  {
+   "sec": 600,
+   "point": "ה-Hall of Shame היה מהסשנים המוצלחים ביותר, ושם משתפים באגים מביכים מהשטח."
+  },
+  {
+   "sec": 928,
+   "point": "חברות בינלאומיות כמו HP, Red Hat ו-AOL מפתחות פתרונות DevOps בישראל."
+  },
+  {
+   "sec": 1078,
+   "point": "חברות כמו Rounds משתמשות ב-Docker, Elasticsearch ו-Sensu, ומפתחות את ה-codebase שלהן ב-Python ועוברות ל-Go."
+  },
+  {
+   "sec": 1261,
+   "point": "Intel מריצה בדיקות אוטומטיות בסקייל גבוה, ומשתמשת ב-OpenStack לסימולציות."
+  },
+  {
+   "sec": 1421,
+   "point": "Outbrain מנסה להשתמש ב-Docker בכל התשתית, ונתקלת בבעיות רשת ואחסון שלא צפתה."
+  },
+  {
+   "sec": 1561,
+   "point": "Docker עבר מטכנולוגיה מתפרצת לטכנולוגיה נפוצה בזמן קצר, אבל עדיין לא הרבה משתמשים מריצים אותה בפרודקשן."
+  },
+  {
+   "sec": 1800,
+   "point": "המשתתפים טוענים שהקהילה בישראל עדיין מתמקדת בכלים יותר מאשר בתרבות ארגונית."
+  },
+  {
+   "sec": 2038,
+   "point": "רן טוען שתרבות טובה מגיעה מלמטה, ושהחלטות שמגיעות מלמעלה נוטות להפוך לבירוקרטיה."
+  }
+ ],
+ "takeaways": [
+  "כנס DevOps בישראל מושך קהל מגוון יותר, כולל אנשי ops וארגונים גדולים.",
+  "חברות ישראליות ובינלאומיות כבר משתמשות ב-DevOps בפרודקשן, לא רק בניסויים.",
+  "Docker נחשב לבשל, אך רוב החברות עדיין לא מריצות אותו בפרודקשן.",
+  "תרבות ארגונית חשובה לא פחות מכלים, והקהילה צריכה לדון בה יותר."
+ ],
+ "technologies": [
+  "Docker",
+  "Elasticsearch",
+  "Go",
+  "Hadoop",
+  "KVM",
+  "Kibana",
+  "Logstash",
+  "OpenStack",
+  "Python",
+  "Rocket",
+  "Storm"
+ ],
+ "companies": [
+  "AOL",
+  "AT&T",
+  "Adallom",
+  "Amazon Web Services",
+  "Barclays",
+  "BigPanda",
+  "Bloomberg",
+  "Chef",
+  "Cisco",
+  "Citi",
+  "Cloudinary",
+  "Conduit",
+  "EverythingMe",
+  "GigaSpaces",
+  "GitHub",
+  "HP",
+  "Intel",
+  "JFrog",
+  "Librato",
+  "LivePerson",
+  "Mellanox",
+  "NDS",
+  "Outbrain",
+  "RBS",
+  "Ravello",
+  "Red Hat",
+  "Rounds",
+  "SpaceIL",
+  "SunGard",
+  "UBS",
+  "Wix",
+  "eToro"
+ ],
+ "tools_repos": [
+  "Chef",
+  "Cloudify",
+  "Disqus",
+  "Elasticsearch",
+  "Kibana",
+  "Logstash",
+  "Ravello",
+  "Sensu"
+ ],
+ "books": [
+  "How Not to do DevOps",
+  "We Tried to Build a DevOps Team and Failed Miserably"
+ ],
+ "tags": [
+  "community",
+  "conference",
+  "culture",
+  "devops",
+  "docker",
+  "israel",
+  "openstack",
+  "tooling"
+ ]
+}

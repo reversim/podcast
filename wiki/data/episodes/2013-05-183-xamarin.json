@@ -1,0 +1,113 @@
+{
+ "id": "2013-05-183-xamarin",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "הפרק עוסק ב-Xamarin, פלטפורמה שמאפשרת לכתוב אפליקציות ב-C# ולקמפל אותן ל-Android, ל-iOS ול-Mac. עידו רן, מנהל פיתוח שעובד בעיקר עם טכנולוגיות של Microsoft, מסביר את ההיסטוריה שהובילה אליה מ-Mono ועד Xamarin. הוא מתאר איך הקוד מתקמפל לכל פלטפורמה, אילו חלקים צריך לכתוב בנפרד, ומה המחירים. רן מציין שהפיתוח עדיין דורש התאמה לכל פלטפורמה.",
+ "key_points": [
+  {
+   "sec": 83,
+   "point": "Xamarin נוסדה על בסיס Ximian, שפיתחה את Mono, מימוש של .NET ל-Linux."
+  },
+  {
+   "sec": 105,
+   "point": "Mono מאפשר להריץ קוד C# שנכתב לפלטפורמת Microsoft על Linux ללא שינויים."
+  },
+  {
+   "sec": 249,
+   "point": "כשהסמארטפונים הופיעו, Mono התפתח ל-Mono for Android ול-MonoTouch ל-iPhone, וכאן התחיל הצלחתו."
+  },
+  {
+   "sec": 300,
+   "point": "האפליקציות של Xamarin הן native לחלוטין, והן נמצאות בין אפליקציות HTML5 לבין אפליקציות native כתובות ב-SDK של כל פלטפורמה."
+  },
+  {
+   "sec": 389,
+   "point": "ב-Android הקוד מתורגם בזמן ריצה (just-in-time) ל-Dalvik, ואילו ב-iOS הוא מקומפל מראש (ahead-of-time) לקוד ARM."
+  },
+  {
+   "sec": 454,
+   "point": "ב-iOS הקוד לא עובר דרך Objective-C, אלא מתקמפל ישירות ל-ARM assembly."
+  },
+  {
+   "sec": 537,
+   "point": "לדברי עידו, השפה C# היא החלק הקל, והחלק הקשה הוא ספריית ה-Base Class Library שמגיעה איתה."
+  },
+  {
+   "sec": 726,
+   "point": "במקום אבסטרקציה מלאה, Xamarin משתמש במימוש נפרד לכל פלטפורמה כשההבדלים בממשק המשתמש מהותיים."
+  },
+  {
+   "sec": 798,
+   "point": "אפשר לקרוא לקוד native מתוך C#, למשל לספריות שנכתבו ב-Objective-C או ב-Java."
+  },
+  {
+   "sec": 830,
+   "point": "לפיתוח ל-iPhone נדרש Mac לקימפול, אך אפשר לקמפל מרחוק ממכונת Windows."
+  },
+  {
+   "sec": 1093,
+   "point": "המחירים נעים מ-300 דולר לפלטפורמה במסלול Indie, עד 1,900 דולר לפלטפורמה במסלול Enterprise, שכולל גישה לספריית רכיבים."
+  },
+  {
+   "sec": 1221,
+   "point": "MonoGame הוא מימוש של XNA על Mono, ומאפשר להריץ משחקים על פלטפורמות רבות, כולל iOS ו-Android."
+  },
+  {
+   "sec": 1390,
+   "point": "הדיבאגר עובד על המכשיר, ואפשר לכתוב unit tests פעם אחת עבור הלוגיקה המשותפת."
+  },
+  {
+   "sec": 1515,
+   "point": "בנוסף למחיר הכלי, יש לשלם לכל App Store בנפרד, ו-Apple גובה כ-100 דולר בשנה."
+  }
+ ],
+ "takeaways": [
+  "Xamarin מאפשר לשתף חלק גדול מהקוד בין פלטפורמות, אך כל פלטפורמה דורשת התאמות.",
+  "הכלי מתאים למפתחים שמכירים C# ו-.NET, ורוצים להגיע למספר פלטפורמות.",
+  "המחיר גבוה, אך לדברי עידו הוא מוצדק ביחס לחיסכון בזמן פיתוח.",
+  "למפתחי משחקים, MonoGame מציע תמיכה רחבה בפלטפורמות."
+ ],
+ "technologies": [
+  ".NET",
+  "ARM",
+  "Android",
+  "C#",
+  "Java",
+  "Linux",
+  "Mac OS X",
+  "Mono",
+  "Objective-C",
+  "OpenGL ES",
+  "Windows Phone",
+  "XNA",
+  "iOS"
+ ],
+ "companies": [
+  "Apple",
+  "Microsoft",
+  "Novell",
+  "PhoneGap",
+  "Xamarin",
+  "Ximian"
+ ],
+ "tools_repos": [
+  "GTK Sharp",
+  "Mono",
+  "Mono for Android",
+  "MonoDevelop",
+  "MonoGame",
+  "MonoTouch",
+  "Visual Studio",
+  "XNA",
+  "Xamarin Studio"
+ ],
+ "books": [],
+ "tags": [
+  "cross-platform",
+  "csharp",
+  "dotnet",
+  "mobile-development",
+  "mono",
+  "xamarin"
+ ]
+}

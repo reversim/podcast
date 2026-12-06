@@ -1,0 +1,153 @@
+{
+ "id": "2017-01-314-bumpers-36",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "בפרק Bumpers 36 המנחים אלון נתיב, דותן נחום ורן תבורי מסקרים כמה דברים מהחודש האחרון. הנושאים כוללים שירותי AWS חדשים, כלי מערכת כמו htop, GraphQL, ספריות React ו-Angular, ו-Jest של פייסבוק. יש גם סיפורים על שפות תכנות, כלי נגישות בעברית ומשחקי מחשב. בסוף מוזכרים מפגשים קרובים של IL Tech Talks ושל How Companies Work.",
+ "key_points": [
+  {
+   "sec": 81,
+   "point": "Lambda@Edge מריץ פונקציות Lambda בנקודות הקצה של CloudFront, קרוב ללקוח, בתנאי שהפונקציות פשוטות ולא צריכות מסד נתונים."
+  },
+  {
+   "sec": 350,
+   "point": "Athena מאפשר להריץ SQL מעל קבצים ב-S3, כמו JSON ו-CSV, בלי להקים קלאסטר."
+  },
+  {
+   "sec": 561,
+   "point": "המאמר Htop explained מסביר מאיזה קובץ או socket מגיע כל נתון ב-htop, ומלמד על ניהול תהליכים וזיכרון ב-Linux."
+  },
+  {
+   "sec": 676,
+   "point": "Differential מסבירה למה GraphQL הוא תחליף טוב ל-REST לכתיבת API."
+  },
+  {
+   "sec": 814,
+   "point": "Open Accessibility הוא סרגל נגישות בעברית שאפשר להוסיף לאתרים, והוא מסביר את חוק הנגישות בישראל."
+  },
+  {
+   "sec": 978,
+   "point": "Yarn הוא מנהל חבילות שפייסבוק פיתחה כחלופה ל-npm."
+  },
+  {
+   "sec": 1083,
+   "point": "בבלוג על בחירה ב-Angular 2 במקום React לארגוני enterprise, היתרון הוא שאנגולר הוא framework ומכריח אחידות בין צוותים."
+  },
+  {
+   "sec": 1677,
+   "point": "Styletron מאפשר לכתוב CSS ב-JavaScript ומייצר CSS רק למה שבשימוש, כך שהגודל והביצועים משתפרים."
+  },
+  {
+   "sec": 1999,
+   "point": "Jest של פייסבוק מאחד testing, coverage ו-snapshots בכלי אחד, ומאפשר להריץ רק את הטסטים שהשתנו."
+  },
+  {
+   "sec": 2136,
+   "point": "החברה Kadira, שפיתחה כלי ניטור ל-Meteor, נסגרה, ולפי הדברים שנאמרו המייסד עבר לעסוק ב-GraphQL וב-React."
+  },
+  {
+   "sec": 2849,
+   "point": "מאמר משנת 1960 תיאר את LISP, ובו הופיעו שמות משתנים ורקורסיה."
+  },
+  {
+   "sec": 3076,
+   "point": "Elm מציגה הודעות שגיאה ברורות ואנושיות, עם הסבר איפה הבעיה ומה כדאי לעשות."
+  },
+  {
+   "sec": 3438,
+   "point": "Crystal היא שפה דמוית Ruby עם קומפילציה סטטית מבוססת LLVM, והקהילה מקדישה מאמץ לביצועים ולתמיכה ב-Windows."
+  },
+  {
+   "sec": 3969,
+   "point": "מישהו כתב Slack client עבור Commodore 64, ובנה לשם מודם מ-Raspberry Pi שמחובר לפורט הטורי."
+  }
+ ],
+ "takeaways": [
+  "שירותי AWS חדשים, כמו Lambda@Edge ו-Athena, מאפשרים להריץ קוד קרוב ללקוח או לשאול קבצים ב-S3 בלי שרתים קבועים.",
+  "הבנה של כלים יומיומיים, כמו htop, עוזרת להבין את מערכת ההפעלה.",
+  "הודעות שגיאה ברורות של קומפיילר יכולות לשפר את חוויית הפיתוח.",
+  "בבחירת framework לארגון גדול, אחידות בין צוותים יכולה להיות שיקול חשוב."
+ ],
+ "technologies": [
+  "Amazon Athena",
+  "Amazon CloudFront",
+  "Amazon Redshift",
+  "Amazon S3",
+  "Angular",
+  "BigQuery",
+  "C",
+  "CSS",
+  "Clojure",
+  "Consul",
+  "Crystal",
+  "Docker",
+  "Elixir",
+  "Elm",
+  "Erlang",
+  "Go",
+  "GraphQL",
+  "Hadoop",
+  "Haskell",
+  "Java",
+  "JavaScript",
+  "LISP",
+  "LLVM",
+  "Linux",
+  "Meteor",
+  "PureScript",
+  "REST",
+  "Raspberry Pi",
+  "React",
+  "React Native",
+  "Redux",
+  "Ruby",
+  "Rust",
+  "npm"
+ ],
+ "companies": [
+  "Akamai",
+  "Amazon Web Services",
+  "Differential",
+  "Facebook",
+  "Gizra",
+  "Kadira",
+  "Klarna",
+  "Manas Tech",
+  "Stack Overflow",
+  "Stripe"
+ ],
+ "tools_repos": [
+  "Aphrodite",
+  "Black Screen",
+  "Consul",
+  "Jest",
+  "Open Accessibility",
+  "Portainer",
+  "Redash",
+  "Styletron",
+  "Yarn",
+  "fastlane",
+  "htop",
+  "iTerm",
+  "jid",
+  "vtop"
+ ],
+ "books": [
+  "Future of API Development with GraphQL",
+  "How we manage node_modules and Yarn at Facebook",
+  "Htop explained",
+  "Machine Learning Crash Course",
+  "Machine Learning for Software Engineers",
+  "Networking for Game Programming",
+  "Structure and Interpretation of Computer Programs",
+  "The Humans Guide to Machine Learning"
+ ],
+ "tags": [
+  "accessibility",
+  "aws",
+  "javascript",
+  "machine-learning",
+  "programming-languages",
+  "react",
+  "tooling"
+ ]
+}

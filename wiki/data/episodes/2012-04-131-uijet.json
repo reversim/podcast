@@ -1,0 +1,115 @@
+{
+ "id": "2012-04-131-uijet",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "בפרק זה משוחח אחד המנחים עם יונתן דניב, מפתח פרילנסר שעובד בעיקר בצד הלקוח (client-side), על הפרויקט uijet. מדובר בספריית JavaScript שמרכיבה ממשקי משתמש מקומפוננטות נמוכות יחסית, כמו רשימות וכותרות, ומריצה אותם בדפדפן על טאבלטים, טלוויזיות ודסקטופים. הארכיטקטורה שבבסיס הספרייה נלקחה מהרצאה של מרצה מ-Yahoo, שבה שכבת ה-sandbox מנהלת את הווידג'טים בלי להכיר את הספרייה התחתונה. בפרק נדונות גם חלופות כמו Dojo ו-Sammy.js, טעינה דינמית עם RequireJS, והתאמה ל-Backbone.",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "הפרק עוסק ב-uijet, פרויקט של יונתן דניב, ומציג את הרקע המקצועי שלו."
+  },
+  {
+   "sec": 180,
+   "point": "uijet הוא תשתית גנרית לבניית ממשקי משתמש, והווידג'ט הוא הקומפוננטה הבודדת בתוכה."
+  },
+  {
+   "sec": 220,
+   "point": "המניע היה צורך בקומפוננטות נמוכות יותר מ-jQuery UI, בסגנון מובייל, שאפשר לתחזק גם בלי ניסיון ב-JavaScript."
+  },
+  {
+   "sec": 471,
+   "point": "הבסיס לארכיטקטורה הוא הרצאה של מרצה מ-Yahoo על אפליקציות client גדולות, עם שכבות ספרייה, אפליקציה, sandbox וקומפוננטות."
+  },
+  {
+   "sec": 600,
+   "point": "ווידג'ט אינו מודע לספרייה או לאפליקציה, והוא מדבר רק עם ה-sandbox שמקבל ממנו הוראות."
+  },
+  {
+   "sec": 691,
+   "point": "uijet עצמו הוא ה-sandbox, ומגיעים איתו ווידג'טים שמגדירים את הקומפוננטות של האפליקציה."
+  },
+  {
+   "sec": 798,
+   "point": "המחבר מעדיף שהעיצוב והמיקום יישארו ב-CSS ולא ב-JavaScript, ומגדיר בסיס עיצוב קטן בקובץ uijet.css."
+  },
+  {
+   "sec": 916,
+   "point": "יעדי הפלטפורמה הם דפדפנים מודרניים כמו WebKit ו-Firefox, והפרויקט התרחב לטלוויזיות Boxee."
+  },
+  {
+   "sec": 1012,
+   "point": "Ender.js בונה build מותאם של הספריות שהאפליקציה צריכה, ולכן אפשר להשאיר רק את החלקים בשימוש."
+  },
+  {
+   "sec": 1200,
+   "point": "RequireJS טוען את הקבצים והתלויות בזמן ריצה, והבנייה נמשכת כ-20 עד 40 אלפיות השנייה."
+  },
+  {
+   "sec": 1346,
+   "point": "uijet מתאים גם ל-single-page applications, כי אפשר לטעון קבצים לפי דרישה כשמגיעים לחלקים שונים של האפליקציה."
+  },
+  {
+   "sec": 1440,
+   "point": "כדי לעבוד עם uijet צריך לממש ממשק pub/sub, ואפשר להוסיף client-side router כמו Director.js או הראוטר של Sammy.js."
+  },
+  {
+   "sec": 1573,
+   "point": "בניסיון לחבר את uijet ל-Backbone נמצא שה-events של Backbone סינכרוניים, ו-uijet מצפה לאסינכרוניים."
+  },
+  {
+   "sec": 1800,
+   "point": "הפרויקט נמצא ב-GitHub וב-Bitbucket, והמחבר מתכנן הרצאות והדגמות בקהילות קוד פתוח."
+  }
+ ],
+ "takeaways": [
+  "ארכיטקטורת אפליקציית client טובה מפרידה בין ספריית DOM, האפליקציה וה-sandbox שמנהל את הקומפוננטות.",
+  "ווידג'ט צריך לדבר רק עם ה-sandbox, כך שהוא לא תלוי באפליקציה או בספרייה.",
+  "RequireJS יכול לטעון קבצים לפי דרישה, אבל הטעינה הראשונה עלולה להיות איטית.",
+  "כדאי להשאיר עיצוב ל-CSS ולא לבנות אותו ב-JavaScript."
+ ],
+ "technologies": [
+  "AJAX",
+  "AMD",
+  "CSS",
+  "DOM",
+  "HTML5",
+  "JavaScript",
+  "pub/sub",
+  "single-page application"
+ ],
+ "companies": [
+  "Boxee",
+  "Netscreens",
+  "Yahoo"
+ ],
+ "tools_repos": [
+  "Bonzo",
+  "Director.js",
+  "Docco",
+  "Dojo",
+  "Dojo Mobile",
+  "Ender.js",
+  "Ext JS",
+  "MooTools",
+  "Prototype",
+  "RequireJS",
+  "Sammy.js",
+  "Spine.js",
+  "YUI",
+  "Zepto",
+  "jQuery",
+  "jQuery UI",
+  "uijet"
+ ],
+ "books": [
+  "ScalableJavascript Application Architecture"
+ ],
+ "tags": [
+  "architecture",
+  "client-side",
+  "javascript",
+  "requirejs",
+  "single-page-app",
+  "ui-framework"
+ ]
+}

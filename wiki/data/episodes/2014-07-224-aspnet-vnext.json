@@ -1,0 +1,127 @@
+{
+ "id": "2014-07-224-aspnet-vnext",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "הפרק עוסק בפלטפורמת ASP.NET vNext של מיקרוסופט, שהוכרזה בכנס TechEd ובשלב אלפא. האורח, מפתח Microsoft ותיק, מסביר את המגמה של מיקרוסופט לפתוח קוד ולהתקרב לסטנדרטים של השוק. בפרק מדברים על Roslyn, על ניהול חבילות ועל ההבדל בין שרת ללקוח בפיתוח Web. המנחים שואלים על מצב Mono ועל הפערים שנותרו במרכזי נתונים.",
+ "key_points": [
+  {
+   "sec": 73,
+   "point": "האורח מציג את עצמו כמפתח Full-stack בטכנולוגיות Microsoft במשך כ-18 שנה."
+  },
+  {
+   "sec": 237,
+   "point": "האורח מתאר את MOVO, שירות Web לייעוץ פיננסי באוסטרליה."
+  },
+  {
+   "sec": 344,
+   "point": "מוסבר ש-vNext נועד לגשר על פערים מול פלטפורמות כמו Go, Meteor, Django ו-Rails."
+  },
+  {
+   "sec": 488,
+   "point": "מיקרוסופט מתחילה לפתוח קוד בהדרגה, ותחת מנכ״ל חדש יש מגמה חזקה יותר לקוד פתוח."
+  },
+  {
+   "sec": 521,
+   "point": "מיקרוסופט מוציאה פרויקטים בקוד פתוח ותומכת ב-Linux ב-Azure ובפרויקטים כמו Redis."
+  },
+  {
+   "sec": 695,
+   "point": "לפי המנחים, הפער הגדול של מיקרוסופט נמצא במרכזי נתונים ובעלויות הרישוי."
+  },
+  {
+   "sec": 1076,
+   "point": "Xamarin מוביל היום את פרויקט Mono, בעיקר לפיתוח למכשירים ניידים."
+  },
+  {
+   "sec": 1174,
+   "point": "הבדיקות של vNext רצות על Mono, אבל אין תמיכה קהילתית רשמית בזה."
+  },
+  {
+   "sec": 1285,
+   "point": "ב-vNext הכול הוא חבילה, כולל ה-CLR, ואפשר להריץ כמה גרסאות CLR במקביל."
+  },
+  {
+   "sec": 1380,
+   "point": "Roslyn הוא קומפיילר בקוד פתוח עם API שמאפשר לכלים לגשת ל-syntax tree."
+  },
+  {
+   "sec": 1604,
+   "point": "בזכות Roslyn אפשר לעשות build בזיכרון בלי לכתוב DLL לדיסק, וכך לטעון שינויים מהר יותר."
+  },
+  {
+   "sec": 1717,
+   "point": "MVC ו-Web API מאוחדים ב-vNext לתוך אותו מודל של controllers ו-actions."
+  },
+  {
+   "sec": 1848,
+   "point": "המנחים שואלים אם vNext מטפל גם בצד הלקוח, ומוסבר שהוא נמצא בעיקר בצד השרת."
+  },
+  {
+   "sec": 2050,
+   "point": "האורח והמנחים משווים את Web Forms ואת Meteor ודנים בטשטוש הגבולות בין לקוח לשרת."
+  }
+ ],
+ "takeaways": [
+  "ASP.NET vNext הוא פרויקט קוד פתוח ברישיון Apache 2.0, והוא עדיין בשלב אלפא.",
+  "מיקרוסופט מתקרבת לסטנדרטים של השוק, כולל Linux ו-Mono.",
+  "Roslyn פותח את תהליך הקומפילציה לכלים של צד שלישי.",
+  "בפיתוח Web יש הפרדה ברורה בין לקוח לשרת, וטשטוש ביניהם הוא בעייתי."
+ ],
+ "technologies": [
+  ".NET",
+  "AJAX",
+  "ASP.NET",
+  "Angular",
+  "AngularJS",
+  "Backbone.js",
+  "C#",
+  "CLR",
+  "Django",
+  "Ember.js",
+  "Go",
+  "JavaScript",
+  "Knockout.js",
+  "Linux",
+  "MVC",
+  "Meteor",
+  "Mono",
+  "Python",
+  "REST",
+  "Redis",
+  "Ruby on Rails",
+  "SQL Server",
+  "VB.NET",
+  "Web API",
+  "Web Forms",
+  "WebSockets"
+ ],
+ "companies": [
+  "Atari",
+  "Azure",
+  "MOVO",
+  "Microsoft",
+  "Novell",
+  "Xamarin"
+ ],
+ "tools_repos": [
+  "Eclipse",
+  "IntelliJ IDEA",
+  "NuGet",
+  "RVM",
+  "ReSharper",
+  "Roslyn",
+  "Universe",
+  "Visual Studio",
+  "virtualenv"
+ ],
+ "books": [],
+ "tags": [
+  "asp.net",
+  "compilers",
+  "linux",
+  "microsoft",
+  "mono",
+  "open source",
+  "web development"
+ ]
+}

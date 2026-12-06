@@ -1,0 +1,139 @@
+{
+ "id": "2014-06-219-bumpers-14",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "זהו פרק Bumpers מספר 14, שבו המנחים מביאים כל אחד כמה דברים שראו בחודש האחרון. הנושאים כוללים ספריות ומסגרות עבודה כמו Meteor 0.8 ו-Famo.us, כלים כמו Sysdig ו-Jenkins, ומאמרים על microservices ועל בדיקות תוכנה. המנחים מדברים גם על נושאים בתעשייה, כמו הדרמה סביב GitHub, התפשטות ה-continuous deployment ומבנה הצוותים של Spotify. הפרק נגמר בנושאים קלים כמו מוזיקה בתכנות, משחקים ועורכי קוד.",
+ "key_points": [
+  {
+   "sec": 54,
+   "point": "רן מציג את Meteor 0.8, שכולל מנוע רינדור חדש בשם Blaze, ביצועים טובים יותר ואינטגרציה פשוטה יותר עם jQuery."
+  },
+  {
+   "sec": 251,
+   "point": "דותן מציג את PigPen, כלי של Netflix שמאפשר לכתוב סקריפטים של Pig בשפת Clojure, ומספר שהוא כותב כלי משלו לשילוב Pig עם Ruby."
+  },
+  {
+   "sec": 366,
+   "point": "רן מציג את sift.js, ספרייה ל-JavaScript שמאפשרת לסנן מערכים גדולים בעזרת שאילתות בסגנון MongoDB."
+  },
+  {
+   "sec": 690,
+   "point": "דותן מציג את Epoxy.js, ספרייה קלה שמוסיפה data binding ו-computed properties ל-Backbone."
+  },
+  {
+   "sec": 827,
+   "point": "דותן מציג את Gogs, שיבוט של GitHub שנכתב בשפת Go, פשוט יותר להרצה מ-GitLab."
+  },
+  {
+   "sec": 1004,
+   "point": "רן מתפעל מהמהירות שבה continuous deployment הפך לנפוץ בתעשייה תוך שלוש שנים."
+  },
+  {
+   "sec": 1288,
+   "point": "רן מתאר את Buffer כחברה שחולקת את המשכורות והדשבורד הפיננסי שלה עם הציבור."
+  },
+  {
+   "sec": 1455,
+   "point": "רן ממליץ על מאמר של Martin Fowler שמסביר מה הם microservices ומה ההיסטוריה שלהם."
+  },
+  {
+   "sec": 1649,
+   "point": "המנחים דנים בהרצאה של DHH בשם TDD is dead, Long live testing, ובתגובה של Uncle Bob."
+  },
+  {
+   "sec": 1840,
+   "point": "אחד המנחים טוען ש-Jenkins אינו כלי מתאים ל-deployment, ואחר טוען שהוא מתאים לנקודת פתיחה טובה."
+  },
+  {
+   "sec": 2093,
+   "point": "אחד המנחים מסביר את חולשת Heartbleed ב-OpenSSL, שחשפה תעבורה מוגנת בעזרת SSL."
+  },
+  {
+   "sec": 2570,
+   "point": "רן מציג את ChucK, שפת תכנות למוזיקה שמבוססת על זמן מדויק ועל הרצה במקביל של כמה תוכניות."
+  },
+  {
+   "sec": 2708,
+   "point": "רן מציג את Famo.us, פלטפורמת front end ל-JavaScript שמייצרת אנימציות בלי CSS."
+  },
+  {
+   "sec": 2901,
+   "point": "אחד המנחים מציג את Zed, עורך קוד חדש שרץ מעל node-webkit ולא מעל Chromium."
+  }
+ ],
+ "takeaways": [
+  "Meteor 0.8 כולל מנוע רינדור חדש ושיפורים בביצועים.",
+  "הכלים sift.js ו-Crossfilter מסננים מערכים גדולים בצורה מהירה בדפדפן.",
+  "ספריות ואתרים כמו Gogs, Cabot ו-Sysdig עוזרים בפיתוח ובתחזוקה.",
+  "continuous deployment נהיה נפוץ מאוד בתעשייה בתוך שנים ספורות."
+ ],
+ "technologies": [
+  "Blaze",
+  "CSS",
+  "Clojure",
+  "D3",
+  "Ember.js",
+  "Git",
+  "Go",
+  "Graphite",
+  "HTML5",
+  "Hadoop",
+  "Heartbleed",
+  "JRuby",
+  "JavaScript",
+  "Linux",
+  "Meteor",
+  "MongoDB",
+  "OpenSSL",
+  "Phaser",
+  "Pig",
+  "Rails",
+  "Ruby",
+  "SSL",
+  "Web Audio API",
+  "jQuery",
+  "node-webkit"
+ ],
+ "companies": [
+  "Atom",
+  "Buffer",
+  "Cloud9",
+  "GitHub",
+  "GitLab",
+  "Mortar",
+  "Mozilla",
+  "Netflix",
+  "New York Times",
+  "Spotify",
+  "Zapier"
+ ],
+ "tools_repos": [
+  "Cabot",
+  "ChucK",
+  "Crossfilter",
+  "Epoxy.js",
+  "Famo.us",
+  "GitHub Cheat Sheet",
+  "Gogs",
+  "Jenkins",
+  "Meteor",
+  "Phaser",
+  "PigPen",
+  "Rundeck",
+  "Sysdig",
+  "Zed",
+  "sift.js"
+ ],
+ "books": [
+  "TDD is dead. Long live testing"
+ ],
+ "tags": [
+  "devops",
+  "git",
+  "industry-news",
+  "javascript",
+  "music-programming",
+  "testing",
+  "tools"
+ ]
+}

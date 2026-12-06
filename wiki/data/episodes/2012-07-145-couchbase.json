@@ -1,0 +1,41 @@
+{
+ "id": "2012-07-145-couchbase",
+ "model": "claude-haiku-5-5",
+ "has_transcript": false,
+ "summary": "בפרק זה אירחנו את שרון בר, ודנו ב-Couchbase, מסד נתונים מסוג NoSQL. הפרק הסביר את מקורותיו, שנולדו מ-Membase ומ-CouchDB, ואת היתרונות של NoSQL בגמישות, בסקלביליות ובביצועים. נושאים נוספים היו כלי העבודה עם המסד, ויכולת החיפוש והניטור. הפרק מבוסס על תיאור הפרק בלבד, ללא תמלול.",
+ "key_points": [],
+ "takeaways": [
+  "פתרונות NoSQL קיימים אצל גופים גדולים כבר שנים, בצורות שונות.",
+  "Couchbase מציג ביצועים טובים וזמינות גבוהה בהשוואה לפתרונות NoSQL אחרים.",
+  "Couchbase יודע לבצע caching אוטומטית, ולכן אפשר להחליף בו שכבת caching נפרדת.",
+  "Couchbase מתאים בעיקר לעולם ה-OLTP, אך נוגע יותר ויותר בתחום ה-Real Time analytics.",
+  "Couchbase ו-CouchDB שונים מאוד זה מזה, ולכן יש לבדוק את ההבדלים לפני בחירה."
+ ],
+ "technologies": [
+  "BigTable",
+  "C",
+  "C++",
+  "CouchDB",
+  "Couchbase",
+  "DynamoDB",
+  "Erlang",
+  "JavaScript",
+  "NoSQL",
+  "memcached"
+ ],
+ "companies": [],
+ "tools_repos": [
+  "CouchDB",
+  "Couchbase",
+  "Membase",
+  "memcached"
+ ],
+ "books": [],
+ "tags": [
+  "big data",
+  "couchbase",
+  "databases",
+  "nosql",
+  "scalability"
+ ]
+}

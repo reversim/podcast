@@ -1,0 +1,106 @@
+{
+ "id": "2022-01-431-multirepo-at-outbrain",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "בפרק 431 של רברס עם פלטפורמה מארח המנחה את אבי יוחננוב, מהנדס תוכנה בצוות התשתיות של Outbrain, שמדבר על המעבר מ-mono-repo ל-multi-repo. הוא מסביר את הבעיות של ה-mono-repo הישן, כמו זמני Clone ו-CI ארוכים ו-flaky tests שמשפיעים על כל ההנדסה. לדבריו, הצוות פיצל את הקוד לפי צוותים, אבל ניהול התלויות והחשיפה לקוד נשארו אתגר. הפרק מציג את הכלי Bumper, את תהליך ה-release ואת הניהול המרכזי של התלויות, שעזר בתקלת Log4j.",
+ "key_points": [
+  {
+   "sec": 103,
+   "point": "הוויכוח בין multi-repo ל-mono-repo הוא ויכוח ותיק, שמופיע בכל חברה שגדלה."
+  },
+  {
+   "sec": 265,
+   "point": "בתהליך ההכשרה של מהנדס חדש ב-Outbrain, ה-git clone של ה-mono-repo לקח זמן רב."
+  },
+  {
+   "sec": 443,
+   "point": "זמני ה-CI והאינדוקס ב-IDE היו ארוכים, ו-Scala הארוך את זמני הקומפילציה בערך פי שניים."
+  },
+  {
+   "sec": 511,
+   "point": "flaky test בצוות אחד יכול לעצור את כל ההנדסה, כי כולם מחכים עד שה-CI יתוקן."
+  },
+  {
+   "sec": 567,
+   "point": "האורח מספר על חברה גדולה שהשקיעה צוות של 20 אנשים במשך שנתיים וחצי כדי לשפר mono-repo."
+  },
+  {
+   "sec": 651,
+   "point": "יתרונות ה-mono-repo: הקוד זמין לכולם, וכל התלויות נמצאות במקום אחד, כך שהשדרוגים פשוטים."
+  },
+  {
+   "sec": 914,
+   "point": "במעבר ל-multi-repo, כל צוות מנהל את הקוד והתלויות שלו, ולכן קשה לדעת איפה קיים קוד מסוים."
+  },
+  {
+   "sec": 1226,
+   "point": "הכלי Bumper סורק את כל ה-repositories, מאנדקס את התלויות ויוצר pull requests לשדרוג בין repositories."
+  },
+  {
+   "sec": 1262,
+   "point": "בגלל הגורם האנושי, לא כל הצוותים מקבלים את השדרוגים, וה-PR נשאר פתוח זמן רב."
+  },
+  {
+   "sec": 1642,
+   "point": "Outbrain הגבילה את ה-repository של הספריות לשפות Java ו-Kotlin, ולא כוללת Scala."
+  },
+  {
+   "sec": 1707,
+   "point": "פלאגין שנקרא CI-friendly flatten מאפשר release בלי commits נוספים ובלי קומפילציה כפולה, וחתך את זמן ה-release בחצי."
+  },
+  {
+   "sec": 1996,
+   "point": "בתקלת Log4j, הניהול המרכזי של התלויות איפשר לעדכן את הגרסה במהירות לכל ה-repositories."
+  },
+  {
+   "sec": 2038,
+   "point": "הצוות מיזג את ה-PR-ים בעצמו, וה-deploy של הגרסה החדשה ל-non-production הושלם תוך כשעה וחצי."
+  },
+  {
+   "sec": 2130,
+   "point": "לדברי האורח, המקום המרכזי לתלויות הוא דבר חשוב מאוד, כי הוא מאפשר להשפיע במהירות על כל הארגון."
+  }
+ ],
+ "takeaways": [
+  "ל-mono-repo ול-multi-repo יש יתרונות וחסרונות, והבחירה תלויה בכלים שמנהלים את החסרונות.",
+  "ניהול תלויות מרכזי מאפשר לתקן פגיעויות אבטחה במהירות בכל הארגון.",
+  "חלוקת הקוד לפי צוותים מקבעת את המבנה הארגוני, ולכן צריך כלים שמשלימים את ה-multi-repo.",
+  "כלים כמו Bumper נותנים נראות לתלויות, אבל הם תלויים בהתגייסות של הצוותים."
+ ],
+ "technologies": [
+  "Git",
+  "HTML",
+  "JVM",
+  "Java",
+  "JavaScript",
+  "Kotlin",
+  "Log4j",
+  "Maven",
+  "Protocol Buffers",
+  "Scala",
+  "Subversion",
+  "gRPC"
+ ],
+ "companies": [
+  "Facebook",
+  "Google",
+  "Outbrain"
+ ],
+ "tools_repos": [
+  "Artifactory",
+  "Bumper",
+  "Sourcegraph",
+  "colors",
+  "maven-release-plugin"
+ ],
+ "books": [],
+ "tags": [
+  "ci",
+  "dependency-management",
+  "developer-experience",
+  "devx",
+  "java",
+  "monorepo",
+  "multirepo"
+ ]
+}

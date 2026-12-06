@@ -1,0 +1,136 @@
+{
+ "id": "2013-12-199-bumpers-10",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "זהו פרק של סדרת הקצרצרים Bumpers, שבו המנחים והאורח אבנר עוברים על חדשות וכלים בעולם הפיתוח. הנושאים העיקריים הם Ruby 2.1, Node.js, Go, RocksDB, Riak ו-Meteor. בנוסף המנחים מדברים על ספרים וכלים קטנים, ומציגים אירועים בקהילה. כל נושא נדון בקצרה, בדרך כלל כדקה.",
+ "key_points": [
+  {
+   "sec": 72,
+   "point": "Ruby 2.1 מביא את Refinements, שמאפשרים לשנות מחלקות בצורה מצומצמת ומבוקרת יותר."
+  },
+  {
+   "sec": 279,
+   "point": "Groupon ו-PayPal הכריזו על מעבר לפיתוח ב-Node.js, והאורח רואה בכך סימן ליציבות הפלטפורמה."
+  },
+  {
+   "sec": 358,
+   "point": "Kraken הוא מסגרת שבנתה PayPal מעל Express, עם לוגים, deploy וסטנדרטים לכתיבת קוד."
+  },
+  {
+   "sec": 816,
+   "point": "Git Cheat Sheet הוא מדריך גרפי ואינטראקטיבי שמסביר איך stash, workspace, index ו-upstream פועלים."
+  },
+  {
+   "sec": 897,
+   "point": "RocksDB הוא מסד נתונים מוטמע מבית Facebook, והטיעון הוא ש-SSD הפך את הגישה המקומית לדיסק לתחרותית מול רשת."
+  },
+  {
+   "sec": 1050,
+   "point": "Famo.us הוא framework שמנסה להזיז אלמנטים של DOM באנימציה, בלי להסתמך על CSS animations."
+  },
+  {
+   "sec": 1321,
+   "point": "pg-rest מאפשר להריץ קוד Node.js, כולל טעינת מודולים, בתוך PostgreSQL."
+  },
+  {
+   "sec": 1417,
+   "point": "Vagrant 1.4 מוסיף Docker provisioner ופלט שניתן לעבד בקלות בסקריפטים."
+  },
+  {
+   "sec": 2086,
+   "point": "Martini הוא framework ל-Go שדומה ל-Sinatra, עם middlewares וממשק DSL נוח."
+  },
+  {
+   "sec": 2239,
+   "point": "Riak 2 מוסיף CRDTs, strong consistency ואינטגרציה עם Solr לחיפוש. המנחים מציינים שהחברה שלהם בחנה Couchbase במקום Riak."
+  },
+  {
+   "sec": 2470,
+   "point": "JavaScript Allonge הוא ספר חינמי באינטרנט שמלמד functional programming ב-JavaScript."
+  },
+  {
+   "sec": 2676,
+   "point": "Graylog2 מוצג כגרסה חדשה של כלי ניתוח לוגים, שמתמודד עם scale אבל חסר תכונות כמו קיבוץ שגיאות."
+  },
+  {
+   "sec": 2845,
+   "point": "Ghost היא פלטפורמת בלוגים ב-Node.js שמתמקדת רק ב-blogging, בניגוד ל-WordPress."
+  },
+  {
+   "sec": 3184,
+   "point": "המנחים מציינים את קבוצת Full Stack Devs בישראל ואת כנס Reversim Summit שייערך בפברואר."
+  }
+ ],
+ "takeaways": [
+  "Ruby 2.1 ו-Riak 2 הביאו שיפורים ממשיים, אבל כל אחד מהם עדיין מוגבל בתחומים מסוימים.",
+  "Node.js ו-Go נכנסים לשימוש גם בחברות גדולות, כפי שמודגם במעבר של PayPal ו-Groupon.",
+  "כלים חדשים כמו Vagrant 1.4, Graylog2 ו-Ghost מפשטים פיתוח, deploy וניתוח לוגים.",
+  "RocksDB מראה ש-SSD שינה את ההנחות על ארכיטקטורת מסדי נתונים מוטמעים."
+ ],
+ "technologies": [
+  "Clojure",
+  "Docker",
+  "Express",
+  "Git",
+  "Go",
+  "Java",
+  "JavaScript",
+  "LevelDB",
+  "Lo-Dash",
+  "Meteor",
+  "Node.js",
+  "Riak",
+  "RocksDB",
+  "Ruby",
+  "Sinatra",
+  "Solr",
+  "Underscore"
+ ],
+ "companies": [
+  "Basho",
+  "CoreOS",
+  "Couchbase",
+  "Facebook",
+  "Google",
+  "Groupon",
+  "HashiCorp",
+  "PayPal",
+  "Splunk",
+  "WordPress"
+ ],
+ "tools_repos": [
+  "Famo.us",
+  "Ghost",
+  "Graylog2",
+  "Grunt",
+  "Kibana",
+  "Kraken",
+  "Logstash",
+  "Martini",
+  "PhoneGap",
+  "Riot.js",
+  "Serf",
+  "Showterm",
+  "Vagrant",
+  "Yeoman",
+  "etcd",
+  "gitor",
+  "noJVM",
+  "pg-rest"
+ ],
+ "books": [
+  "JavaScript Allonge",
+  "אקזיט"
+ ],
+ "tags": [
+  "databases",
+  "devops",
+  "front-end",
+  "go",
+  "javascript",
+  "logging",
+  "news",
+  "node.js",
+  "ruby"
+ ]
+}

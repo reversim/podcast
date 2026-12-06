@@ -1,0 +1,130 @@
+{
+ "id": "2015-04-256-bumpers-22",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "פרק בומפרס, סדרת קצרצרים שבה המנחים מציגים כלים, מאמרים ופרויקטים מעניינים מהחודש האחרון. נושאי הפרק הם שירותי ענן של גוגל, כמו Pub/Sub, Cloud Logs ו-Nearline Storage, וכן כלי build כמו Bazel. חלק גדול מהפרק עוסק ב-React ו-React Native, כולל השאלה אם אפשר לשתף קוד בין אתר לאפליקציה. בסוף מוזכרים גם Radium, תיעוד API, Cloud Drive של אמזון וספריות CSS.",
+ "key_points": [
+  {
+   "sec": 41,
+   "point": "הפתיחה עוסקת בשאלת הראיון הידועה מה קורה כשמקלידים google.com בדפדפן."
+  },
+  {
+   "sec": 117,
+   "point": "המנחים דנים בכלים לכתיבת מפרט API, כמו Swagger, RAML ו-API Blueprint."
+  },
+  {
+   "sec": 254,
+   "point": "Google Cloud Pub/Sub מוצג כשירות streaming מנוהל, בדומה ל-Kafka ול-Kinesis."
+  },
+  {
+   "sec": 477,
+   "point": "Cloud Logs של גוגל משתלב עם BigQuery, והמנחים מעריכים שהוא טוב יותר משירות הלוגים של אמזון."
+  },
+  {
+   "sec": 600,
+   "point": "מוצג מאמר של גוגל על מימוש cron ברמת data center, עם הסבר על התלויות ועל סמנטיקת ההרצה."
+  },
+  {
+   "sec": 859,
+   "point": "Google Cloud Nearline Storage מוצג כאחסון שמזכיר את Glacier, אבל עם זמינות של שניות ולא של שעות."
+  },
+  {
+   "sec": 903,
+   "point": "לפי המנחים, מחיר Nearline נמוך בערך פי 20 ממחיר האחסון הסטנדרטי, עם זמן תגובה של כשלוש שניות."
+  },
+  {
+   "sec": 1219,
+   "point": "React Native יצא כקוד פתוח, ויש לו כעת IDE."
+  },
+  {
+   "sec": 1258,
+   "point": "המנחים דנים אם קוד React לאתר יכול לרוץ גם במובייל, והמסקנה היא שה-markup שונה בין הפלטפורמות."
+  },
+  {
+   "sec": 1445,
+   "point": "היתרון של React Native הוא קוד משותף ל-iOS ול-Android, לפחות ברמת ה-view."
+  },
+  {
+   "sec": 2098,
+   "point": "Radium מאפשר לכתוב סגנונות CSS כ-JavaScript, וכך להפוך רכיבים לעצמאיים."
+  },
+  {
+   "sec": 2594,
+   "point": "Rosetta Stone for Unix הוא טבלה שממפה פקודות Unix בין מערכות הפעלה שונות."
+  },
+  {
+   "sec": 2840,
+   "point": "Primer, ספריית ה-CSS של GitHub, מוצגת כדוגמה לסטנדרט עיצוב פתוח."
+  },
+  {
+   "sec": 2913,
+   "point": "Amazon Cloud Drive מוצג כמתחרה ל-Dropbox ול-Google Drive, במחיר של 60 דולר לשנה ללא הגבלת נפח."
+  }
+ ],
+ "takeaways": [
+  "שירותי הענן של גוגל מתחרים ישירות בשירותי אמזון בתחומי streaming, לוגים ואחסון.",
+  "React Native מציע שיתוף קוד בין iOS ל-Android, אבל הפיתוח עדיין חלקי ויש בו חסרים.",
+  "מערכות סגנון ב-JavaScript, כמו Radium, מנסות לפתור את בעיות התחזוקה של CSS.",
+  "לכלים רבים יש גרסאות חינמיות שמתאימות לפרויקטי צד."
+ ],
+ "technologies": [
+  "Android",
+  "Angular",
+  "BigQuery",
+  "CSS",
+  "Dart",
+  "ES6",
+  "Go",
+  "HTML",
+  "Java",
+  "JavaScript",
+  "Kafka",
+  "Kinesis",
+  "Objective-C",
+  "Protocol Buffers",
+  "React",
+  "React Native",
+  "iOS"
+ ],
+ "companies": [
+  "Airbnb",
+  "Amazon",
+  "Apple",
+  "Facebook",
+  "GitHub",
+  "Google",
+  "Heroku",
+  "Logentries",
+  "Microsoft",
+  "Papertrail",
+  "Synology"
+ ],
+ "tools_repos": [
+  "API Blueprint",
+  "Bazel",
+  "Compass",
+  "Cordova",
+  "Fresco",
+  "J2ObjC",
+  "Nuclide",
+  "Primer",
+  "RAML",
+  "Radium",
+  "Swagger",
+  "blessed"
+ ],
+ "books": [
+  "Reliable Cron across the Planet",
+  "Towards a Taxonomy of Errors in HTML and CSS"
+ ],
+ "tags": [
+  "cloud",
+  "css",
+  "google cloud",
+  "mobile",
+  "react",
+  "react native",
+  "tools",
+  "web"
+ ]
+}

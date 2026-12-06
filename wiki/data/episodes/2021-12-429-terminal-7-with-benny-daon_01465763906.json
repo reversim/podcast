@@ -1,0 +1,129 @@
+{
+ "id": "2021-12-429-terminal-7-with-benny-daon_01465763906",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "בפרק 429 של רברס עם פלטפורמה מתארח האורח בני דאון, מתכנת ותיק שמספר על ההיסטוריה שלו ועל פרויקט הצד שלו, Terminal7. הוא התחיל לעבוד על טרמינל ל-iPad, כי רצה חוויית מגע טובה יותר מהטרמינל הקיים. הפרויקט משתמש ב-WebRTC כדי לחבר את הטרמינל בדפדפן לשרת מרוחק, גם מאחורי NAT, ושרת ה-daemon שלו נכתב ב-Go. הפרק דן גם בעניינים של אבטחה, במנגנון ה-signaling ובתכנון עתידי לשיתוף טרמינל ו-pair programming.",
+ "key_points": [
+  {
+   "sec": 118,
+   "point": "הפרק עוסק בטרמינל בשם Terminal7, שנבנה בתור פרויקט צד של האורח."
+  },
+  {
+   "sec": 150,
+   "point": "האורח מספר על רקע של עשרות שנים בתכנות, החל ממחשב 8-bit ועד עבודה ב-Unix בחיל האוויר."
+  },
+  {
+   "sec": 240,
+   "point": "האורח הקים את חברת Shunra, שהמוצר שלה, The Cloud, איפשר לבדוק latency ו-packet loss ברשת."
+  },
+  {
+   "sec": 301,
+   "point": "האורח מתאר את עצמו כ-Software Craftsman, ומדגיש איכות עבודה על פני הוצאת פיצ'רים במועד."
+  },
+  {
+   "sec": 443,
+   "point": "האורח התחיל לעבוד על iPad Pro, כי מכשירי מגע מציעים חוויה תגובתית יותר מהלפטופ."
+  },
+  {
+   "sec": 554,
+   "point": "לדבריו, tmux איפשר לחלק טרמינל למספר מסכים ולשמור sessions, והוא למד אותו בפרויקט קוד פתוח."
+  },
+  {
+   "sec": 641,
+   "point": "Mosh רץ מעל UDP ומתאים לרשתות ניידות, אבל לפי האורח הפרויקט לא עודכן כבר שלוש שנים."
+  },
+  {
+   "sec": 755,
+   "point": "במהלך הקורונה חקר האורח את הקוד של tmux ו-Mosh, והחליט להחליף את Mosh בפתרון חדש."
+  },
+  {
+   "sec": 805,
+   "point": "WebRTC מאפשר תקשורת audio, video ו-data בדפדפן, והאורח בנה עליו ערוצי data לטרמינל."
+  },
+  {
+   "sec": 901,
+   "point": "WebRTC מאפשר להתחבר לשרת שמאחורי NAT, באמצעות ICE ו-proxies, אבל עדיין נדרש פורט UDP פתוח."
+  },
+  {
+   "sec": 1176,
+   "point": "השרת של Terminal7 נכתב ב-Go, כ-daemon שמחובר לטרמינל דרך pseudo-tty."
+  },
+  {
+   "sec": 1279,
+   "point": "במכשירי iOS האפליקציה מתנתקת ברקע, ולכן נוסף buffer בשרת ששומר את המסך לשחזור."
+  },
+  {
+   "sec": 1548,
+   "point": "כדי להתחבר לשרתים, נדרש signaling server, והאורח פיתח את PeerBook שמנהל רשימת שרתים ומפתחות ציבוריים."
+  },
+  {
+   "sec": 1720,
+   "point": "המנחה שואל על פגיעויות אבטחה, והאורח מסביר שהמנגנון מעתיק את עקרונות SSH עם מפתחות ציבוריים."
+  }
+ ],
+ "takeaways": [
+  "WebRTC מאפשר לטרמינל בדפדפן לדבר עם שרת מרוחק, גם מאחורי NAT.",
+  "בפלטפורמות מובייל יש להתמודד עם ניתוקים ברקע, לכן צריך buffer ושחזור של המסך בצד השרת.",
+  "Progressive Web App מאפשר להתקין אפליקציית web כמו אפליקציה רגילה, בלי מערכת הפעלה ייעודית.",
+  "אבטחה של מנגנון signaling דורשת הקפדה על מפתחות ציבוריים ואימות דו-שלבי."
+ ],
+ "technologies": [
+  "6502 Assembly",
+  "C",
+  "Go",
+  "ICE",
+  "ICMP",
+  "JavaScript",
+  "Mosh",
+  "Neovim",
+  "Progressive Web App",
+  "SSH",
+  "TCP",
+  "UDP",
+  "Unix",
+  "Vim",
+  "WebRTC",
+  "WebSocket",
+  "Zsh",
+  "tmux"
+ ],
+ "companies": [
+  "AWS",
+  "Apple",
+  "Atari",
+  "GitHub",
+  "Google",
+  "Logitech",
+  "Shunra",
+  "Spotify",
+  "Twitch"
+ ],
+ "tools_repos": [
+  "Blink",
+  "Fugitive",
+  "Mosh",
+  "Neovim",
+  "Open Knesset",
+  "PeerBook",
+  "PuTTY",
+  "Terminal7",
+  "The Cloud",
+  "gcloud",
+  "tmux",
+  "xterm.js"
+ ],
+ "books": [
+  "Mosh white paper",
+  "Software Craftsmanship Manifesto"
+ ],
+ "tags": [
+  "go",
+  "ipad",
+  "mosh",
+  "open-source",
+  "pwa",
+  "remote-development",
+  "terminal",
+  "webrtc"
+ ]
+}

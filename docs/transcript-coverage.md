@@ -8,6 +8,13 @@ Made with `gemini-3.8-flash` on the Batch API, in 10-minute parts (`scripts/tran
 - Made, but one or more parts failed the check (a loop, or a missing part); not published: 28.
 - No transcript for another reason: 0.
 
+## Wrong audio URL in the post (found 2026-12-06)
+
+Posts 412 and 413 have `audio_url: https://m.reversim.com/reversim131_uijet.mp3`, the file of episode 131. Their transcripts were copies of the 131 transcript. They are deleted. The audio of these two episodes on the site and in the feed is wrong. Ran must supply the correct audio files.
+
+- 2021-06-412-serverless-at-via
+- 2021-07-413-gitops-with-yaron-from-soluto
+
 ## Dead audio URL (404)
 
 - 2009-01-1

@@ -1,0 +1,32 @@
+{
+ "id": "2009-04-16-scala",
+ "model": "claude-haiku-5-5",
+ "has_transcript": false,
+ "summary": "הפרק עוסק בשפת Scala, שמשלבת תכנות פונקציונלי עם תכנות מונחה עצמים ומתקמפלת ל-bytecode של Java. המנחה רן תבורי שוחח עם האורח ישי סמיט, שעובד ב-LinkedIn. השיחה כללה את תולדות השפה, מי משתמש בה, השוואת ביצועים עם Java, את מסגרת הרשת Lift, ומה חדש בשפה. בדפי ההערות יש גם רשימת קישורים ללימוד השפה. התיאור מבוסס על דפי ההערות בלבד, ללא תמלול.",
+ "key_points": [],
+ "takeaways": [
+  "Scala מתקמפלת ל-bytecode של Java, ולכן קוד בשתי השפות יכול לפעול יחד.",
+  "Scala משלבת תכנות פונקציונלי עם תכנות מונחה עצמים.",
+  "בפרק נסקרו המאפיינים החדשים של השפה ומסגרת הרשת Lift."
+ ],
+ "technologies": [
+  "Groovy",
+  "Java",
+  "Scala"
+ ],
+ "companies": [
+  "LinkedIn",
+  "Twitter"
+ ],
+ "tools_repos": [
+  "Lift"
+ ],
+ "books": [],
+ "tags": [
+  "functional-programming",
+  "java",
+  "jvm",
+  "scala",
+  "web-framework"
+ ]
+}

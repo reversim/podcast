@@ -1,0 +1,31 @@
+{
+ "id": "2009-07-30-2",
+ "model": "claude-haiku-5-5",
+ "has_transcript": false,
+ "summary": "הפרק עוסק בשכתוב קוד (refactoring), והוא חלק שני בנושא. האורח אורי לביא, סמנכ\"ל פיתוח ב-PicScout, דיבר על סימני 'ריח' בקוד, על כתיבת קוד כמו מאמר בעיתון, ועל בדיקות יחידה ככלי בסיסי לשכתוב. השיחה כללה גם את עקרונות SOLID ואת הזרקת התלויות. הפרק מבוסס על תיאור התוכן בלבד (show notes), ללא תמלול.",
+ "key_points": [],
+ "takeaways": [
+  "שכתוב קוד נעשה בעזרת בדיקות יחידה.",
+  "סימני 'ריח' בקוד מסמנים בעיות שכדאי לתקן.",
+  "SOLID הוא סט עקרונות לכתיבת קוד.",
+  "הזרקת התלויות היא טכניקה חזקה, לפי הפרק."
+ ],
+ "technologies": [
+  "SOLID"
+ ],
+ "companies": [
+  "PicScout"
+ ],
+ "tools_repos": [],
+ "books": [
+  "Refactoring: Improving the Design of Existing Code",
+  "Working Effectively with Legacy Code"
+ ],
+ "tags": [
+  "code quality",
+  "design",
+  "refactoring",
+  "solid",
+  "unit testing"
+ ]
+}

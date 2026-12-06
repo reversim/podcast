@@ -1,0 +1,114 @@
+{
+ "id": "2010-10-083-outbrain-operations",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "בפרק הזה רן ואורי מארחים את שי פרץ לשיחה על צוות ה-Operations של Outbrain. Outbrain נותנת שירות המלצות תוכן על אתרי חדשות ובלוגים, והיא פועלת על כ-40,000 אתרים ועל מאות מיליוני משתמשים ייחודיים. השיחה עוסקת באמינות השירות, ביחסים בין הצד העסקי לצוות ה-Ops, ובתשתית הטכנולוגית שמבוססת על קוד פתוח, Linux ו-commodity hardware. בסוף מוסבר מה המשמעות של DevOps בחברה, ומתארים את המשרות הפתוחות.",
+ "key_points": [
+  {
+   "sec": 78,
+   "point": "אורי מסביר ש-Outbrain מספקת שירות לשלושה סוגים של שותפים: הקוראים, בעלי התוכן (המפרסמים) והלקוחות המשלמים."
+  },
+  {
+   "sec": 304,
+   "point": "Outbrain פועלת על כ-40,000 אתרים, ורובם בלוגים קטנים, אבל חלק גדול מהתנועה מגיע מעיתונים גדולים."
+  },
+  {
+   "sec": 517,
+   "point": "שי מסביר שהמטרה של צוות ה-Operations היא זמינות גבוהה וביצועים טובים, בלי לפגוע בחוויית הגולש."
+  },
+  {
+   "sec": 659,
+   "point": "שי מתאר את התפיסה הטכנולוגית: קוד פתוח, Linux, הרחבה אופקית (scale-out) ו-hardware זול."
+  },
+  {
+   "sec": 842,
+   "point": "החברה מעבדת כ-2 מיליארד hits בחודש, והתנועה גדלה בקצב של אלפי אחוזים בשנה."
+  },
+  {
+   "sec": 967,
+   "point": "הבסיס הטכנולוגי הוא Linux ו-Java, עם Tomcat כשרת אפליקציות ו-MySQL כמסד הנתונים המרכזי."
+  },
+  {
+   "sec": 1091,
+   "point": "לאחסון נתונים משתמשים ב-Hadoop, Cassandra, Tokyo Tyrant ו-memcached, ולחיפוש ב-Solr."
+  },
+  {
+   "sec": 1143,
+   "point": "שרתי ה-Linux הוותיקים והזולים מטפלים בתעבורת הרשת, עם firewall ו-load balancing עם HAProxy."
+  },
+  {
+   "sec": 1233,
+   "point": "Outbrain מפעילה שלושה data centers בקולוקיישן, והיא מנהלת את התשתית בעצמה מהתכנון ועד התחזוקה."
+  },
+  {
+   "sec": 1399,
+   "point": "במקום data center אחד גדול, החברה בנתה כמה data centers קטנים בניו יורק, לוס אנג'לס ושיקגו, לצורכי disaster recovery."
+  },
+  {
+   "sec": 1450,
+   "point": "שירות DNS שולח כל משתמש ל-data center הקרוב לפי geolocation, ומבצע failover אוטומטי כשצריך."
+  },
+  {
+   "sec": 1564,
+   "point": "החברה שואפת ל-continuous deployment, כך שמהרגע שמפתח כותב קוד עד שהלקוח רואה אותו לא עוברות יותר מ-5 דקות."
+  },
+  {
+   "sec": 1694,
+   "point": "צוות ה-Operations משתמש ב-Yammer ובהאשטאג prodchange כדי לתעד כל שינוי בסביבת הייצור, בסביבות 10 שינויים ביום."
+  },
+  {
+   "sec": 1779,
+   "point": "החברה מחפשת אנשים שמפריעים להם תהליכים ידניים ורוצים לעשות להם אוטומציה, ושפתוחים ללמוד טכנולוגיות חדשות."
+  }
+ ],
+ "takeaways": [
+  "Outbrain היא שירות המלצות תוכן ולא רשת פרסום רגילה, והיא פועלת בהיקפים גדולים מאוד.",
+  "צוות Operations יכול לאפשר לעסק לצמוח בלי עצירות, אם התשתית בנויה לצמיחה בצורה הדרגתית.",
+  "בחירה בקוד פתוח ובתשתית זולה ומבוזרת מאפשרת לגדול בלי השקעות גדולות מראש ובלי תלות בספק אחד.",
+  "אוטומציה ו-continuous deployment הם חלק מרכזי מהתפיסה של DevOps בחברה."
+ ],
+ "technologies": [
+  "ActiveMQ",
+  "Cassandra",
+  "HAProxy",
+  "Hadoop",
+  "Java",
+  "Linux",
+  "Lucene",
+  "MySQL",
+  "Solr",
+  "SolrCloud",
+  "Squid",
+  "Tokyo Tyrant",
+  "Tomcat",
+  "memcached"
+ ],
+ "companies": [
+  "Brocade",
+  "Chicago Tribune",
+  "Dell",
+  "Newsweek",
+  "Outbrain",
+  "TheMarker",
+  "USA Today",
+  "Washington Post",
+  "Yammer"
+ ],
+ "tools_repos": [
+  "Chef",
+  "Kickstart",
+  "Subversion",
+  "TeamCity",
+  "ldirectord"
+ ],
+ "books": [],
+ "tags": [
+  "continuous-deployment",
+  "data-centers",
+  "devops",
+  "open-source",
+  "operations",
+  "outbrain",
+  "scale-out"
+ ]
+}

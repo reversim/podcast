@@ -1,0 +1,33 @@
+{
+ "id": "2014-05-217-fogcast-09-fullstack-devs",
+ "model": "claude-haiku-5-5",
+ "has_transcript": false,
+ "summary": "הפרק מבוסס על הערות התוכנית בלבד, ללא תמלול. המנחים דנים בפיתוח Fullstack, כלומר התמחות טכנולוגית גם לרוחב וגם לעומק. הם בוחנים את היתרונות והחסרונות, כמו המתח בין התמקצעות לגמישות. לפי הפרק, מפתחים צעירים כדאי שירכשו קודם התמחות עומק אחת לפחות. הפרק מזכיר גם את ההבטחה של Node.js לפיתוח פרונטאנד ובקאנד.",
+ "key_points": [],
+ "takeaways": [
+  "Fullstack פירושו התמחות טכנולוגית גם לרוחב וגם לעומק.",
+  "פיתוח Fullstack דורש קודם לפחות התמחות עומק אחת.",
+  "יש מתח בין התמקצעות לגמישות, וכל אחת באה על חשבון השנייה.",
+  "Fullstack פחות מומלץ למפתחים צעירים בתחילת דרכם."
+ ],
+ "technologies": [
+  "CSS",
+  "ChucK",
+  "DevOps",
+  "Node.js"
+ ],
+ "companies": [],
+ "tools_repos": [
+  "ChucK"
+ ],
+ "books": [],
+ "tags": [
+  "backend",
+  "career",
+  "devops",
+  "frontend",
+  "fullstack",
+  "music-programming",
+  "nodejs"
+ ]
+}

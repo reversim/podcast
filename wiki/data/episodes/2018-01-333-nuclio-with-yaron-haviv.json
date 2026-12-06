@@ -1,0 +1,131 @@
+{
+ "id": "2018-01-333-nuclio-with-yaron-haviv",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "ירון חביב, יזם ו-CTO של Iguazio, מתאר בפרק זה את פלטפורמת הנתונים של החברה ואת Nuclio, פלטפורמת serverless בקוד פתוח שפותחה בחברה. לדבריו, Nuclio נולדה מהצורך של לקוחות לבצע חישובים מורכבים על נתונים בזמן אמת, והיא תומכת ב-Go, Python ו-Node.js ורצה מעל Kubernetes. הוא מסביר גם על עבודתו בוועדת serverless של CNCF, על הבדלים בין Nuclio ל-Lambda ועל שאלות של מחיר וביצועים.",
+ "key_points": [
+  {
+   "sec": 155,
+   "point": "ירון מציג את Iguazio כפלטפורמת נתונים שנועדה לעבד נתונים בזמן אמת, בלי הסבל של Hadoop."
+  },
+  {
+   "sec": 301,
+   "point": "ירון מסביר שהפלטפורמה מציעה API תואם ל-Kinesis, ל-Kafka ול-DynamoDB, כדי להקל על המפתחים."
+  },
+  {
+   "sec": 371,
+   "point": "ירון מספר על לקוח בשם Grab, שקיצר את ההשהיה בין הזרמת המידע לעדכון המערכת מכשעתיים לכשלוש שניות."
+  },
+  {
+   "sec": 607,
+   "point": "ירון מסביר ש-Nuclio נבנתה בתחילה כפתרון פנימי, ולאחר מכן הפכה לפרויקט קוד פתוח שפועל כ-FaaS וכ-serverless."
+  },
+  {
+   "sec": 760,
+   "point": "ירון טוען ש-Nuclio מהירה פי 100 מ-Lambda, והדגים 400 אלף אירועים על תהליך אחד."
+  },
+  {
+   "sec": 928,
+   "point": "ירון מציין שימושים כמו Slack bot ו-Alexa skills, וגם web API ועיבוד נתונים בזמן אמת."
+  },
+  {
+   "sec": 1105,
+   "point": "ירון מציין שהפרויקט עלה לפני חודשים ספורים, ושיש בו כ-1,000 כוכבים ב-GitHub."
+  },
+  {
+   "sec": 1157,
+   "point": "ירון מספר שהחברה דחפה את הצעת הנירמול של האירועים כסטנדרט בתוך CNCF."
+  },
+  {
+   "sec": 1234,
+   "point": "ירון מציין ש-Nuclio רצה מעל Kubernetes, ב-Google Cloud Engine, ושתמיכה ב-Azure בדרך."
+  },
+  {
+   "sec": 1284,
+   "point": "ירון מסביר את התמיכה בשפות: Go עובד דרך Go plugins, ו-Python זמין גם ב-PyPy וגם ב-CPython."
+  },
+  {
+   "sec": 1747,
+   "point": "ירון מספר שהוועדה הגיעה להסכמה ברמה גבוהה עם Google ו-Amazon על מסמך הסטנדרט של serverless."
+  },
+  {
+   "sec": 1891,
+   "point": "ירון מתאר את עבודתו בוועדת ה-serverless של CNCF, ואת הניסיון לקבוע הגדרה משותפת לשירותי serverless."
+  },
+  {
+   "sec": 2003,
+   "point": "ירון מסביר שמספר ה-containers המינימלי והמקסימלי ניתן להגדרה, ושאפשר לכבות אותם כדי לחסוך משאבים, עם בעיית cold start."
+  },
+  {
+   "sec": 2119,
+   "point": "ירון מסביר שאפשר לפצל ביצועים בזיכרון אחד ולהשיג יותר parallelism על אותם משאבים, וכך לחסוך בעלות."
+  }
+ ],
+ "takeaways": [
+  "Serverless אינו פתרון אחד לכל מקרה, וחשוב להבין את מודל התמחור ואת הצורך בזמינות.",
+  "Nuclio היא פלטפורמה בקוד פתוח שאפשר להריץ מעל Kubernetes, ותומכת בכמה שפות.",
+  "שירותי נתונים בזמן אמת דורשים שילוב בין אחסון מהיר לבין API נפוץ כמו Kinesis או Kafka.",
+  "סטנדרטים כמו אלה של CNCF מנסים לאחד את הגדרת ה-serverless בין ספקים שונים."
+ ],
+ "technologies": [
+  "Angular",
+  "CPython",
+  "Cold start",
+  "Docker",
+  "DynamoDB",
+  "Function as a Service",
+  "Go",
+  "Hadoop",
+  "Kafka",
+  "Kinesis",
+  "Kubernetes",
+  "Lambda",
+  "Node.js",
+  "PyPy",
+  "Python",
+  "Serverless",
+  "Spark"
+ ],
+ "companies": [
+  "Amazon Web Services",
+  "Bosch",
+  "CNCF",
+  "EMC",
+  "Google",
+  "Google App Engine",
+  "Grab",
+  "Hacker Noon",
+  "IEEE",
+  "IETF",
+  "Iguazio",
+  "InfoWorld",
+  "Linux Foundation",
+  "Mellanox",
+  "Outbrain",
+  "The New Stack",
+  "Verizon",
+  "Voltaire"
+ ],
+ "tools_repos": [
+  "Alexa",
+  "Angular",
+  "Docker",
+  "Go plugins",
+  "Kafka",
+  "Kinesis",
+  "Nuclio",
+  "Slack",
+  "Spark"
+ ],
+ "books": [],
+ "tags": [
+  "cncf",
+  "data-platform",
+  "faas",
+  "go",
+  "kubernetes",
+  "nuclio",
+  "real-time",
+  "serverless"
+ ]
+}

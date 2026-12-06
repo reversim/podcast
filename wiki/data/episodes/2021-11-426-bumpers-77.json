@@ -1,0 +1,133 @@
+{
+ "id": "2021-11-426-bumpers-77",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "זהו פרק \"באמפרס\" מספר 77, קצרצרים של המנחים על חדשות, בלוגים ו-GitHub שצצו לאחרונה. המנחים מדברים על מותו של מייסד חברת Sinclair ועל ה-ZX Spectrum, ועל תקלה גדולה ב-Facebook שנגרמה משינוי ב-BGP. הם גם מציגים כלים ופרויקטים בתחומי Reinforcement Learning, Cloudflare R2, Rust, Electron ו-GTA 3 שנכתב מחדש. בסוף הם מזכירים את כנס Reversim Summit 2021.",
+ "key_points": [
+  {
+   "sec": 94,
+   "point": "המנחים מספרים על מותו של מייסד חברת Sinclair, ומזכירים שה-ZX Spectrum היה המחשב הראשון של אחד מהם."
+  },
+  {
+   "sec": 245,
+   "point": "המנחים מתארים תקלה גדולה ב-Facebook שהשביתה את כל השירותים, כולל WhatsApp ו-Instagram, במשך כמה שעות."
+  },
+  {
+   "sec": 289,
+   "point": "לפי המנחים, התקלה התחילה בשינוי תצורה של BGP, פרוטוקול הניתוב של האינטרנט, שנעשה בטעות."
+  },
+  {
+   "sec": 337,
+   "point": "המנחים מסבירים שכדי לתקן את התקלה נדרשה נסיעה פיזית למרכז הנתונים, כי הרשת הייתה למטה לגמרי."
+  },
+  {
+   "sec": 435,
+   "point": "לפי המנחים, Facebook השתמשה רק בכלים פנימיים, ולכן הצוותים תיאמו את הטיפול בטלפון."
+  },
+  {
+   "sec": 497,
+   "point": "המנחים מציגים את Google Research Football, סביבת סימולציה של כדורגל לאימון אלגוריתמים של Reinforcement Learning."
+  },
+  {
+   "sec": 644,
+   "point": "המנחים מתארים אימון קבוצת סוכנים עם Multi-agent Reinforcement Learning, שבה כל שחקן הוא סוכן נפרד."
+  },
+  {
+   "sec": 1015,
+   "point": "המנחים מסבירים ש-Cloudflare R2 הוא שירות אחסון תואם S3 בלי עלויות egress."
+  },
+  {
+   "sec": 1075,
+   "point": "המנחים מציינים שלפי Cloudflare עלות ה-egress היא אפס, והם מטילים ספק בטענה הזאת."
+  },
+  {
+   "sec": 1551,
+   "point": "המנחים מספרים על פריצה ל-Twitch שבה דלף קוד מקור ומידע פנימי, וכתוצאה ממנה פורסמו סיסמאות בקוד."
+  },
+  {
+   "sec": 1899,
+   "point": "המנחים מציגים את allocator של Google בשם Scudo, שמיועד לאבטחה משופרת בלי פגיעה משמעותית בביצועים."
+  },
+  {
+   "sec": 2505,
+   "point": "המנחים מתארים את sandbox-exec ב-macOS, כלי ליצירת הגבלות על תהליכים כמו גישה לרשת או לקבצים."
+  },
+  {
+   "sec": 2754,
+   "point": "המנחים מציגים את Tauri כחלופה ל-Electron, עם צריכת זיכרון נמוכה יותר ושימוש ב-Rust."
+  },
+  {
+   "sec": 3196,
+   "point": "המנחים מספרים על פרויקט שמשחזר את GTA 3 בהנדסה לאחור, בלי קוד המקור המקורי."
+  }
+ ],
+ "takeaways": [
+  "שינוי קטן ב-BGP יכול להפיל שירותים גדולים ברחבי העולם.",
+  "Reinforcement Learning ו-Multi-agent Reinforcement Learning משמשים לאימון סוכנים בסביבות כמו כדורגל.",
+  "Rust מציע חלופות מהירות וקלות ל-Electron וגם ל-allocators.",
+  "כלי macOS כמו sandbox-exec מאפשרים להגביל תהליכים, גם אם הם לא נתמכים רשמית."
+ ],
+ "technologies": [
+  "BGP",
+  "C++",
+  "Cassandra",
+  "Electron",
+  "Git",
+  "Kubernetes",
+  "Lisp",
+  "Multi-agent Reinforcement Learning",
+  "Python",
+  "Reinforcement Learning",
+  "Rust",
+  "Scheme"
+ ],
+ "companies": [
+  "Amazon",
+  "Atlassian",
+  "Cloudflare",
+  "Etsy",
+  "Facebook",
+  "GitHub",
+  "Google",
+  "Instagram",
+  "Meta",
+  "Netflix",
+  "Pinterest",
+  "Rockstar Games",
+  "Sinclair",
+  "Twitch",
+  "WhatsApp"
+ ],
+ "tools_repos": [
+  "Cargo",
+  "Chrome DevTools",
+  "Clippy",
+  "Cloudflare R2",
+  "Git Tower",
+  "GitHub Copilot",
+  "GitHub Desktop",
+  "Google Research Football",
+  "K8ssandra",
+  "Kafka UI",
+  "Kamu",
+  "Rudra",
+  "Scudo",
+  "SourceTree",
+  "System Design Primer",
+  "Tauri",
+  "Tig",
+  "jemalloc",
+  "sandbox-exec"
+ ],
+ "books": [],
+ "tags": [
+  "cloud storage",
+  "devops",
+  "news",
+  "open source",
+  "reinforcement learning",
+  "rust",
+  "security",
+  "tools"
+ ]
+}

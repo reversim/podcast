@@ -1,0 +1,134 @@
+{
+ "id": "2015-09-275-bumpers-24",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "הפרק הוא חלק מסדרת Bumpers, סקירה חודשית של קצרצרים מעולם התכנות והמחשוב. המנחים עוברים על כתבות, כלים ופרויקטים שמצאו בחודש האחרון. הנושאים כוללים את foo.bar של גוגל, השוואה בין monorepo למספר מאגרים, כלי ניטור, AWS Lambda לעומת Google App Engine, ו-Go 1.5 עם תמיכה במובייל. יש גם המלצות על Kotlin, Redux, Unix Toolbox וכלי עבודה ל-Vim.",
+ "key_points": [
+  {
+   "sec": 26,
+   "point": "foo.bar הוא אתר חידות של גוגל, והגיוס למהנדסים נעשה דרך פתרון החידות."
+  },
+  {
+   "sec": 483,
+   "point": "Debugging Stories ו-Post Mortems הם מאגרי GitHub עם סיפורי באגים ותקלות של חברות גדולות."
+  },
+  {
+   "sec": 649,
+   "point": "הדיון על monorepo: היתרונות שלו מתממשים רק בארגון עם תרבות הנדסית חזקה."
+  },
+  {
+   "sec": 861,
+   "point": "כפתור Amazon לזמנה חוזרת נפרץ כדי לעקוב אחרי פעילות תינוק, ו-Particle מציעה ערכת פיתוח לכפתורים."
+  },
+  {
+   "sec": 1130,
+   "point": "סקר כלי הניטור מראה ש-Nagios עדיין מוביל, ו-AWS CloudWatch במקום השני."
+  },
+  {
+   "sec": 1266,
+   "point": "JAWS הוא framework שמעלה פונקציות Lambda קטנות ל-AWS Lambda ומנהל את ה-deployment."
+  },
+  {
+   "sec": 1458,
+   "point": "הדיון על Lambda לעומת Google App Engine: ההבדל קטן, אבל Lambda קל יותר לשלב עם שירותים אחרים."
+  },
+  {
+   "sec": 2123,
+   "point": "Relay ו-GraphQL הן תשתיות של Facebook ל-React, והשאילתה נבנית ממבנה ה-JSON."
+  },
+  {
+   "sec": 2276,
+   "point": "Go 1.5 מביא garbage collector חדש, תמיכה ב-iOS ו-Android דרך gomobile, ואפשרות לקמפל ל-shared library."
+  },
+  {
+   "sec": 2771,
+   "point": "Kotlin היא שפה שדומה ל-Swift, רצה על JVM ומגיעה מ-JetBrains."
+  },
+  {
+   "sec": 3000,
+   "point": "Bake הוא כלי שבונה image catalog של Xcode מאייקון אחד."
+  },
+  {
+   "sec": 3131,
+   "point": "jQuery ו-Dojo התאחדו, ומדריך מיטוב אתרים מציג נתונים על נטישת משתמשים באתר איטי."
+  },
+  {
+   "sec": 3310,
+   "point": "IdeaVim קורא את הגדרות Vim הקיימות, ומאפשר עבודה כמעט זהה ב-IntelliJ."
+  }
+ ],
+ "takeaways": [
+  "כלים קטנים יכולים לחסוך עבודה ידנית, כמו כלי ה-QA לבדיקת מחרוזות ו-Bake לאייקונים.",
+  "monorepo עובד טוב רק בארגון עם תרבות הנדסית חזקה.",
+  "Lambda מציע scale גבוה בלי שרתים, אבל הקוד תלוי בתשתית הענן.",
+  "Go 1.5 מאפשר לכתוב קוד משותף ל-iOS ול-Android, ולהשתמש בו מפייתון או מ-Ruby."
+ ],
+ "technologies": [
+  "AWS Lambda",
+  "C",
+  "CSS",
+  "Dojo",
+  "DynamoDB",
+  "Flux",
+  "Go",
+  "Google App Engine",
+  "GraphQL",
+  "JavaScript",
+  "Kotlin",
+  "MongoDB",
+  "MySQL",
+  "Python",
+  "React",
+  "Redux",
+  "Ruby",
+  "Rust",
+  "Swift",
+  "Unicode",
+  "jQuery"
+ ],
+ "companies": [
+  "AWS",
+  "Amazon",
+  "Apple",
+  "Cloudflare",
+  "Datadog",
+  "Dropbox",
+  "Facebook",
+  "Google",
+  "JetBrains",
+  "MIT",
+  "New Relic",
+  "Outbrain",
+  "Particle"
+ ],
+ "tools_repos": [
+  "AWS CloudWatch",
+  "Bake",
+  "IdeaVim",
+  "JAWS",
+  "Leonardo",
+  "MiniGrid",
+  "Nagios",
+  "QueryMongo",
+  "Relay",
+  "Skylight",
+  "Substance",
+  "Traceroute",
+  "Unix Toolbox",
+  "XVim",
+  "fastlane",
+  "gomobile"
+ ],
+ "books": [
+  "Appropriation and Collaboration"
+ ],
+ "tags": [
+  "developer-tools",
+  "golang",
+  "monitoring",
+  "monorepo",
+  "qa",
+  "serverless",
+  "tech-news"
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "id": "2018-11-354-bumpers-53",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "באמפרס מספר 53 המנחים רן, אלון ודותן סוקרים כמה דברים שפגשו בחודש האחרון. הפתיחה היא ספרי SRE מ-Google, ואחריה דיון ב-Kubernetes hosted, ב-AWS Service Operator וב-GitHub Actions. בהמשך מדברים על React Hooks שהוצגו בכנס React Conf, על V8, על Envoy ו-Istio, ועל תקרית של GitHub. הפרק מסתיים בכלים, בספריות ובאתרים מעניינים נוספים.",
+ "key_points": [
+  {
+   "sec": 44,
+   "point": "רן ממליץ על שני ספרים על תרבות Site Reliability Engineering, שהם בעיקר מ-Google, והוא האזין להם בעזרת תוכנת text to speech."
+  },
+  {
+   "sec": 337,
+   "point": "לפי ניתוח באתר kubedex, שירות Google Kubernetes Engine נמצא דורות לפני השירותים המנוהלים של Microsoft ו-AWS."
+  },
+  {
+   "sec": 432,
+   "point": "AWS Service Operator מאפשר לנהל שירותי AWS, כמו SQS ו-Kinesis, דרך Kubernetes ו-kubectl, והוא עדיין ב-AWS Labs."
+  },
+  {
+   "sec": 504,
+   "point": "GitHub Actions מאפשר להפעיל אוטומציה בתוך GitHub, למשל CI בכל push, והוא עדיין בבטא מוגבל."
+  },
+  {
+   "sec": 746,
+   "point": "תוכנית AI Residency של Google פועלת כעת גם בתל אביב, והיא מאפשרת שנה של עבודה ולמידה בתוך Google."
+  },
+  {
+   "sec": 817,
+   "point": "Facebook פרסמה חבילת כלים בקוד פתוח לפיתוח מעל ה-kernel של Linux, כולל cgroup2, oomd ו-Btrfs."
+  },
+  {
+   "sec": 994,
+   "point": "Linus Torvalds חזר להוביל את פיתוח Linux אחרי הפסקה של חודש."
+  },
+  {
+   "sec": 1071,
+   "point": "Envoy הוא פרוקסי שנכתב ב-Lyft, ויש מדריך קצר שמסביר את היסודות שלו."
+  },
+  {
+   "sec": 1133,
+   "point": "מדידה של BigBasket מראה ש-Istio מוסיף overhead גדול מהצפוי, והמחברים מזהירים שצריך למדוד לפני שמסתמכים על זה."
+  },
+  {
+   "sec": 1463,
+   "point": "React Hooks הוכרזו ב-React Conf כדרך פשוטה לנהל state ו-effects בפונקציות, בלי classes, והם עדיין בשלב alpha."
+  },
+  {
+   "sec": 1715,
+   "point": "Google דורשת JavaScript כדי להתחבר לשירותים שלה, כי זה מאפשר CAPTCHA ואבטחה טובה יותר לכניסה."
+  },
+  {
+   "sec": 2499,
+   "point": "V8 בגרסה 7.1 משפר ביצועים של lambdas עד 40%, וה-release הוא חלק מתהליך קבוע של שיפור ביצועים."
+  },
+  {
+   "sec": 2830,
+   "point": "ספרייה חדשה יוצרת GraphQL endpoint באופן אוטומטי מעל PostgreSQL, על בסיס הסכמה והקשרים בין הטבלאות."
+  },
+  {
+   "sec": 2906,
+   "point": "GitHub פרסמה ניתוח תקרית מ-MySQL ו-orchestrator, שהחל בעבודת תחזוקה רגילה ונגרם בגלל network split."
+  }
+ ],
+ "takeaways": [
+  "שירותי Kubernetes מנוהלים נבדלים בבשלות, ולכן כדאי להשוות אותם לפני בחירה.",
+  "GitHub Actions ו-AWS Service Operator מראים מגמה של אוטומציה ישירות בכלים שהמפתחים כבר משתמשים בהם.",
+  "React Hooks וכלי ה-Chrome החדשים מציעים דרכים פשוטות יותר לכתוב קוד, אבל הם עדיין בשלב ניסיוני.",
+  "תקריות שמתחילות בעבודת תחזוקה רגילה מראות שכל תהליך סטנדרטי צריך בדיקה ואוטומציה."
+ ],
+ "technologies": [
+  "Btrfs",
+  "Chrome",
+  "Docker",
+  "Envoy",
+  "Go",
+  "GraphQL",
+  "Istio",
+  "JavaScript",
+  "Jenkins",
+  "Kubernetes",
+  "Lambda",
+  "Linux",
+  "MySQL",
+  "Node.js",
+  "React",
+  "Rust",
+  "Terraform",
+  "V8"
+ ],
+ "companies": [
+  "AWS",
+  "BigBasket",
+  "Evernote",
+  "Facebook",
+  "GitHub",
+  "GitLab",
+  "Google",
+  "IBM",
+  "Lyft",
+  "Microsoft",
+  "Netlify",
+  "Oracle",
+  "Red Hat"
+ ],
+ "tools_repos": [
+  "AWS Service Operator",
+  "Carlo",
+  "Envoy",
+  "GitHub Actions",
+  "Istio",
+  "Neuron",
+  "Pocket",
+  "Puppeteer",
+  "Storybook",
+  "awesome-actions",
+  "awsgeek",
+  "cgroup2",
+  "kubedex",
+  "oomd",
+  "vscode-docs"
+ ],
+ "books": [
+  "SRE Notebook",
+  "Site Reliability Engineering (Google)"
+ ],
+ "tags": [
+  "devops",
+  "github",
+  "javascript",
+  "kubernetes",
+  "linux",
+  "react",
+  "serverless",
+  "sre"
+ ]
+}

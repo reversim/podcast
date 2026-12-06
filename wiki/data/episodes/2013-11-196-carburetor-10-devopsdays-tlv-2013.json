@@ -1,0 +1,110 @@
+{
+ "id": "2013-11-196-carburetor-10-devopsdays-tlv-2013",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "הפרק הוא סקירה של הכנס DevOpsDays TLV 2013 שנערך בתל אביב. המגישים מדברים על ההרצאות, על הקשר בין DevOps לענן, ועל סשן Open Space שנבחרו בו הנושאים מתוך הקהל. בחלק המרכזי הם דנים ב-Docker לעומת Chef ו-Puppet, ובשאלה אם צריך לתחזק מכונות לאורך זמן. בסוף הם מציגים את הכלים החדשים Ansible ו-SaltStack ואת הכוונה ל-Reversim Summit 2014.",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "המגישים פותחים בסקירה של כנס DevOpsDays שנערך בתל אביב, עם הרצאות מלאות והרצאות Ignite קצרות."
+  },
+  {
+   "sec": 120,
+   "point": "אחת ההרצאות עסקה בהטיות קוגניטיביות ובצד הפסיכולוגי של הטמעת תרבות DevOps."
+  },
+  {
+   "sec": 152,
+   "point": "ביום השני הוצגו הרצאות על איך לא לעשות DevOps, על שינוי תרבותי בחברות גדולות ועל Continuous Delivery בחברת Wix."
+  },
+  {
+   "sec": 322,
+   "point": "נתי שאל אם אפשר לעשות DevOps בלי ענן, והמגישים ענו שאין קשר הכרחי, אלא קשר נסיבתי."
+  },
+  {
+   "sec": 556,
+   "point": "נתי טען שתשתית דינמית, שמאפשרת להעלות ולהוריד מכונות בקלות, עוזרת מאוד ל-Continuous Delivery."
+  },
+  {
+   "sec": 605,
+   "point": "אלון טען שתרבות, ניטור ותחקור חשובים הרבה יותר מהיכולת להרים מכונה במהירות."
+  },
+  {
+   "sec": 894,
+   "point": "סשן Open Space מאפשר לקהל לבחור את הנושאים בעצמו, במעגלים ולא בהרצאה רגילה."
+  },
+  {
+   "sec": 1019,
+   "point": "Ansible היה הכלי שעלה הכי הרבה בסשן, ואחריו נערך hackathon שבו הקבוצות בנו אפליקציה עם הכלים שעלו."
+  },
+  {
+   "sec": 1497,
+   "point": "רן טען ש-Chef ו-Glue קשים לתחזוקה לאורך זמן, והבעיה המרכזית היא התחזוקה השוטפת ולא ההקמה הראשונית."
+  },
+  {
+   "sec": 1700,
+   "point": "נתי תיאר מודל שבו משתמשים ב-images סטטיים, כדי לאפשר rollback קל, ומשאירים דינמיות רק לחיבור בין הרכיבים."
+  },
+  {
+   "sec": 1882,
+   "point": "רן אמר ש-Docker הוא אנטי-תזה ל-Chef, כי אין צורך להריץ את כלי התחזוקה ארוכת הטווח על מכונות חיות."
+  },
+  {
+   "sec": 2005,
+   "point": "נתי אמר שהכלים Chef ו-Puppet נתפסים יותר ויותר כמורכבים, ושכלים חדשים כמו Ansible ו-SaltStack צוברים אימוץ מהר."
+  },
+  {
+   "sec": 2406,
+   "point": "רן הכריז על Reversim Summit 2014, שיכלול גם session של Open Space."
+  },
+  {
+   "sec": 2571,
+   "point": "דותן אמר שהנושא החם הבא ב-DevOps הוא orchestration ו-workflow management ולא רק configuration management."
+  }
+ ],
+ "takeaways": [
+  "DevOps לא חייב ענן, אבל תשתית דינמית עוזרת ל-Continuous Delivery.",
+  "תחזוקה לאורך זמן היא הבעיה המרכזית בכלי configuration management.",
+  "Docker נתפס כתחליף קל יותר לוירטואליזציה, ו-images מאפשרים rollback פשוט יותר.",
+  "Ansible ו-SaltStack צוברים פופולריות, וכלים פשוטים יותר מ-Chef ו-Puppet נתפסים כאטרקטיביים.",
+  "בעתיד, orchestration ו-workflow management צפויים להיות נושא מרכזי."
+ ],
+ "technologies": [
+  ".NET",
+  "Docker",
+  "Hadoop",
+  "Kickstart",
+  "Linux containers",
+  "Node.js",
+  "virtualization"
+ ],
+ "companies": [
+  "Amazon",
+  "Netflix",
+  "Outbrain",
+  "Red Hat",
+  "Wix",
+  "eToro"
+ ],
+ "tools_repos": [
+  "Ansible",
+  "Chef",
+  "Docker",
+  "Mesos",
+  "OpenStack",
+  "Puppet",
+  "SaltStack",
+  "Vagrant"
+ ],
+ "books": [
+  "Taste Test"
+ ],
+ "tags": [
+  "ansible",
+  "cloud",
+  "conferences",
+  "configuration management",
+  "devops",
+  "docker",
+  "open space"
+ ]
+}

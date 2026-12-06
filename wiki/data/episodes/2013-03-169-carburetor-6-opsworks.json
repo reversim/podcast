@@ -1,0 +1,38 @@
+{
+ "id": "2013-03-169-carburetor-6-opsworks",
+ "model": "claude-haiku-5-5",
+ "has_transcript": false,
+ "summary": "בפרק זה דנו המנחים בשירות AWS OpsWorks, שהוא הרכישה האחרונה של Amazon בתחום שירותי הענן. השירות מציע מודל פריסה לאפליקציות בענן, מבוסס על מתכונים של Chef. הפרק דן בטשטוש הגבול בין DevOps לבין PaaS, ובהשוואה בין שירותים מבוססי הקשר לשירותים מבוססי הרכבה. הפרק מבוסס על תיאור הפרק בלבד, ללא תמלול.",
+ "key_points": [],
+ "takeaways": [
+  "OpsWorks הוא שכבת PaaS מעל Chef, והוא מותאם ספציפית לתשתיות Amazon.",
+  "הגבול בין אוטומציה של DevOps לבין PaaS הולך ומיטשטש.",
+  "שירותים מבוססי הקשר, כמו Heroku, מגבילים אבל מגבירים פרודקטיביות, ושירותים מבוססי הרכבה, כמו OpsWorks, גמישים יותר.",
+  "כדאי להתחיל להשקיע באוטומציה לאחר טעות בעבר או כשיש צורך עסקי."
+ ],
+ "technologies": [
+  "Chef",
+  "DevOps",
+  "PaaS",
+  "Puppet"
+ ],
+ "companies": [
+  "GitHub",
+  "Heroku"
+ ],
+ "tools_repos": [
+  "AWS OpsWorks",
+  "Boxen",
+  "Chef",
+  "Puppet"
+ ],
+ "books": [],
+ "tags": [
+  "automation",
+  "aws",
+  "chef",
+  "cloud",
+  "devops",
+  "paas"
+ ]
+}

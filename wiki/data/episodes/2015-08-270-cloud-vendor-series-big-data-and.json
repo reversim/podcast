@@ -1,0 +1,119 @@
+{
+ "id": "2015-08-270-cloud-vendor-series-big-data-and",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "פרק 270 בסדרת ספקי הענן עוסק בביג דאטה ואנליטיקס בסביבת AWS. האורח, ארכיטקט פתרונות מ-AWS, מסביר את שני השירותים המרכזיים EMR ו-Redshift ואת השירותים שסביבם, כגון S3, Data Pipeline ו-Kinesis. המנחים שואלים על ההבדל בין batch ל-real-time ועל יתרונות ה-Machine Learning בענן. בסוף הפרק נשאלת השאלה אם מערכות Amazon הפנימיות רצות על AWS.",
+ "key_points": [
+  {
+   "sec": 261,
+   "point": "שני השירותים המרכזיים של Amazon לביג דאטה הם EMR, שהוא Hadoop מנוהל, ו-Redshift, שהוא data warehouse בסגנון SQL."
+  },
+  {
+   "sec": 469,
+   "point": "האורח מביא את Onavo כדוגמה לשירות שקפץ מדרגה כשהתחיל לעבד את הנתונים שהוא אסף."
+  },
+  {
+   "sec": 643,
+   "point": "לפי המנחים, Google כבר לא משתמשת ב-Hadoop לאנליטיקה פנימית, והגישה עוברת לעיבוד בזמן אמת במקום batch."
+  },
+  {
+   "sec": 783,
+   "point": "Spark צוברת פופולריות כטכנולוגיה שרצה מעל Hadoop, ומחליפה בהדרגה כלים כמו Hive ו-Pig."
+  },
+  {
+   "sec": 1136,
+   "point": "Redshift תומך בפרוטוקול PostgreSQL, והתגובה שלו בסדר גודל של שניות עד דקות, ולכן הוא מתאים בעיקר לאנליסטים."
+  },
+  {
+   "sec": 1461,
+   "point": "Data Pipeline מעביר נתונים בין שירותים ומנהל תהליכים, ומבוסס על Simple Workflow. לפי המנחים, בזמן הניסיון שלהם הוא לא היה בשל לשימוש ייצור."
+  },
+  {
+   "sec": 2054,
+   "point": "Kinesis משמש כמאגר ביניים לאירועים בזמן אמת, ומאפשר לקרוא את אותם אירועים גם לעיבוד איטי וגם למערכות מהירות כמו Fraud Detection."
+  },
+  {
+   "sec": 2425,
+   "point": "המנחים מבחינים בין on-demand analytics לבין streaming analytics, ומציינים שהגבול ביניהם מטושטש."
+  },
+  {
+   "sec": 2838,
+   "point": "Amazon Machine Learning מאפשר לבנות מודלים בלי תואר מתקדם, ולפי האורח המודל לא יהיה מושלם אך יהיה טוב יותר מקוד ידני."
+  },
+  {
+   "sec": 3137,
+   "point": "Mechanical Turk משמש לתיוג ראשוני של נתונים בידי אנשים, והתוצאות מוזנות למודל Machine Learning שפועל אוטומטית."
+  },
+  {
+   "sec": 3362,
+   "point": "לפי האורח, Amazon השקיעה כ-100 מיליון דולר בתשתית data warehouse פנימית, וזה היה הטריגר להוציא את Redshift כשירות."
+  },
+  {
+   "sec": 3443,
+   "point": "לפי האורח, חלק גדול ממערכות Amazon רץ על AWS, וכל ה-web services כבר עברו לשם מ-2011, אך לא כל המערכות."
+  }
+ ],
+ "takeaways": [
+  "EMR מתאים לעיבוד Hadoop גמיש, ו-Redshift מתאים לשאילתות SQL על כמויות גדולות של נתונים.",
+  "הבחירה בין הכלים תלויה בצוות ובכישורים שלו, ולא רק בטכנולוגיה.",
+  "Streaming ו-batch נפגשים יותר ויותר, ולכן כדאי לתכנן את הארכיטקטורה כשילוב של כלים.",
+  "שירותי ה-Machine Learning של AWS מאפשרים לפתח מודלים בלי מומחיות מתקדמת."
+ ],
+ "technologies": [
+  "Bigtable",
+  "Cassandra",
+  "DynamoDB",
+  "Elasticsearch",
+  "HBase",
+  "Hadoop",
+  "Hive",
+  "Impala",
+  "Kafka",
+  "MapReduce",
+  "Pig",
+  "Presto",
+  "S3",
+  "SQL",
+  "Spark",
+  "Storm",
+  "Vertica",
+  "ZooKeeper"
+ ],
+ "companies": [
+  "Amazon",
+  "Amazon Web Services",
+  "Facebook",
+  "Google",
+  "Informatica",
+  "LinkedIn",
+  "Netflix",
+  "Onavo",
+  "Talend",
+  "Twitter",
+  "Yahoo"
+ ],
+ "tools_repos": [
+  "Amazon Machine Learning",
+  "Azkaban",
+  "Chronos",
+  "Data Pipeline",
+  "EMR",
+  "Kinesis",
+  "Luigi",
+  "Mechanical Turk",
+  "Redshift",
+  "Simple Workflow",
+  "Talend",
+  "re:dash"
+ ],
+ "books": [],
+ "tags": [
+  "analytics",
+  "aws",
+  "big-data",
+  "cloud-vendors",
+  "hadoop",
+  "machine-learning",
+  "streaming"
+ ]
+}

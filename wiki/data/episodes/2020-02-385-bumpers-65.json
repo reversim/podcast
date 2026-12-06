@@ -1,0 +1,52 @@
+{
+ "id": "2020-02-385-bumpers-65",
+ "model": "claude-haiku-5-5",
+ "has_transcript": false,
+ "summary": "הפרק מבוסס על תקציר התוכנית בלבד, כי אין לו תמלול. זהו פרק באמפרס עם המנחים, שסוקרים כמה חדשות טכנולוגיות מהזמן האחרון. הם מדברים על Shopify ותוכנית Dev Degree, על עזיבת מפתח מרכזי את Go, ועל אירוע אבטחה חמור באפליקציה של מפלגה פוליטית. הם מדברים גם על כנס GopherconIL, על המעבר של Discord מ-Go ל-Rust, ועל Pulumi לעומת Terraform.",
+ "key_points": [],
+ "takeaways": [
+  "שפות עם Garbage collector מוגבלות בביצועים ובזמני תגובה נמוכים.",
+  "כדאי להשתמש ב-Infrastructure as Code בזהירות, ולהבין את הפשרות.",
+  "אבטחה חלשה בשירות ציבורי יכולה לחשוף מידע רב של אזרחים.",
+  "הספר Practical Go כולל עצות שימושיות למי שכותב ב-Go כמה חודשים."
+ ],
+ "technologies": [
+  "Docker",
+  "Garbage collection",
+  "Go",
+  "JSON",
+  "Jupyter",
+  "Memcached",
+  "Rust",
+  "gRPC"
+ ],
+ "companies": [
+  "AWS",
+  "Discord",
+  "Google",
+  "Microsoft",
+  "Pulumi",
+  "Shopify"
+ ],
+ "tools_repos": [
+  "Amazon Braket",
+  "Cloud Run",
+  "Go Autotest",
+  "HuJSON",
+  "Terraform",
+  "earthengine-py-notebooks",
+  "go-grpc-channelz"
+ ],
+ "books": [
+  "Practical Go: Real world advice for writing maintainable Go programs"
+ ],
+ "tags": [
+  "cloud",
+  "golang",
+  "infrastructure-as-code",
+  "news",
+  "quantum-computing",
+  "rust",
+  "security"
+ ]
+}

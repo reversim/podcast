@@ -1,0 +1,28 @@
+{
+ "id": "2018-10-352-momento-with-genady-okrain",
+ "model": "claude-haiku-5-5",
+ "has_transcript": false,
+ "summary": "הפרק מבוסס על תקציר התוכנית בלבד, כי אין לו תמלול. רן ואורי מארחים את גנאדי אוקראין, שעובד על האפליקציה Momento. האורח מספר על הדרך שלו לפיתוח אפליקציות ועל המודל הכלכלי של האפליקציה. הוא מדבר על העבודה כמפתח יחיד מול חברות גדולות, ועל מנוי ב-App Store. הוא מתאר גם מהלכים שיווקיים ואתגרים הנדסיים, כמו מודלים של machine learning שרצים על הטלפון.",
+ "key_points": [],
+ "takeaways": [
+  "מפתח יחיד יכול לבנות אפליקציה מצליחה ברווחיות לטווח ארוך.",
+  "מודל מנוי ב-App Store יכול לתת הכנסות יציבות למפתחים.",
+  "כדאי לשחרר פיצ׳רים מתאימים בזמן יציאת מערכת ההפעלה.",
+  "מודלים של machine learning יכולים לרוץ היום על הטלפון."
+ ],
+ "technologies": [
+  "Machine Learning",
+  "iOS"
+ ],
+ "companies": [],
+ "tools_repos": [],
+ "books": [],
+ "tags": [
+  "app-store",
+  "indie-development",
+  "ios",
+  "machine-learning",
+  "marketing",
+  "mobile"
+ ]
+}

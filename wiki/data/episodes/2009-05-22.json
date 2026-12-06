@@ -1,0 +1,28 @@
+{
+ "id": "2009-05-22",
+ "model": "claude-haiku-5-5",
+ "has_transcript": false,
+ "summary": "הפרק עוסק במוצרי אינטרנט ובשימושיות. האורח הוא עמית אלישע, מנהל מוצר ב-Outbrain. השיחה כללה את היחס בין מעצבים למפתחים, עבודה עם early adopters, איסוף משוב ובדיקות A/B, ותהליך ההרשמה של משתמשים. הפרק מבוסס על תיאור התוכן בלבד (show notes), ללא תמלול.",
+ "key_points": [],
+ "takeaways": [
+  "כדאי לשקול בזהירות כמה פיצ'רים להוסיף למוצר.",
+  "בדיקות A/B ומשוב ממשתמשים עוזרים לשפר מוצר.",
+  "תהליך הרשמה טוב הוא חלק חשוב בשימושיות.",
+  "הפרק דן בשאלת רישום המשתמש וב-OpenID."
+ ],
+ "technologies": [
+  "OpenID"
+ ],
+ "companies": [
+  "Outbrain"
+ ],
+ "tools_repos": [],
+ "books": [],
+ "tags": [
+  "interview",
+  "product management",
+  "usability",
+  "ux",
+  "web products"
+ ]
+}

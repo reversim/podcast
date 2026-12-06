@@ -1,0 +1,26 @@
+{
+ "id": "2014-12-242-fogcast-15-api-versioning",
+ "model": "claude-haiku-5-5",
+ "has_transcript": false,
+ "summary": "הפרק מבוסס על הערות התוכנית בלבד, ללא תמלול. המנחים דנים בגרסאות של API, ובמיוחד במעבר בין גרסאות כשאחרים תלויים בקוד. הם מזכירים שמות בתוך ה-API, שלב ביניים במעבר, והפרדה בעזרת serializers. הפרק מפנה גם למדריכים של Heroku ו-GoCardless לתכנון API.",
+ "key_points": [],
+ "takeaways": [
+  "שינוי קוד שאחרים תלויים בו דורש תכנון מעבר זהיר בין גרסאות.",
+  "שמות בתוך API הם חלק מהחוזה, ולא רק פרט פנימי.",
+  "Serializers יוצרים הפרדה בין מבנה הנתונים לייצוג שנשלח ללקוח.",
+  "כדאי לשמור על ניקיון, כך שכל גישה למידע נשלחת בנפרד."
+ ],
+ "technologies": [],
+ "companies": [
+  "GoCardless"
+ ],
+ "tools_repos": [],
+ "books": [],
+ "tags": [
+  "api",
+  "api-versioning",
+  "architecture",
+  "backend",
+  "migration"
+ ]
+}

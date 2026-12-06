@@ -1,0 +1,125 @@
+{
+ "id": "2012-12-157-final-class-25-automated-testing",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "הפרק ה-25 של המחלקה הסגורה עוסק בשאלה של מאזין על בדיקות אוטומטיות למוצר עם ממשק Windows, HTML5 ומובייל. המשתתפים מתארים את סוגי הבדיקות שבשימושם, כגון בדיקות install, UI, unit ו-API, ואת הקושי בבדיקות ארוכות. הדיון מתמקד בשאלה מתי לכתוב unit test, מתי integration test, ומה הערך של בדיקות end-to-end. בסוף מוצגים כלי בדיקות UI כמו Selenium, Coded UI Test, WatiN ו-Jasmine, וגם Reversim Summit.",
+ "key_points": [
+  {
+   "sec": 60,
+   "point": "שאלת המאזין על בדיקות אוטומטיות למוצר עם GUI על Windows, HTML5 ומובייל, ושאלה על הכלים והתהליך."
+  },
+  {
+   "sec": 354,
+   "point": "סוגי הבדיקות בחברה של אחד המשתתפים: בדיקות install, UI, unit ו-API, שכל אחת רצה בתדירות שונה."
+  },
+  {
+   "sec": 621,
+   "point": "בדיקה שמתחילה להיות איטית הופכת למתסכלת, ולכן המפתחים נוטים לדלג עליה או לכתוב פחות בדיקות."
+  },
+  {
+   "sec": 709,
+   "point": "בדיקה שכתבה 100 מגה לטבלה לקחה 3 שניות מקומית, ו-3 דקות ב-CI מול SQL Server ו-Oracle, ולכן היא נמחקה."
+  },
+  {
+   "sec": 791,
+   "point": "כלל אצבע של המנחה: בדיקות integration לשכבת ה-DAO מול מסד הנתונים, ובשאר המקרים unit tests עם mocks."
+  },
+  {
+   "sec": 1018,
+   "point": "שירות שמעלה בדיקות self-test בזמן העלייה לפרודקשן, ובודק שהוא מתחבר לכל השירותים הסובבים אותו."
+  },
+  {
+   "sec": 1122,
+   "point": "לא קיים כלל אצבע אחיד: יש להוסיף unit tests ללוגיקה לא טריוויאלית ולבדוק את שכבת ה-ORM מול מסד הנתונים."
+  },
+  {
+   "sec": 1408,
+   "point": "הטענה ש-unit tests לכל שכבה מקבעים את המימוש, ומומלץ לבדוק קבוצת שכבות יחד עם input ו-output."
+  },
+  {
+   "sec": 1610,
+   "point": "המנחה רואה בבדיקות unit מעקה בטיחות, ולא מסכים שהן מחשקות את המפתח, אלא עוזרות לשמור על הקוד."
+  },
+  {
+   "sec": 1984,
+   "point": "אפשר למדוד את ה-coverage של unit tests ושל integration tests, וכך לזהות חלקי לוגיקה שלא נבדקו."
+  },
+  {
+   "sec": 2085,
+   "point": "Jasmine היא ספריית בדיקות ל-JavaScript, ו-Chutzpah מריץ אותה ב-headless browser בסביבת CI."
+  },
+  {
+   "sec": 2315,
+   "point": "Coded UI Test של Visual Studio, שמקליט פעולות ומזהה רכיבים, אך תומך בעיקר ב-Internet Explorer."
+  },
+  {
+   "sec": 2556,
+   "point": "Selenium נחשב לא יציב בהרצה, עם בעיות ב-grid ובדפדפנים, ולכן כמה חברות מציעות אותו כשירות."
+  },
+  {
+   "sec": 2787,
+   "point": "בדיקות monkey לאנדרואיד מריצות אירועים אקראיים על המסך, ו-Robotium משמש כ-Selenium לאנדרואיד."
+  }
+ ],
+ "takeaways": [
+  "אין כלל אצבע אחד לבדיקות. יש לבחור לפי סוג הקוד, כאשר לוגיקה מורכבת דורשת unit tests ו-DAO דורש בדיקה מול מסד הנתונים.",
+  "בדיקה ארוכה מדי נוטה להיזרק. לכן כדאי לשמור על בדיקות מהירות ולהריץ בדיקות כבדות בתדירות נמוכה.",
+  "מה שחשוב הוא לבדוק. קוד ללא בדיקות נשאר לא בדוק ומתפורר עם הזמן.",
+  "Selenium, WatiN ו-Coded UI Test הם כלי UI שונים. לכל אחד יש תמיכה שונה בדפדפנים."
+ ],
+ "technologies": [
+  "Atom",
+  "C#",
+  "CSS",
+  "DOM",
+  "Derby",
+  "HTML5",
+  "JSON",
+  "Jasmine",
+  "Java",
+  "JavaScript",
+  "Oracle",
+  "REST",
+  "Ruby",
+  "SQL Server",
+  "Solr"
+ ],
+ "companies": [
+  "BrowserStack",
+  "IBM",
+  "Microsoft",
+  "NBA",
+  "Outbrain",
+  "TECI",
+  "Tikal",
+  "uTest"
+ ],
+ "tools_repos": [
+  "Apache Solr",
+  "Chutzpah",
+  "Coded UI Test",
+  "Derby",
+  "EasyMock",
+  "HtmlUnit",
+  "Jasmine",
+  "Maven",
+  "Robotium",
+  "Selenium",
+  "Visual Studio",
+  "WatiN",
+  "Watir",
+  "Watir-WebDriver",
+  "WebDriver"
+ ],
+ "books": [],
+ "tags": [
+  "android",
+  "ci",
+  "integration-testing",
+  "javascript",
+  "selenium",
+  "testing",
+  "ui-testing",
+  "unit-testing"
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "id": "2016-12-312-bumper-34",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "זהו פרק 'במפרס' מספר 34, סדרת קצרצרים שבה המנחים מספרים על מה שמצאו מעניין בחודש האחרון. נושאי הפרק כוללים את ה-Technology Radar של Thoughtworks, השוואת ביצועים של TechEmpower, עיצוב ממשקי מובייל ו-prototyping, וכלי עבודה ל-Mac וללינוקס. רן ודותן דנים גם בספריית Redux-Stack שדותן פיתח, ואלון מציג כלים חדשים ב-Visual Studio, ב-Keyframes של Facebook ובשרתים חינמיים לזמן קצר.",
+ "key_points": [
+  {
+   "sec": 44,
+   "point": "רן ממליץ על LightNote, מדריך אינטרקטיבי בדפדפן על תיאוריה של מוזיקה, החל מגלי קול ועד אקורדים."
+  },
+  {
+   "sec": 221,
+   "point": "Thoughtworks מסווגת את Angular בקטגוריית Hold, וזה נראה ככל הנראה כהתייחסות לגרסה 1."
+  },
+  {
+   "sec": 309,
+   "point": "כלים כמו Terraform נותנים שכבת נוחות, אבל הם תמיד נמצאים צעד אחד מאחורי היכולות שה-cloud vendors משחררים."
+  },
+  {
+   "sec": 385,
+   "point": "Thoughtworks פרסמה כיצד היא בונה את ה-Radar שלה, ודותן מתאר כלי קוד פתוח שמייצר Radar מתוך קבצי Markdown ב-GitHub."
+  },
+  {
+   "sec": 661,
+   "point": "בסבב 13 של TechEmpower מופיע ASP.NET Core, עם תוצאות קרובות ל-Go ול-Node.js."
+  },
+  {
+   "sec": 1050,
+   "point": "מאמר על ניווט תחתון במובייל מסביר את טווח ההגעה של האגודל, וכיצד הוא משתנה ככל שהמסך גדל."
+  },
+  {
+   "sec": 1405,
+   "point": "דותן ממליץ על ספר אונליין על טיפוגרפיה, שמתאר בצורה תמציתית עיצוב טיפוגרפי מעשי."
+  },
+  {
+   "sec": 1709,
+   "point": "דותן מתאר את Brewfile, קובץ שמגדיר את כל כלי ה-command line וה-desktop apps להתקנה ב-Homebrew."
+  },
+  {
+   "sec": 1945,
+   "point": "דותן מציג את Redux-Stack, ספרייה שמרכיבה את ה-store של Redux מתוך initializer לכל מודול, בדומה ל-IoC container."
+  },
+  {
+   "sec": 2373,
+   "point": "OpenTracing היא יוזמה שמאחדת את ה-API של כלי tracing כמו Zipkin ו-Jaeger."
+  },
+  {
+   "sec": 2538,
+   "point": "expvarmon הוא כלי command line שמציג מדדי תהליכי Go, על בסיס חבילת expvar שב-Standard Library."
+  },
+  {
+   "sec": 2702,
+   "point": "דותן סוקר את הספרים הכי מוזכרים ב-Hacker News, כמו Introduction to Algorithms ו-The Four Steps to the Epiphany."
+  },
+  {
+   "sec": 3258,
+   "point": "אלון מציג את deploy.co, שירות שמאפשר להרים שרת לשעתיים בחינם, ונמחק אוטומטית בברירת מחדל."
+  },
+  {
+   "sec": 3397,
+   "point": "Keyframes הוא framework של Facebook שמביא אנימציות מ-After Effects לאפליקציות מובייל."
+  }
+ ],
+ "takeaways": [
+  "Technology Radar של Thoughtworks הוא מודל שאפשר לבנות גם בארגון קטן, כקוד פתוח.",
+  "בהשוואות ביצועים כמו TechEmpower יש להבין את ההקשר, כי micro benchmarks לא משקפים עומס אמיתי.",
+  "כלי Mac וכלי Linux כמו Homebrew ו-Linuxbrew מפשטים התקנת כלים ותלויות.",
+  "חבילות כמו Redux-Stack יכולות לסדר את הארכיטקטורה של אפליקציות גדולות ב-React."
+ ],
+ "technologies": [
+  "ASP.NET Core",
+  "Angular",
+  "CloudFormation",
+  "Flash",
+  "Go",
+  "GraphQL",
+  "Immutable.js",
+  "Java",
+  "Linux",
+  "MobX",
+  "MySQL",
+  "Node.js",
+  "OpenTracing",
+  "Python",
+  "React",
+  "React Native",
+  "Redux",
+  "Relay",
+  "SQL Server",
+  "Terraform"
+ ],
+ "companies": [
+  "Amazon",
+  "Blizzard",
+  "DeepMind",
+  "Facebook",
+  "Google",
+  "HashiCorp",
+  "Microsoft",
+  "Oracle",
+  "Samsung",
+  "Sourcegraph",
+  "TechEmpower",
+  "Thoughtworks",
+  "Twitter",
+  "Uber"
+ ],
+ "tools_repos": [
+  "After Effects",
+  "Brewfile",
+  "Consul",
+  "GitBook",
+  "Homebrew",
+  "Jaeger",
+  "Keyframes",
+  "LightNote",
+  "Linuxbrew",
+  "Origami Studio",
+  "Redux-Stack",
+  "Terraform",
+  "Vault",
+  "Zipkin",
+  "deploy.co",
+  "expvarmon",
+  "gops",
+  "rn-diff"
+ ],
+ "books": [
+  "Code: The Hidden Language of Computer Hardware and Software",
+  "Introduction to Algorithms",
+  "Peopleware",
+  "Purely Functional Data Structures",
+  "The Box: How the Shipping Container Made the World Smaller",
+  "The Four Steps to the Epiphany"
+ ],
+ "tags": [
+  "benchmarks",
+  "devops",
+  "mobile-ux",
+  "open-source",
+  "tech-radar",
+  "tooling",
+  "web-development"
+ ]
+}

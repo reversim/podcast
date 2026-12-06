@@ -1,0 +1,117 @@
+{
+ "id": "2013-07-188-meanio",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "ליאור ועמוס מחברת Linnovate מציגים את MEAN, סטאק פתוח שמבוסס על MongoDB, Express, AngularJS ו-Node.js. הפרויקט התחיל כקוד פנימי של החברה, והם משחררים אותו כ-boilerplate שחוסך את שלב ההתקנה והחיבורים הבסיסיים. השניים משווים את MEAN ל-Meteor ולדרופל, ומסבירים למה בחרו ב-Node.js לשכבת ה-backend. בסוף הם מדברים על מובייל, על REST ועל הצורך ב-push בזמן אמת.",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "המנחה מציג את הפרק ואת נושא MEAN, והאורחים מחברת Linnovate."
+  },
+  {
+   "sec": 171,
+   "point": "ליאור מפרט את שמות הטכנולוגיות: MongoDB, Express, AngularJS ו-Node.js."
+  },
+  {
+   "sec": 253,
+   "point": "החברה החליטה לכתוב boilerplate משותף, כדי שלא יסבירו את אותם דברים לכל צוות מחדש."
+  },
+  {
+   "sec": 314,
+   "point": "אחרי כמה חודשים כ-best practice פנימי, החברה שחררה את הפרויקט כקוד פתוח לפי בקשת לקוחות."
+  },
+  {
+   "sec": 410,
+   "point": "רן מסביר שאין ל-MEAN את הכלים של Rails, אבל הוא חוסך את שעת ההתקנה הראשונה ואת הבחירה של הטכנולוגיות."
+  },
+  {
+   "sec": 781,
+   "point": "רן משווה את MEAN לגישה של בניית סטאק עצמאי, שבו בוחרים בעצמכם את ה-database ואת ספריית ה-client."
+  },
+  {
+   "sec": 888,
+   "point": "עמוס אומר ש-MEAN בונה על טכנולוגיות קיימות ועל סטנדרטים, כדי שמפתחים לא יאבדו את הידע שלהם."
+  },
+  {
+   "sec": 1098,
+   "point": "ליאור מספר שנבחר templating engine מהיר יותר (doT במקום Jade), כי נגישות חשובה לחברה יותר מביצועים בלבד."
+  },
+  {
+   "sec": 1310,
+   "point": "ליאור מסביר שדרופל טוב לתוכן, אבל לא מתאים ל-concurrency גבוה או ל-backend של אפליקציות מובייל."
+  },
+  {
+   "sec": 1541,
+   "point": "ליאור מסכם: דרופל לתוכן, Node.js לשירותים שצריכים scale, ובחירת הטכנולוגיה נובעת מכוח האדם הקיים."
+  },
+  {
+   "sec": 1742,
+   "point": "ליאור אומר שקל יותר לגייס מפתחים כשהטכנולוגיה היא JavaScript, כי מפתחים עם רקע ב-.NET מכירים את המושגים."
+  },
+  {
+   "sec": 2195,
+   "point": "רן שואל אם MEAN מתייחס למובייל. ליאור אומר שהם יתחילו מ-native דרך REST, ו-HTML5 יהיה אתגר יותר."
+  },
+  {
+   "sec": 2614,
+   "point": "עמוס מסביר שהחיבור בין Angular ל-Node הוא REST, ולכן אפשר להשתמש בספריות כמו RestKit מ-native."
+  },
+  {
+   "sec": 2686,
+   "point": "רן מסביר שחסרה תשובה ל-push ולעדכונים בזמן אמת, ולא רק ל-REST."
+  }
+ ],
+ "takeaways": [
+  "MEAN הוא סטאק פתוח שמשלב MongoDB, Express, AngularJS ו-Node.js.",
+  "boilerplate חוסך זמן הקמה, אבל לא מחליף את הכלים של פריימוורקים בוגרים כמו Rails.",
+  "הבחירה בטכנולוגיות נובעת מכוח האדם הקיים ולא רק מהשוואה טכנית.",
+  "REST הוא נקודת החיבור העיקרית למובייל, אבל push ועדכונים בזמן אמת עדיין דורשים פתרון."
+ ],
+ "technologies": [
+  "ASP.NET MVC",
+  "AngularJS",
+  "Bower",
+  "Drupal",
+  "Express",
+  "Jade",
+  "JavaScript",
+  "Meteor",
+  "MongoDB",
+  "Node.js",
+  "PHP",
+  "PhoneGap",
+  "REST",
+  "Ruby on Rails",
+  "Sails.js",
+  "WebSockets",
+  "doT",
+  "npm"
+ ],
+ "companies": [
+  "Azure",
+  "Kinvey",
+  "Linnovate",
+  "Microsoft",
+  "Parse"
+ ],
+ "tools_repos": [
+  "Bower",
+  "Faye",
+  "Kue",
+  "Meteor",
+  "PhoneGap",
+  "RestKit",
+  "Yeoman",
+  "mean.io"
+ ],
+ "books": [],
+ "tags": [
+  "angularjs",
+  "javascript",
+  "mean",
+  "mobile",
+  "mongodb",
+  "nodejs",
+  "web-frameworks"
+ ]
+}

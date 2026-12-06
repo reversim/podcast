@@ -1,0 +1,142 @@
+{
+ "id": "2013-03-bumpers-4-170",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "זהו פרק Bumpers מספר 4, פרק קצר ומגוון שבו המנחים והאורחים עוברים על כמה נושאים מהעולם הטכנולוגי. הנושאים כוללים ניטור מערכות ב-Ruby, פיתוח Android ו-iOS, כלי Node.js, מערכות stream processing ו-CoffeeScript. בין הכלים שנדונו: Graphite, StatsD, Riemann ו-wrk. הפרק כולל גם המלצות לספרים, סרטונים וקורסים.",
+ "key_points": [
+  {
+   "sec": 191,
+   "point": "אחד המנחים ממליץ על הרצאה ב-RubyConf על ניטור ב-Ruby, שבה מוצע לאחד את הדרכים לשלוח מטריקות לתקן אחד."
+  },
+  {
+   "sec": 363,
+   "point": "אחד המנחים משתמש ב-Graphite וב-StatsD כדי לקבל חופש בחירת רמת הפירוט של הגרפים, בלי תלות בשירותים של צד שלישי."
+  },
+  {
+   "sec": 448,
+   "point": "האורח ממליץ על הספר Android Sensor Programming, שמסביר איך לנצל את הסנסורים של המכשיר ביעילות."
+  },
+  {
+   "sec": 819,
+   "point": "הפרק מציג את node-browserify, שמאפשר להשתמש ב-require בצד הדפדפן, בדומה למה שעושים ב-Node.js."
+  },
+  {
+   "sec": 951,
+   "point": "הפרק מציג הרצאה על בניית מערכות מבוזרות עם מודולים כמו SecurePeer, dnode ו-seaport ב-Node.js."
+  },
+  {
+   "sec": 1026,
+   "point": "Hayaku הוא תוסף ל-Sublime Text שמציע השלמה מעורפלת של שמות, בדומה ל-ReSharper ול-IntelliJ."
+  },
+  {
+   "sec": 1085,
+   "point": "Dempsy הוא מערכת stream processing שפותחה על ידי Nokia, והיא דינמית יותר מ-Storm כי אפשר לקנפג אותה בזמן ריצה."
+  },
+  {
+   "sec": 1208,
+   "point": "mruby הוא גרסה קטנה ומקומפלת של Ruby, שמתאימה למערכות משובצות ולשילוב בתוך שרתים כמו NGINX."
+  },
+  {
+   "sec": 1303,
+   "point": "typeahead.js היא ספריית השלמה אוטומטית שפורסמה על ידי Twitter, ומכסה מגוון רחב של מצבים."
+  },
+  {
+   "sec": 1467,
+   "point": "Android הוסיפה תמיכה מלאה ב-RTL בערך לכל האפליקציה, ותמיכה לאחור דרך support package."
+  },
+  {
+   "sec": 1921,
+   "point": "wrk הוא כלי benchmark ל-HTTP שצורך פחות משאבים מכלים כמו ab, httperf ו-Siege."
+  },
+  {
+   "sec": 2067,
+   "point": "Riemann הוא מערכת ניטור בזמן אמת למערכות מבוזרות, שיודעת לנתח streams ולשלוח התראות חכמות, והחוקים שלה נכתבים ב-Clojure."
+  },
+  {
+   "sec": 2217,
+   "point": "Riemann דומה ל-Esper בעקרון, אבל הוא מכוון יותר לתפעול, ולכן יש לו פחות צורך בשכבות עזר."
+  },
+  {
+   "sec": 2333,
+   "point": "מ-CoffeeScript 1.6 יש תמיכה ב-source maps, שמאפשרת לדבג קוד CoffeeScript ישירות בדפדפן ובתוך Node.js."
+  }
+ ],
+ "takeaways": [
+  "ניטור טוב דורש בחירה של מספר קטן של כלים שמשלימים זה את זה, ולא ריבוי dashboards.",
+  "Riemann ו-Esper מאפשרים ניתוח של streams בזמן אמת, שמתאים להתראות חכמות.",
+  "Android ו-iOS מתפתחים במקביל, ותמיכה ב-RTL ו-source maps הופכת את הפיתוח לנוח יותר.",
+  "כלים כמו wrk ו-mruby מראים שיש אפשרויות קלות ויעילות יותר לביצועים ולמערכות משובצות."
+ ],
+ "technologies": [
+  "Android",
+  "C++",
+  "CSS",
+  "Clojure",
+  "CoffeeScript",
+  "Go",
+  "HTML",
+  "Hadoop",
+  "Java",
+  "JavaScript",
+  "Lua",
+  "MapReduce",
+  "NGINX",
+  "Node.js",
+  "Redis",
+  "Ruby",
+  "Storm",
+  "iOS",
+  "mruby"
+ ],
+ "companies": [
+  "Browserling",
+  "Google",
+  "Google Glass",
+  "Librato",
+  "Nokia",
+  "RunKeeper",
+  "Stanford",
+  "Twitter"
+ ],
+ "tools_repos": [
+  "Dempsy",
+  "Esper",
+  "GitGutter",
+  "Graphite",
+  "Hayaku",
+  "Nagios",
+  "PhoneGap",
+  "RequireJS",
+  "Riemann",
+  "SecurePeer",
+  "Siege",
+  "StatsD",
+  "Sublime Text",
+  "Vim",
+  "Zabbix",
+  "ZooKeeper",
+  "ab",
+  "dnode",
+  "httperf",
+  "mgem",
+  "node-browserify",
+  "seaport",
+  "typeahead.js",
+  "wrk"
+ ],
+ "books": [
+  "Android Sensor Programming",
+  "Real Software Engineering",
+  "Ruby Monitoring: State of the Union"
+ ],
+ "tags": [
+  "android",
+  "coffeescript",
+  "distributed-systems",
+  "mobile",
+  "monitoring",
+  "node-js",
+  "ruby",
+  "stream-processing"
+ ]
+}

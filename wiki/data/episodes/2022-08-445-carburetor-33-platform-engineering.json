@@ -1,0 +1,114 @@
+{
+ "id": "2022-08-445-carburetor-33-platform-engineering",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "בפרק הזה רן ואורי מארחים את האורח, ומדברים על Platform Engineering, כלומר בניית פלטפורמה פנימית למפתחים. האורח מסביר את המתח הקבוע בין פשטות לגמישות, ואיך Terraform ו-Kubernetes שינו את האיזון. הם דנים ב-Backstage כפורטל למפתחים, בצורך לנהל את הפלטפורמה כמוצר, ובדרך שבה Outbrain אימצה פלטפורמה בצוותים. הפרק מבוסס על תמלול אוטומטי.",
+ "key_points": [
+  {
+   "sec": 123,
+   "point": "רן ואורי נזכרים בתקופת ה-Platform as a Service, כמו Heroku, שהסתירה את התשתית מהמפתחים."
+  },
+  {
+   "sec": 320,
+   "point": "האורח מסביר שהעבודה מול CloudFormation הייתה קשה לרוב הארגונים, ולכן היה צורך חזק בפשטות."
+  },
+  {
+   "sec": 427,
+   "point": "Terraform ו-Kubernetes פישטו את התשתית לענן והזיזו את הטרייד-אוף לכיוון הגמישות."
+  },
+  {
+   "sec": 460,
+   "point": "חברות כמו Spotify גילו שהענן עם Terraform ו-Kubernetes מסובך, גם בלי להיות חברות Legacy."
+  },
+  {
+   "sec": 488,
+   "point": "חברות תוכנה שגדלו מהר הבינו שאין היגיון שכל מפתח יכתוב Terraform או יכיר Kubernetes, ולכן צריך שכבת ביניים."
+  },
+  {
+   "sec": 702,
+   "point": "פלטפורמה פנימית מבטיחה עקביות ויעילות: מעטים בונים, מעטים צריכים להכיר את התשתית, והרבה צורכים אותה."
+  },
+  {
+   "sec": 761,
+   "point": "ארגון צריך להיות Opinionated ולקבוע אילו דרגות חופש נותנים למפתחים, והתשובה משתנה מארגון לארגון."
+  },
+  {
+   "sec": 1256,
+   "point": "מודל C4 נותן שפה משותפת לתיאור מערכות, כך שאפשר לתאר סביבות בלי לדעת את מודולי Terraform."
+  },
+  {
+   "sec": 1409,
+   "point": "Backstage הוא פרויקט קוד פתוח של CNCF, שמרכז את המידע למפתחים בממשק אחד."
+  },
+  {
+   "sec": 1476,
+   "point": "רן ואורי מסכימים שקבוצת הפלטפורמה צריכה להתייחס למוצרים שלה כמוצרים, גם כשהלקוחות פנימיים."
+  },
+  {
+   "sec": 2255,
+   "point": "Outbrain פיתחה מנוע חיפוש פנימי למפתחים, בהשראת Backstage, שמרכז משאבים כמו Confluence, אלרטים ומטריקות."
+  },
+  {
+   "sec": 2550,
+   "point": "אורי מתאר אימוץ בהדרגה: צוות אחד של early adopters, ואז עוד צוותים, עד שמגיעים למסה קריטית."
+  },
+  {
+   "sec": 2853,
+   "point": "האורח שואל מה גרם ל-Spotify להצליח, ומסביר שצוות פלטפורמה מוקדם וחשיבה מוקדמת על scale הם חלק מהתרבות."
+  }
+ ],
+ "takeaways": [
+  "פלטפורמה פנימית היא אבסטרקציה שמסתירה מורכבות ממפתחים ומעלה את היעילות שלהם.",
+  "הפלטפורמה צריכה לקבוע דרך עבודה, ולתת דרגות חופש רק במקומות הנכונים.",
+  "יש לנהל את הפלטפורמה כמוצר, עם לקוחות פנימיים, מנהל מוצר ו-feedback מהמפתחים.",
+  "אימוץ פלטפורמה מתחיל בצוות אחד של early adopters, ומתרחב לצוותים נוספים כשיש הוכחה שהיא עובדת."
+ ],
+ "technologies": [
+  "CloudFormation",
+  "Containers",
+  "Django",
+  "GitOps",
+  "Kubernetes",
+  "Machine Learning",
+  "Node.js",
+  "Terraform"
+ ],
+ "companies": [
+  "Amazon Web Services",
+  "AppsFlyer",
+  "Cloud Foundry",
+  "Cloudify",
+  "Datadog",
+  "Elastic",
+  "Elastic Beanstalk",
+  "Google",
+  "Google App Engine",
+  "Heroku",
+  "Humanitec",
+  "Morgan Stanley",
+  "Netflix",
+  "Outbrain",
+  "Salesforce",
+  "ServiceNow",
+  "Snowflake",
+  "Spotify",
+  "Wix",
+  "env0"
+ ],
+ "tools_repos": [
+  "Backstage",
+  "Confluence",
+  "Flux",
+  "Jira"
+ ],
+ "books": [],
+ "tags": [
+  "backstage",
+  "developer-experience",
+  "devops",
+  "infrastructure",
+  "kubernetes",
+  "platform-engineering",
+  "terraform"
+ ]
+}

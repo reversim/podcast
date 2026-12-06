@@ -1,0 +1,110 @@
+{
+ "id": "2013-11-195-final-class-34-anti-patterns",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "הפרק עוסק ב-anti-patterns, כלומר דפוסים בקוד שנראים טובים בהתחלה אבל מזיקים לאורך זמן. המשתתפים דנים ב-scaffolding ובקוד שנוצר אוטומטית, ובשאלה מתי הוא שימושי ומתי הוא פוגע. בהמשך הם עוברים ל-premature optimization, לביקורות קוד, לירושה עמוקה, לגיבור יחיד בצוות, ולשימוש ב-frameworks ישנים כמו EJB. בסוף מוזכרים Reversim Summit 2014 וקריאות לקבלת הרצאות.",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "הפרק עוסק ב-anti-patterns, והמשתתף עידו הוא זה שמוביל את הנושא."
+  },
+  {
+   "sec": 127,
+   "point": "עידו מסביר ש-scaffolding יוצר שלד עבודה, בדרך כלל מ-Ruby on Rails, שכולל מודל, טפסים ופעולות בסיסיות."
+  },
+  {
+   "sec": 192,
+   "point": "עידו טוען שה-scaffolding יוצר צימוד חזק בין מודל הנתונים למודל ה-view שנשלח ל-client, וזו בעיה."
+  },
+  {
+   "sec": 526,
+   "point": "אחד המשתתפים טוען ש-code generation מתאים רק להתחלה, כי הקוד המחולל מסובך לתחזוקה ולעיתים קרובות נזנח."
+  },
+  {
+   "sec": 750,
+   "point": "קומפילציה מ-CoffeeScript ל-JavaScript היא דוגמה טובה, כל עוד לא צריך לערוך את קובץ ה-JavaScript ידנית."
+  },
+  {
+   "sec": 930,
+   "point": "premature optimization מופיע כאשר מהנדס מסבך את הקוד, למשל עם threads ו-thread pools, לפני שיש בעיית ביצועים מוכחת."
+  },
+  {
+   "sec": 1289,
+   "point": "כשהקוד מסריח או מסתבך, כנראה יש anti-pattern, וזה סימן לבדוק את הקוד."
+  },
+  {
+   "sec": 1385,
+   "point": "אי ביצוע code review נחשב היום anti-pattern, כי זה השלב שבו תופסים בעיות ומשתפים ידע."
+  },
+  {
+   "sec": 1643,
+   "point": "עידו טוען שעצי ירושה עם יותר מ-3 עד 5 רמות קשים להבנה, ושמומלץ להשתמש בהכלה ולא בירושה."
+  },
+  {
+   "sec": 1740,
+   "point": "איתי מביא עיקרון מספר refactoring: אם משהו מסריח, צריך לשנות אותו, אבל יש מקרים יוצאי דופן."
+  },
+  {
+   "sec": 2019,
+   "point": "ארז טוען שקבועים לא מוסברים, כמו מספר 5 בקוד, מקשים על שינוי בטוח ויוצרים קוד שקשה לגעת בו."
+  },
+  {
+   "sec": 2459,
+   "point": "ערן מתאר את anti-pattern של ה-hero, שבו צוות תלוי באדם אחד שפותר כל בעיה, וההמלצה היא לתת לכל הצוות ללמוד ולטעות."
+  },
+  {
+   "sec": 2880,
+   "point": "איתי ו-ערן מדברים על frameworks שמכריחים ירושה או ממשקים מיותרים, ועל EJB שיצר קוד קשה לבדיקה ולשימוש חוזר."
+  },
+  {
+   "sec": 3076,
+   "point": "רן מזמין להציע הרצאות ל-Reversim Summit 2014, שייערך בפברואר בעברית, וקריאת ההצעות נפתחה עד 1 בינואר."
+  }
+ ],
+ "takeaways": [
+  "Scaffolding ו-code generation חוסכים זמן בהתחלה, אבל עלולים ליצור צימוד חזק ותחזוקה קשה.",
+  "אופטימיזציה צריכה לבוא אחרי שמזהים בעיית ביצועים אמיתית, ולא לפני כן.",
+  "ביקורת קוד, קבועים מוסברים וצוות שאינו תלוי באדם אחד הם חלק מהמניעה של anti-patterns.",
+  "ירושה עמוקה ו-frameworks פולשניים הופכים קוד לקשה לשימוש חוזר ולבדיקה."
+ ],
+ "technologies": [
+  ".NET",
+  "CSS",
+  "CoffeeScript",
+  "EJB",
+  "Fortran",
+  "Git",
+  "Java",
+  "JavaScript",
+  "LESS",
+  "Ruby on Rails",
+  "iSCSI"
+ ],
+ "companies": [
+  "Assembla",
+  "Microsoft"
+ ],
+ "tools_repos": [
+  "Eclipse",
+  "Git",
+  "Hackpad",
+  "Hibernate",
+  "Jira",
+  "Spring",
+  "Spring Roo",
+  "Struts"
+ ],
+ "books": [
+  "Refactoring"
+ ],
+ "tags": [
+  "anti-patterns",
+  "code generation",
+  "code review",
+  "frameworks",
+  "inheritance",
+  "optimization",
+  "scaffolding",
+  "teamwork"
+ ]
+}

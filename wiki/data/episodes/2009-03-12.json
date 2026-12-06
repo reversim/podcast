@@ -1,0 +1,43 @@
+{
+ "id": "2009-03-12",
+ "model": "claude-haiku-5-5",
+ "has_transcript": false,
+ "summary": "הפרק הוא החלק הראשון של שיחה על מלחמת הפיתוח לאינטרנט, ובו נציגים של כלים ושפות שונים מסבירים למה בחרו לפתח אתרים בכלי שלהם. המנחים אספו נציגים של Django, Python, Java עם Struts, Perl עם CGI, Ruby on Rails, PHP עם Zend Framework ו-Drupal, ו-ASP.NET. השיחה הייתה ארוכה, לכן חולקה לשני פרקים. התיאור מבוסס על דפי ההערות בלבד, ללא תמלול.",
+ "key_points": [],
+ "takeaways": [
+  "יש כמה דרכים לפתח אתרי אינטרנט, וכל אחת מגיעה עם שפה ומסגרת עבודה משלה.",
+  "בחירת הכלי מבוססת לעיתים על העדפה אישית ועל ניסיון קודם של המפתח.",
+  "הפרק מציג את הטיעונים של כל צד בשיחה ישירה ולא מכריעה ביניהם."
+ ],
+ "technologies": [
+  "ASP.NET",
+  "CGI",
+  "Django",
+  "Java",
+  "PHP",
+  "Perl",
+  "Python",
+  "Ruby",
+  "Ruby on Rails",
+  "Struts",
+  "Zend Framework"
+ ],
+ "companies": [],
+ "tools_repos": [
+  "Django",
+  "Drupal",
+  "Ruby on Rails",
+  "Struts",
+  "Zend Framework"
+ ],
+ "books": [],
+ "tags": [
+  "debate",
+  "frameworks",
+  "java",
+  "php",
+  "python",
+  "ruby",
+  "web-development"
+ ]
+}

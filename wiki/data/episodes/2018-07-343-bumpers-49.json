@@ -1,0 +1,144 @@
+{
+ "id": "2018-07-343-bumpers-49",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "בפרק Bumpers הזה רן, אלון ודותן סוקרים חדשות ומוצרים מהחודש האחרון. הם מדברים על קורס Machine Learning של Google, על מנהל התלויות החדש של Go ועל Istio. הם עוברים גם על רכישת GitHub על ידי Microsoft, על AutoML ועל Google Duplex. בסוף הפרק יש סקירה של כלים קטנים, דיונים על GDPR ופרויקטים מצחיקים.",
+ "key_points": [
+  {
+   "sec": 54,
+   "point": "רן ממליץ על קורס Machine Learning Crash Course של Google כבסיס טוב למתחילים ולמי שרוצה לרענן ידע."
+  },
+  {
+   "sec": 244,
+   "point": "vgo הוא מנהל תלויות חדש ל-Go שהוכרז במקום dep, והמעבר עורר מתיחות בקהילה."
+  },
+  {
+   "sec": 471,
+   "point": "Istio הוא service mesh חדש מבית Google, שמשתמש ב-Envoy מאחורי הקלעים ומוסיף מעליו הרשאות, מדדים והגבלת קצב."
+  },
+  {
+   "sec": 669,
+   "point": "Microsoft רכשה את GitHub, והקהילה הגיבה בדעות חלוקות על העסקה."
+  },
+  {
+   "sec": 1014,
+   "point": "Stack Overflow הציגה את Stack Overflow for Teams, מוצר לניהול ידע פנימי בארגון בסגנון שאלות ותשובות."
+  },
+  {
+   "sec": 1244,
+   "point": "Google Duplex הוא AI שמנהל שיחות טלפון, והדוגמאות כללו הזמנת תור למסעדה והזמנת פיצה."
+  },
+  {
+   "sec": 1337,
+   "point": "AutoML של Google מאפשר לבנות מסווג עם מעט דוגמאות ובלי ידע מוקדם בלמידת מכונה, והשירות עדיין באלפא."
+  },
+  {
+   "sec": 1800,
+   "point": "React 16.4 הוסיף תמיכה ב-Pointer Events, שמאחדים אירועי עכבר, מגע ועט."
+  },
+  {
+   "sec": 2202,
+   "point": "בפרק ממליצים לבדוק את מקור רשימת ה-GDPR Checklist ולא להסתמך רק על הסיכום."
+  },
+  {
+   "sec": 2330,
+   "point": "הוגשה תביעה בסך 8.8 מיליארד דולר נגד Facebook ו-Google ביום כניסת ה-GDPR לתוקף."
+  },
+  {
+   "sec": 2538,
+   "point": "Black הוא כלי עיצוב קוד ל-Python שדומה ל-gofmt ומפרמט קוד בצורה חד משמעית."
+  },
+  {
+   "sec": 2743,
+   "point": "OpenAI פרסמה את Gym Retro, פלטפורמה ללמידת חיזוק על משחקי וידאו רטרו."
+  },
+  {
+   "sec": 2911,
+   "point": "מדידת עלות ה-FFI בין שפות מראה ש-Lua היא בעלת העלות הנמוכה ביותר, ו-Go נמצאת בתחתית הרשימה."
+  },
+  {
+   "sec": 3585,
+   "point": "הכלי vanity-hex-prefix משנה את ה-SHA של commit כדי לקבל prefix רצוי, אבל המחברים עצמם ממליצים לא להשתמש בו."
+  }
+ ],
+ "takeaways": [
+  "Google משיקה כלים חדשים בלמידת מכונה וב-service mesh, אבל חלק מהם עדיין בשלב אלפא.",
+  "הקהילה של Go התפלגה סביב החלפת מנהל התלויות, והדבר עשוי להשפיע על האווירה בקהילה.",
+  "GDPR כולל קנסות של עד 4 אחוזים מהמחזור, ולכן הוא מחמיר מהתקנים הקודמים.",
+  "לפני שמשתמשים ברשימת בדיקה או בכלי חדש, כדאי לבדוק את המקור הרשמי."
+ ],
+ "technologies": [
+  "C",
+  "Go",
+  "Java",
+  "JavaScript",
+  "Jupyter",
+  "Keras",
+  "LaTeX",
+  "Lua",
+  "Node.js",
+  "OCaml",
+  "PyTorch",
+  "Python",
+  "React",
+  "Ruby",
+  "Rust",
+  "TensorFlow"
+ ],
+ "companies": [
+  "Amazon Web Services",
+  "Apple",
+  "Azure",
+  "Cloudflare",
+  "Facebook",
+  "Ghostery",
+  "GitHub",
+  "GitLab",
+  "Google",
+  "Linux Foundation",
+  "Lyft",
+  "Microsoft",
+  "OpenAI",
+  "Stack Overflow",
+  "Ubuntu"
+ ],
+ "tools_repos": [
+  "AutoML",
+  "Black",
+  "Colab",
+  "Envoy",
+  "Glide",
+  "Google Duplex",
+  "Gym Retro",
+  "Istio",
+  "Jest",
+  "New Relic",
+  "Pipenv",
+  "Pyre",
+  "ReLaXed",
+  "Signale",
+  "Speedometer 2",
+  "Stackdriver",
+  "YAPF",
+  "dep",
+  "golangci-lint",
+  "jest-pytest",
+  "metalinter",
+  "mypy",
+  "pytest",
+  "vgo"
+ ],
+ "books": [
+  "Go is a shop-built jig"
+ ],
+ "tags": [
+  "dependency-management",
+  "gdpr",
+  "github",
+  "go",
+  "machine-learning",
+  "news",
+  "python",
+  "tooling"
+ ]
+}

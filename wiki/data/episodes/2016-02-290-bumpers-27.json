@@ -1,0 +1,168 @@
+{
+ "id": "2016-02-290-bumpers-27",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "זהו פרק Bumpers, סדרת פרקים קצרים שבהם המנחים מספרים על דברים שהעסיקו אותם בחודש האחרון. בפרק עולים נושאי מסדי נתונים מסוג גרף כמו Neo4j ו-Cayley, GraphQL, ולימוד תכנות לילדים עם Python turtle ו-CodeMonkey. המנחים מציגים גם כלי Shell ל-AWS, כלים לניתוח ביצועי Linux, ושורה של ספריות, כלי עריכה וכתבות מעניינות. בסוף יש רשימה של סקריפטים משעשעים ודברים קלילים מהרשת.",
+ "key_points": [
+  {
+   "sec": 46,
+   "point": "Cayley הוא מסד נתונים מסוג גרף שנכתב ב-Go, ותומך בשפת שאילתות שמזכירה את Titan."
+  },
+  {
+   "sec": 108,
+   "point": "אחד המנחים ניתח קשרים ב-GitHub בעזרת מסד נתונים מסוג גרף, Neo4j, ושפת השאילתות Cypher."
+  },
+  {
+   "sec": 183,
+   "point": "GraphQL הוא פרוטוקול תקשורת בין client ל-server שבא כאלטרנטיבה ל-REST, ונפוץ בזכות Facebook."
+  },
+  {
+   "sec": 253,
+   "point": "חבילת turtle ב-Python, שמזכירה את LOGO, היא דרך נחמדה ללמד ילדים לתכנת."
+  },
+  {
+   "sec": 420,
+   "point": "פוסט של Netflix מציג סדרה של פקודות Linux, החל מ-uptime, לניתוח בעיות ביצועים בשרת תוך 60 שניות."
+  },
+  {
+   "sec": 600,
+   "point": "TLDR Pages מציג רק את האפשרויות השימושיות ביותר של פקודה, במקום דף man ארוך."
+  },
+  {
+   "sec": 778,
+   "point": "AWS Shell עוטף את AWS CLI בסביבה אינטראקטיבית עם השלמה אוטומטית והיסטוריית פקודות."
+  },
+  {
+   "sec": 896,
+   "point": "Duckling היא ספרייה שממירה ביטויי תאריך בשפה טבעית לתאריך אמיתי, והיא כתובה ב-Clojure."
+  },
+  {
+   "sec": 967,
+   "point": "הרצאה על אנליטיקס בזמן אמת עם Postgres מציגה טריקים כמו materialized views ו-HyperLogLog, אבל אין פתרון קסם."
+  },
+  {
+   "sec": 1223,
+   "point": "מיקום פנימי עם beacons דורש כיול, כי כל beacon משדר בעוצמה שונה, והאנשים בחלל משפיעים על הדיוק."
+  },
+  {
+   "sec": 1357,
+   "point": "Holacracy הוא מודל ניהול ללא מנהלים, שבו שיחות אחד על אחד מתמקדות בחיים ולא רק בעבודה."
+  },
+  {
+   "sec": 1601,
+   "point": "Tilt הציגה דרך לשלב React עם Optimizely לבדיקות A/B, באמצעות הזרקת JavaScript."
+  },
+  {
+   "sec": 2036,
+   "point": "פרויקט homebridge מאפשר לשלוט במוצרי בית חכם באמצעות Siri, בעזרת הממשק של HomeKit."
+  },
+  {
+   "sec": 3495,
+   "point": "אוסף hacker-scripts מכיל סקריפטים אוטומטיים משעשעים, למשל שליחת הודעה לאשתו כשהוא נשאר בעבודה מאוחר."
+  }
+ ],
+ "takeaways": [
+  "מסדי נתונים מסוג גרף מתאימים לניתוח קשרים בין ישויות, למשל קשרים בין מפתחים ב-GitHub.",
+  "כלי שורת פקודה ו-Shell יכולים לחסוך זמן בזכירת פקודות ובשימוש ב-AWS וב-Linux.",
+  "בבדיקות A/B וב-microservices אין פתרון יחיד, וצריך לבחור בין פתרונות SaaS, קוד או ספרייה.",
+  "כדאי לבדוק כלים כמו Brewfile ו-dotfiles כדי להקים סביבת פיתוח חדשה מהר."
+ ],
+ "technologies": [
+  "Beacons",
+  "Clojure",
+  "CoffeeScript",
+  "Cypher",
+  "Electron",
+  "Go",
+  "Graph databases",
+  "GraphQL",
+  "HomeKit",
+  "Java",
+  "JavaScript",
+  "Linux",
+  "Math.random",
+  "MySQL",
+  "Neo4j",
+  "Node.js",
+  "Python",
+  "REST",
+  "React",
+  "React Native",
+  "Ruby on Rails",
+  "SHA-1",
+  "SSL",
+  "UUID"
+ ],
+ "companies": [
+  "Citus Data",
+  "CodeMonkey",
+  "Facebook",
+  "GitHub",
+  "Google",
+  "JetBrains",
+  "Medium",
+  "Netflix",
+  "Optimizely",
+  "Pivotal",
+  "Tilt",
+  "Twilio",
+  "VWO",
+  "Valve",
+  "WhatsApp",
+  "Wit.ai",
+  "thoughtbot"
+ ],
+ "tools_repos": [
+  "AWS CLI",
+  "AWS Shell",
+  "Atom",
+  "Boxen",
+  "Brewfile",
+  "Cayley",
+  "Chef",
+  "Cliquet",
+  "DataGrip",
+  "Dropwizard",
+  "Duckling",
+  "Goyo",
+  "Homebrew",
+  "Laptop",
+  "Neo4j",
+  "Optimizely",
+  "Power Mode",
+  "Puppet",
+  "SQL-Tabs",
+  "Sixpack",
+  "Spring Boot",
+  "Sprout",
+  "TLDR Pages",
+  "Taucharts",
+  "Titan",
+  "Vim",
+  "armor",
+  "data-atom",
+  "dbext",
+  "dotfiles",
+  "homebridge",
+  "re:dash"
+ ],
+ "books": [
+  "Beginners RE",
+  "Every seed stage founder should send monthly investor update",
+  "Holacracy",
+  "Learn GraphQL",
+  "Linux Performance Analysis in 60 Seconds",
+  "React Native Animation Book"
+ ],
+ "tags": [
+  "ab-testing",
+  "developer-tools",
+  "devops",
+  "graph-databases",
+  "graphql",
+  "linux",
+  "management",
+  "microservices",
+  "python"
+ ]
+}

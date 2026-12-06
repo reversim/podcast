@@ -1,0 +1,112 @@
+{
+ "id": "2010-01-056-nosql",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "הפרק הזה הוא סולו של רן תבורי ואורי להב, ללא אורחים. הם מדברים על NoSQL, שפירושו Not only SQL, ועל המגבלות של בסיסי נתונים רלציוניים. הם מסבירים את ACID, את הבעיה של פיצול נתונים ואת משפט CAP. הם גם מסבירים איזו רמת consistency אפשר לוותר עליה, ולמה Outbrain בחרה ב-Cassandra.",
+ "key_points": [
+  {
+   "sec": 35,
+   "point": "הפרק עוסק ב-NoSQL, והמנחים מסבירים שהשם פירושו Not only SQL."
+  },
+  {
+   "sec": 157,
+   "point": "אורי מספר ש-Outbrain משתמשת ב-Tokyo Tyrant, עם client של memcached, כדי לפזר את הנתונים על כמה מכונות."
+  },
+  {
+   "sec": 443,
+   "point": "רן מסביר את ACID: atomicity, consistency, isolation ו-durability, ומציין שלא כל מסד נתונים רלציוני מממש את כולם."
+  },
+  {
+   "sec": 564,
+   "point": "מסדי נתונים רלציוניים עולים הרבה כשהנתונים גדלים, או כשדרישות הזמינות גבוהות."
+  },
+  {
+   "sec": 864,
+   "point": "Sharding הוא פתרון ביניים ולא אינסופי. Sharding אקראי מתרחב טוב, אבל מגביל שאילתות ו-joins."
+  },
+  {
+   "sec": 1001,
+   "point": "לפי משפט CAP, אפשר לשמור רק שניים מבין consistency, availability ו-partition tolerance."
+  },
+  {
+   "sec": 1294,
+   "point": "מנוע חיפוש הוא דוגמה למערכת שיכולה לסבול חוסר consistency, כי טעות קטנה לא נראית למשתמש."
+  },
+  {
+   "sec": 1503,
+   "point": "caching וטעינת נתונים אסינכרונית גורמים לחוסר consistency, והרעיון המרכזי של NoSQL הוא לשחרר קצת את הלחץ מה-consistency."
+  },
+  {
+   "sec": 1536,
+   "point": "הוויתור על consistency מאפשר availability ו-partition tolerance, והאפליקציה נעשית פשוטה יותר."
+  },
+  {
+   "sec": 1800,
+   "point": "המשתתפים ממליצים על מאמר Dynamo של Amazon, שמתאר key-value store בקנה מידה גדול, עם vector clocks ו-gossip."
+  },
+  {
+   "sec": 1861,
+   "point": "Cassandra משלב את מודל הנתונים של Bigtable עם המימוש של Dynamo."
+  },
+  {
+   "sec": 2019,
+   "point": "eventual consistency יכול להיות בעל רמות שונות, והאפליקציה קובעת איזו רמה נדרשת."
+  },
+  {
+   "sec": 2176,
+   "point": "הפרק מסביר causal consistency ו-read-your-writes כרמות של eventual consistency."
+  },
+  {
+   "sec": 2307,
+   "point": "אורי מסביר שהבחירה ב-Cassandra נבעה מביצועים, מ-scale ומבשלות הקוד, ביחס לפתרונות אחרים שנבדקו."
+  }
+ ],
+ "takeaways": [
+  "NoSQL הוא מונח רחב, והוא לא בהכרח מחליף את SQL.",
+  "ACID חשוב במערכות כמו בנקים, אבל הוא מגביל scale וזמינות.",
+  "משפט CAP מחייב לבחור בין consistency לבין availability כשיש partition.",
+  "רמת ה-consistency הנדרשת תלויה באפליקציה, ואפשר לשחק עם הרמות."
+ ],
+ "technologies": [
+  "Bigtable",
+  "Cassandra",
+  "CouchDB",
+  "DNS",
+  "Dynamo",
+  "HBase",
+  "Hadoop",
+  "MongoDB",
+  "MySQL",
+  "NoSQL",
+  "SQL"
+ ],
+ "companies": [
+  "Akamai",
+  "Amazon",
+  "Google",
+  "Microsoft",
+  "Oracle",
+  "Outbrain",
+  "Yahoo!",
+  "eBay"
+ ],
+ "tools_repos": [
+  "Riak",
+  "Tokyo Tyrant",
+  "Voldemort",
+  "memcached"
+ ],
+ "books": [
+  "Bigtable (white paper של Google)",
+  "Dynamo (white paper של Amazon)"
+ ],
+ "tags": [
+  "cap-theorem",
+  "cassandra",
+  "consistency",
+  "databases",
+  "nosql",
+  "scalability",
+  "sharding"
+ ]
+}

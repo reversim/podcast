@@ -1,0 +1,96 @@
+{
+ "id": "2022-02-433-breaking-down-observability",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "הפרק עוסק במושג Observability ובהבדל בינו לבין Monitoring. האורח, ניתאי מילנר מ-Epsagon, מסביר שמדובר ביכולת לחקור מערכות מבוזרות ולמצוא את הגורם השורשי לבעיה. לדבריו, בעולם המודרני צריך לשלב מטריקות, לוגים ו-traces כדי להבין מה קורה במערכת. המנחים שואלים על הדוגמאות, על האתגרים בעבודה עם traces ועל מצב השוק והסטנדרטים.",
+ "key_points": [
+  {
+   "sec": 70,
+   "point": "ניתאי מציג את Epsagon כ-APM מודרני שמיועד לסביבות cloud ו-microservices, והחברה נרכשה על ידי Cisco."
+  },
+  {
+   "sec": 154,
+   "point": "Cisco מגיעה מעולמות החומרה והרשתות, ורוכשת כלים כמו AppDynamics ו-ThousandEyes כדי להיכנס לעולם האפליקציה."
+  },
+  {
+   "sec": 233,
+   "point": "Monitoring בודק את מצב המערכת לפי מטריקות והתראות, ו-Observability מאפשר לחקור את הבעיה ולמצוא את הגורם השורשי."
+  },
+  {
+   "sec": 289,
+   "point": "בדוגמה של endpoint איטי, Observability מראה איזה שירות במורד הזרם גורם לבעיה."
+  },
+  {
+   "sec": 402,
+   "point": "במערכת מונוליטית הכל קורה בתהליך אחד ואפשר להשתמש ב-stack trace, ואילו במערכות מבוזרות צריך distributed tracing."
+  },
+  {
+   "sec": 430,
+   "point": "Trace מציג את כל הטרנזקציה בין השירותים בצורה ויזואלית, וכך אפשר להבין מהר את מקור הבעיה."
+  },
+  {
+   "sec": 554,
+   "point": "אחד האתגרים הגדולים הוא לבצע אגרגציות על traces, כי יש בהם הרבה מידע בעל קרדינליות גבוהה, כמו User ID."
+  },
+  {
+   "sec": 664,
+   "point": "כשמשתמש מתלונן, אפשר להדביק את ה-User ID במערכת ה-tracing ולראות את הטרנזקציות האחרונות שלו."
+  },
+  {
+   "sec": 770,
+   "point": "שלושת עמודי ה-Observability הם מטריקות, לוגים ו-traces, ואף אחד מהם לא עובד לבד."
+  },
+  {
+   "sec": 826,
+   "point": "מטריקות אומרות שיש בעיה, Traces מראים איפה היא, ו-Logs מראים מה בדיוק קרה."
+  },
+  {
+   "sec": 902,
+   "point": "אחד האתגרים הגדולים הוא לחבר בין סוגי הנתונים, כלומר לבצע קורלציה אוטומטית ביניהם."
+  },
+  {
+   "sec": 988,
+   "point": "anomaly detection, שנקרא גם dynamic thresholding, מזהה חריגה מהתנהגות רגילה של המערכת."
+  },
+  {
+   "sec": 1357,
+   "point": "שאלת האחריות על בעיות בין צוותים היא כאב גדול, וזה קורה גם בחברות הטובות ביותר."
+  },
+  {
+   "sec": 1972,
+   "point": "OpenTelemetry הוא סטנדרט קהילתי שמתפתח במסגרת CNCF, ומשנה את הדרך שבה ה-vendors אוספים נתונים."
+  }
+ ],
+ "takeaways": [
+  "Monitoring מודיע על בעיה, ו-Observability עוזר למצוא את הסיבה שלה.",
+  "במערכות מבוזרות צריך traces כדי לראות טרנזקציה שעוברת בין כמה שירותים.",
+  "מטריקות, לוגים ו-traces משלימים זה את זה, ולכן צריך לחבר ביניהם.",
+  "OpenTelemetry הופך להיות סטנדרט משותף לאיסוף נתוני Telemetry."
+ ],
+ "technologies": [
+  "Kubernetes",
+  "OpenTelemetry"
+ ],
+ "companies": [
+  "AppDynamics",
+  "Cisco",
+  "Epsagon",
+  "Microsoft",
+  "ThousandEyes"
+ ],
+ "tools_repos": [
+  "Intersight",
+  "Kibana",
+  "PagerDuty"
+ ],
+ "books": [],
+ "tags": [
+  "apm",
+  "distributed-tracing",
+  "logs",
+  "metrics",
+  "microservices",
+  "monitoring",
+  "observability"
+ ]
+}

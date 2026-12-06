@@ -1,0 +1,123 @@
+{
+ "id": "2009-12-50-cdn",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "הפרק עוסק בהאצת תכנים באינטרנט, כלומר CDN, ונערך עם האורח, CTO של Cotendo. המנחים והאורח מסבירים איך CDN מקצר את הדרך בין המשתמש לשרת, ואיך DNS משתלב בתמונה. האורח מציג את המוצרים של החברה, כולל Site Asure ו-dynamic acceleration. בסוף הפרק הם מדברים על SPDY, על HTTP ועל ההבדל בין streaming ל-progressive download.",
+ "key_points": [
+  {
+   "sec": 66,
+   "point": "האורח מספר ש-Cotendo הוקמה בשנת 2008 על ידי שלושה שותפים שיצאו מ-Comtouch."
+  },
+  {
+   "sec": 164,
+   "point": "CDN התחיל בשנות התשעים, כשחברת Akamai הציגה את הרעיון של קירוב התוכן למשתמש."
+  },
+  {
+   "sec": 309,
+   "point": "מהירות האתר משפיעה על חוויית המשתמש, על זמן השהייה באתר ועל שיעור ההמרה בתשלומים."
+  },
+  {
+   "sec": 368,
+   "point": "אורי מזכיר טענה שגוגל מורידה דירוג לאתרים איטיים, והאורח אומר שגוגל מתמקדת בביצועים."
+  },
+  {
+   "sec": 670,
+   "point": "האורח מסביר שכללי cache של השרת מתקדמים מעבר ל-Apache ו-IIS, כמו TTL לפי סוג תוכן ו-regular expressions."
+  },
+  {
+   "sec": 736,
+   "point": "אורי מציין ש-Squid הוא פרוקסי וקאש בקוד פתוח, ומאפשר לבנות CDN בסיסי."
+  },
+  {
+   "sec": 1216,
+   "point": "החברה משלבת DNS ו-CDN, ומציעה CDN Balancer שמחלק תעבורה בין כמה ספקי CDN לפי אחוזים."
+  },
+  {
+   "sec": 1340,
+   "point": "Site Asure מבצע ניטור של מקורות התוכן, ומעביר אוטומטית ל-origin זמין, לפי מיקום גיאוגרפי."
+  },
+  {
+   "sec": 1574,
+   "point": "אתר עם קהל רחוק מהשרת צריך CDN, וכדאי לתכנן את ה-URL וה-headers כך שייעשה להם cache."
+  },
+  {
+   "sec": 1800,
+   "point": "אורי מסביר שמפתחי widgets מעבירים את ה-JavaScript ל-CDN כדי לשפר את הזמינות ולא רק את המהירות."
+  },
+  {
+   "sec": 2076,
+   "point": "הדפדפנים מגבילים את מספר החיבורים לכל domain, ופיצול ל-sub-domains מגדיל את המקביליות."
+  },
+  {
+   "sec": 2177,
+   "point": "dynamic acceleration מאיץ תוכן שאי אפשר לשמור ב-cache, כמו login, תשלומים ו-CRM, על ידי אופטימיזציה של TCP ושל החיבור."
+  },
+  {
+   "sec": 2574,
+   "point": "האורח אומר ששיפור dynamic acceleration נע בין פי 3 לפי 6, ולעיתים עד פי 10, תלוי במיקום המשתמש ובמקור."
+  },
+  {
+   "sec": 3193,
+   "point": "הפרק משווה בין streaming, כמו RTMP ו-RTSP, לבין progressive download מעל HTTP, שמשמש לרוב ל-video on demand."
+  }
+ ],
+ "takeaways": [
+  "CDN מקרב את התוכן למשתמש, ולכן מפחית זמן תגובה וזמן טעינה.",
+  "DNS ו-CDN יכולים לעבוד יחד, ולשפר את ביצועי האתר בצורה משמעותית.",
+  "מפתחי אתר צריכים לתכנן URL וה-headers כך שיתאימו ל-cache.",
+  "streaming ו-progressive download הם שני דרכים שונות להעביר וידאו."
+ ],
+ "technologies": [
+  "BGP",
+  "CDN",
+  "DNS",
+  "FLV",
+  "Flash",
+  "HTTP",
+  "HTTP Keep-Alive",
+  "JavaScript",
+  "RTMP",
+  "RTSP",
+  "SPDY",
+  "SSL",
+  "Silverlight",
+  "TCP"
+ ],
+ "companies": [
+  "Adobe",
+  "Akamai",
+  "Amazon",
+  "Apple",
+  "Bing",
+  "Comtouch",
+  "Cotendo",
+  "Gomez",
+  "Google",
+  "Keynote",
+  "Microsoft",
+  "Netvision",
+  "OpenDNS",
+  "Outbrain",
+  "Shopping.com",
+  "YouTube"
+ ],
+ "tools_repos": [
+  "FLV Tools",
+  "Firebug",
+  "Firefox",
+  "Google Public DNS",
+  "PageSpeed",
+  "Squid",
+  "YSlow"
+ ],
+ "books": [],
+ "tags": [
+  "caching",
+  "cdn",
+  "dns",
+  "http",
+  "ssl",
+  "streaming",
+  "web-performance"
+ ]
+}

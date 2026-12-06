@@ -1,0 +1,116 @@
+{
+ "id": "2018-11-355-technology-trends-with-assaf",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "בפרק 355 המנחים רן ואורי מארחים את האורח, שעובד ב-Dell EMC ובוחן את העתיד של backup ו-disaster recovery. השיחה עוסקת בטכנולוגיית continuous replication, שמאפשרת לחזור לכל נקודה בזמן, ובהבדל בין זמינות לבין יכולת שחזור. בחלק נוסף האורח מסביר איך עובדים על פטנטים, ומה המוטיבציה לרשום אותם. בסוף הוא מדבר על טרנדים כמו serverless, edge computing וזיכרון non-volatile.",
+ "key_points": [
+  {
+   "sec": 55,
+   "point": "האורח מציג את תפקידו במשרד ה-CTO של Dell EMC, שבו הוא בוחן את העתיד של backup ו-disaster recovery."
+  },
+  {
+   "sec": 137,
+   "point": "טכנולוגיית continuous replication, שהגיעה מחברת Kashya, יוצרת עותק מרוחק של block device ומאפשרת לחזור לכל נקודה בזמן."
+  },
+  {
+   "sec": 182,
+   "point": "RecoverPoint for Virtual Machines יושב בתוך ה-hypervisor, תופס את כל ה-I/O של המכונה הווירטואלית ויוצר עותק שלה במערכת אחרת."
+  },
+  {
+   "sec": 266,
+   "point": "זמינות ויכולת שחזור הן שתי דרישות שונות: מערכת אמינה לא מגנה מטעות אנוש או מבאג לוגי."
+  },
+  {
+   "sec": 411,
+   "point": "בעולם ה-backup הדרישות פחות חמורות מאשר בעולם ה-disaster recovery, והשחזור של קובץ בודד הוא הרבה יותר תדיר."
+  },
+  {
+   "sec": 982,
+   "point": "חברה רושמת פטנטים כדי להגן על עצמה מתביעות, ולהעלות את שווי החברה כמדד לחדשנות."
+  },
+  {
+   "sec": 1035,
+   "point": "למהנדס עצמו יש תמריץ של פרסום ותגמול כלכלי, והאורח רשום לבדו בערך 250 פטנטים ועוד כ-250 בסטטוס Pending."
+  },
+  {
+   "sec": 1084,
+   "point": "תהליך הפטנט כולל רעיון, מסמך, ועדת מומחים, עורך דין שכותב את ה-claims, והגשה למשרד פטנטים שלוקחת כ-3 שנים עד לאישור."
+  },
+  {
+   "sec": 1227,
+   "point": "כתיבת מסמך הפטנט הראשוני לוקחת שעה עד שעתיים, ועוד זמן עם עורך הדין, ועלות של מאות עד עשרות אלפי דולרים בחברות קטנות."
+  },
+  {
+   "sec": 1359,
+   "point": "מגמה בולטת בתוכנה היא Serverless ו-Function as a Service, שהופכים את הפיתוח למהיר ופשוט יותר."
+  },
+  {
+   "sec": 1498,
+   "point": "הקושי העיקרי בסביבה Cloud Native הוא לנהל מאות גיבויים, כולל כשלים, דוחות, עלויות וקטלוג של הקבצים."
+  },
+  {
+   "sec": 1659,
+   "point": "Edge computing הופך חשוב בגלל כמויות המידע הגדולות, למשל מכונית אוטונומית שמייצרת כ-8 טרה-בייט ביום."
+  },
+  {
+   "sec": 2087,
+   "point": "זיכרון non-volatile ו-NVMe מאפשרים גישה מהירה לנתונים עם שמירה על המידע, והארכיטקטורה עוברת לכיוון memory-centric."
+  },
+  {
+   "sec": 2270,
+   "point": "כללי ביצועים ישנים, למשל ההפרש בין גישה לזיכרון לגישה לדיסק, כבר לא תקפים בעולם הזה."
+  }
+ ],
+ "takeaways": [
+  "זמינות והיכולת לשחזר מידע הן שתי דרישות נפרדות, ולכן צריך backup גם למערכת אמינה.",
+  "Continuous replication מאפשר לחזור לנקודה לפני תקלה לוגית, בלי להסתמך על snapshots של ה-storage.",
+  "תהליך פטנט בחברה גדולה כולל ועדה, עורך דין ולוח זמנים ארוך, והמהנדס משתף בו פעולה.",
+  "ככל שיש יותר שירותי cloud ו-databases, כך הניהול של ה-backup הופך לאתגר המרכזי."
+ ],
+ "technologies": [
+  "3D XPoint",
+  "Cassandra",
+  "EBS",
+  "Gen-Z",
+  "Kubernetes",
+  "MongoDB",
+  "NVMe",
+  "NVMe over TCP",
+  "Oracle Database",
+  "Redshift",
+  "Serverless",
+  "VMware ESXi"
+ ],
+ "companies": [
+  "Amazon",
+  "Annapurna",
+  "Brocade",
+  "Cisco",
+  "Dell",
+  "Dell Capital",
+  "Dell EMC",
+  "GitHub",
+  "IBM",
+  "Intel",
+  "Kashya",
+  "Microsoft",
+  "VMware"
+ ],
+ "tools_repos": [
+  "EdgeX Foundry",
+  "PKS",
+  "RecoverPoint",
+  "RecoverPoint for Virtual Machines"
+ ],
+ "books": [],
+ "tags": [
+  "backup",
+  "data protection",
+  "disaster recovery",
+  "edge computing",
+  "memory",
+  "patents",
+  "serverless",
+  "storage"
+ ]
+}

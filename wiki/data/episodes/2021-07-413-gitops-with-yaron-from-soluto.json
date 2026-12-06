@@ -1,0 +1,52 @@
+{
+ "id": "2021-07-413-gitops-with-yaron-from-soluto",
+ "model": "claude-haiku-5-5",
+ "has_transcript": false,
+ "summary": "פרק 413 עוסק ב-GitOps, המודל שבו מצב ה-Production נשלט על ידי הקוד ב-Git, ונעשה בו שימוש לראשונה בפודקאסט. האורח, ירון עידן מ-Soluto, מסביר את ההבדל בין GitOps ל-Continuous Delivery רגיל ואת תפקיד ה-Reconciliation. הפרק מתאר גם את הדרך של החברה ממערכות ניטור עם קובץ JSON משותף ועד כלים כמו Flux ו-Argo, ואת הבעיות שנפתרו בזכות זה. הפרק מבוסס על תקציר הפרק בלבד, ללא תמלול.",
+ "key_points": [],
+ "takeaways": [
+  "GitOps מגדיר את ה-Git כמקור האמת, וכלי מסנכרן את ה-Production אליו.",
+  "Reconciliation מזהה הפרשים בין הקוד לבין ה-Production, ומתקן אותם.",
+  "שינויים ידניים ב-Production נקראים Drift, וכלי GitOps מונעים אותם או מזהים אותם.",
+  "מעבר לכלים כאלה דורש הגנות טובות, כמו בדיקות וגרסאות הדרגתיות."
+ ],
+ "technologies": [
+  "Basic",
+  "Continuous Delivery",
+  "Docker",
+  "Git",
+  "GitOps",
+  "Infrastructure as Code",
+  "Java",
+  "Kubernetes",
+  "PaaS",
+  "Pascal",
+  "Python"
+ ],
+ "companies": [
+  "AWS",
+  "Anywhere Expert",
+  "Azure",
+  "Heroku",
+  "Intuit",
+  "Outbrain",
+  "Soluto",
+  "WeaveWorks"
+ ],
+ "tools_repos": [
+  "Argo CD",
+  "Flux",
+  "Pulumi",
+  "Terraform"
+ ],
+ "books": [],
+ "tags": [
+  "continuous-delivery",
+  "deployment",
+  "devops",
+  "gitops",
+  "infrastructure-as-code",
+  "kubernetes",
+  "monitoring"
+ ]
+}

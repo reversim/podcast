@@ -1,0 +1,122 @@
+{
+ "id": "2015-03-253-fogcast-17-deployments",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "הפרק עוסק בהפצה של קוד לסביבת production, או בשמה באנגלית deployment. המנחים מסבירים את הרמות השונות של תשתית: שרתים פיזיים, IaaS, PaaS ושירותי ביניים. רן מתאר איך עבר מ-Meteor PaaS ל-Amazon עם שני שרתים, load balancer ו-SSL, ואיך משתמש ב-CloudFormation לתיאור התשתית כקוד. הפרק מסתיים בתיאור הקשיים בהקמת שרתים חדשים ובתכנון סדרת פרקים נוספת על הנושא.",
+ "key_points": [
+  {
+   "sec": 83,
+   "point": "הפרק מגדיר deployment כהכנת הקוד לרוץ ב-production או ב-staging, כולל ניהול, שחרור, monitoring ו-logging."
+  },
+  {
+   "sec": 319,
+   "point": "רן מספר שעד אז הפיץ את האפליקציה של החברה שלו ל-Meteor PaaS, וזו דרך פשוטה אך מוגבלת."
+  },
+  {
+   "sec": 373,
+   "point": "מוסבר ההבדל בין bare metal, IaaS, PaaS ושירותי ביניים כמו Firebase ו-Parse."
+  },
+  {
+   "sec": 654,
+   "point": "רן מסביר מדוע עבר מ-Meteor ל-Amazon: חוסר SSL, זמני השבתה ואי-שליטה על המשאבים."
+  },
+  {
+   "sec": 752,
+   "point": "ההקמה ב-Amazon כוללת שני שרתים בשתי availability zones, load balancer עם SSL termination, ולוגים ו-monitoring."
+  },
+  {
+   "sec": 896,
+   "point": "רן מתאר monitoring מפורט על ה-load balancer: שגיאות 404 ו-500, זמן תגובה וזמינות של כל backend."
+  },
+  {
+   "sec": 1015,
+   "point": "בעבודת הייעוץ ב-Totango משתמשים ב-IAM roles ו-ACLs של Amazon לניהול הרשאות בין סביבות production ו-test."
+  },
+  {
+   "sec": 1088,
+   "point": "CloudFormation מאפשר לתאר את התשתית כ-template שנשמר ב-source control, עם מעקב, code review ו-rollback."
+  },
+  {
+   "sec": 1282,
+   "point": "CloudFormation יכול להפעיל Chef, OpsWorks או Beanstalk, אך אינו פותר את הפצת הקוד עצמו."
+  },
+  {
+   "sec": 1399,
+   "point": "Chef טוב להתקנת מערכת, אבל פריסת גרסאות אפליקציה בדירוג עם בדיקות דורשת כלים נוספים כמו Fabric."
+  },
+  {
+   "sec": 1507,
+   "point": "המנחים מציינים שהכלים הנוכחיים נחשבים ישנים, וששינוי טכנולוגיה ב-production הוא מסוכן."
+  },
+  {
+   "sec": 1660,
+   "point": "בפרויקט אבטחה רן מגלה שהקמת host חדש לוקחת זמן ואינה אוטומטית, ומציע להשקיע באוטומציה לפני שתהיה שריפה."
+  },
+  {
+   "sec": 1920,
+   "point": "ליאור מציג אסטרטגיית מכירה ללקוחות בינוניים, כשהם מתאימים יותר מלקוחות גדולים או קטנים."
+  },
+  {
+   "sec": 1971,
+   "point": "הקמת HTTPS באתר הקודם הייתה מוגבלת טכנית, וקבלת תשלומים בישראל נחשבת לאתגר."
+  }
+ ],
+ "takeaways": [
+  "Deployment כולל גם תשתית, קוד, monitoring ותגובה לתקלות, לא רק העלאת קוד.",
+  "PaaS מהיר להתחלה, אך מגביל בשליטה, בביצועים ובאבטחה ככל שהפרויקט גדל.",
+  "הגדרת התשתית כקוד, למשל ב-CloudFormation, מאפשרת מעקב ו-rollback.",
+  "כלי Chef לבדו אינו מספיק לפריסה מדורגת של גרסאות אפליקציה."
+ ],
+ "technologies": [
+  "Chef",
+  "Docker",
+  "Fabric",
+  "Go",
+  "HTTPS",
+  "Java",
+  "Kubernetes",
+  "Meteor",
+  "Node.js",
+  "Ruby",
+  "Ruby on Rails",
+  "SSL"
+ ],
+ "companies": [
+  "Amazon Web Services",
+  "DigitalOcean",
+  "Firebase",
+  "GigaSpaces",
+  "Google",
+  "Gurmy",
+  "Heroku",
+  "Linode",
+  "Modulus",
+  "Monitority",
+  "Outbrain",
+  "Parse",
+  "Rackspace",
+  "Stripe",
+  "Totango"
+ ],
+ "tools_repos": [
+  "Chef",
+  "CloudFormation",
+  "Elastic Beanstalk",
+  "Fabric",
+  "Glue",
+  "Monitority",
+  "OpsWorks",
+  "meteor-up"
+ ],
+ "books": [],
+ "tags": [
+  "amazon-web-services",
+  "cloud",
+  "deployment",
+  "devops",
+  "iaas",
+  "infrastructure",
+  "paas",
+  "production"
+ ]
+}

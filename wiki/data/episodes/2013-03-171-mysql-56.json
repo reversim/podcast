@@ -1,0 +1,131 @@
+{
+ "id": "2013-03-171-mysql-56",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "הפרק עוסק בגרסה 5.6 של MySQL, שיצאה לפני כחודש, ובנושאים הקשורים אליה. האורח, שלומי נוח, מסביר את השיפורים ב-InnoDB, כולל online DDL, full-text search ו-transportable tablespace. הפרק עובר גם על רפליקציה עם global transaction IDs ו-multi-threaded slaves, ועל ההבדלים בין MySQL ל-MariaDB. בסוף הוא מדבר על Galera, על רישיון LGPL לקונקטורים, ועל כנס Percona Live שבו הוא עומד בראש ועדת התוכנית.",
+ "key_points": [
+  {
+   "sec": 130,
+   "point": "האורח מסביר שגרסה 5.6 של MySQL כוללת עשרות פיצ'רים חדשים, ולא רק שיפורי ביצועים כמו הגרסה הקודמת."
+  },
+  {
+   "sec": 202,
+   "point": "online DDL ב-InnoDB מאפשר להוסיף או להוריד אינדקסים ועמודות כשהטבלה פתוחה לקריאה ולכתיבה."
+  },
+  {
+   "sec": 466,
+   "point": "full-text search ב-InnoDB נותן את אותה פונקציונליות כמו MyISAM, אבל הביצועים שלו עדיין לא מתחרים ב-Lucene, Solr או Sphinx."
+  },
+  {
+   "sec": 620,
+   "point": "transportable tablespace מאפשר להעתיק קבצי טבלת InnoDB לשרת אחר אחרי נעילה קצרה, וזו דרך מהירה לגיבוי והעברת נתונים."
+  },
+  {
+   "sec": 863,
+   "point": "global transaction IDs מחליפים את ניהול ה-log positions, ולכן קל יותר להעביר slave או לקדם אותו למאסטר."
+  },
+  {
+   "sec": 934,
+   "point": "multi-threaded replication מאפשר ל-slave להריץ סכמות נפרדות במקביל, וכך לנצל יותר מ-core אחד."
+  },
+  {
+   "sec": 1063,
+   "point": "crash-safe replication שומר את מצב הרפליקציה בתוך טבלאות InnoDB, ומפחית יציאות מסנכרון אחרי קריסה."
+  },
+  {
+   "sec": 1130,
+   "point": "MariaDB פותח כ-fork של MySQL על ידי מייסד המקור, עם מודל פיתוח פתוח יותר ומפתחים שמוסיפים פיצ'רים משלהם."
+  },
+  {
+   "sec": 1279,
+   "point": "ההבדלים בין MariaDB ל-MySQL הרשמי הם בעיקר בשאלת ה-support ובפיצ'רים מסוימים, כמו virtual columns ו-multi-source replication."
+  },
+  {
+   "sec": 1366,
+   "point": "Galera מאפשר רפליקציה סינכרונית בין כמה שרתי MySQL שכולם מאסטרים, עם מחיר של השהיה גבוהה יותר בכתיבה."
+  },
+  {
+   "sec": 1478,
+   "point": "Galera בוחר ב-consistency על חשבון availability, ולכן נפילה של שרת איטי או מתאושש עלולה לפגוע בכתיבה."
+  },
+  {
+   "sec": 1678,
+   "point": "לפי האורח, Galera קל יותר לתחזוקה מ-master-slave, כי הלקוח יכול להתחבר לכל שרת זמין בלי failover ידני."
+  },
+  {
+   "sec": 1806,
+   "point": "MySQL משוחרר ברישיון GPL, ולכן חברה שמפיצה את MySQL עם המוצר שלה צריכה לקחת בחשבון את הרישיון."
+  },
+  {
+   "sec": 2000,
+   "point": "Percona Live הוא כנס MySQL מרכזי ב-2013, עם כ-100 sessions ושישה עשר tutorials, והאורח הוא יושב ראש הוועדה שלו."
+  }
+ ],
+ "takeaways": [
+  "MySQL 5.6 מביא שיפורים משמעותיים ב-InnoDB, ברפליקציה ובתחזוקה של טבלאות בזמן פעילות.",
+  "InnoDB הוא ה-storage engine שמומלץ לכל הטבלאות, ו-MyISAM כבר לא מפותח באופן פעיל.",
+  "Galera מציע רפליקציה סינכרונית, אבל צריך לשקול את המחיר בהשהיה ובזמינות.",
+  "MariaDB הוא גרסה נפרדת של MySQL, והבחירה ביניהם תלויה בעיקר בספק ה-support."
+ ],
+ "technologies": [
+  "C",
+  "Cassandra",
+  "GPL",
+  "Galera",
+  "InnoDB",
+  "JSON",
+  "Java",
+  "LGPL",
+  "Linux",
+  "Lucene",
+  "MariaDB",
+  "MyISAM",
+  "MySQL",
+  "NoSQL",
+  "SQL",
+  "Solr",
+  "Sphinx",
+  "TCP/IP"
+ ],
+ "companies": [
+  "Amazon",
+  "Codership",
+  "Continuent",
+  "Facebook",
+  "Google",
+  "HP",
+  "Monty Program",
+  "Netflix",
+  "O'Reilly",
+  "Oracle",
+  "Outbrain",
+  "Percona",
+  "SUSE",
+  "SkySQL",
+  "Sun Microsystems",
+  "Twitter",
+  "Yahoo"
+ ],
+ "tools_repos": [
+  "Apache",
+  "Connector/J",
+  "DBCP",
+  "Galera Cluster",
+  "Tungsten Replicator",
+  "c3p0"
+ ],
+ "books": [
+  "FLOSS Weekly (MariaDB episode)",
+  "Percona Live Conference and Expo"
+ ],
+ "tags": [
+  "databases",
+  "full-text-search",
+  "galera",
+  "innodb",
+  "licensing",
+  "mariadb",
+  "mysql",
+  "replication"
+ ]
+}

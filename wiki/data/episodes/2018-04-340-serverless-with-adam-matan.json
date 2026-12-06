@@ -1,0 +1,130 @@
+{
+ "id": "2018-04-340-serverless-with-adam-matan",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "הפרק עוסק ב-Serverless ובפונקציות בענן (Function as a Service). האורח אדם מתן, מפתח ואוונגליסט בחברת Binaris, מגדיר את המושג ומסביר את היתרונות: אין צורך לנהל שרתים, והתשלום הוא רק על הצריכה בפועל. המנחים ואדם מתן דנים בשימושים נפוצים, כמו אוטומציה ו-ETL, ובמגבלות שמונעות אימוץ ל-APIs ול-microservices, כמו עלות, latency לא צפוי ו-cold start. בסוף הפרק מוזכר כנס ServerlessDays TLV ב-23 במאי בתל אביב, וכנס רברסים 2018.",
+ "key_points": [
+  {
+   "sec": 267,
+   "point": "אדם מגדיר Serverless לפי אמזון: שירות שאין בו צורך לחשוב על שרתים, ומשלמים רק על מה שנצרך."
+  },
+  {
+   "sec": 434,
+   "point": "המנחים והאורח משווים בין בעלות על שרת, ליסינג, שכירת רכב ונסיעה ב-Uber כדי להסביר את מודל התשלום."
+  },
+  {
+   "sec": 565,
+   "point": "היתרונות של FaaS הם ללא צורך ב-Ops, פיתוח מהיר יותר עד לייצור, ומחיר נמוך יותר בשימוש מתון."
+  },
+  {
+   "sec": 828,
+   "point": "האורח מציין שה-FaaS המודרני הראשון הוא AWS Lambda, שהושק בסוף 2014, ומאז גם Azure ו-Google הצטרפו."
+  },
+  {
+   "sec": 1044,
+   "point": "השימושים הנפוצים של פונקציות הם אוטומציה ו-cron jobs, שמחליפים סקריפטים של Bash שרצו על מחשב אישי."
+  },
+  {
+   "sec": 1105,
+   "point": "פונקציות משמשות גם ל-data ingestion ו-ETL, למשל עיבוד קבצי לוגים מאפליקציית מובייל לפורמט אחיד."
+  },
+  {
+   "sec": 1175,
+   "point": "לפי האורח, החלק המרכזי של חברות אינטרנט, כלומר APIs ו-microservices, עדיין לא אימץ Serverless באופן משמעותי."
+  },
+  {
+   "sec": 1243,
+   "point": "העלות היא הגורם הראשון לכך: הרצה ממושכת של פונקציות יכולה לעלות פי עשרות מהרצה על מכונה וירטואלית."
+  },
+  {
+   "sec": 1298,
+   "point": "ה-latency לא צפוי ואין SLA, ולפונקציה יש מגבלה של 5 דקות ריצה ב-Amazon."
+  },
+  {
+   "sec": 1430,
+   "point": "האורח מסביר שיש ניסיונות לסטנדרטיזציה, אבל כתיבת פונקציות יוצרת תלות (lock-in) בספק הענן."
+  },
+  {
+   "sec": 1604,
+   "point": "האורח מסביר שה-cold start, אתחול של קונטיינר, יכול לקחת שניות, אבל אפשר לפתור אותו חלקית בעזרת pre-warm."
+  },
+  {
+   "sec": 1671,
+   "point": "האורח מציין warm latency של כ-50 עד 150 מילישניות ב-99th percentile, ורואה בזה בעיה מהותית."
+  },
+  {
+   "sec": 1723,
+   "point": "כשפונקציה קוראת לפונקציה אחרת, משלמים על הזמן המצטבר של כולן, גם בזמן ההמתנה לתשובה."
+  },
+  {
+   "sec": 1813,
+   "point": "האורח מציג את הסצנה הישראלית של Serverless, כולל חברות אבטחה, observability ו-Spotinst, Wix ו-Nuclio."
+  }
+ ],
+ "takeaways": [
+  "Serverless פירושו שאין צורך לנהל שרתים, והתשלום הוא לפי צריכה בפועל.",
+  "FaaS מקצר את הזמן עד לייצור, אבל לא מבטל לגמרי את תחום ה-Ops.",
+  "עלות, latency לא צפוי, מגבלת זמן ריצה וכלים חסרים מונעים אימוץ ל-APIs ול-microservices.",
+  "כתיבה לפונקציות דורשת מודל תכנותי חדש: stateless, אסינכרוני ומודע לעלויות."
+ ],
+ "technologies": [
+  "AWS Lambda",
+  "Bash",
+  "C#",
+  "Cron",
+  "Docker",
+  "Function as a Service",
+  "GW-BASIC",
+  "Go",
+  "Java",
+  "Kubernetes",
+  "Node.js",
+  "Python",
+  "Redis",
+  "Serverless",
+  "Ubuntu",
+  "Webhooks"
+ ],
+ "companies": [
+  "Amazon Web Services",
+  "Binaris",
+  "Dropbox",
+  "EMC",
+  "Epsagon",
+  "Fog Creek",
+  "GitHub",
+  "Google Cloud",
+  "IBM",
+  "Iguazio",
+  "Lumigo",
+  "Netlify",
+  "Protego",
+  "PureSec",
+  "Slack",
+  "Spotinst",
+  "Trello",
+  "Twitch",
+  "Uber",
+  "Wix"
+ ],
+ "tools_repos": [
+  "Apex",
+  "Fission",
+  "Glitch",
+  "Jenkins",
+  "Kubeless",
+  "Nuclio",
+  "OpenWhisk",
+  "Serverless Framework"
+ ],
+ "books": [],
+ "tags": [
+  "aws-lambda",
+  "cloud",
+  "devops",
+  "faas",
+  "israeli-tech",
+  "microservices",
+  "serverless"
+ ]
+}

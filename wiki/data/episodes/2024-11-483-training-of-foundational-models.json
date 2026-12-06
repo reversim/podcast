@@ -1,0 +1,108 @@
+{
+ "id": "2024-11-483-training-of-foundational-models",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "האורח אופיר ביבי, מנהל מחלקת המחקר בחברת Lightricks, מסביר למה החברה החליטה לאמן מודלי Foundational בעצמה ולא להשתמש במודלים קיימים. הוא מגדיר את ההבדל בין Foundational לבין Generative, ומתאר את האתגרים של חומרה, זמן אימון ושיטת הזיקוק (distillation). בפרק מתואר גם המוצר LTX Studio ומודל הווידאו הפתוח שהחברה מתכננת לשחרר.",
+ "key_points": [
+  {
+   "sec": 213,
+   "point": "החברה מייצרת כלים לעריכה ויצירת תוכן, והמוצר החדש LTX Studio בנוי על מנוע גנרטיבי ברובו."
+  },
+  {
+   "sec": 384,
+   "point": "מודל Foundational הוא מודל עם ידע רחב, שאפשר להתאים למשימות חדשות בלי אימון מיוחד."
+  },
+  {
+   "sec": 447,
+   "point": "יש להבחין בין Foundational לבין Generative, כי הם שני מושגים שונים."
+  },
+  {
+   "sec": 599,
+   "point": "בתחום הוויזואלי ובמוצרי מובייל נדרשת יעילות, ולכן מודלים קיימים לא תמיד מתאימים."
+  },
+  {
+   "sec": 665,
+   "point": "Distillation הוא תהליך שבו מודל גדול מלמד מודל קטן יותר, לעיתים בלי לאבד איכות."
+  },
+  {
+   "sec": 798,
+   "point": "ההשוואה לכך היא מורה ותלמיד: המורה מעביר לתלמיד רק את המסקנות החשובות."
+  },
+  {
+   "sec": 849,
+   "point": "אימון מודל גדול דורש שעות חישוב רבות, הרבה נתונים, וחיבור של מאות GPU או TPU לעבודה משותפת."
+  },
+  {
+   "sec": 962,
+   "point": "זמן המחזור בין ניסוי לתוצאה קובע את קצב הפיתוח, ואימון שנמשך ימים דורש ניהול מדויק של הניסויים."
+  },
+  {
+   "sec": 1087,
+   "point": "ההכרזה על Sora של OpenAI הגדילה את הביטחון שאימון מודלי וידאו הוא אפשרי."
+  },
+  {
+   "sec": 1650,
+   "point": "מודלי ראייה משתמשים ב-patches של התמונה כ-tokens, ובשיטת Vision Transformer."
+  },
+  {
+   "sec": 2210,
+   "point": "מודלים של תמונות הפכו לסחורה, ולכן החברה עברה לעשות fine-tuning ופיתוחים מעל מודלים אחרים."
+  },
+  {
+   "sec": 2385,
+   "point": "לאימון וידאו החברה בנתה autoencoder מאפס, שדוחס את הווידאו לייצוג latent שנכנס ל-transformer."
+  },
+  {
+   "sec": 2430,
+   "point": "בניית מודל איכותי מאפס עולה מיליוני דולרים, אבל התאמה למודל פתוח עולה הרבה פחות."
+  },
+  {
+   "sec": 2662,
+   "point": "המודל שהחברה מתכננת לשחרר הוא בן כ-2 מיליארד פרמטרים, כדי שיירוץ על כרטיסי מסך ביתיים."
+  }
+ ],
+ "takeaways": [
+  "אימון מודל Foundational מאפס דורש משאבי חומרה וכסף גדולים, ולכן רוב החברות משתמשות במודלים קיימים.",
+  "זיקוק מודל (distillation) מאפשר להפוך מודל גדול למודל קטן ויעיל יותר.",
+  "לולאת ניסוי וטעייה קצרה חשובה מאוד בפיתוח מודלים.",
+  "מודל פתוח עם 2 מיליארד פרמטרים מאפשר לקהילה לבצע fine-tuning בעלות נמוכה."
+ ],
+ "technologies": [
+  "Autoencoder",
+  "Diffusion models",
+  "Fine-tuning",
+  "Foundation models",
+  "GPU",
+  "Generative AI",
+  "Latent diffusion",
+  "TPU",
+  "Zero-shot learning"
+ ],
+ "companies": [
+  "Google",
+  "Lightricks",
+  "NVIDIA",
+  "NYU",
+  "OpenAI",
+  "Popular Pays",
+  "Stability AI",
+  "eToro"
+ ],
+ "tools_repos": [
+  "Facetune",
+  "LTX Studio",
+  "Sora"
+ ],
+ "books": [
+  "A Token is Worth 1,000 Pixels"
+ ],
+ "tags": [
+  "distillation",
+  "foundation models",
+  "generative ai",
+  "lightricks",
+  "machine learning",
+  "model training",
+  "video generation"
+ ]
+}

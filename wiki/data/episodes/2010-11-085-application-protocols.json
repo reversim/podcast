@@ -1,0 +1,138 @@
+{
+ "id": "2010-11-085-application-protocols",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "הפרק עוסק בפרוטוקולי תקשורת בין שירותים באפליקציות, כמו SOAP, REST, JSON, XML, Protocol Buffers ו-Thrift. המשתתפים, ערן וישי, מציגים את הניסיון שלהם ואת השיקולים לבחירת פרוטוקול, כמו ביצועים, פשטות, תאימות ותחזוקה. הם דנים בהבדל בין פרוטוקולים בינאריים לטקסטואליים, בבעיות של Java serialization, ובתקשורת מבוססת JSON מעל HTTP. בסוף הפרק מוזכרות בעיות אבטחה בקריאות AJAX בין דומיינים, ופתרונות כמו JSONP ו-iframe.",
+ "key_points": [
+  {
+   "sec": 121,
+   "point": "רן תבורי מציג את הבעיה: כאשר אפליקציה מתפצלת לשירותים, השירותים צריכים לדבר ביניהם ויש הרבה אפשרויות לבחור."
+  },
+  {
+   "sec": 234,
+   "point": "ישי סמית מציין שהשיקולים תלויים במערכת, ומציין פרמטרים כמו מהירות, גודל האובייקט, תאימות לאחור ושפה אגנוסטית."
+  },
+  {
+   "sec": 361,
+   "point": "רן תבורי מסביר את העיקרון של Protocol Buffers ו-Thrift: מגדירים קובץ IDL אחד, שממנו מקמפלים קוד לשפות יעד שונות."
+  },
+  {
+   "sec": 713,
+   "point": "ערן מתאר בחברה קודמת תקשורת מבוססת Java serialization שיצרה coupling גדול ודחתה שחרור גרסאות."
+  },
+  {
+   "sec": 792,
+   "point": "רן תבורי מתאר את הגישה ב-Outbrain: externalization לפעמים, ותקשורת בין שירותים בעיקר XML או JSON מעל HTTP, שקל לבדוק בעיניים."
+  },
+  {
+   "sec": 878,
+   "point": "ישי מתאר את השימוש ב-JSON בין שירותים ו-scripts ב-Wealthfront, עם ספריית המרה שמבוססת על annotations."
+  },
+  {
+   "sec": 1200,
+   "point": "הדוברים מציינים ש-HTTP נוח לעבודה ולניטור, ולרוב המחיר שלו הוא ביצועים."
+  },
+  {
+   "sec": 1264,
+   "point": "ערן מציין שבטיחות טיפוסים לפעמים מתנגשת עם decoupling, וישי מעדיף decoupling ומשאיר את בדיקת הטיפוסים לכלים."
+  },
+  {
+   "sec": 1497,
+   "point": "ישי מסביר שב-Wealthfront מגדירים את מבנה ה-JSON כ-class של Java, כך שהספרייה שומרת על טיפוסים ועל תאימות."
+  },
+  {
+   "sec": 1591,
+   "point": "רן תבורי מסביר שב-JSON קל לשמור על תאימות לאחור ולקדימה, כי שדה לא מוכר פשוט מתעלמים ממנו."
+  },
+  {
+   "sec": 1781,
+   "point": "הדוברים מציינים ש-REST הוא סמנטיקה מעל משאבים ב-HTTP, ושלא כל שימוש ב-HTTP הוא REST."
+  },
+  {
+   "sec": 2002,
+   "point": "רן תבורי מסביר את הבעיה של widgets שרצים בדומיין אחר, ואת מגבלת cross-domain של XMLHttpRequest."
+  },
+  {
+   "sec": 2157,
+   "point": "רן תבורי מסביר את JSONP, שמוסיף script דינמי שקורא ל-callback עם ה-JSON, ומציין שזו פרצת אבטחה שהדפדפנים מאפשרים."
+  },
+  {
+   "sec": 2406,
+   "point": "ערן מציין שב-Protocol Buffers יש בעיות עם הודעות גדולות של מגה-בייט ומעלה, ושישי לא נתקל בבעיה זו בהודעות של עד מגה-בייט."
+  }
+ ],
+ "takeaways": [
+  "בחירת פרוטוקול תלויה במערכת. יש לבדוק ביצועים, תאימות לאחור, פשטות ותחזוקה.",
+  "Java serialization נוח להתחלה, אבל יוצר coupling גדול ומקשה על שחרור גרסאות.",
+  "JSON מעל HTTP הוא בחירה מעשית ונוחה לניטור ולפיתוח. הוא נותן תאימות טובה לגרסאות, אבל מוסיף עומס לביצועים.",
+  "בעיות cross-domain בדפדפן דורשות פתרון כמו JSONP או iframe, וכל פתרון מביא סיכוני אבטחה."
+ ],
+ "technologies": [
+  ".NET Remoting",
+  "AJAX",
+  "Avro",
+  "Burlap",
+  "C++",
+  "CORBA",
+  "EJB",
+  "Erlang",
+  "HTTP",
+  "Hessian",
+  "IFrame",
+  "JRuby",
+  "JSON",
+  "JSONP",
+  "Java",
+  "Java RMI",
+  "Java serialization",
+  "JavaScript",
+  "Jini",
+  "PHP",
+  "POP3",
+  "Protocol Buffers",
+  "Python",
+  "REST",
+  "Ruby",
+  "Ruby on Rails",
+  "SOAP",
+  "Scala",
+  "Spring",
+  "Thrift",
+  "XML",
+  "XMLHttpRequest"
+ ],
+ "companies": [
+  "Cloudera",
+  "Facebook",
+  "Google",
+  "IBM",
+  "Kaching",
+  "Outbrain",
+  "Wealthfront"
+ ],
+ "tools_repos": [
+  "Avro",
+  "Guice",
+  "Jackson",
+  "Protocol Buffers",
+  "Spring Integration",
+  "Thrift",
+  "Wget",
+  "cURL",
+  "google-gson",
+  "jQuery",
+  "jsonmarshaller",
+  "jvm-serializers"
+ ],
+ "books": [],
+ "tags": [
+  "ajax",
+  "http",
+  "json",
+  "jsonp",
+  "protocols",
+  "rest",
+  "serialization",
+  "web-services"
+ ]
+}

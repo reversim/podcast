@@ -1,0 +1,150 @@
+{
+ "id": "2019-02-361-bumpers-56",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "זה פרק Bumpers, סדרה של קצרצרים על חדשות מהתעשייה. המנחים, רן תבורי, אלון נתיב ודותן נחום, עוברים על הכרזות של AWS, על שירותים של GitHub ו-GitLab, על כלי Loki של Grafana ועל מכוניות אוטונומיות של Waymo. בהמשך הם מדברים על עולם ה-JavaScript וה-React, על מעבר מ-Flow ל-TypeScript, על ניהול state ב-Redux, ועל Rust וכלי ניתוח ל-Python. בסוף הם מציגים כמה דברים משעשעים ומזכירים את הקריאה לכנס Reversim Summit 2019.",
+ "key_points": [
+  {
+   "sec": 49,
+   "point": "AWS הכריזה על Amazon MSK, שירות Kafka מנוהל, אבל בשונה מ-Kinesis הוא אינו serverless ודורש לבחור שרתים ולנהל קיבולת."
+  },
+  {
+   "sec": 122,
+   "point": "המנחים מסבירים שלפי המודל של Amazon MSK, ניהול החומרה נשאר אצל המשתמש, ולכן קשה יותר להתמודד עם עומסי שיא."
+  },
+  {
+   "sec": 265,
+   "point": "Amazon EC2 מאפשר להקפיא instance ולהמשיך אותו מאוחר יותר, בלי לאתחל אותו מחדש."
+  },
+  {
+   "sec": 409,
+   "point": "AWS Lambda תומך עכשיו ב-custom runtimes, ומאפשר לשתף ספריות משותפות בלי לפרוס אותן בכל פעם מחדש."
+  },
+  {
+   "sec": 568,
+   "point": "AWS App Mesh הוא service mesh מנוהל שמבוסס על Envoy, ומטפל בניתוב בין microservices ובאיסוף מדדים."
+  },
+  {
+   "sec": 650,
+   "point": "GitHub מציעה עכשיו מאגרים פרטיים בחינם, עם מספר מוגבל של משתתפים בכל מאגר."
+  },
+  {
+   "sec": 829,
+   "point": "Grafana הכריזה על Loki, מערכת logging שבנויה על תוויות כמו Prometheus, ולכן אפשר לקשר בקלות בין מדדים ללוגים."
+  },
+  {
+   "sec": 986,
+   "point": "Waymo, חברת בת של Alphabet, מפעילה באריזונה שירות מוניות אוטונומיות, ותושבים מקומיים מתנכלים לרכבים."
+  },
+  {
+   "sec": 1299,
+   "point": "Ruby 2.6 כולל JIT compiler, אבל לפי המנחים הוא מאט את האפליקציות שרצות על Rails."
+  },
+  {
+   "sec": 1697,
+   "point": "SpaceVim הוא אוסף מוכן מראש של הגדרות ו-plugins ל-Vim, שמבוסס על הרעיון של Spacemacs."
+  },
+  {
+   "sec": 2400,
+   "point": "תורת התורים עוזרת להבין מערכות אסינכרוניות, כמו background jobs ו-pipelines, ובעיקר את בעיית ה-back pressure."
+  },
+  {
+   "sec": 2538,
+   "point": "כמה פרויקטים גדולים עוברים מ-Flow ל-TypeScript, ולפי הדוברים TypeScript הפך לבחירה הדומיננטית ל-typed JavaScript."
+  },
+  {
+   "sec": 2661,
+   "point": "בשנת 2019 צפויה להיות מגמה של abstractions מעל Redux, כמו Redux Starter Kit ו-Rematch, במקום כתיבת boilerplate ידנית."
+  },
+  {
+   "sec": 3360,
+   "point": "הסרטון Let's deploy to production הוא סרטון קצר ומצחיק על מפתח שמבצע deploy ל-production."
+  }
+ ],
+ "takeaways": [
+  "AWS מוסיפה שירותים מנוהלים, אבל חלק מהם עדיין דורשים ניהול קיבולת ידני.",
+  "כלי logging שמבוסס על תוויות יכול להיות נוח למי שכבר משתמש ב-Prometheus.",
+  "במערכות async כדאי להכיר את תורת התורים ואת בעיית ה-back pressure.",
+  "הקהילה של React עוברת ל-TypeScript ול-abstractions מעל Redux."
+ ],
+ "technologies": [
+  "Flow",
+  "Go",
+  "GraphQL",
+  "JavaScript",
+  "Kinesis",
+  "Kubernetes",
+  "Linux",
+  "Lisp",
+  "Lua",
+  "MobX",
+  "Node.js",
+  "Prometheus",
+  "Python",
+  "Queueing theory",
+  "React",
+  "Redux",
+  "Ruby",
+  "Ruby on Rails",
+  "Rust",
+  "TypeScript"
+ ],
+ "companies": [
+  "AWS",
+  "Alphabet",
+  "Amazon",
+  "Atlassian",
+  "B&H",
+  "Bitbucket",
+  "Facebook",
+  "GitHub",
+  "GitLab",
+  "Google",
+  "Grafana",
+  "Lyft",
+  "Microsoft",
+  "Mozilla",
+  "Oculus",
+  "Tesla",
+  "Waymo"
+ ],
+ "tools_repos": [
+  "Alda",
+  "AutoDux",
+  "Babel",
+  "Envoy",
+  "Grafana",
+  "HTTP Prompt",
+  "HTTPie",
+  "Istio",
+  "JSX-INFO",
+  "Jest",
+  "Loki",
+  "MobX-state-tree",
+  "Pico-8",
+  "Prometheus",
+  "Redux Starter Kit",
+  "Rematch",
+  "Script-8",
+  "SpaceVim",
+  "Spacemacs",
+  "TypeORM",
+  "UnCaptcha",
+  "edex-ui",
+  "react-beautiful-dnd",
+  "rxjs-watcher"
+ ],
+ "books": [
+  "Let's deploy to production"
+ ],
+ "tags": [
+  "aws",
+  "bumpers",
+  "github",
+  "grafana",
+  "javascript",
+  "react",
+  "rust",
+  "typescript"
+ ]
+}

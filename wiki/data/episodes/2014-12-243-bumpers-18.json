@@ -1,0 +1,159 @@
+{
+ "id": "2014-12-243-bumpers-18",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "פרק Bumpers מדצמבר 2014 של רברס עם פלטפורמה. המנחים מציגים בקצרה מספר נושאים מהחודש שעבר, ובהם שירותי ענן, כלי ניטור ומערכת ההפעלה כמסד נתונים. בהמשך הם דנים ב-Rust מול Go, ב-Flow ל-JavaScript ובעולמות ה-front-end. בסוף מוצגים כלים ופרויקטים חדשים, כמו Sneakers 1.0 ו-Crunch.",
+ "key_points": [
+  {
+   "sec": 128,
+   "point": "המנחים מציגים את Kubernetes של Google, שמאפשר להריץ Docker בענן בלי לנהל שרתים."
+  },
+  {
+   "sec": 260,
+   "point": "המנחים מציגים את AWS Lambda, שמריץ פונקציות בתגובה לאירועים בלי שרתים קבועים."
+  },
+  {
+   "sec": 502,
+   "point": "המנחים מציגים את osquery, כלי שמאפשר לשאול את מערכת ההפעלה בשאילתות SQL."
+  },
+  {
+   "sec": 638,
+   "point": "המנחים מדברים על הכרזת Microsoft שתעשה את .NET לקוד פתוח עם תמיכה ב-Mac וב-Linux."
+  },
+  {
+   "sec": 1135,
+   "point": "המנחים משווים בין Rust ל-Go, ודותן מסביר למה הוא מהמר על Go."
+  },
+  {
+   "sec": 1363,
+   "point": "אלון מציג את Flow של Facebook, שמוסיף בדיקת טיפוסים ל-JavaScript."
+  },
+  {
+   "sec": 1629,
+   "point": "המנחים מציגים מצגת על כלי ה-front-end, ודותן מתאר את הכאב בבניית build עם Grunt."
+  },
+  {
+   "sec": 1928,
+   "point": "המנחים מציגים מאמר על חוקי עיצוב ל-UI שנכתב מנקודת מבט אנליטית, בלי רקע של מעצב."
+  },
+  {
+   "sec": 2092,
+   "point": "המנחים מציגים את Fast Ruby, אוסף של idioms שמשפרים את הביצועים של Ruby, עם מדידות בעזרת ips."
+  },
+  {
+   "sec": 2217,
+   "point": "המנחים מציגים את Crystal, שפה בהשראת Ruby שרצה על LLVM ומקומפלת, אבל עדיין בגרסה 0.1."
+  },
+  {
+   "sec": 2667,
+   "point": "דותן מכריז ש-Sneakers, מערכת background processing, מוכנה לייצור בגרסה 1.0."
+  },
+  {
+   "sec": 2824,
+   "point": "דותן מציג את Crunch, פריימוורק ב-Go ל-ETL על Hadoop, שמייצר קובץ בינארי אחד עם כל התלויות."
+  },
+  {
+   "sec": 3043,
+   "point": "דותן מציג את cronlock, כלי קטן שמונע מ-job של cron לרוץ פעמיים במקביל בעזרת flock."
+  },
+  {
+   "sec": 3613,
+   "point": "דותן מסביר שהמעבר ל-Angular 2 שובר את הפרויקטים הקיימים, וזה מדאיג ארגונים רבים."
+  }
+ ],
+ "takeaways": [
+  "שירותי ענן חדשים, כמו Kubernetes ו-Lambda, מורידים את העומס של ניהול שרתים.",
+  "כלים כמו osquery ו-Sneakers מראים שאפשר לפתור בעיות תפעול בדרכים פשוטות.",
+  "Rust ו-Go בשלבים שונים של בשלות, ולכן בחירת שפה צריכה לקחת בחשבון את הקהילה והכלים.",
+  "שינוי גדול בגרסה חדשה של framework יכול לשבור פרויקטים קיימים."
+ ],
+ "technologies": [
+  "AWS Lambda",
+  "Angular",
+  "C",
+  "C#",
+  "Cascading",
+  "Clojure",
+  "CoffeeScript",
+  "Crystal",
+  "Docker",
+  "Erlang",
+  "Go",
+  "Grunt",
+  "Gulp",
+  "Hadoop",
+  "JavaScript",
+  "Kubernetes",
+  "LLVM",
+  "Linux",
+  "Mac",
+  "Meteor",
+  "Modernizr",
+  "Mono",
+  "Node.js",
+  "Parquet",
+  "PhoneGap",
+  "Qt",
+  "Ruby",
+  "Rust",
+  "SQLite",
+  "Scala",
+  "Scalding",
+  "TypeScript",
+  "Vala",
+  "YARN"
+ ],
+ "companies": [
+  "Amazon",
+  "Engine Yard",
+  "Etsy",
+  "Facebook",
+  "GitHub",
+  "Google",
+  "Medium",
+  "Microsoft",
+  "Pivotal",
+  "Stripe",
+  "Tumblr",
+  "Typesafe",
+  "Yesware"
+ ],
+ "tools_repos": [
+  "Atom",
+  "Closure Compiler",
+  "Crunch",
+  "Disqus",
+  "Fast Ruby",
+  "Flow",
+  "Go CLI Starter",
+  "Google Hangouts",
+  "Grunt",
+  "Gulp",
+  "JSHint",
+  "JSLint",
+  "Meteor",
+  "Sneakers",
+  "Yeoman",
+  "cronlock",
+  "ips",
+  "osquery"
+ ],
+ "books": [
+  "40 Tools for HTML5 Developers",
+  "Conquering the Command Line",
+  "Functional Programming Patterns",
+  "How Google Works",
+  "Rules for creating gorgeous UI",
+  "Seven Concurrency Models in Seven Weeks"
+ ],
+ "tags": [
+  "cloud",
+  "devops",
+  "front-end",
+  "go",
+  "hadoop",
+  "javascript",
+  "rust",
+  "tooling"
+ ]
+}

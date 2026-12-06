@@ -1,0 +1,126 @@
+{
+ "id": "2012-03-129-backbonejs",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "בפרק זה דנים בהתפתחויות בעולם ה-JavaScript ובמסגרות (frameworks) בסגנון MVC, ובעיקר ב-Backbone.js. האורח עוזי קילון, מפתח Front-End ב-Splunk, מסביר ש-Backbone היא ספרייה קלה שמקשרת בין מודלים ל-views, ולא מסגרת מלאה. השיחה עוסקת בחיבור ל-API של REST, בניתוב (routing) עם pushState, ובתלות ב-jQuery וב-Underscore. בסוף נדונים החסרונות של Backbone, ההשוואה ל-Ember וההבדל בין שתי הגישות.",
+ "key_points": [
+  {
+   "sec": 14,
+   "point": "הפרק מוקדש להתפתחויות ב-frameworks של JavaScript בסגנון MVC, עם שני אורחים."
+  },
+  {
+   "sec": 81,
+   "point": "האורח עוזי קילון מספר על עבודתו ב-Dapper, שנרכשה על ידי Yahoo, ועל מעברו ל-Splunk."
+  },
+  {
+   "sec": 199,
+   "point": "Splunk הוא מוצר שלם לניתוח נתונים לפי זמן, שנולד מניתוח לוגים ומשתמש ב-Hadoop מתחת לפני השטח."
+  },
+  {
+   "sec": 404,
+   "point": "פרויקט TodoMVC מציג את אותה אפליקציית to-do בעשרות frameworks, וכך ניתן להשוות ביניהם."
+  },
+  {
+   "sec": 591,
+   "point": "Backbone הוא שכבה דקה שמטפלת בעיקר בקשר בין מודל ל-view, ואין בו controller במובן הקלאסי."
+  },
+  {
+   "sec": 668,
+   "point": "Backbone הוא ספרייה ולא framework, כלומר הקוד שלכם קורא לספרייה ולא להיפך, והיא קלה מאוד."
+  },
+  {
+   "sec": 827,
+   "point": "בגישה המסורתית השרת מייצר HTML, אבל דפדפנים מודרניים מאפשרים לבנות את התצוגה בצד הלקוח מתוך נתונים."
+  },
+  {
+   "sec": 913,
+   "point": "במודל מחובר ל-resource של REST, קריאת fetch מביאה את הנתונים, ו-Underscore מרנדר את ה-template."
+  },
+  {
+   "sec": 1086,
+   "point": "Backbone משתמש ב-jQuery לקריאות AJAX ול-delegate של האירועים, ולכן לא מתחרה בו."
+  },
+  {
+   "sec": 1539,
+   "point": "המוטיבציה למסגרות כמו Backbone היא אפליקציות single-page כמו Gmail, שבהן קשה לתחזק קוד בלי סדר."
+  },
+  {
+   "sec": 1965,
+   "point": "View מאזין לשינויים במודל כמו observer, ובוחר לאילו שדות להאזין, אך Backbone לא מרפרש אוטומטית."
+  },
+  {
+   "sec": 2376,
+   "point": "ה-router מאפשר bookmarks והיסטוריה, ומשתמש ב-hash או ב-pushState כשהדפדפן תומך בכך."
+  },
+  {
+   "sec": 2428,
+   "point": "החסרונות של Backbone הם גמישות רבה מדי, שמאפשרת לשבור את ה-conventions, ומודלים שטוחים שלא תומכים באובייקטים מורכבים."
+  },
+  {
+   "sec": 2642,
+   "point": "Backbone חופשי ופחות מכתיב דרך עבודה, ואילו Ember נוקשה יותר ומובנה, בדומה ל-Rails."
+  }
+ ],
+ "takeaways": [
+  "Backbone.js היא ספרייה קלה שמחברת בין מודלים ל-views, ולא framework מלא.",
+  "במודל REST, Backbone מביא נתונים מהשרת ומרנדר אותם בעזרת templates.",
+  "Backbone נשען על jQuery ו-Underscore, ואפשר להחליף את jQuery ב-Zepto במכשירים ניידים.",
+  "הגמישות של Backbone מקלה על הכנסתו לפרויקט קיים, אך דורשת משמעת מהמפתחים."
+ ],
+ "technologies": [
+  "AJAX",
+  "CoffeeScript",
+  "Django",
+  "HTML5",
+  "Hadoop",
+  "JSON",
+  "JavaScript",
+  "MVC",
+  "MapReduce",
+  "Objective-C",
+  "PHP",
+  "REST",
+  "Ruby on Rails",
+  "pushState"
+ ],
+ "companies": [
+  "Dapper",
+  "GitHub",
+  "Google",
+  "LinkedIn",
+  "Splunk",
+  "Twitter",
+  "Yahoo"
+ ],
+ "tools_repos": [
+  "AngularJS",
+  "Backbone-Relational",
+  "Backbone.js",
+  "Dojo",
+  "Ember.js",
+  "Ext JS",
+  "Handlebars",
+  "Jade",
+  "Knockout.js",
+  "Mustache",
+  "Prototype.js",
+  "RestKit",
+  "Sammy.js",
+  "Spine.js",
+  "TodoMVC",
+  "Underscore.js",
+  "YUI",
+  "Zepto",
+  "jQuery"
+ ],
+ "books": [],
+ "tags": [
+  "backbone-js",
+  "frameworks",
+  "front-end",
+  "javascript",
+  "mvc",
+  "rest",
+  "single-page-app"
+ ]
+}

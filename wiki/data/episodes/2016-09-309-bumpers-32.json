@@ -1,0 +1,136 @@
+{
+ "id": "2016-09-309-bumpers-32",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "פרק 309 הוא פרק 32 בסדרת Bumpers, שבה המנחים מציגים בקצרה פריטים שמצאו בחודשים האחרונים. הנושאים כוללים כלי פיתוח כמו HyperTerm ו-Carbide, ספריות ו-frameworks כמו Electron ו-React, ונושאים מ-Node ו-npm כמו ניהול dependencies. יש גם דיון על מאמר בנושא מעבר Uber מ-PostgreSQL ל-MySQL, ועל כנס Reversim Summit 2016 שמתקרב.",
+ "key_points": [
+  {
+   "sec": 54,
+   "point": "HyperTerm הוא מסוף (terminal) שנכתב כולו בטכנולוגיות Web מעל Electron, וניתן להרחיב אותו עם plugins."
+  },
+  {
+   "sec": 224,
+   "point": "LeverOS הוא framework חדש ל-serverless שמפזר deploy בין כמה ענני ציבור, והמנחים מזכירים את Serverless Framework ואת Apex."
+  },
+  {
+   "sec": 372,
+   "point": "Carbide היא סביבת פיתוח אינטראקטיבית, כרגע רק ל-JavaScript, שמציגה את התוצאה של כל שורה בזמן אמת."
+  },
+  {
+   "sec": 944,
+   "point": "JavaScript MythBusters הוא מאגר ואתר שבודקים אופטימיזציות ב-JavaScript, ומזכירים את Fast Ruby."
+  },
+  {
+   "sec": 1089,
+   "point": "אחד המנחים מציג מאמר אקדמי שמבקר את תוכנית ממשלת ארצות הברית ללימוד תכנות, ומציג את המונח pop computing."
+  },
+  {
+   "sec": 1450,
+   "point": "פוסט Gist של מתכנת מוכר עובר על סוגי ה-typing, כולל static typing ו-dynamic typing."
+  },
+  {
+   "sec": 1548,
+   "point": "ב-Node נעילת ה-dependencies אינה מלאה עד הרמה הטרנזיטיבית, ולכן shrinkwrap ו-shrinkpack מנסים לנעול ולארוז אותם."
+  },
+  {
+   "sec": 1982,
+   "point": "React Fiber היא ארכיטקטורה חדשה של React שנועדה לפתור בעיות כמו אנימציה, ומתועדת דרך מסמכי תכנון."
+  },
+  {
+   "sec": 2101,
+   "point": "Create React App מייצר שלד פרויקט ריק מתצורה, וגם getstorybook משלב את Storybook עם Create React App."
+  },
+  {
+   "sec": 2436,
+   "point": "Kubernetes The Hard Way הוא ספר ללימוד Kubernetes שבו בונים כל רכיב בעצמכם."
+  },
+  {
+   "sec": 2746,
+   "point": "auto-install הוא כלי שרץ ברקע ומתקין מודולים שחסרים בקוד, והמנחים מציינים שהוא עלול להעמיס על המחשב."
+  },
+  {
+   "sec": 2999,
+   "point": "הנחיות C++ מודרנית מציגות subset של השפה שמומלץ להשתמש בו, ויש אוסף של project templates ל-C++."
+  },
+  {
+   "sec": 3333,
+   "point": "Uber עברה מ-PostgreSQL ל-MySQL, והמנחים מציינים שזו בחירה ארכיטקטונית שמתאימה לה ולא כשל כללי של PostgreSQL."
+  },
+  {
+   "sec": 3650,
+   "point": "React BSOD מציג מסך Blue Screen of Death בעת חריגה ב-React."
+  }
+ ],
+ "takeaways": [
+  "כלי פיתוח רבים נבנים בטכנולוגיות Web, ואפשר להרחיב אותם עם plugins.",
+  "ב-Node ניהול ה-dependencies אינו נעול במלואו, ויש כלים כמו shrinkwrap ו-shrinkpack כדי לנעול אותם.",
+  "בחירת מסד נתונים היא החלטה ארכיטקטונית שתלויה בשימוש ובעומס, ואין פתרון אחד לכולם."
+ ],
+ "technologies": [
+  "AWS Lambda",
+  "C++",
+  "Electron",
+  "JavaScript",
+  "Kubernetes",
+  "MySQL",
+  "Node.js",
+  "PostgreSQL",
+  "Python",
+  "React",
+  "React Native",
+  "Ruby",
+  "Serverless",
+  "Vim"
+ ],
+ "companies": [
+  "Coursera",
+  "Facebook",
+  "Google",
+  "Uber",
+  "Udacity"
+ ],
+ "tools_repos": [
+  "Apex",
+  "Atom",
+  "Carbide",
+  "Create React App",
+  "Express Status Monitor",
+  "Fast Ruby",
+  "HyperTerm",
+  "Hyperpower",
+  "LeverOS",
+  "Light Table",
+  "Lo-Dash",
+  "Neuron",
+  "React BSOD",
+  "Serverless Framework",
+  "Storybook",
+  "Visual Studio Code",
+  "auto-install",
+  "awesome-cpp",
+  "blessed",
+  "npm",
+  "npms.io",
+  "shrinkpack",
+  "shrinkwrap",
+  "slow-deps",
+  "sql-crush",
+  "vim-go"
+ ],
+ "books": [
+  "Good C++ by default (talk)",
+  "JavaScript: The Good Parts",
+  "Kubernetes The Hard Way",
+  "Mostly Adequate Guide to Functional Programming"
+ ],
+ "tags": [
+  "bumpers",
+  "c++",
+  "databases",
+  "developer-tools",
+  "javascript",
+  "node",
+  "react",
+  "serverless"
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "id": "2019-02-358-bumpers-55-nostagia",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "זה פרק נוסטלגיה במסגרת סדרת Bumpers, לרגל עשור לפודקאסט וחמישים ו-חמישה פרקי Bumpers. המנחים, רן תבורי, אלון נתיב ודותן נחום, בוחנים את הנבואות שלהם מפרקי 1 באפריל ואת השפות והטכנולוגיות שסקרו לאורך השנים. הם עוברים על שפות כמו Go, Rust, Dart ו-Swift, על עליית React ועל ירידתה של Ruby, ועל סיפורי serverless וקוד פתוח. בסוף הם מדברים על קושי הגיוס ועל רמת האבסטרקציה שנדרשת מהמפתחים.",
+ "key_points": [
+  {
+   "sec": 74,
+   "point": "בתחילת הפודקאסט Ruby on Rails היה הדבר החם, ו-Node.js עוד לא היה חזק כמו היום."
+  },
+  {
+   "sec": 202,
+   "point": "בפרקי 1 באפריל המנחים המציאו שפות, פריימוורקים ותוכניות הגירה, וחלק מהנבואות התגשמו."
+  },
+  {
+   "sec": 474,
+   "point": "ArnoldC היא שפת תכנות שכל הפקודות בה הן ציטוטים מסרטים של ארנולד שוורצנגר."
+  },
+  {
+   "sec": 571,
+   "point": "Rockstar היא שפת תכנות שהתוכניות שלה נראות כמו בלדות רוק כבד."
+  },
+  {
+   "sec": 634,
+   "point": "במסגרת משעשעת, המנחים השוו שפות תכנות למכוניות, למשל Java לטנדר סובארו ו-Python להונדה משפחתית."
+  },
+  {
+   "sec": 857,
+   "point": "Dart חזרה לתשומת הלב בזכות Flutter, פריימוורק לפיתוח אפליקציות מובייל."
+  },
+  {
+   "sec": 1004,
+   "point": "Rust הפכה לשפה רצינית כשנכתב בה Firecracker, פריימוורק להרצת Lambda של Amazon, אחרי כמה שנים של פיתוח."
+  },
+  {
+   "sec": 1390,
+   "point": "בתחילת שנות ה-2010 הרצאה על עתיד JavaScript נראתה מצחיקה, אבל רוב מה שנאמר בה התגשם."
+  },
+  {
+   "sec": 1722,
+   "point": "לדעת המנחים, TypeScript הפך לשפה הדומיננטית ל-typed JavaScript, ו-Flow איבד מהפופולריות שלו."
+  },
+  {
+   "sec": 2290,
+   "point": "לאחר סגירת Parse על ידי Facebook צמח Firebase, והמנחים משערים שהשינוי הזה השפיע על עליית ה-serverless."
+  },
+  {
+   "sec": 2484,
+   "point": "אחד המנחים שיתף commit נבזי שכתב לפני עזיבת עבודה, עם מקרואים מביכים בשפת C."
+  },
+  {
+   "sec": 3274,
+   "point": "Go התפשטה מאוד מחוץ ל-Google, ולפי המנחים השימוש בה בתוך Google מועט, וחלק מהפרויקטים החשובים, כמו Kubernetes, נכתבו בה."
+  },
+  {
+   "sec": 3639,
+   "point": "Node.js היא מלכת הדרמות של הפודקאסט, בזכות פיצולים, מעברים לשפות אחרות ו-left-pad."
+  },
+  {
+   "sec": 3794,
+   "point": "Microsoft השתנתה לחברה תומכת בקוד פתוח, וקנתה את GitHub."
+  }
+ ],
+ "takeaways": [
+  "נבואות טכנולוגיות רבות התגשמו עם השנים, אבל חלקן לא.",
+  "React החליף את רוב הפריימוורקים הקודמים, ו-TypeScript הפך לברירת המחדל ל-typed JavaScript.",
+  "גיוס מפתחים קשה יותר כי יש הרבה כלים וטכנולוגיות, ופחות זמן להתעמק.",
+  "רמת האבסטרקציה שמפתחים צריכים לחשוב בה עולה כל הזמן."
+ ],
+ "technologies": [
+  "APL",
+  "Angular",
+  "AngularJS",
+  "C",
+  "C++",
+  "Clojure",
+  "Crystal",
+  "Dart",
+  "Docker",
+  "Elm",
+  "Flow",
+  "Flutter",
+  "Go",
+  "GraphQL",
+  "Haskell",
+  "JSX",
+  "Java",
+  "JavaScript",
+  "Kotlin",
+  "Kubernetes",
+  "Linux",
+  "Lisp",
+  "MongoDB",
+  "Node.js",
+  "Objective-C",
+  "PHP",
+  "Perl",
+  "Python",
+  "React",
+  "Redux",
+  "Ruby",
+  "Ruby on Rails",
+  "Rust",
+  "Swift",
+  "TypeScript",
+  "Unix",
+  "Vue",
+  "WebAssembly",
+  "jQuery",
+  "serverless"
+ ],
+ "companies": [
+  "Amazon",
+  "Facebook",
+  "Firebase",
+  "GitHub",
+  "Google",
+  "Heroku",
+  "Microsoft",
+  "Outbrain",
+  "Parse",
+  "Rap Genius",
+  "Red Hat",
+  "Salesforce",
+  "Wix",
+  "WordPress"
+ ],
+ "tools_repos": [
+  "Babel",
+  "Bundler",
+  "Cargo",
+  "D4",
+  "Firecracker",
+  "JRuby",
+  "Let's Encrypt",
+  "Merb",
+  "Rake",
+  "Rubinius",
+  "TodoMVC",
+  "Traceur",
+  "Vim",
+  "Yarn",
+  "bash"
+ ],
+ "books": [
+  "The Birth & Death of JavaScript"
+ ],
+ "tags": [
+  "bumpers",
+  "go",
+  "javascript",
+  "programming-languages",
+  "retrospective",
+  "ruby",
+  "rust",
+  "serverless"
+ ]
+}

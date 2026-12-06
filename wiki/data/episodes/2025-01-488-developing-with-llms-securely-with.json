@@ -1,0 +1,98 @@
+{
+ "id": "2025-01-488-developing-with-llms-securely-with",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "הפרק הוא ראשון לשנת 2025, והמנחים מארחים את גיא גרינאפל מ-Pillar Security. הדיון עוסק באבטחה של אפליקציות LLM, ובעיקר ב-prompt injection, בהבדל בינו לבין jailbreak ובסיכונים של כלים ו-agents. השיחה עוברת לדרכי הגנה כמו guardrails, מודלים open source לזיהוי תוכן, וכלי red teaming. בסוף האורח נותן עצות למפתחים, ומציין שכל מה שיכול להשתבש עלול להשתבש.",
+ "key_points": [
+  {
+   "sec": 120,
+   "point": "האורח מציג את Pillar Security כחברה שמאפשרת לארגונים לאמץ AI בצורה מאובטחת, ומתחילה משלב איתור הפרויקטים שמשתמשים ב-AI."
+  },
+  {
+   "sec": 163,
+   "point": "הפתרונות של החברה כוללים runtime detection ו-response, כלומר סוג של guardrails בזמן ריצה."
+  },
+  {
+   "sec": 351,
+   "point": "מונח prompt injection נלקח מעולם ה-SQL injection, ומתאר הכנסה של הוראות זדוניות לתוך קלט של מודל."
+  },
+  {
+   "sec": 445,
+   "point": "האורח מבחין בין prompt injection לבין jailbreak, שבו המשתמש מנסה לגרום למודל לעשות מה שאסור לו."
+  },
+  {
+   "sec": 533,
+   "point": "החברה מתמקדת לרוב ב-indirect prompt injection, שבו ההוראה הזדונית מגיעה מתוך תוכן שהמודל קורא."
+  },
+  {
+   "sec": 664,
+   "point": "למודלים קשה להבחין בין הוראות לבין תוכן שהם קוראים, כי הם מעבדים הכול כטקסט."
+  },
+  {
+   "sec": 841,
+   "point": "הסיכון גדל כשלמודל יש גישה לכלים, ל-API ולמשאבים ארגוניים, ולא רק לטקסט."
+  },
+  {
+   "sec": 1099,
+   "point": "guardrails יכולים לבדוק את ה-output, כדי לזהות מידע שעלול לדלוף החוצה."
+  },
+  {
+   "sec": 1200,
+   "point": "הדיון מביא דוגמה לסוג של guardrail שאף אחד לא חשב עליו מראש, שאינו PII או תוכן פוגעני."
+  },
+  {
+   "sec": 1347,
+   "point": "האורח משווה את המודל לעובד, ומציין שגם לגביו צריך לבנות awareness ולהכשיר אותו נגד social engineering."
+  },
+  {
+   "sec": 1440,
+   "point": "לדברי האורח, חלק מההגנה מגיע מהכשרת המודל בשלב ה-foundation, שמתמקד ב-safety ו-integrity."
+  },
+  {
+   "sec": 1783,
+   "point": "הדיון מציין שבשלב ה-inference המודל אינו מתעדכן, ולכן חלק מהתקיפות שנדונו פחות סבירות."
+  },
+  {
+   "sec": 2119,
+   "point": "האורח מזכיר פתרונות open source של Meta, כמו Llama Guard ו-Prompt Guard, שאפשר לנסות ישירות."
+  },
+  {
+   "sec": 2327,
+   "point": "המלצת האורח למפתחים היא להניח שכל מה שיכול להשתבש, יתחרבש, ולבנות הגנה בהתאם."
+  }
+ ],
+ "takeaways": [
+  "prompt injection הוא סיכון מרכזי באפליקציות LLM, והוא דומה ל-SQL injection בדרך ההתקפה.",
+  "ככל שלמודל יש יותר כלים וגישה לנתונים, כך גדל הסיכון, במיוחד ב-agents.",
+  "guardrails על ה-output והגנה בזמן ריצה הם חלק מההגנה, לצד פתרונות open source.",
+  "אין פתרון מושלם, ולכן יש לתכנן את המערכת מתוך ההנחה שהתקיפה תצליח לפעמים."
+ ],
+ "technologies": [
+  "LLM",
+  "Llama",
+  "SQL"
+ ],
+ "companies": [
+  "Anthropic",
+  "AppsFlyer",
+  "LivePerson",
+  "Meta",
+  "Microsoft",
+  "OpenAI",
+  "Pillar Security"
+ ],
+ "tools_repos": [
+  "Llama Guard",
+  "Prompt Guard",
+  "PyRIT"
+ ],
+ "books": [],
+ "tags": [
+  "agents",
+  "guardrails",
+  "llm",
+  "prompt injection",
+  "red teaming",
+  "security"
+ ]
+}

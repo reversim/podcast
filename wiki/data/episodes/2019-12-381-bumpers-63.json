@@ -1,0 +1,155 @@
+{
+ "id": "2019-12-381-bumpers-63",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "פרק באמפרס, סדרת קצרצרים שבה המנחים סוקרים טכנולוגיות ודברים מעניינים מהזמן האחרון. נושאים עיקריים הם שפות תכנות חדשות כמו V ו-Bel, service mesh בשם Linkerd שנכתב מחדש ב-Rust וב-Go, והשוואה בין Istio, Linkerd ו-Consul Connect. בהמשך מוצגים כלים ל-Kubernetes, מאמרים על מערכות מבוזרות ועל הערכת זמנים, ופרצת אבטחה ב-GitHub Actions שנוצרה מ-short hash. הפרק מסתיים בכמה כלים קצרים ובבדיחות.",
+ "key_points": [
+  {
+   "sec": 20,
+   "point": "המנחים פותחים את הפרק ומציגים את סדרת הבאמפרס, סקירה של דברים מעניינים מהזמן האחרון."
+  },
+  {
+   "sec": 41,
+   "point": "שפת V היא שפה חדשה שדומה ל-Go ומתקנת כמה החלטות שנויות במחלוקת שלה, וקומפילר שלה כבר קיים."
+  },
+  {
+   "sec": 162,
+   "point": "שפת Bel פורסמה על ידי אחד הדמויות הבולטות בעולם הטכנולוגיה, והיא מעין ז'רגון של Lisp עם תיאוריה מאחוריה."
+  },
+  {
+   "sec": 254,
+   "point": "פרויקט Web framework שלם נכתב מעל PostgreSQL, ומשתמש בטבלאות ובהרחבות SQL של מסד הנתונים."
+  },
+  {
+   "sec": 356,
+   "point": "בלוג פוסט קצר מסביר מושגים של מערכות מבוזרות, כמו CAP, consistency ו-Paxos ו-Raft."
+  },
+  {
+   "sec": 433,
+   "point": "מאמר ב-Slate סוקר שורות קוד שהשפיעו על ההיסטוריה, כולל קוד של Apollo 11 ו-Spacewar! ב-assembly."
+  },
+  {
+   "sec": 514,
+   "point": "Linkerd, שנכתב במקור ב-Scala, נכתב מחדש עם data plane ב-Rust ו-control plane ב-Go."
+  },
+  {
+   "sec": 690,
+   "point": "Kubernetes נכתב ב-Go ולא ב-Java או ב-C++, בגלל ה-toolchain הבשל של Go, כפי שסופר בפודקאסט Go Time."
+  },
+  {
+   "sec": 840,
+   "point": "בלוג פוסט משווה בין Istio, Linkerd 2 ו-Consul Connect ומסביר את היתרונות והחסרונות של כל אחד."
+  },
+  {
+   "sec": 1001,
+   "point": "Microsoft הכריזה על Visual Studio Online, גרסה של VS Code שרצה בתוך הדפדפן."
+  },
+  {
+   "sec": 1340,
+   "point": "כלים ל-Kubernetes כמו stern, k9s ו-kubectx מקלים על לוגים, ניהול טרמינל ומעבר בין סביבות."
+  },
+  {
+   "sec": 1940,
+   "point": "KVM מאפשר להריץ macOS על לינוקס עם ירידת ביצועים קטנה, בלי צורך בחומרה מיוחדת."
+  },
+  {
+   "sec": 2182,
+   "point": "כלי Real-Time Voice Cloning מחקה קול אנושי מדגימה של חמש שניות, וזה פותח סיכונים ורעיונות חדשים."
+  },
+  {
+   "sec": 2400,
+   "point": "פרצה ב-GitHub Actions נוצרה מ-collisions של short hash של commits, והמחבר קיבל bounty מ-GitHub."
+  }
+ ],
+ "takeaways": [
+  "שפות חדשות כמו V ו-Bel מציגות גישות שונות לתכנות, אבל הן עדיין רחוקות מלהיות בשלות.",
+  "בחירת שפה לכל רכיב במערכת, כמו Rust ל-data plane ו-Go ל-control plane, יכולה להיות הגיונית.",
+  "Short hash במערכת ייצור יכול ליצור collisions, ולכן כדאי לחשוד בו.",
+  "הערכת זמנים מושפעת מהטיות אנושיות, והיסטוריה של פרויקטים דומים עוזרת."
+ ],
+ "technologies": [
+  "Assembly",
+  "Bel",
+  "C",
+  "C++",
+  "CAP theorem",
+  "CSS",
+  "Clojure",
+  "Docker",
+  "Electron",
+  "GitHub Actions",
+  "Go",
+  "JVM",
+  "Java",
+  "JavaScript",
+  "KVM",
+  "Kubernetes",
+  "Linux",
+  "Lisp",
+  "Mesos",
+  "Microsoft Access",
+  "MySQL",
+  "Neural networks",
+  "Paxos",
+  "PostgreSQL",
+  "Raft",
+  "Rust",
+  "SQL",
+  "SQLite",
+  "SWIM",
+  "Scala",
+  "Two-phase commit",
+  "V",
+  "Visual Basic",
+  "Windows",
+  "macOS"
+ ],
+ "companies": [
+  "Amazon Web Services",
+  "Facebook",
+  "GitHub",
+  "Google",
+  "Hacker News",
+  "Intercom",
+  "Microsoft",
+  "Netflix",
+  "Philips",
+  "Resemble.ai",
+  "Slate",
+  "Snapchat",
+  "Twitter",
+  "Y Combinator"
+ ],
+ "tools_repos": [
+  "Atom",
+  "Chatwoot",
+  "Cloud9",
+  "Consul Connect",
+  "Istio",
+  "Linkerd",
+  "Pull Reminders",
+  "Real-Time-Voice-Cloning",
+  "VS Code",
+  "Visual Studio Online",
+  "Web Almanac",
+  "code-server",
+  "exa",
+  "fd",
+  "k9s",
+  "kubectx",
+  "pock",
+  "ramsql",
+  "stern"
+ ],
+ "books": [],
+ "tags": [
+  "bumpers",
+  "developer tools",
+  "distributed systems",
+  "kubernetes",
+  "macos",
+  "programming languages",
+  "security",
+  "service mesh"
+ ]
+}

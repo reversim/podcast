@@ -1,0 +1,120 @@
+{
+ "id": "2012-10-151-html5-and-css3-news",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "הפרק עוסק בחידושים ב-HTML5 וב-CSS3, עם האורח עידו גרין מגוגל ועם המנחים רן תבורי ואורי להב. השיחה מסבירה את Flexbox ו-Grid לעיצוב פריסות גמישות, את הפונקציה calc ואת ההבדל בינה לבין Sass ו-Less. הדוברים מדברים גם על data binding, על Web Workers, על גישה לקבצים בדפדפן, על WebSockets ועל getUserMedia. בסוף מוזכרים ממשקי חומרה כמו Bluetooth ו-USB.",
+ "key_points": [
+  {
+   "sec": 204,
+   "point": "האורח מסביר שבשנה האחרונה נוצרו תקנים רבים שנותנים מענה לפריסות גמישות."
+  },
+  {
+   "sec": 372,
+   "point": "השיחה עוברת ל-Flexbox וב-Grid של CSS3, שמאפשרים לעצב פריסה בכמה שורות קוד בלבד."
+  },
+  {
+   "sec": 478,
+   "point": "האורח מציין שתמיכת הדפדפנים ב-Flexbox רחבה, ושהרבה טלפונים משתמשים במנוע WebKit."
+  },
+  {
+   "sec": 579,
+   "point": "השיחה עוברת לשאלה האם יש polyfills ל-CSS3, והתשובה היא שהם ממומשים ב-JavaScript ודורשים קוד רב."
+  },
+  {
+   "sec": 668,
+   "point": "האורח מבהיר את ההבדל בין HTML5, CSS3 ו-JavaScript, ומציין שהשם JavaScript הוא סימן מסחרי של Oracle."
+  },
+  {
+   "sec": 808,
+   "point": "הפונקציה calc מאפשרת לחשב ערכי CSS בזמן ריצה בדפדפן, בניגוד ל-Sass ו-Less שפועלים בזמן בנייה."
+  },
+  {
+   "sec": 996,
+   "point": "האורח מציג את datalist כדרך לקבל השלמה אוטומטית וקישור נתונים בלי JavaScript."
+  },
+  {
+   "sec": 1233,
+   "point": "האורח מציג את Web Workers ואת הספר שכתב עליהם, ומסביר שהם מאפשרים עיבוד מקבילי בדפדפן."
+  },
+  {
+   "sec": 1378,
+   "point": "transferable objects מאפשרים להעביר מידע גדול בין ה-main thread ל-worker בזמן של כמה מילישניות."
+  },
+  {
+   "sec": 1444,
+   "point": "השיחה מציעה להשתמש ב-Worker כשכבת מידע מרכזית מול IndexedDB או מול השרת, ול-SharedWorker בין כמה חלונות."
+  },
+  {
+   "sec": 1574,
+   "point": "האורח מסביר את גישת הקבצים בדפדפן דרך requestFileSystem ודרך הספרייה Filer.js."
+  },
+  {
+   "sec": 1681,
+   "point": "האורח מציג את WebSockets כערוץ דו-כיווני שתומך במידע בינארי, ומתאר זרימת מולטימדיה."
+  },
+  {
+   "sec": 1853,
+   "point": "האורח מציין ש-getUserMedia מאפשר גישה למצלמה ולאודיו בלי plugin, ושכך אפשר לבנות שיחות וידאו בדפדפן."
+  },
+  {
+   "sec": 1904,
+   "point": "השיחה מסתיימת בסקירה של APIs לחומרה כמו Bluetooth, USB, Gamepad ו-Battery."
+  }
+ ],
+ "takeaways": [
+  "Flexbox ו-Grid מאפשרים פריסה גמישה ב-CSS בלי פתרונות עקיפים.",
+  "calc מחשבת ערכי CSS בזמן ריצה בדפדפן.",
+  "Web Workers מאפשרים עיבוד מקבילי בדפדפן, ו-transferable objects מקצרים את זמן ההעברה של מידע גדול.",
+  "getUserMedia ו-WebSockets מאפשרים מולטימדיה ותקשורת דו-כיוונית בלי plugin.",
+  "לפני מימוש פיצ'ר חדש כדאי לבדוק את תמיכת הדפדפנים ב-caniuse ולהשוות לנתוני האנליטיקס."
+ ],
+ "technologies": [
+  "AngularJS",
+  "Backbone",
+  "Battery API",
+  "Bluetooth",
+  "CSS3",
+  "ECMAScript 6",
+  "Ember",
+  "Flexbox",
+  "Gamepad API",
+  "HTML5",
+  "IndexedDB",
+  "JavaScript",
+  "Knockout.js",
+  "Less",
+  "Sass",
+  "SharedWorker",
+  "USB",
+  "Web Workers",
+  "WebKit",
+  "WebSocket",
+  "calc",
+  "getUserMedia"
+ ],
+ "companies": [
+  "Facebook",
+  "Google",
+  "Oracle",
+  "Skype",
+  "Yahoo"
+ ],
+ "tools_repos": [
+  "AngularJS",
+  "Chrome DevTools",
+  "Filer.js",
+  "Knockout.js",
+  "TodoMVC",
+  "caniuse"
+ ],
+ "books": [],
+ "tags": [
+  "css3",
+  "frontend",
+  "html5",
+  "javascript",
+  "responsive-design",
+  "web-development",
+  "web-workers"
+ ]
+}

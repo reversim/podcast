@@ -1,0 +1,120 @@
+{
+ "id": "2009-12-47-scalability",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "האורח ישי סמית, מנהל הנדסה ב-KaChing, מדבר על scalability עבור מערכות backend. השיחה עוברת על הגבולות של הגדלת חומרה, על המחיר של שרתים גדולים ועל תכנות מקבילי. נידונים גם מודלים של consistency ו-availability, כמו Dynamo ו-eventual consistency, וההבדל בין נורמליזציה לדנורמליזציה של מידע. בסוף מוזכרים FriendFeed, Voldemort ו-Cassandra כדוגמאות מהשטח.",
+ "key_points": [
+  {
+   "sec": 120,
+   "point": "האורח מסביר ש-KaChing היא פלטפורמה שבה אפשר לקנות ניהול כסף ממנהלי השקעות, עם שקיפות מלאה למידע."
+  },
+  {
+   "sec": 621,
+   "point": "הגבול של הגדלת שרת בודד נובע ממגבלות של זיכרון, מעבד ודיסק, ובשלב מסוים לא אפשר להוסיף עוד כוח."
+  },
+  {
+   "sec": 675,
+   "point": "מחיר השרתים עולה במדרגות ובלא פרופורציה ככל שצריך יותר כוח מכונה בודדת."
+  },
+  {
+   "sec": 733,
+   "point": "המשתתפים ממליצים לבדוק עם benchmark לפני מעבר ל-64 ביט, במיוחד ב-Java, כי לפעמים 32 ביט יעיל יותר."
+  },
+  {
+   "sec": 801,
+   "point": "KaChing משתמשת ב-Java, Python ו-JRuby on Rails, עם מעט Erlang לתור הודעות."
+  },
+  {
+   "sec": 1054,
+   "point": "תכנות פונקציונלי קל יותר לתכנות מקבילי, ו-MapReduce הוא דוגמה מוצלחת לכך."
+  },
+  {
+   "sec": 1229,
+   "point": "במערכת מבוזרת אפשר לייעל רק שניים מתוך שלושה פרמטרים: availability, network partition ו-consistency."
+  },
+  {
+   "sec": 1418,
+   "point": "Dynamo של Amazon בוחר availability, ומקבל eventual consistency במקום consistency מלאה."
+  },
+  {
+   "sec": 1749,
+   "point": "Reliability ו-scalability קשורים זה לזה, והמערכת צריכה להמשיך לעבוד גם כשמכונה אחת נופלת."
+  },
+  {
+   "sec": 1888,
+   "point": "scalability לרוחב פירושו הוספת מכונות, ו-scalability לגובה פירושו הוספת משאבים למכונה אחת."
+  },
+  {
+   "sec": 2064,
+   "point": "נורמליזציה שומרת כל פריט במקום אחד, ודנורמליזציה מפזרת מידע כדי לקרוא ולשרת מהר יותר."
+  },
+  {
+   "sec": 2400,
+   "point": "FriendFeed השתמשה ב-MySQL כ-key-value store, ותהליך רץ ומתקן את המידע במקום לנהל טרנזקציות."
+  },
+  {
+   "sec": 2477,
+   "point": "שמירת קטעי HTML ב-cache עם TTL היא דוגמה לנורמליזציה של מידע שמקלה על scaling."
+  },
+  {
+   "sec": 2642,
+   "point": "המשתתפים מזכירים את Voldemort, שנכתב ב-LinkedIn, ואת Cassandra, שהתחיל ב-Facebook, כמערכות open source."
+  }
+ ],
+ "takeaways": [
+  "הגדלת חומרה היא פתרון זמני, ולכן צריך לתכנן ארכיטקטורה שמתרחבת לרוחב.",
+  "תכנות מקבילי מחייב מודל שמפחית side effects, כמו idempotent operations.",
+  "בין consistency ל-availability יש פשרה, ו-eventual consistency היא פשרה נפוצה במערכות גדולות.",
+  "דנורמליזציה משפרת קריאה ו-scaling, אבל מקשה על שמירה על תקינות המידע."
+ ],
+ "technologies": [
+  "32-bit",
+  "64-bit",
+  "ACID",
+  "ASP.NET",
+  "Cassandra",
+  "Dynamo",
+  "Erlang",
+  "JRuby",
+  "JVM",
+  "Java",
+  "MapReduce",
+  "Microsoft SQL Server",
+  "MySQL",
+  "Oracle",
+  "Python",
+  "RAID",
+  "Ruby on Rails",
+  "SOA",
+  "SQL",
+  "Scala",
+  "Voldemort",
+  "key-value store"
+ ],
+ "companies": [
+  "Amazon",
+  "Facebook",
+  "FriendFeed",
+  "Google",
+  "KaChing",
+  "LinkedIn",
+  "eBay"
+ ],
+ "tools_repos": [
+  "Cassandra",
+  "Google Wave",
+  "Voldemort"
+ ],
+ "books": [
+  "Dynamo"
+ ],
+ "tags": [
+  "availability",
+  "caching",
+  "consistency",
+  "databases",
+  "distributed-systems",
+  "parallel-computing",
+  "scalability"
+ ]
+}

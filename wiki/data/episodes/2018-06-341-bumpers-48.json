@@ -1,0 +1,151 @@
+{
+ "id": "2018-06-341-bumpers-48",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "זה פרק Bumpers, סקירה קצרה של מה שנקרא ונלמד בחודשיים האחרונים. המנחים רן, אלון ודותן מדברים על תרבות הפיתוח בחברות, על FlatBuffers ועל Jupyter ל-Go. דותן מסביר את השינויים הגדולים ב-React ו-Apollo GraphQL, ואת מה שקורה ב-TC39 ב-JavaScript. בסוף יש כמה כלים קלילים וכמה דברים מצחיקים, כמו Vim שמחכה למשתמש.",
+ "key_points": [
+  {
+   "sec": 65,
+   "point": "רן מציג פוסט שסוקר חברות, הכלים שבהן משתמשים, תרבות הפיתוח ותהליכי העבודה."
+  },
+  {
+   "sec": 140,
+   "point": "פוסט פוליטי-חברתי של פוליטיקאי ישראלי על עליית המכונות מוזכר כחריג בנוף הטכנולוגי."
+  },
+  {
+   "sec": 224,
+   "point": "FlatBuffers הוא פרויקט סריאליזציה מבית Google, שמהיר כי אינו צריך לקרוא את כל הנתונים כדי לגשת לשדה מסוים."
+  },
+  {
+   "sec": 390,
+   "point": "הכלי Backprop Scroll מציג בצורה ויזואלית איך עובד backpropagation ברשת נוירונים."
+  },
+  {
+   "sec": 449,
+   "point": "Jupyter Notebook מקבל תמיכה ב-Go, כך שאפשר לעשות data science גם בשפה הזאת."
+  },
+  {
+   "sec": 585,
+   "point": "דותן מציג מאמר על ההבדל בין לוח הזמנים של מנהלים ללוח הזמנים של מהנדסים שבונים דברים."
+  },
+  {
+   "sec": 711,
+   "point": "React מקבלת יכולות חדשות כמו async rendering ו-Suspense, והדבר מעורר שאלות על תפקידה של הספרייה."
+  },
+  {
+   "sec": 1436,
+   "point": "Apollo GraphQL הועלה לגרסה 2.1, ונוצר פער גדול בין הגרסאות בגלל שינויים רבים ב-API."
+  },
+  {
+   "sec": 1642,
+   "point": "בתגובה לבעיות ביצועים של GraphQL צצים כלים לניתוח עלויות, וחלק מהחברות מגבילות את השאילתות לפי נקודות."
+  },
+  {
+   "sec": 2071,
+   "point": "TC39, ועדת העתיד של JavaScript, מקדמת async iteration, pattern matching ו-pipeline operator."
+  },
+  {
+   "sec": 2345,
+   "point": "מפתח ותיק של Scala עזב את הפיתוח ותיאר את הקשיים שלו עם כלי הפיתוח של השפה."
+  },
+  {
+   "sec": 2421,
+   "point": "Hypothesis היא ספריית Python ל-property testing, שמריצה את הקוד על מגוון רחב של קלטים."
+  },
+  {
+   "sec": 2588,
+   "point": "הפרויקט Deep Painterly Harmonization משלב פריטים חיצוניים לתוך ציור כך שיתאימו לסגנון שלו."
+  },
+  {
+   "sec": 2675,
+   "point": "מוצגים משאבים לכתיבת קוד בסגנון צוות Go, כולל הרצאה ו-Go Proverbs שמרכז את עקרונות השפה."
+  }
+ ],
+ "takeaways": [
+  "React מרחיבה את תחום האחריות שלה מעבר ל-rendering, וזה משנה את הדרך שבה בונים אפליקציות.",
+  "ב-GraphQL שאילתה אחת יכולה לעשות הרבה עבודה, ולכן צריך לנהל עלויות והגבלות.",
+  "כלי בדיקות כמו Jest ו-Hypothesis משפרים את חוויית הבדיקות בין שפות.",
+  "לפני מעבר לגרסה חדשה של ספרייה כדאי לקרוא את ההנחיות ואת שינויי ה-API."
+ ],
+ "technologies": [
+  "Android",
+  "CSS",
+  "Docker",
+  "Elixir",
+  "Elm",
+  "FlatBuffers",
+  "Go",
+  "GraphQL",
+  "Haskell",
+  "Java",
+  "JavaScript",
+  "Jupyter",
+  "Protocol Buffers",
+  "Python",
+  "REST",
+  "React",
+  "Redis",
+  "Ruby",
+  "Scala",
+  "Spark"
+ ],
+ "companies": [
+  "Amazon",
+  "Apollo GraphQL",
+  "DigitalOcean",
+  "Facebook",
+  "Fastly",
+  "FormidableLabs",
+  "GitLab",
+  "Google",
+  "Lyft",
+  "Oracle",
+  "Rainforest",
+  "Sauce Labs",
+  "Y Combinator"
+ ],
+ "tools_repos": [
+  "Apollo Client",
+  "Apollo Server",
+  "Backprop Scroll",
+  "Chef",
+  "Cocos2d-x",
+  "Deep Painterly Harmonization",
+  "FlatBuffers",
+  "Git",
+  "GreenSock (GSAP)",
+  "Hypothesis",
+  "Jest",
+  "Jira",
+  "Jupyter",
+  "QuickCheck",
+  "React Router",
+  "RealWorld",
+  "Redux",
+  "Slack",
+  "Vim Clutch",
+  "Zeppelin",
+  "micro-graphql",
+  "pyjest",
+  "pytest",
+  "urql"
+ ],
+ "books": [
+  "Code Like The Go Team",
+  "Departure from Scala",
+  "Go Proverbs",
+  "Maker's Schedule, Manager's Schedule",
+  "Two Years of Functional Programming in JavaScript",
+  "What's It Like to Be a Developer at"
+ ],
+ "tags": [
+  "bumpers",
+  "go",
+  "graphql",
+  "javascript",
+  "productivity",
+  "python",
+  "react",
+  "tooling"
+ ]
+}

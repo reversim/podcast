@@ -1,0 +1,146 @@
+{
+ "id": "2016-07-307-bumpers-32",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "פרק 307 הוא פרק Bumpers, שבו המנחים מציגים בקצרה כלים, מאמרים ופרויקטים שמצאו בחודש וחצי האחרונים. הנושאים כוללים כלי CSS ו-JavaScript, שירותים serverless עם AWS Lambda, מסדי נתונים כמו MongoDB ו-PostgreSQL, ושפות כמו Go ו-.NET. יש גם דיון על Flow מול TypeScript, ועל פרויקטים לימוד של React Native שמתחבר לספר חינמי. המנחים מזכירים גם את כנס Reversim Summit 2016.",
+ "key_points": [
+  {
+   "sec": 122,
+   "point": "stylelint הוא כלי lint ל-CSS שבודק כללים וסגנון כתיבה לפי style guide שמוגדר לצוות."
+  },
+  {
+   "sec": 240,
+   "point": "GitHub מאנדקסת ב-BigQuery את אירועי הציבור ואת הקוד עצמו, ואפשר לחפש בקוד עם ביטויים רגולריים."
+  },
+  {
+   "sec": 364,
+   "point": "LambCI הוא שרת continuous integration שרץ על AWS Lambda, ומוגבל כרגע ל-5 דקות לכל build."
+  },
+  {
+   "sec": 499,
+   "point": "המנחים מזכירים מסמך בשם A Protocol for Dying, שכתב מתכנת ותיק על איך לדבר עם אנשים שמתים."
+  },
+  {
+   "sec": 724,
+   "point": "Nuclide הוא תוסף ל-Atom שהופך אותו ל-IDE, עם אינטגרציה טובה ל-Flow ולדיבוג React Native."
+  },
+  {
+   "sec": 1096,
+   "point": "lon.gs הוא שירות קוד פתוח לקיצור כתובות, שרץ על שרת AWS קטן עם צריכת משאבים נמוכה."
+  },
+  {
+   "sec": 1301,
+   "point": "שאילתות MongoDB עלולות שלא להחזיר את כל ה-documents הרלוונטיים, והמנחים מציינים את זה כמידע שימושי למי שעובד איתה."
+  },
+  {
+   "sec": 1408,
+   "point": ".NET Core 1.0 משוחרר בקוד פתוח ופועל על Linux ו-macOS, והוא לא המשך של Mono."
+  },
+  {
+   "sec": 1899,
+   "point": "פוסט של ה-CTO של Amazon מציג ארכיטקטורות serverless עם AWS Lambda לכמה סוגי מערכות."
+  },
+  {
+   "sec": 2034,
+   "point": "React Native Katas הוא פרויקט ללימוד React Native בתרגילים שפותרים בדרך הקשה, בלי ידע קודם בתכנות."
+  },
+  {
+   "sec": 2339,
+   "point": "הספר Programming React Native שוחרר בחינם, והוא בנוי סביב codebase קיים כדי להחזיק מעמד בגרסאות חדשות."
+  },
+  {
+   "sec": 2592,
+   "point": "Dgraph בחנה מחדש את gRPC והחליטה להשתמש בו, לאחר שגילתה שאפשר לבצע סריאליזציה מותאמת אישית."
+  },
+  {
+   "sec": 2924,
+   "point": "פוסט מתאר העמסת נתוני taxi rides על PostgreSQL, עם השוואה ל-cstore_fdw ול-Redshift."
+  },
+  {
+   "sec": 3308,
+   "point": "MobX הוא אלטרנטיבה קלה ל-Redux, מבוססת על Functional Reactive Programming."
+  },
+  {
+   "sec": 4161,
+   "point": "קוד המקור של תוכנת ההדרכה של Apollo 11 פורסם ב-GitHub, וכתוב בשפת מכונה."
+  }
+ ],
+ "takeaways": [
+  "כלי lint ל-CSS עוזרים לצוותים לשמור על style guide אחיד.",
+  "המנחים מציעים להתחיל עם Flow כי הוא מאפשר להוסיף types בהדרגה, בניגוד ל-TypeScript שדורש הגדרות לכל ספרייה.",
+  "שירותי serverless מתאימים במיוחד לעומס נמוך, לפי הדיון בפרק."
+ ],
+ "technologies": [
+  ".NET",
+  "AWS Lambda",
+  "BigQuery",
+  "C#",
+  "C++",
+  "CSS",
+  "Flow",
+  "Go",
+  "Java",
+  "JavaScript",
+  "Less",
+  "MongoDB",
+  "Neovim",
+  "Node.js",
+  "React",
+  "React Native",
+  "Redshift",
+  "Ruby",
+  "Ruby on Rails",
+  "Rust",
+  "Sass",
+  "TypeScript",
+  "Vim",
+  "gRPC"
+ ],
+ "companies": [
+  "Amazon",
+  "Dgraph",
+  "Facebook",
+  "GitHub",
+  "Google",
+  "Medium",
+  "Microsoft",
+  "Nintendo",
+  "Twitch",
+  "Uber"
+ ],
+ "tools_repos": [
+  "Atom",
+  "BFG Repo-Cleaner",
+  "Boilerplate CLI",
+  "Cayley",
+  "Dgraph",
+  "LambCI",
+  "Lebab",
+  "MobX",
+  "Now.sh",
+  "Nuclide",
+  "React Native Academy",
+  "React Native Katas",
+  "Yeoman",
+  "lon.gs",
+  "stylelint"
+ ],
+ "books": [
+  "A Protocol for Dying",
+  "C++ for Games: Performance, Allocations and Data Locality",
+  "Mastering Programming",
+  "Programming React Native",
+  "Serverless Architectures with AWS Lambda",
+  "You Don't Know JS"
+ ],
+ "tags": [
+  "bumpers",
+  "css",
+  "databases",
+  "developer-tools",
+  "go",
+  "javascript",
+  "react-native",
+  "serverless"
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "id": "2011-11-110-final-class-11",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "זהו פרק עשירי של המחלקה הסגורה, שבו האורחים והמנחים סוקרים את מסמך ה-Technology Radar של ThoughtWorks. הדיון עובר על שפות כמו HTML5, CoffeeScript ו-Clojure, על כלים כמו Git, Gradle ו-Puppet, ועל מושגים כמו DevOps, Continuous Delivery וארכיטקטורה אבולוציונית. בין השאר נדונה השאלה אם יש מקום ללוגיקה עסקית ב-stored procedures. בסוף הפרק מוזכרים אירועים קהילתיים ו-Code Retreat עם Corey Haines.",
+ "key_points": [
+  {
+   "sec": 98,
+   "point": "הפרק מציג את Technology Radar של ThoughtWorks, סקירה טכנולוגית שמתפרסמת בערך פעם בחצי שנה."
+  },
+  {
+   "sec": 241,
+   "point": "לכל טכנולוגיה יש טבעת המלצה: hold, assess, trial או adopt, מהמלצה שלילית לחיובית."
+  },
+  {
+   "sec": 471,
+   "point": "HTML5 נמצא ב-adopt, בגלל תמיכה ביישומים אופליין ובמכשירים שונים."
+  },
+  {
+   "sec": 555,
+   "point": "CoffeeScript נמצא ב-trial, והוא שפה שמתקמפלת ל-JavaScript עם תחביר נוח יותר."
+  },
+  {
+   "sec": 765,
+   "point": "Clojure היא שפה דינמית ופונקציונלית שרצה על JVM, עם תאימות גבוהה ל-Java."
+  },
+  {
+   "sec": 991,
+   "point": "Git עבר ל-adopt, והמשתתפים מציינים שימוש ב-Git מקומי גם בחברות שעובדות עם SVN או Perforce."
+  },
+  {
+   "sec": 1200,
+   "point": "הדיון עוסק בשאלה אם עדיף לשים קונפיגורציה בקוד או קוד בקונפיגורציה, והמסקנה היא שקוד בקונפיגורציה הוא anti-pattern."
+  },
+  {
+   "sec": 1292,
+   "point": "Cross-platform mobile toolkit עבר ל-hold, כי גישת one size fits all מאבדת תוקף במכשירים שונים."
+  },
+  {
+   "sec": 1620,
+   "point": "GitHub קפץ מ-assess ל-adopt, כלומר ההמלצה היא להשתמש בו גם לפרויקטים מסחריים."
+  },
+  {
+   "sec": 1882,
+   "point": "Continuous Deployment הוא פרסום מיידי לפרודקשן, ו-Continuous Delivery כולל החלטה מה מגיע לפרודקשן ומתי."
+  },
+  {
+   "sec": 1957,
+   "point": "Infrastructure as Code מגדיר את התשתית כקוד דקלרטיבי, כך שאפשר לשחזר ולבדוק אותה, עם כלים כמו Puppet ו-Chef."
+  },
+  {
+   "sec": 2400,
+   "point": "DevOps הוא התקשורת והשיתוף בין פיתוח לתפעול, ואנשי התפעול נחשבים למהנדסים עם התמחות ב-IT."
+  },
+  {
+   "sec": 2772,
+   "point": "Logic in stored procedures הוא anti-pattern שממוקם ב-Hold, והמשתתפים נחלקים לגבי לוגיקת CRUD פשוטה."
+  },
+  {
+   "sec": 3350,
+   "point": "ארכיטקטורה אבולוציונית מציעה לתכנן במינימום, לשנות את הארכיטקטורה לאורך הדרך ולהימנע מתכנון יתר לפי YAGNI."
+  }
+ ],
+ "takeaways": [
+  "Technology Radar מחלק טכנולוגיות לארבע טבעות המלצה, ומסייע לבחור מה לאמץ ומה להימנע ממנו.",
+  "Continuous Delivery מוסיף שלב של החלטה לפני הפרסום לפרודקשן, לעומת Continuous Deployment.",
+  "תשתית כקוד מאפשרת בדיקות, תיעוד ושחזור, ומפחיתה עבודה ידנית של תפעול.",
+  "ארכיטקטורה אבולוציונית ו-YAGNI מפחיתים סיכון של תכנון יתר לפני כתיבת קוד."
+ ],
+ "technologies": [
+  "Apache HTTP Server",
+  "Chef",
+  "Clojure",
+  "CoffeeScript",
+  "Enterprise Service Bus",
+  "F#",
+  "Git",
+  "HAProxy",
+  "HTML5",
+  "JRuby",
+  "Java",
+  "JavaScript",
+  "Kickstart",
+  "LINQ",
+  "Lisp",
+  "Nginx",
+  "NoSQL",
+  "PL/SQL",
+  "Perforce",
+  "Puppet",
+  "SQL",
+  "Scala",
+  "Subversion",
+  "Varnish"
+ ],
+ "companies": [
+  "AOL",
+  "Amazon Web Services",
+  "Appcelerator",
+  "Elbit",
+  "Google",
+  "IBM",
+  "Netflix",
+  "Oracle",
+  "Outbrain",
+  "PicScout",
+  "Shopping.com",
+  "ThoughtWorks",
+  "Twitter",
+  "Wealthfront"
+ ],
+ "tools_repos": [
+  "Apache Cocoon",
+  "Bootstrap",
+  "Chef",
+  "CoffeeScript",
+  "Git",
+  "Glue",
+  "Gradle",
+  "HAProxy",
+  "Hudson",
+  "Jenkins",
+  "Kickstart",
+  "Nginx",
+  "Puppet",
+  "RightScale",
+  "Selenium",
+  "Subversion",
+  "Test Load Balancer",
+  "Varnish"
+ ],
+ "books": [
+  "Clean Code: A Handbook of Agile Software Craftsmanship",
+  "Refactoring"
+ ],
+ "tags": [
+  "architecture",
+  "clojure",
+  "continuous-delivery",
+  "devops",
+  "infrastructure-as-code",
+  "languages",
+  "technology-radar"
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "2013-11-194-swagger",
+ "model": "claude-haiku-5-5",
+ "has_transcript": false,
+ "summary": "בפרק זה אירח רן תבורי את ויקטור טרכטנברג, ארכיטקט ראשי ב-SupportSpace. הפרק עסק באתגר של הפיכת אפליקציה מונוליטית לאוסף שירותים עצמאיים. הפתרון שנבחר היה SOA עם REST API, והבעיה המרכזית היא שמירה על תיעוד ה-API מעודכן. הפרק הציג את Swagger ככלי ליצירה ולתצוגה אוטומטית של תיעוד. הפרק מבוסס על תיאור הפרק בלבד, ללא תמלול.",
+ "key_points": [],
+ "takeaways": [
+  "מעבר ממונוליט לשירותים עצמאיים דורש ארכיטקטורה כמו SOA עם REST API.",
+  "התיעוד של ה-API קל להתיישן, ולכן כדאי לייצר אותו אוטומטית.",
+  "Swagger יוצר ומציג תיעוד ל-REST API באופן אוטומטי.",
+  "Swagger תומך גם ביצירת API מתוך קבצי JSON Schema."
+ ],
+ "technologies": [
+  "JSON Schema",
+  "REST",
+  "SOA"
+ ],
+ "companies": [
+  "SupportSpace"
+ ],
+ "tools_repos": [
+  "Swagger"
+ ],
+ "books": [],
+ "tags": [
+  "api",
+  "documentation",
+  "microservices",
+  "rest",
+  "soa",
+  "swagger"
+ ]
+}

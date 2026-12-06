@@ -1,0 +1,129 @@
+{
+ "id": "2012-05-141-object-pascal-with-ido-kanner",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "הפרק עוסק ב-Object Pascal ובמערכת האקולוגית שלה, עם האורח עידו קנר, מפתח עצמאי ותורם לפרויקט Free Pascal Compiler. עידו מספר על ההיסטוריה של Pascal ו-Delphi, על השימושים היום, ועל ה-client ל-Redis שכתב בפסקל. הוא מסביר למה בחר בשפה, ואיך Free Pascal יכולה לקמפל ל-JVM ולפתח אפליקציות ל-iOS. בסוף הפרק הוא מספר על התחלת דרכו בקוד פתוח ועל אוגוסט פינגווין.",
+ "key_points": [
+  {
+   "sec": 63,
+   "point": "עידו קנר מציג את עצמו כעצמאי בתחום VoIP ו-Asterisk, ותורם ל-Free Pascal Compiler ול-Lazarus."
+  },
+  {
+   "sec": 126,
+   "point": "Apple הוציאה בשנות ה-80 תקן של Object Pascal, ובתחילת שנות ה-90 עדיין לא לימדו את הנושאים האלה בשפה."
+  },
+  {
+   "sec": 160,
+   "point": "תוכנות ידועות שנכתבו בפסקל כוללות את Daemon Tools ואת Total Commander, לפי מה שעידו מספר."
+  },
+  {
+   "sec": 230,
+   "point": "Delphi הוא סוג של Object Pascal, והשם טבע על ידי Borland, והיום הוא מוצר מסחרי של Embarcadero."
+  },
+  {
+   "sec": 404,
+   "point": "עידו כתב client ל-Redis בפסקל מונחית עצמים, כי רוב ה-client-ים ל-Redis נכתבו ב-C."
+  },
+  {
+   "sec": 442,
+   "point": "עידו כתב wrapper ל-GPL-library ב-LGPL, כי הוא רצה לקמפל ל-native ולא לעבוד מעל מכונה וירטואלית, ופסקל נוחה יותר מ-C."
+  },
+  {
+   "sec": 688,
+   "point": "הקומפיילר של Free Pascal מזהה את התלויות בקוד, כך שלא צריך makefile או pkg-config לספריות משותפות."
+  },
+  {
+   "sec": 796,
+   "point": "Objective Pascal יכולה לדבר עם Objective-C, ויש אפליקציות iOS שנכתבו ב-Free Pascal."
+  },
+  {
+   "sec": 942,
+   "point": "גרסאות Free Pascal האחרונות יכולות לקמפל לקבצי class של JVM, בדומה ל-JRuby ול-Jython."
+  },
+  {
+   "sec": 989,
+   "point": "ל-JVM יש מגבלות שאינן קיימות בפסקל, ולכן היה צורך לוותר על חלק מהיכולות כשמתרגמים את השפה ל-bytecode."
+  },
+  {
+   "sec": 1334,
+   "point": "לפי עידו, שפות כמו C# ו-Go העתיקו הרבה מ-Pascal, ורוב בתי הספר כיום מלמדים Java ו-C#."
+  },
+  {
+   "sec": 1639,
+   "point": "עידו פיתח גרסה עברית של אלגוריתם Soundex, ושחרר אותה כ-public domain ב-CodeCentral של Embarcadero."
+  },
+  {
+   "sec": 1779,
+   "point": "אוגוסט פינגווין הוא כנס קוד פתוח שנערך בשיתוף עמותת המקור, והשנה הוא מתקיים בחיפה ביום שישי הראשון של אוגוסט."
+  }
+ ],
+ "takeaways": [
+  "Pascal ו-Delphi הם חלק מהיסטוריה ארוכה, והשפה עדיין פעילה ומתפתחת בזכות Free Pascal.",
+  "Free Pascal יכולה לקמפל ל-native, ל-iOS ול-JVM, ולכן היא מתאימה להרבה סוגי פרויקטים.",
+  "הכלי שמתאים לפרויקט חשוב יותר מהשפה עצמה, ולכן כדאי לבחור בקוד פתוח כשהוא מתאים.",
+  "עידו מציע ללמוד את Pascal דרך הבלוג שלו, הוויקי של Free Pascal ו-IDE בשם Lazarus."
+ ],
+ "technologies": [
+  "Asterisk",
+  "Boost",
+  "C",
+  "C#",
+  "C++",
+  "Delphi",
+  "Go",
+  "JVM",
+  "Java",
+  "JavaScript",
+  "Linux",
+  "Object Pascal",
+  "Objective-C",
+  "PHP",
+  "Pascal",
+  "Perl",
+  "Python",
+  "Qt",
+  "Redis",
+  "Ruby",
+  "Unix",
+  "VoIP",
+  "Windows",
+  "XML",
+  "iOS"
+ ],
+ "companies": [
+  "AOL",
+  "Apple",
+  "Borland",
+  "Embarcadero",
+  "Google",
+  "IBM",
+  "Microsoft",
+  "Outbrain"
+ ],
+ "tools_repos": [
+  "Arch Linux",
+  "CentOS",
+  "Daemon Tools",
+  "Ext JS",
+  "Free Pascal Compiler",
+  "JRuby",
+  "Jython",
+  "Lazarus",
+  "Qtext",
+  "Redis client for Pascal",
+  "Total Commander",
+  "X11",
+  "vi"
+ ],
+ "books": [],
+ "tags": [
+  "delphi",
+  "free-pascal",
+  "history-of-programming",
+  "israel-community",
+  "object-pascal",
+  "open-source",
+  "pascal",
+  "programming-languages"
+ ]
+}

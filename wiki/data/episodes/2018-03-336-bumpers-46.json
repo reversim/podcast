@@ -1,0 +1,135 @@
+{
+ "id": "2018-03-336-bumpers-46",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "זהו פרק Bumpers מספר 46, סדרת קצרצרים שבה רן, אלון ודותן מציגים כמה נושאים קצרים מהאחרונה. הנושאים כוללים כלי לצילומי קוד, פריימוורק חדש של Flutter ו-Dart, פונקציות Lambda ב-AWS Serverless Application Repository, ומאמרים על בלוקצ'יין. בהמשך מוצגים כלים ומאמרים בנושאי JavaScript, Go, Rust, CSS, Python ואבטחה, ובסוף כמה דברים מצחיקים.",
+ "key_points": [
+  {
+   "sec": 66,
+   "point": "רן מציג את Carbon, תוסף ל-Visual Studio Code ול-Atom שמאפשר לצלם צילומי מסך יפים של קוד."
+  },
+  {
+   "sec": 190,
+   "point": "רן מסביר על CSS keylogging, התקפה שמשתמשת ב-attribute selectors ובתמונת רקע כדי לשלוח הקשות מקלדת לשרת מרוחק בלי JavaScript."
+  },
+  {
+   "sec": 328,
+   "point": "רן מציג את Flutter, פריימוורק לבניית אפליקציות native שנכתבות ב-Dart, ובו ה-UI נבנה מאפס ולא בעזרת רכיבים של מערכת ההפעלה."
+  },
+  {
+   "sec": 778,
+   "point": "המנחים מדברים על ההכרזה על Dart 2, ועל כך ש-Dart מתמקדת כעת בביצועים בצד הלקוח."
+  },
+  {
+   "sec": 827,
+   "point": "רן מציג את AWS Serverless Application Repository, ספרייה של פונקציות Lambda שאפשר להתקין בחשבון AWS בפורמט SAM."
+  },
+  {
+   "sec": 1220,
+   "point": "רן מציג פרויקט שמקטלג את ה-trending repositories של GitHub לפי שפה וטכנולוגיה, ומאפשר לקבל עדכונים על issues."
+  },
+  {
+   "sec": 1425,
+   "point": "דותן מסכם כמה מאמרים על בלוקצ'יין, ומציין מאמר שטוען שכנראה לא צריך בלוקצ'יין כלל."
+  },
+  {
+   "sec": 2154,
+   "point": "דותן ממליץ לדלג על גרסה 5.7.0 של npm, כי היא משנה הרשאות filesystem בלינוקס."
+  },
+  {
+   "sec": 2489,
+   "point": "דותן מציג את Yew, פריימוורק שכותב קוד Rust שמקומפל ל-WebAssembly, ומושפע מ-Elm."
+  },
+  {
+   "sec": 2896,
+   "point": "דותן מציג את sh-exec, שמאפשר להריץ פקודות shell מתוך JavaScript, ומזהיר שהמימוש נאיבי."
+  },
+  {
+   "sec": 3049,
+   "point": "דותן מציג מאמר על AppSync, שירות GraphQL מנוהל של AWS, ומאמרים מקיפים על GraphQL למתחילים."
+  },
+  {
+   "sec": 3214,
+   "point": "דותן מציג אתר שמדגים בצורה ויזואלית את אלגוריתם הקונצנזוס Raft, ומשווה אותו ל-Paxos."
+  },
+  {
+   "sec": 3803,
+   "point": "דותן מציג את Hacker 101, קורס אבטחה בסיסי שנמצא ב-GitHub."
+  },
+  {
+   "sec": 4209,
+   "point": "דותן מציג את pix2code, מחקר שמייצר קוד HTML ו-CSS מתמונה בעזרת deep learning."
+  }
+ ],
+ "takeaways": [
+  "Serverless ו-Functions הם מגמה שכדאי לעקוב אחריה, גם אם Containers נשארים רלוונטיים.",
+  "CSS יכול להיות סיכון אבטחה, ולכן לא כדאי להכניס CSS לא מהימן לדף.",
+  "בלוקצ'יין אינו פתרון לכל בעיה, ומערכות כאלה בדרך כלל לא מושלמות בזמנים קצרים.",
+  "יש הרבה כלים ומאמרים חדשים, ולכן כדאי לבדוק אותם לפני שמשתמשים בהם בפרודקשן."
+ ],
+ "technologies": [
+  "Bitcoin",
+  "Blockchain",
+  "CSS",
+  "Dart",
+  "Deep learning",
+  "Docker",
+  "Elm",
+  "Ethereum",
+  "Flutter",
+  "GWT",
+  "Go",
+  "GraphQL",
+  "IOTA",
+  "JavaScript",
+  "Kubernetes",
+  "Linux",
+  "Paxos",
+  "Postgres",
+  "Python",
+  "Raft",
+  "React",
+  "React Native",
+  "Rust",
+  "SQL Server",
+  "Serverless",
+  "WebAssembly",
+  "Webpack",
+  "npm"
+ ],
+ "companies": [
+  "Amazon Web Services",
+  "Facebook",
+  "GitHub",
+  "Google",
+  "Microsoft"
+ ],
+ "tools_repos": [
+  "AWS Serverless Application Repository",
+  "AppSync",
+  "Atom",
+  "Carbon",
+  "Hacker 101",
+  "Visual Studio Code",
+  "Yew",
+  "npm",
+  "pix2code",
+  "riff",
+  "seam carving",
+  "sh-exec",
+  "thanks",
+  "vgo",
+  "webpack"
+ ],
+ "books": [],
+ "tags": [
+  "blockchain",
+  "frontend",
+  "go",
+  "javascript",
+  "python",
+  "rust",
+  "security",
+  "serverless"
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "id": "2021-05-410-bumpers-73",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "פרק 410 של רברס עם פלטפורמה הוא פרק באמפרס מספר 73, והוא הוקלט מהבית אחרי תקופה ארוכה בלי מפגש. רן מספר על מסע הלמידה האישי שלו בקורסים מקוונים ב-Coursera, edX ו-Udemy, ומשתף המלצות על קורסים בסטטיסטיקה, אלגברה לינארית ומודלים גרפיים. בהמשך הוא מתאר את המחלוקת בין Signal לבין Cellebrite. שאר הפרק כולל כלים ומאמרים טכניים מעולם ה-Go, ה-Rust והטרמינל, וכן כלים לאבטחה ולבדיקת ביצועים.",
+ "key_points": [
+  {
+   "sec": 132,
+   "point": "רן מספר שהוא מפסיק לקרוא בלוגים ומתמקד בלימוד קורסים מקוונים בתחום ה-Data Science."
+  },
+  {
+   "sec": 234,
+   "point": "רן ממליץ על קורס Harvard STAT110x בהסתברות וסטטיסטיקה, שמוגש בצורה מושקעת עם אנימציות."
+  },
+  {
+   "sec": 282,
+   "point": "רן ממליץ על הקורס Probabilistic Graphical Models, שמכסה רשתות בייסיאניות ומודלים מרקוביים."
+  },
+  {
+   "sec": 338,
+   "point": "רן מסביר את ההבדל בין מסלול משולם למסלול חינמי בפלטפורמות הקורסים, והבדל זה הוא בעיקר בתעודה."
+  },
+  {
+   "sec": 427,
+   "point": "רן מעריך שהוא משקיע בין שעתיים לעשר שעות בשבוע בלימודים, וציין את הסיפוק מהמבנה ומהמבחנים."
+  },
+  {
+   "sec": 638,
+   "point": "רן מתאר מחלוקת בין Signal לבין Cellebrite, שהכריזה על תמיכה בקריאת הודעות מ-Signal."
+  },
+  {
+   "sec": 773,
+   "point": "מנכ\"ל Cellebrite פרסם פוסט שמפרט חולשות אבטחה בתוכנה של החברה, והוא גם הציג ערכת חומרה שנפלה לכאורה ממשאית."
+  },
+  {
+   "sec": 962,
+   "point": "רן מסביר שאפשר לשתול קובץ בתוך אפליקציה כדי לשבש את הנתונים שנקראים על ידי Cellebrite, וזה דורש גישה פיזית לטלפון."
+  },
+  {
+   "sec": 1408,
+   "point": "אלון מציג מאמר שמפרק לגורמים את קוד ה-RNA של חיסון BioNTech/Pfizer כאילו היה תוכנה."
+  },
+  {
+   "sec": 1653,
+   "point": "אלון מציג את github1s, שמאפשר להריץ את VS Code בדפדפן על כל repository של GitHub."
+  },
+  {
+   "sec": 1928,
+   "point": "דותן מציג את Iced, ספריית UI ב-Rust שמבוססת על ארכיטקטורת Elm."
+  },
+  {
+   "sec": 2044,
+   "point": "דותן ממליץ על Starship, תוכנה מהירה ומודולרית להצגת מידע על הסביבה בשורת הפקודה."
+  },
+  {
+   "sec": 2364,
+   "point": "דותן מסביר את Neovim ואת Neovide, ממשק גרפי מבוסס Rust ו-Vulkan למנוע של Neovim."
+  },
+  {
+   "sec": 3600,
+   "point": "דותן מציג את WSLg, אינטגרציה של Microsoft שמאפשרת להריץ אפליקציות Linux בתוך Windows."
+  }
+ ],
+ "takeaways": [
+  "קורסים מקוונים באוניברסיטאות מובילות זמינים לצפייה, ואפשר ללמוד בהם בלי לשלם על תעודה.",
+  "רוב הקורסים מציעים תרגילים בתכנות, בדרך כלל ב-Python, R או Octave.",
+  "הכלים שנדונו מתמקדים במהירות של שורת הפקודה, באבטחה ובפיתוח עם Rust.",
+  "גם כלי פיתוח נוחים, כמו VS Code בדפדפן, צריכים הגנה כשמחברים אליהם קוד פרטי."
+ ],
+ "technologies": [
+  "C",
+  "C++",
+  "Clojure",
+  "Data Science",
+  "Elm",
+  "Fortran",
+  "Go",
+  "Julia",
+  "Linux",
+  "Lua",
+  "Machine Learning",
+  "Neovim",
+  "Octave",
+  "Perl",
+  "Python",
+  "R",
+  "RDP",
+  "Redux",
+  "Ruby",
+  "Rust",
+  "Scala",
+  "Starlark",
+  "Terraform",
+  "Vim",
+  "Vulkan",
+  "Wayland",
+  "Windows",
+  "X Server"
+ ],
+ "companies": [
+  "BioNTech",
+  "Cellebrite",
+  "Coursera",
+  "GitHub",
+  "Google",
+  "Harvard University",
+  "Imperial College London",
+  "Microsoft",
+  "Pfizer",
+  "Signal",
+  "Udemy",
+  "Waze",
+  "edX"
+ ],
+ "tools_repos": [
+  "Annie",
+  "Bazel",
+  "FreeRDP",
+  "Gradle",
+  "Iced",
+  "Neovide",
+  "Oh My Zsh",
+  "RustScan",
+  "Starship",
+  "Terraformer",
+  "VS Code",
+  "areweguiyet",
+  "bettercap",
+  "github1s",
+  "hyperfine",
+  "iTerm2",
+  "programming-idioms.org",
+  "youtube-dl"
+ ],
+ "books": [
+  "Back to Basic: How tail call optimization works",
+  "Harvard STAT110x",
+  "Probabilistic Graphical Models 1: Representation",
+  "Reverse Engineering the BioNTech/Pfizer SARS-CoV-2 Vaccine"
+ ],
+ "tags": [
+  "data science",
+  "developer tools",
+  "go",
+  "online courses",
+  "rust",
+  "security",
+  "terminal",
+  "vim"
+ ]
+}

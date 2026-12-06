@@ -1,0 +1,24 @@
+{
+ "id": "2009-06-25-data-centers",
+ "model": "claude-haiku-5-5",
+ "has_transcript": false,
+ "summary": "הפרק עוסק במרכזי מידע (data centers) ובעבודת תפעול (ops). האורח שי הוא יועץ לתשתיות מחשוב, ותיק בתחום ה-ops. השיחה כללה את בניית מרכז מידע, את היחס בין פיתוח לתפעול, את גידול התשתית ואת האפשרויות ענן, co-location, shared hosting ו-managed hosting. הפרק מבוסס על תיאור התוכן בלבד (show notes), ללא תמלול.",
+ "key_points": [],
+ "takeaways": [
+  "לחברה יש כמה אפשרויות תשתית: ענן, co-location, shared hosting ו-managed hosting.",
+  "זמינות (up-time) נמדדת באחוזים, כמו 99.999.",
+  "מעבר מדאטה סנטר אחד לשניים מציב אתגרים.",
+  "תרגילי מלחמה עוזרים להתכונן ליום הדין."
+ ],
+ "technologies": [],
+ "companies": [],
+ "tools_repos": [],
+ "books": [],
+ "tags": [
+  "cloud",
+  "data center",
+  "infrastructure",
+  "operations",
+  "uptime"
+ ]
+}

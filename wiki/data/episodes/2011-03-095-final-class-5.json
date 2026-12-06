@@ -1,0 +1,122 @@
+{
+ "id": "2011-03-095-final-class-5",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "הפרק הזה עוסק בחידושים של Java 7, כמו multi-catch ו-try-with-resources. המנחים דנים בלמידה עצמית מחוץ לשעות העבודה, ובתרבות הלמידה בחברות. בהמשך הם משווים בין שירותי ענן כמו Elastic Beanstalk ו-Google App Engine, מספרים על הפיצול של Hudson ל-Jenkins, ומדברים על Erlang ו-Scala. בסוף הפרק הם דנים ב-Node.js ובשפות שרצות בצד השרת.",
+ "key_points": [
+  {
+   "sec": 64,
+   "point": "יונתן מסביר את multi-catch, שמאפשר לטפל בכמה סוגי exceptions באותו בלוק catch."
+  },
+  {
+   "sec": 162,
+   "point": "יונתן מסביר את try-with-resources, שבו משאב שמממש AutoCloseable נסגר אוטומטית בסוף הבלוק."
+  },
+  {
+   "sec": 423,
+   "point": "אורי מעלה את השאלה אם אנשים לומדים על חשבון זמנם הפרטי, ואם המעסיק צריך לאפשר את זה."
+  },
+  {
+   "sec": 787,
+   "point": "רן מספר ש-Outbrain מקיימת tech talk לפחות פעם בשבוע, והמפתחים בוחרים בעצמם מה ללמוד."
+  },
+  {
+   "sec": 1582,
+   "point": "רן מתאר את Yammer כרשת פנימית לחברה, דומה ל-Twitter, שמשמשת לשיתוף עדכונים קטנים."
+  },
+  {
+   "sec": 1696,
+   "point": "ישי מתאר את Elastic Beanstalk של Amazon כשכבת הפשטה מעל EC2, עם הרבה פחות מגבלות מאשר Google App Engine."
+  },
+  {
+   "sec": 1892,
+   "point": "רן מזהיר מפני API lock-in, כלומר שימוש בשירותים ספציפיים של ספק שמקשה להעביר את האפליקציה."
+  },
+  {
+   "sec": 2456,
+   "point": "ישי מספר על המחלוקת בין Oracle לקהילת Hudson, שהובילה לפיצול ולפרויקט Jenkins."
+  },
+  {
+   "sec": 2661,
+   "point": "רן מספר ש-Oracle רשמה את הסימן המסחרי Hudson רק אחרי שהחל הסכסוך עם הקהילה."
+  },
+  {
+   "sec": 2877,
+   "point": "אורי מספר על מפגש Erlang בארץ, ועל שפה שנועדה לתמוך ב-concurrency ו-high availability."
+  },
+  {
+   "sec": 3139,
+   "point": "ישי מסביר שמודל ה-actors ב-Scala מומש בספרייה בשם Akka, שמתאימה גם למי שלא רוצה לכתוב ב-Scala."
+  },
+  {
+   "sec": 3723,
+   "point": "אורי מספר על בעיות זיכרון ב-Lift, כי closures שנשמרים בזיכרון יוצרים הפניות לעצמים רבים."
+  },
+  {
+   "sec": 3856,
+   "point": "אורי מסביר ש-Node.js הוא JavaScript בצד השרת, ומבוסס על callbacks ועל event loop."
+  },
+  {
+   "sec": 4125,
+   "point": "רן מסביר את היתרון של שפה אחת לצד הלקוח ולצד השרת, ואת ההבדל מ-GWT."
+  }
+ ],
+ "takeaways": [
+  "Java 7 מוסיף multi-catch, ו-try-with-resources שסוגר משאבים בצורה אוטומטית.",
+  "למידה עצמית חשובה, וחברה יכולה לתמוך בה בעזרת tech talks ו-wiki.",
+  "שירותי ענן מנוהלים מקלים על פריסה וגידול, אבל יוצרים תלות בספק מסוים.",
+  "Jenkins נוצר אחרי פיצול מ-Hudson, והקהילה עברה אליו בזמן קצר.",
+  "Node.js מאפשר שפה אחת לשני הצדדים, אבל תכנות אסינכרוני דורש זהירות רבה."
+ ],
+ "technologies": [
+  "Erlang",
+  "JNI",
+  "Java",
+  "JavaScript",
+  "Node.js",
+  "Python",
+  "Ruby",
+  "Scala",
+  "V8"
+ ],
+ "companies": [
+  "Amazon Web Services",
+  "Ericsson",
+  "Facebook",
+  "Foursquare",
+  "Google",
+  "IBM",
+  "Microsoft",
+  "Netflix",
+  "Oracle",
+  "Outbrain",
+  "Twitter",
+  "Wealthfront"
+ ],
+ "tools_repos": [
+  "Akka",
+  "Elastic Beanstalk",
+  "GWT",
+  "Google App Engine",
+  "Hudson",
+  "ImageMagick",
+  "Jenkins",
+  "Lift",
+  "Rhino",
+  "Tomcat",
+  "Yammer"
+ ],
+ "books": [
+  "Software Engineering Radio"
+ ],
+ "tags": [
+  "cloud",
+  "erlang",
+  "java",
+  "javascript",
+  "jenkins",
+  "learning",
+  "open-source",
+  "scala"
+ ]
+}

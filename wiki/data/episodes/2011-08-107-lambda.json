@@ -1,0 +1,36 @@
+{
+ "id": "2011-08-107-lambda",
+ "model": "claude-haiku-5-5",
+ "has_transcript": false,
+ "summary": "בפרק זה אירחנו את ירדנה מימן, שהקימה את קבוצת סיירת לאמבדה. הפרק עסק בשפות תכנות פחות נפוצות, בתכנות פונקציונלי והשאיפה להביא אותו לקהל רחב. נושאים נוספים היו היישום של הידע במקום העבודה, ושפת Scala. הפרק מבוסס על תיאור הפרק בלבד, ללא תמלול.",
+ "key_points": [],
+ "takeaways": [
+  "סיירת לאמבדה עוסקת בנושאים מתמטיים ובשפות תכנות.",
+  "תכנות פונקציונלי הוא נושא שאפשר להביא לקהל רחב.",
+  "Scala היא שפה שהפרק הציג כחלק מהדיון על שפות פחות נפוצות.",
+  "אפשר ליישם ידע משפות תכנות שונות במקום העבודה."
+ ],
+ "technologies": [
+  "ClojureScript",
+  "Haskell",
+  "Newspeak",
+  "Scala"
+ ],
+ "companies": [],
+ "tools_repos": [
+  "ClojureScript",
+  "Newspeak",
+  "Scala"
+ ],
+ "books": [
+  "Confessions of a Used Programming Language Salesman",
+  "There Is No Impedance Mismatch"
+ ],
+ "tags": [
+  "community",
+  "functional programming",
+  "haskell",
+  "programming languages",
+  "scala"
+ ]
+}

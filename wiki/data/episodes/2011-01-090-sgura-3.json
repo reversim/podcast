@@ -1,0 +1,137 @@
+{
+ "id": "2011-01-090-sgura-3",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "הפרק השלישי של המחלקה הסגורה הוקלט פנים אל פנים במשרדי Outbrain, עם שישה אורחים. רוב השיחה עוסקת בבדיקות יחידה ובשימוש ב-mocks. המשתתפים מבדילים בין mock ל-stub, ודנים מה נחשב unit test ומה נחשב integration test. הם מדברים גם על כלים כמו Mockito ו-jMock, על איכות בדיקות ועל שיטות עבודה כמו code review.",
+ "key_points": [
+  {
+   "sec": 62,
+   "point": "השאלה הראשונה היא מה זה mock, איך עובדים איתו, וההבדל בין mocks ידניים לבין mocks של ספריות כמו jMock ו-Mockito."
+  },
+  {
+   "sec": 161,
+   "point": "stub בודק מצב (state), ו-mock בודק התנהגות (behavior), וזו ההבחנה העיקרית בין השניים."
+  },
+  {
+   "sec": 404,
+   "point": "mocks מאפשרים לבדוק את האינטראקציה בין האובייקטים, ולא רק את הפלט, וזה מקרב את ההבנה להבדל בין unit test ל-integration test."
+  },
+  {
+   "sec": 763,
+   "point": "השימוש ב-mocks יכול להשחית את הבדיקות, כי הן נעשות מתמקדות בפרטי המימוש ולא בתוצאה."
+  },
+  {
+   "sec": 890,
+   "point": "הגדרה אחת של unit test: בדיקה שאינה פונה ל-IO או לרשת, ואם הבדיקה פונה אליהם היא integration test."
+  },
+  {
+   "sec": 1054,
+   "point": "בדיקה שמכריחה להגדיר כל זרימת התנהגות של המחלקה היא שברירית, וכדאי לבדוק את הפלט במקום."
+  },
+  {
+   "sec": 1352,
+   "point": "unit tests קלים יותר לכתיבה ולבידוד שגיאות, אבל integration tests תופסים בעיות חיבור בין מודולים."
+  },
+  {
+   "sec": 1642,
+   "point": "בדיקה שמדברת עם API חיצוני איטית, ולכן כדאי להפריד בין בדיקות איטיות לבין הרצה רגילה."
+  },
+  {
+   "sec": 1853,
+   "point": "אחד המנחים מתאר שירות שמריץ self-test בזמן עלייה בפרודקשן, כדי לוודא את ההנחות על מסד הנתונים והממשקים."
+  },
+  {
+   "sec": 2243,
+   "point": "שם הבדיקה צריך לכלול את המתודה שנבדקת, את התנאים ואת הציפייה, כדי שכישלון יהיה ברור."
+  },
+  {
+   "sec": 2377,
+   "point": "יש איזון בין כמות הבדיקות לבין גודלן: בדיקה קטנה נכשלת בצורה מדויקת יותר, אבל דורשת יותר בדיקות."
+  },
+  {
+   "sec": 3430,
+   "point": "המשתתפים מסכימים שחשוב לצאת מ-comfort zone ולנסות דרכים חדשות של עבודה."
+  },
+  {
+   "sec": 3681,
+   "point": "השאלה אם לבצע code review לפני או אחרי commit תלויה בהקשר, וברירת המחדל היא אחרי, כדי לא לעצור את הפיתוח."
+  },
+  {
+   "sec": 3836,
+   "point": "אחד האורחים מתאר הרצה של כ-7,500 בדיקות במקביל, עם ערבוב אקראי שניתן לשחזור לפי מספר ה-commit."
+  }
+ ],
+ "takeaways": [
+  "ההבדל בין stub ל-mock הוא בין בדיקת מצב לבדיקת התנהגות, ולכל אחד יש שימוש אחר.",
+  "unit test נמנע מ-IO ומרשת, ו-integration test בודק את החיבור בין רכיבים ולוקח יותר זמן.",
+  "שימוש מופרז ב-mocks עלול לשבור בדיקות בזמן refactoring, ולכן יש לאזן בין השיטות."
+ ],
+ "technologies": [
+  ".NET",
+  "BDD",
+  "CentOS",
+  "DDD",
+  "DTD",
+  "Fedora",
+  "Git",
+  "Hibernate",
+  "JSON",
+  "JUnit",
+  "Java",
+  "Linux",
+  "Mono",
+  "Python",
+  "Ruby",
+  "SVG",
+  "Scala",
+  "Spring",
+  "Struts",
+  "TDD",
+  "Ubuntu",
+  "VML",
+  "XML",
+  "XSD"
+ ],
+ "companies": [
+  "Google",
+  "IBM",
+  "Microsoft",
+  "Outbrain",
+  "PicScout",
+  "Red Hat",
+  "Wellformed"
+ ],
+ "tools_repos": [
+  "AntHill",
+  "CruiseControl",
+  "EasyMock",
+  "Eclipse",
+  "Emacs",
+  "Gerrit",
+  "Guice",
+  "Hudson",
+  "JBehave",
+  "JUnit",
+  "Mockito",
+  "Moq",
+  "QuickBuild",
+  "Selenium",
+  "SharpDevelop",
+  "Sonar",
+  "SpecFlow",
+  "Spring",
+  "TeamCity",
+  "jMock",
+  "vi"
+ ],
+ "books": [],
+ "tags": [
+  "agile",
+  "code review",
+  "development tools",
+  "integration testing",
+  "mocking",
+  "test design",
+  "unit testing"
+ ]
+}

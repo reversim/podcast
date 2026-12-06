@@ -1,0 +1,130 @@
+{
+ "id": "2011-04-098-ruby-with-reuven-lerner",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "האורח, ראובן לרנר, מתכנת ויועץ שעובד עם Ruby ו-Python, מציג את השפה Ruby ואת המאפיינים הבולטים שלה, כמו blocks, closures ושליחת הודעות לאובייקטים. השיחה עוסקת גם בהיסטוריה של Ruby, ב-Ruby on Rails, ב-Django וב-JRuby. המנחים והאורח דנים בבחירת שפה לפרויקט, בחשיבות ה-testing ובמצב שוק העבודה ל-Ruby בישראל. בסוף נידונה השאלה איך מכשירים מתכנתים לשפה חדשה.",
+ "key_points": [
+  {
+   "sec": 22,
+   "point": "האורח מציג את עצמו כפרילנסר שעובד דרך חברה, ובדרך כלל עובד עם שפות דינמיות וקוד פתוח, בעיקר PostgreSQL."
+  },
+  {
+   "sec": 123,
+   "point": "Ruby היא שפה מתורגמת, open source ורב-פלטפורמית, והיא object-oriented עד הסוף."
+  },
+  {
+   "sec": 177,
+   "point": "גם מספרים הם אובייקטים בשפה, ולכן אפשר להפעיל על מספר מתודה כמו times עם block."
+  },
+  {
+   "sec": 242,
+   "point": "closures הם קטעי קוד אנונימיים שאפשר להעביר ולהפעיל, ובשילוב עם אובייקטים הם הופכים את Ruby לשפה דינמית מאוד."
+  },
+  {
+   "sec": 291,
+   "point": "אפשר לשמור מתודות כערכים ב-hash ולהפעיל אותן לפי מפתח, וכך לבנות dispatch table פשוט."
+  },
+  {
+   "sec": 431,
+   "point": "מי שעובר ל-Ruby מגלה שהוא כותב קוד בסגנון Java, ושצריך לחשוב מחדש ולהשתמש ב-blocks וב-closures."
+  },
+  {
+   "sec": 514,
+   "point": "EventMachine הוא מקור הרעיון של Node.js, והוא משתמש בפונקציות שמופעלות באופן אסינכרוני."
+  },
+  {
+   "sec": 636,
+   "point": "Ruby נוצרה ביפן לפני כ-18 שנה, ורק כשנוצר Ruby on Rails היא התפשטה בקהילה הרחבה."
+  },
+  {
+   "sec": 761,
+   "point": "Rack הוא ממשק אחיד לאפליקציות web ב-Ruby, ו-Ruby on Rails יושב עליו, בדומה ל-WSGI בפייתון."
+  },
+  {
+   "sec": 792,
+   "point": "נאמר שחלק מהתשתית של Twitter, שנכתבה ב-Ruby on Rails, נכתבה מחדש ב-Java."
+  },
+  {
+   "sec": 935,
+   "point": "בתחילת סטארט-אפ קשה לדעת אם הוא יצליח, ולכן שפה דינמית שמאפשרת פיתוח מהיר היא בחירה טובה."
+  },
+  {
+   "sec": 1107,
+   "point": "לא קיימת שפה אחת שמתאימה לכל מקרה, והבחירה צריכה להתבסס על המשימה והצוות."
+  },
+  {
+   "sec": 1200,
+   "point": "testing אוטומטי משנה את התמונה בשפות דינמיות, כי שגיאות מתגלות בזמן ריצה."
+  },
+  {
+   "sec": 1414,
+   "point": "Chef הביא לעולם ה-operations מצב שבו מהנדסי sysadmin הם גם מפתחים, עם ארגז כלים רחב של שפות."
+  }
+ ],
+ "takeaways": [
+  "Ruby היא שפה מתורגמת ו-object-oriented, ושימוש ב-blocks וב-closures הוא חלק חשוב מהתכנות בה.",
+  "מעבר לשפה חדשה דורש לחשוב מחדש על הקוד ולא לכתוב בסגנון השפה הקודמת.",
+  "בשפות דינמיות testing אוטומטי הוא חשוב במיוחד, כי שגיאות מתגלות בזמן ריצה.",
+  "ארגז כלים רחב של שפות עוזר לצוות לפתור בעיות, וניתן ללמוד שפה חדשה תוך זמן קצר."
+ ],
+ "technologies": [
+  ".NET",
+  "C",
+  "C++",
+  "Cassandra",
+  "Clojure",
+  "Django",
+  "JRuby",
+  "JVM",
+  "Java",
+  "JavaScript",
+  "Linux",
+  "Lisp",
+  "MySQL",
+  "Node.js",
+  "PHP",
+  "Perl",
+  "PostgreSQL",
+  "Python",
+  "Rack",
+  "Ruby",
+  "Ruby on Rails",
+  "Smalltalk",
+  "WSGI",
+  "XML"
+ ],
+ "companies": [
+  "Amdocs",
+  "ArsDigita",
+  "Engine Yard",
+  "Fiverr",
+  "Google",
+  "HP",
+  "IBM",
+  "Outbrain",
+  "SAP",
+  "Seeking Alpha",
+  "Twitter"
+ ],
+ "tools_repos": [
+  "Chef",
+  "EventMachine",
+  "Glu",
+  "JRuby",
+  "Puppet",
+  "Rack",
+  "ZeroMQ"
+ ],
+ "books": [
+  "Dynamic Languages Strike Back"
+ ],
+ "tags": [
+  "career",
+  "closures",
+  "dynamic-languages",
+  "jruby",
+  "ruby",
+  "ruby-on-rails",
+  "testing"
+ ]
+}

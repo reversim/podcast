@@ -1,0 +1,31 @@
+{
+ "id": "2009-07-27-extjs",
+ "model": "claude-haiku-5-5",
+ "has_transcript": false,
+ "summary": "הפרק עוסק בתשתיות JavaScript ובספריית Ext JS. האורח שקד שמחי, ראש צוות UI ב-Outbrain, סקר את ההיסטוריה של Ext ואת היכולות שלה: בניית ממשקי משתמש חלונאיים בתוך הדפדפן, עבודה עם טבלאות, והיחס בין הלקוח לשרת. נושאים נוספים היו מתי Ext לא מתאים, ואפשרות השימוש ב-GWT של Google. הפרק מבוסס על תיאור התוכן בלבד (show notes), ללא תמלול.",
+ "key_points": [],
+ "takeaways": [
+  "Ext JS מאפשר לבנות ממשק משתמש חלונאי בתוך הדפדפן.",
+  "ספרייה כזו פחות מתאימה לתוכן סטטי ומאוד גרפי.",
+  "הפרק שאל אילו חלקים של Ext ניתנים בחינם ואילו בתשלום.",
+  "GWT של Google הוא חלופה שנדונה בפרק."
+ ],
+ "technologies": [
+  "GWT",
+  "JavaScript"
+ ],
+ "companies": [
+  "Outbrain"
+ ],
+ "tools_repos": [
+  "Ext JS"
+ ],
+ "books": [],
+ "tags": [
+  "ext js",
+  "frameworks",
+  "javascript",
+  "ui",
+  "web development"
+ ]
+}

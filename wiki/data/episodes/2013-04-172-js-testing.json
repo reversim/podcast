@@ -1,0 +1,120 @@
+{
+ "id": "2013-04-172-js-testing",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "הפרק עוסק בבדיקות JavaScript, ונערך בהשתתפות רן תבורי ואורן רובין, שעובד עם JavaScript כבר שנים. המנחים והאורח עוברים על סוגי הבדיקות: unit tests, integration tests ובדיקות בדפדפן אמיתי. הם מדברים על הכלים Jasmine, QUnit, Sinon.JS, JsTestDriver ו-Selenium, ועל הבעיות של בדיקות מבוססות תמונה. בסוף האורח מציג את החברה שלו Applitools, שבונה כלי לבדיקת הנראות של אתרים.",
+ "key_points": [
+  {
+   "sec": 128,
+   "point": "המנחים מסבירים שהפרק הוא סקירה כללית של כלים לבדיקות JavaScript ולא כיסוי מלא של הנושא."
+  },
+  {
+   "sec": 176,
+   "point": "האורח מסביר שהבסיס הוא unit tests, שבצד הלקוח היו פחות פופולריים כי הלוגיקה והעיצוב היו מעורבים יחד."
+  },
+  {
+   "sec": 246,
+   "point": "כניסת MVC לצד הלקוח הופכת בדיקות יחידה לאפשריות, ואפשר למדוד coverage ברמת השורה."
+  },
+  {
+   "sec": 348,
+   "point": "לפי האורח, MVC אינו תנאי מקדים לבדיקות, אבל הוא מומלץ מאוד והופך את הבדיקות לקלות יותר."
+  },
+  {
+   "sec": 383,
+   "point": "Jasmine ו-QUnit הם כלים פופולריים שרצים על דף HTML רגיל ומציגים דוח ויזואלי של הבדיקות שנכשלו."
+  },
+  {
+   "sec": 490,
+   "point": "Jasmine דומה ל-RSpec, עם describe ו-it, ומאפשר הוספת matchers משלכם."
+  },
+  {
+   "sec": 677,
+   "point": "Sinon.JS מאפשר spies ו-mocks בצורה פשוטה, בלי לכתוב monkey patching ידני."
+  },
+  {
+   "sec": 827,
+   "point": "Sinon.JS מאפשר לדמות שרת ותגובות XHR, כך שאין צורך להרים שרת אמיתי בבדיקות."
+  },
+  {
+   "sec": 900,
+   "point": "כלים מבוססי שרת מריצים את הבדיקות על כמה דפדפנים, וזה מתאים לשילוב עם מערכות continuous integration."
+  },
+  {
+   "sec": 1150,
+   "point": "האורח משתמש ב-JsTestDriver, שמשולב ב-WebStorm ומציג ירוק או אדום ליד כל שורת קוד לפי הבדיקות."
+  },
+  {
+   "sec": 1357,
+   "point": "Selenium IDE מקליט פעולות, אבל היתרון המשמעותי הוא ה-API שמאפשר לשלוט בדפדפן מבחוץ בשפות כמו Java ו-Python."
+  },
+  {
+   "sec": 1528,
+   "point": "WebDriver ב-Selenium 2 שומר reference לאלמנטים, ולכן הוא נוח יותר מ-Selenium 1 שחיפש אלמנטים מחדש בכל פעם."
+  },
+  {
+   "sec": 1789,
+   "point": "בדיקות מבוססות תמונה, כמו EggPlant ו-Sikuli, קשות לתחזוקה כי שינויים קטנים בפיקסלים שוברים בדיקות רבות."
+  },
+  {
+   "sec": 2289,
+   "point": "Applitools מציעה SDK ל-Selenium שמצלם את המסך ומציג הבדל ויזואלי בין הריצות, כדי לבדוק את ה-layout."
+  }
+ ],
+ "takeaways": [
+  "בדיקות JavaScript ברמת היחידה אפשריות ונוחות יותר כשהקוד מחולק לשכבת UI ושכבת לוגיקה.",
+  "Jasmine ו-Sinon.JS מכסים את רוב הצרכים הבסיסיים של בדיקות יחידה ו-mocking.",
+  "Selenium מאפשר בדיקות אמיתיות בדפדפן, אבל כדאי לכתוב אותן בשפה מתאימה ולשמור על תחזוקה קלה.",
+  "בדיקות מבוססות תמונה מתאימות לבדיקת layout, אבל קשה לתחזק אותן כשהתמונה משתנה בקלות."
+ ],
+ "technologies": [
+  "AJAX",
+  "C#",
+  "CSS",
+  "DOM",
+  "Ember.js",
+  "HTML",
+  "JUnit",
+  "Java",
+  "JavaScript",
+  "MVC",
+  "Node.js",
+  "Python",
+  "RSpec",
+  "Ruby",
+  "Ruby on Rails",
+  "XHR"
+ ],
+ "companies": [
+  "Applitools",
+  "Cadence",
+  "HP",
+  "IBM",
+  "Mercury",
+  "Wix"
+ ],
+ "tools_repos": [
+  "EggPlant",
+  "IntelliJ IDEA",
+  "Jasmine",
+  "JsTestDriver",
+  "QUnit",
+  "Selenium",
+  "Selenium IDE",
+  "Sikuli",
+  "Sinon.JS",
+  "WebDriver",
+  "WebStorm"
+ ],
+ "books": [],
+ "tags": [
+  "browser-testing",
+  "integration-testing",
+  "javascript",
+  "mocking",
+  "selenium",
+  "testing",
+  "unit-testing",
+  "visual-testing"
+ ]
+}

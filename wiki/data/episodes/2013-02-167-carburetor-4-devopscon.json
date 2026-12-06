@@ -1,0 +1,117 @@
+{
+ "id": "2013-02-167-carburetor-4-devopscon",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "הפרק הוא סיכום של כנס DevOpsCon Israel 2013, הכנס הראשון בישראל שעסק ב-DevOps. המנחים ו-האורח עברו על ההרצאות ודנו מה משתנה בתפקיד ה-IT ובתפקיד המפתחים. הם דיברו על ההבדל בין ניהול תשתית לבין deployment של אפליקציות, על כלים כמו Chef ו-Glu, ועל ניסיון של חברות כמו Wix, Wonga, SAP ו-HP. בסוף הוזכר כנס Reversim Summit בפברואר.",
+ "key_points": [
+  {
+   "sec": 73,
+   "point": "הכנס DevOpsCon היה הכנס הראשון של DevOps בישראל, וההצלחה עלתה על הציפיות."
+  },
+  {
+   "sec": 135,
+   "point": "העניין בתחום בישראל גדול, והנושא לא היה מרכזי בכנסים קודמים."
+  },
+  {
+   "sec": 234,
+   "point": "כאב מרכזי של DevOps הוא ההמתנה לאנשי operations לצורך provisioning ומוניטורינג."
+  },
+  {
+   "sec": 545,
+   "point": "לפי הדוברים, תפקיד ה-IT ב-DevOps הוא לפתח כלים שמאפשרים למפתחים לעבוד בלי תלות באנשי operations."
+  },
+  {
+   "sec": 779,
+   "point": "בארגונים יהיה פחות IT אורגני, אבל יהיה יותר IT בחברות שמתמחות בתחום."
+  },
+  {
+   "sec": 1051,
+   "point": "אוטומציה לא מביאה לאובדן עבודה, כי מערכת חיה תמיד דורשת פיתוח נוסף."
+  },
+  {
+   "sec": 1698,
+   "point": "יש הפרדה בין ניהול תשתית (infrastructure management) לבין deployment של אפליקציות: Chef חזק בתשתית ו-Glu חזק ב-deployment."
+  },
+  {
+   "sec": 2311,
+   "point": "ניהול post-deployment, כמו failover ו-scaling, עדיין נעשה ידנית ברוב המקומות, והכלים הקיימים מוגבלים בנושא."
+  },
+  {
+   "sec": 2417,
+   "point": "PaaS כמו Heroku ו-Google App Engine נמצאים מעל רמת הכלים, ו-Cloud Foundry ו-OpenShift נמצאים באמצע."
+  },
+  {
+   "sec": 2729,
+   "point": "נציג Wonga הסביר שאין פתרון קסם של צוות DevOps, וששורש העניין הוא התרבות בכל הארגון."
+  },
+  {
+   "sec": 3000,
+   "point": "ב-Wix נסקרו האתגרים של Continuous Deployment אחרי שנה ושנתיים, וגם HP ו-SAP הציגו ניסיון דומה."
+  },
+  {
+   "sec": 3282,
+   "point": "בהרצאות הודגשה הגישה build it and they will come: מתחילים בצוות אחד ומשיגים buy-in מההנהלה."
+  },
+  {
+   "sec": 3538,
+   "point": "כנס Reversim Summit יתקיים ב-18 ו-19 בפברואר, וההרשמה כבר התמלאה מהר."
+  }
+ ],
+ "takeaways": [
+  "DevOps נולד מכאבים אמיתיים של המתנה בין צוותי פיתוח לצוותי operations.",
+  "כלי אחד לא פותר הכול: כדאי להפריד בין ניהול תשתית ל-deployment, במיוחד בארגונים גדולים.",
+  "שינוי תרבותי הוא האתגר המרכזי, ואין פתרון שמגיע מצוות אחד בלבד.",
+  "אוטומציה היא עבודה מתמשכת ולא פרויקט חד-פעמי."
+ ],
+ "technologies": [
+  "Continuous Deployment",
+  "Logstash",
+  "NoSQL",
+  "Node.js",
+  "ZooKeeper"
+ ],
+ "companies": [
+  "Amazon",
+  "Ford",
+  "Google",
+  "HP",
+  "Heroku",
+  "JFrog",
+  "Netflix",
+  "Outbrain",
+  "SAP",
+  "Tango",
+  "Wix",
+  "Wonga"
+ ],
+ "tools_repos": [
+  "CFEngine",
+  "Capistrano",
+  "Chef",
+  "Cloud Foundry",
+  "Cloudify",
+  "ControlTier",
+  "Fabric",
+  "Glu",
+  "Logstash",
+  "OpenShift",
+  "Pallet",
+  "Puppet",
+  "Vagrant"
+ ],
+ "books": [
+  "How We Learned to Relax and Love the Logs",
+  "How We Took a Server Side Application to the Cloud and Liked What We Got",
+  "Little Big Data Adventures",
+  "Software Inventory"
+ ],
+ "tags": [
+  "automation",
+  "cloud",
+  "conference",
+  "culture",
+  "deployment",
+  "devops",
+  "infrastructure"
+ ]
+}

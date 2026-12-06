@@ -1,0 +1,128 @@
+{
+ "id": "2013-08-189-bumpers-6",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "זהו פרק 6 של סדרת Bumpers, קטעים קצרים מעולם התכנות והטכנולוגיה. הנושאים כוללים עדכונים של Ember.js ו-Rails 4, ספרים שמתומחרים בכמה רמות, ואתרים וכלים לפיתוח front-end. נדונו גם Delta Delivery, Coderwall, D3.js, Flay ו-Dash. בסוף הוזכרו כנסי OpenStack Israel ו-DevOpsDays.",
+ "key_points": [
+  {
+   "sec": 62,
+   "point": "Ember.js הוציא גרסה מודולרית יותר, שבה ה-run loop הפנימי הופרד לספרייה נפרדת בשם Backburner."
+  },
+  {
+   "sec": 118,
+   "point": "ה-run loop מצבור את העדכונים ל-UI ומבצע אותם רק כשצריך, ולכן הוא משפר את הביצועים."
+  },
+  {
+   "sec": 151,
+   "point": "לפי אחד המנחים, ל-Ember.js יש עקומת למידה ארוכה, אבל היא מביאה עמה הרבה best practices."
+  },
+  {
+   "sec": 359,
+   "point": "הספר Discover Meteor מתומחר בשלוש רמות מחיר, כל אחת עם תכולה שונה."
+  },
+  {
+   "sec": 491,
+   "point": "nobackend.org הוא מאמץ קהילתי להגדיר מה נדרש מ-backend as a service, וממה צריך להיות מסוגל ה-browser."
+  },
+  {
+   "sec": 600,
+   "point": "מאמר של Google מציע Delta Delivery, שבו מועבר רק ה-diff של קבצי CSS במקום הקובץ המלא."
+  },
+  {
+   "sec": 760,
+   "point": "AngularJS Weekly הוא שבועון שמעדכן על AngularJS, והוא זמין גם באימייל וב-Twitter."
+  },
+  {
+   "sec": 878,
+   "point": "Coderwall מציג פרופיל מבוסס GitHub, עם badges ותרומות ל-open source, וגם טיפים ל-Git."
+  },
+  {
+   "sec": 1023,
+   "point": "D3.js הוא ספרייה לוויזואליזציה, ו-NVD3 ו-dc.js מוסיפים לה גרפים ויכולות סינון ממדיות."
+  },
+  {
+   "sec": 1362,
+   "point": "המדריך של חמש הדקות הראשונות לדיבוג שרת לינוקס כולל פקודות כמו w, top, netstat ו-free."
+  },
+  {
+   "sec": 1570,
+   "point": "Dash היא אפליקציה ל-Mac שמורידה תיעוד של פרויקטים רבים, וזה שימושי כשאין חיבור לאינטרנט."
+  },
+  {
+   "sec": 1632,
+   "point": "Flay מזהה כפילויות קוד ב-Ruby דרך ה-AST, ולכן התוצאות אמינות יותר מהשוואת מחרוזות."
+  },
+  {
+   "sec": 1815,
+   "point": "כלי ויזואליזציה ל-Elasticsearch מציג את פיזור הנתונים בין ה-nodes בתצוגת Treemap."
+  },
+  {
+   "sec": 1968,
+   "point": "DevOpsDays יגיע לישראל באוקטובר, והקריאה להגשת הרצאות פתוחה לכל נושא שקשור ל-DevOps."
+  }
+ ],
+ "takeaways": [
+  "Ember.js הוציא את ה-run loop הפנימי כספרייה נפרדת בשם Backburner.",
+  "כלי כמו Flay מזהה כפילויות קוד דרך AST, ולא דרך השוואת טקסט.",
+  "שבועונים ואתרי מידע עוזרים להישאר מעודכנים בטכנולוגיות front-end.",
+  "Dash מספק תיעוד לא מקוון, וזה שימושי בנסיעות עם חיבור לא יציב."
+ ],
+ "technologies": [
+  "AST",
+  "Bash",
+  "CSS",
+  "Elasticsearch",
+  "Ember.js",
+  "Git",
+  "JRuby",
+  "JavaScript",
+  "Meteor",
+  "Node.js",
+  "Ruby",
+  "Ruby on Rails"
+ ],
+ "companies": [
+  "Astrels",
+  "Coderwall",
+  "Easel",
+  "GitHub",
+  "Google",
+  "InfoQ",
+  "Microsoft",
+  "Twitter",
+  "thoughtbot"
+ ],
+ "tools_repos": [
+  "Backburner",
+  "Bootstrap",
+  "Carbon",
+  "D3.js",
+  "Dash",
+  "Deadweight",
+  "Flay",
+  "Foundation",
+  "Guard",
+  "NVD3",
+  "Neat",
+  "Pure",
+  "Ruboto",
+  "Sardine.js",
+  "Tourist.js",
+  "Watchman",
+  "WinDirStat",
+  "dc.js"
+ ],
+ "books": [
+  "Discover Meteor",
+  "The Rails 4 Way"
+ ],
+ "tags": [
+  "devops",
+  "ember-js",
+  "front-end",
+  "javascript",
+  "rails",
+  "ruby",
+  "tools"
+ ]
+}

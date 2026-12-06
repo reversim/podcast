@@ -1,0 +1,138 @@
+{
+ "id": "2017-03-318-bumpers-37",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "פרק Bumpers מספר 37 הוא פרק קצרצרים שבו המנחים מספרים על דברים מעניינים שמצאו בחודש האחרון. הנושאים כוללים כלי לבניית מיילים ב-HTML, ערכת צבעים כהה ל-GitHub, ושרשור ב-Hacker News. הנושא המרכזי הוא התקלה הגדולה ב-S3 של Amazon, שגרמה לכשל נרחב באינטרנט, וגם ההתנגשות של SHA-1 שפורסמה באותה תקופה.",
+ "key_points": [
+  {
+   "sec": 173,
+   "point": "Boss Sensor הוא תוכנה שמסתירה את המסך כשהבוס מגיע, בעזרת מצלמה שלומדת לזהות את הבוס."
+  },
+  {
+   "sec": 312,
+   "point": "כתיבת מיילי HTML קשה, כי לקוחות דואר כמו Outlook מציגים אותם בצורה שונה, וצריך להשתמש ב-CSS inline."
+  },
+  {
+   "sec": 558,
+   "point": "אפשר לשלב תמונה בתוך QR code, כך שהקוד עדיין נקרא, והמנחים מציגים את הכלי QRart.js."
+  },
+  {
+   "sec": 815,
+   "point": "יש ערכת צבעים כהה ל-GitHub כתוספת ל-Chrome, והמנחים מתארים את הבחירה בין מצב בהיר לכהה לפי התאורה."
+  },
+  {
+   "sec": 960,
+   "point": "מאמר של Adrian Cockcroft סוקר את האבולוציה של הנדסת תוכנה, מ-monolith דרך microservices ועד פונקציות, והמנחים מציינים שהכותב עובד ב-Amazon."
+  },
+  {
+   "sec": 1132,
+   "point": "שרשור ב-Hacker News מציג המלצות על ספרים וחומרים שמלמדים תוכנה דרך פרויקטים, כמו מדריך Rails ומדריך לבניית מערכת Linux מאפס."
+  },
+  {
+   "sec": 1291,
+   "point": "התקלה ב-S3 של Amazon גרמה לנזק נרחב, כולל כשל בעמוד הסטטוס עצמו, כי הוא היה מאוחסן ב-S3."
+  },
+  {
+   "sec": 1420,
+   "point": "על פי הפרק, התקלה הפרה את ה-SLA של Amazon, ולכן לקוחות זכאים להחזר של 10% מהחיוב."
+  },
+  {
+   "sec": 1701,
+   "point": "לפי הפרק, הסיבה לתקלה הייתה פעולה אדמיניסטרטיבית עם שגיאת הקלדה של מהנדס."
+  },
+  {
+   "sec": 2093,
+   "point": "נמצאה התנגשות של SHA-1 בפועל, בין שני קבצי PDF, והמנחים מדגישים שזה לא מאפשר פריצה לנתונים."
+  },
+  {
+   "sec": 2702,
+   "point": "Twitter השיקה מחדש את אתר המובייל שלה בבסיס React ו-Redux, וגם עברה בעבר ל-Rails ול-Scala."
+  },
+  {
+   "sec": 3169,
+   "point": "Rails 5.1 יצא כגרסת בטא, עם שיפור במבחני המערכת (system tests)."
+  },
+  {
+   "sec": 3321,
+   "point": "Lottie של Airbnb מביא אנימציות שנוצרו ב-After Effects לאפליקציות, ודומה ל-Keyframes של Facebook."
+  },
+  {
+   "sec": 3714,
+   "point": "Google השיקה את Cloud Spanner, בסיס נתונים רלציוני מבוזר עם ACID מלא, והמנחים דנים ביתרונותיו מול Amazon."
+  }
+ ],
+ "takeaways": [
+  "תקלה אחת ב-S3 יכולה לפגוע בשירותים רבים, כולל עמודי הסטטוס שאמורים לדווח על התקלה.",
+  "כתיבת HTML למיילים דורשת התייחסות לכל לקוח דואר בנפרד, ו-CSS חייב להיות inline.",
+  "התנגשות SHA-1 בפועל מראה שהאלגוריתם אינו בטוח לשימושי אבטחה.",
+  "למפתחים יש כלים לעיצוב ולניסוי, כמו Lottie, QRart.js ו-Interactive HTTP Server."
+ ],
+ "technologies": [
+  "ACID",
+  "CSS",
+  "CSS animations",
+  "D3",
+  "Elixir",
+  "Git",
+  "Go",
+  "HTML",
+  "JavaScript",
+  "Linux",
+  "MD5",
+  "Microservices",
+  "Monolith",
+  "Rails",
+  "React",
+  "Redux",
+  "Ruby",
+  "SELinux",
+  "SHA-1",
+  "Scala",
+  "Swift"
+ ],
+ "companies": [
+  "Airbnb",
+  "Amazon",
+  "Bitbucket",
+  "Chrome",
+  "Facebook",
+  "GitLab",
+  "Google",
+  "Heroku",
+  "Microsoft",
+  "Outlook",
+  "Slack",
+  "Trello",
+  "Twitter",
+  "Wix"
+ ],
+ "tools_repos": [
+  "Boss Sensor",
+  "Cloud Spanner",
+  "Darkness",
+  "Foundation for Emails",
+  "GitHub Dark",
+  "Interactive HTTP Server",
+  "Lottie",
+  "Premailer",
+  "Public APIs",
+  "QRart.js",
+  "S3",
+  "f.lux",
+  "pixtrm"
+ ],
+ "books": [
+  "Rails Tutorial",
+  "SELinux Coloring Book"
+ ],
+ "tags": [
+  "aws",
+  "bumpers",
+  "databases",
+  "email",
+  "news",
+  "outages",
+  "react",
+  "security"
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "id": "2017-04-320-bumpers-39",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "פרק Bumpers מספר 39, מ-29 במרץ 2017, בו שלושת המנחים מספרים על מה שמצאו מעניין בחודש האחרון. הנושאים העיקריים הם ההכרזות מכנס Google Next 2017 בענן, כמו Cloud Dataprep ו-Cloud Functions, ועולם ה-Vim והעורכים בכלל. הפרק עובר גם על מוצרים ופרויקטים נוספים, כמו Angular 4, Kafka בוולמארט, ו-Botpress, ומסתיים בסקר של Stack Overflow ובמקלדות מכניות.",
+ "key_points": [
+  {
+   "sec": 44,
+   "point": "מדריך מעמיק לתבניות עיצוב (design patterns) בשפה פשוטה, עם דוגמאות קוד ב-PHP, שמומלץ גם למי שלא כותב PHP."
+  },
+  {
+   "sec": 143,
+   "point": "גוגל רכשה את Kaggle, פלטפורמה לאנשי Data Science, וזה מראה עד כמה התחום חשוב לה."
+  },
+  {
+   "sec": 186,
+   "point": "Cloud Dataprep הוא מוצר חדש של Google Cloud לניקוי נתונים לפני עיבוד, כלומר החלק T בתהליך ETL, והוא עדיין בבטא."
+  },
+  {
+   "sec": 347,
+   "point": "Cloud Video Intelligence API מזהה ישויות בווידאו לאורך הזמן, והוא נמצא בבטא פרטית."
+  },
+  {
+   "sec": 503,
+   "point": "Cloud Functions של Google, שמתחרה ב-AWS Lambda, נמצא בבטא."
+  },
+  {
+   "sec": 699,
+   "point": "Cloud Functions מתחבר ל-Firebase, כך שאפליקציות מובייל יכולות להפעיל פונקציות ישירות, והמנחים רואים בזה חדשות טובות."
+  },
+  {
+   "sec": 1123,
+   "point": "Angular 4 הוכרז, וגרסה זו שומרת על תאימות לאחור ל-Angular 2."
+  },
+  {
+   "sec": 1371,
+   "point": "נמצאה רשימה של חברות שתהליך הגיוס שלהן שונה, וביניהן שמונה חברות ישראליות."
+  },
+  {
+   "sec": 1586,
+   "point": "SpaceVim הוא הפצה של Vim שמשתמשת בקונפיגורציה מוכנה, בדומה ל-Spacemacs, והמנחים דנים אם כדאי להתחיל מאפס."
+  },
+  {
+   "sec": 2523,
+   "point": "וולמארט עברה ל-Kafka כתחליף למערכת פנימית, והמנחים משווים את הסקייל שלה ל-Amazon."
+  },
+  {
+   "sec": 2695,
+   "point": "Kubeapps הוא אתר שמציג אפליקציות מוכנות ל-Kubernetes, ו-Bitnami מאחורי רבות מהן."
+  },
+  {
+   "sec": 3232,
+   "point": "LocalStack מאפשר להריץ על המחשב המקומי את רוב שירותי AWS, והמנחים מתלבטים לגבי פיתוח כזה."
+  },
+  {
+   "sec": 3696,
+   "point": "Botpress הוא כלי לבניית בוטים בקלות, והאתר שלו מציג אותו כ'WordPress של בוטים'."
+  },
+  {
+   "sec": 4729,
+   "point": "סקר Stack Overflow של 2017 מראה ש-42.9% מהמפתחים מעדיפים טאבים, ו-37.8% חולקים עליהם."
+  }
+ ],
+ "takeaways": [
+  "שירותי הענן של Google מתרחבים לתחומי Data Science, ורבים מהם עדיין בבטא.",
+  "Firebase ו-Cloud Functions יחד מאפשרים לבנות יישומים מובייל בלי שרת נפרד.",
+  "הפצות של Vim ו-Emacs יכולות לחסוך שנים של הגדרה ידנית, אך יש מי שממליץ להתחיל מאפס.",
+  "סקרים מקצועיים, כמו Stack Overflow, חושפים נתונים מעניינים על העדפות המפתחים."
+ ],
+ "technologies": [
+  "Angular",
+  "Docker",
+  "ETL",
+  "Emacs",
+  "Flow",
+  "Go",
+  "Java",
+  "JavaScript",
+  "Kafka",
+  "Kubernetes",
+  "PHP",
+  "React",
+  "React Native",
+  "Vim",
+  "WebAssembly",
+  "asm.js"
+ ],
+ "companies": [
+  "Amazon",
+  "Atlassian",
+  "Bitnami",
+  "Fabric",
+  "Firebase",
+  "GitHub",
+  "Google",
+  "Heroku",
+  "JetBrains",
+  "Kaggle",
+  "Sentry",
+  "Stack Overflow",
+  "Walmart"
+ ],
+ "tools_repos": [
+  "Atom",
+  "Botpress",
+  "Cloud Dataprep",
+  "Cloud Functions",
+  "Cloud Video Intelligence API",
+  "Gmail add-ons",
+  "Hyper",
+  "Kubeapps",
+  "LocalStack",
+  "Nuclide",
+  "SpaceVim",
+  "Spacemacs",
+  "iTerm",
+  "react-native-debugger",
+  "vim-plug"
+ ],
+ "books": [],
+ "tags": [
+  "bumpers",
+  "cloud",
+  "devops",
+  "editors",
+  "google",
+  "news",
+  "surveys",
+  "vim"
+ ]
+}

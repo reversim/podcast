@@ -1,0 +1,112 @@
+{
+ "id": "2010-09-iltechtalks",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "בפרק הזה רן ואורי מארחים את יעל ויה, מייסדת ועורכת Crictor, לשיחה על ILTechTalks. זו יוזמה להביא הרצאות של אנשי מקצוע מהתעשייה פנימה לתוך חברות, כך שכל המפתחים יוכלו לשמוע. השיחה עוסקת בהעברת ידע בקהילה הישראלית, בתרבות של למידה מלמטה למעלה, ובאופן שבו מתאמים הרצאות, מציעים נושאים וצופים בהן. בסוף מוסבר איך מצטרפים להרצאה.",
+ "key_points": [
+  {
+   "sec": 75,
+   "point": "יעל מספרת ש-Crictor הוא גוף תקשורת עצמאי שמסקר את הטכנולוגיה בישראל, ויש בו יותר מ-100 כתבות וידאו."
+  },
+  {
+   "sec": 185,
+   "point": "אורי מסביר שהרעיון נולד אחרי פוסט על מצב התעשייה הישראלית שעורר דיון."
+  },
+  {
+   "sec": 345,
+   "point": "אורי טוען שהקהילה הישראלית מעבירה מעט ידע, וקשה לה להגיע לכנסים ולהרצאות של חברות גדולות בחו\"ל."
+  },
+  {
+   "sec": 459,
+   "point": "רן מסביר שההבדל התרבותי הוא שהידע מגיע מלמטה ולא מלמעלה, ולכן הוא פחות מושפע מפוליטיקה."
+  },
+  {
+   "sec": 589,
+   "point": "ILTechTalks מביא ידע מאנשי התעשייה פנימה לחברות, כך שההרצאה מגיעה לכל המפתחים ולא רק למנהלים."
+  },
+  {
+   "sec": 637,
+   "point": "לדוגמה, הרצאה על Puppet ב-Outbrain, ולה הגיעו כל המפתחים בחברה."
+  },
+  {
+   "sec": 685,
+   "point": "ב-Outbrain מתקיימים TechTalks פנימיים כל יום חמישי כבר כשנתיים, לרוב בנושאים טכניים."
+  },
+  {
+   "sec": 741,
+   "point": "באתר יש דף Talks Wanted שבו אפשר להציע נושאים, ורשימת תפוצה ב-Google Group לבקשת הרשאה ולשאלות."
+  },
+  {
+   "sec": 922,
+   "point": "אורי מציג הרצאה על ניהול data center לעומת הגישה של cloud, ורן מציע הרצאה על Cassandra."
+  },
+  {
+   "sec": 1003,
+   "point": "הרצאה על continuous deployment מוצעת כאחת השיחות הבאות באתר."
+  },
+  {
+   "sec": 1645,
+   "point": "יעל טוענת שמפגש פנים אל פנים אין לו תחליף, כי הוא מביא שאלות, קשרים ודברים שלא צפינו."
+  },
+  {
+   "sec": 1740,
+   "point": "החברות מתכוונות לצלם את ההרצאות ולהפיץ אותן ברישיון Creative Commons, כך שאפשר לצפות בהן בדיעבד."
+  },
+  {
+   "sec": 1816,
+   "point": "כדי להצטרף להרצאה, יוצרים קשר עם איש הקשר בחברה המארחת, וזה מקובל."
+  }
+ ],
+ "takeaways": [
+  "ILTechTalks מביא הרצאות מקצועיות ישירות לתוך החברות, ומאפשר לכל המפתחים ללמוד.",
+  "העברת ידע טובה יותר כשהיא מגיעה מכל הכיוונים, ולא רק מההנהלה.",
+  "כדי להציע נושא או להצטרף להרצאה, אפשר להירשם לקבוצה או לפנות לאיש הקשר בחברה המארחת."
+ ],
+ "technologies": [
+  "Cassandra",
+  "Django",
+  "Git",
+  "MongoDB",
+  "PHP",
+  "Python",
+  "Ruby on Rails"
+ ],
+ "companies": [
+  "5min",
+  "BigPanda",
+  "Crictor",
+  "Facebook",
+  "Google",
+  "IBM",
+  "InfoQ",
+  "Microsoft",
+  "Outbrain",
+  "Philips",
+  "PicScout",
+  "TheMarker",
+  "Yahoo",
+  "YouTube"
+ ],
+ "tools_repos": [
+  "Git",
+  "Google Groups",
+  "Google Sites",
+  "Puppet",
+  "YouTube"
+ ],
+ "books": [
+  "Doing the impossible 50 times a day: continuous deployment",
+  "Managing Data Center as Opposed to Cloud-Based Setup",
+  "Start-up Nation",
+  "The Axioms of Software Design"
+ ],
+ "tags": [
+  "cassandra",
+  "community",
+  "israel-tech",
+  "knowledge-sharing",
+  "learning-organization",
+  "puppet",
+  "tech-talks"
+ ]
+}

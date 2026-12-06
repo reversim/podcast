@@ -1,0 +1,134 @@
+{
+ "id": "2014-10-232-bumpers-16",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "זהו פרק Bumpers, סדרה קצרה שבה המנחים מציגים פריטים מעניינים מהזמן האחרון. הפרק כולל כלים כמו sysdig, awesome-repos, תוספים ל-Chrome ו-GitHub Linker, ומאמרים על שפות חדשות כמו Go ו-Rust. בנוסף מוצגים פרויקטים של המנחים, כמו Castbox לסימולציה של Chromecast ו-Synvert לרפקטורינג ב-Ruby. בסוף המנחים מהמרים על השפה הבאה שתהיה גדולה.",
+ "key_points": [
+  {
+   "sec": 140,
+   "point": "המנחים מציגים את פרויקט awesome-dev-env, רשימה של כלים לסביבת פיתוח, ו-awesome-awesomeness שמאגד את רשימות ה-awesome."
+  },
+  {
+   "sec": 270,
+   "point": "sysdig הוא כלי לניתוח מערכת שמאחד כלים אחרים ומאפשר לראות I/O, זיכרון וקבצי log של תהליך."
+  },
+  {
+   "sec": 371,
+   "point": "מוצג מצגת על כלי performance ל-Linux, שממפה כל כלי לשכבה שלו במערכת ההפעלה."
+  },
+  {
+   "sec": 467,
+   "point": "GitHub Linker הוא תוסף ל-Chrome שהופך את הקבצים של הפרויקט, כמו package.json, לקישורים."
+  },
+  {
+   "sec": 643,
+   "point": "מאמר על השפות Clojure, Go ו-CoffeeScript מתאר איך כותב המאמר עבר מ-Scala ל-Go."
+  },
+  {
+   "sec": 789,
+   "point": "הוצע RFC ראשוני שמגדיר מה זה container ומה הדרישות ממערכת ההפעלה המארחת."
+  },
+  {
+   "sec": 906,
+   "point": "מוצגות שתי מצגות מנוגדות: מצגת על כלום שגייסה כסף, ומצגת ארוכה על כל מה שהמחבר למד בשנות ה-20 שלו."
+  },
+  {
+   "sec": 1074,
+   "point": "Beautifulopen.com הוא אוסף של אתרים יפים שנבנו עם פרויקטים של open source ב-CSS ו-JavaScript."
+  },
+  {
+   "sec": 1154,
+   "point": "MongoHQ שונה ל-Compose, והשירות מציע כעת גם hosting ל-Elasticsearch."
+  },
+  {
+   "sec": 1202,
+   "point": "הרן התחיל לכתוב בלוג בעברית למפתחים בשם devheb.com, והבלוג בנוי על Ghost."
+  },
+  {
+   "sec": 1475,
+   "point": "Synvert הוא כלי Ruby שמחליף תבניות קוד בתבניות אידיומטיות יותר, מהשורת פקודה."
+  },
+  {
+   "sec": 1800,
+   "point": "Castbox הוא סימולטור של Chromecast למפתחים, שמאפשר לפתח אפליקציות בלי מכשיר פיזי."
+  },
+  {
+   "sec": 2165,
+   "point": "המנחים מהמרים על השפות Go, Dart, Swift ו-Rust, ומסכמים שהם מעדיפים את Rust על Swift."
+  }
+ ],
+ "takeaways": [
+  "כלים כמו sysdig ו-performance tools ל-Linux עוזרים לאתר בעיות ביצועים.",
+  "רשימות awesome ב-GitHub מאגדות כלים לפי נושא ומתעדכנות על ידי הקהילה.",
+  "Rust נחשב לאלטרנטיבה מעניינת ל-Go, ו-Swift נחשב סגור יחסית.",
+  "Chromecast DIAL הוא פרוטוקול ישן, ו-Google עברה לפרוטוקול חדש ב-2014."
+ ],
+ "technologies": [
+  "Chromecast",
+  "Clojure",
+  "ClojureScript",
+  "CoffeeScript",
+  "Dart",
+  "Docker",
+  "ECMAScript 6",
+  "Elasticsearch",
+  "Erlang",
+  "Go",
+  "JavaScript",
+  "Linux",
+  "Objective-C",
+  "Ruby",
+  "Rust",
+  "Scala",
+  "Swift"
+ ],
+ "companies": [
+  "Chromecast",
+  "Compose",
+  "Conduit",
+  "Facebook",
+  "GitHub",
+  "Google",
+  "Hacker News",
+  "IBM",
+  "MongoLab",
+  "Netflix",
+  "Prismatic",
+  "Samsung",
+  "Sony",
+  "The Onion",
+  "Twitter"
+ ],
+ "tools_repos": [
+  "Beautifulopen.com",
+  "Castbox",
+  "Chrome Canary",
+  "Ghost",
+  "GitHub Linker",
+  "Hacker News Tools of the Trade",
+  "Resolution Test",
+  "Responsive Inspector",
+  "Synvert",
+  "TTY",
+  "Volt",
+  "awesome-awesomeness",
+  "awesome-dev-env",
+  "fartscroll",
+  "sysdig"
+ ],
+ "books": [
+  "It's a slideshow about nothing",
+  "המצגת על הכל"
+ ],
+ "tags": [
+  "awesome lists",
+  "chrome",
+  "chromecast",
+  "go",
+  "linux",
+  "programming languages",
+  "ruby",
+  "rust",
+  "tools"
+ ]
+}

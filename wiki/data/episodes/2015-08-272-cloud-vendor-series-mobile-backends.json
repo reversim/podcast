@@ -1,0 +1,124 @@
+{
+ "id": "2015-08-272-cloud-vendor-series-mobile-backends",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "הפרק ממשיך את סדרת ספקי הענן ומתמקד ב-Google Cloud Platform ובקצה העורפי של אפליקציות מובייל. האורח ואדים סולובי, מ-DoIT ו-GDE, מציג את App Engine, שהוא PaaS שמריץ כל שפה דרך Docker, ואת השירותים שסביבו: Datastore, Cloud Endpoints, Cloud Messaging ו-Game Services. המשתתפים שואלים על IoT, על Telit ועל BigQuery, ועל ההבדל בין Google, Amazon ו-Parse. בסוף רן מסביר מתי היה בוחר ב-Parse ומתי בפתרון ענן.",
+ "key_points": [
+  {
+   "sec": 108,
+   "point": "Google מציעה שירותים רבים לבניית backend למובייל, והמרכזי ביניהם הוא App Engine."
+  },
+  {
+   "sec": 303,
+   "point": "App Engine מריץ כיום אפליקציה בכל שפה, כי הוא משתמש ב-Docker ולא רק ב-runtime מיוחד של Google."
+  },
+  {
+   "sec": 416,
+   "point": "App Engine משתמש ב-Borg, מנהל ה-containers הפנימי של Google, ו-Kubernetes הוא הגרסה הפתוחה לאותה טכנולוגיה."
+  },
+  {
+   "sec": 498,
+   "point": "Datastore הוא מסד נתונים NoSQL של Google עם סנכרון בין data centers בעולם, ומתאים למשתמשי מובייל מפוזרים."
+  },
+  {
+   "sec": 655,
+   "point": "Android Studio מציע wizard שמייצר mobile backend ומפעיל אותו ב-App Engine, וזה עדיין דורש כתיבת קוד."
+  },
+  {
+   "sec": 858,
+   "point": "Cloud Endpoints מייצר באופן אוטומטי client library ל-iOS, ל-Android ול-Windows Phone משירות ה-backend."
+  },
+  {
+   "sec": 1033,
+   "point": "Google מציעה מאות APIs, כמו Maps וזיהוי תמונה, שאפשר לשלב באפליקציה במקום לפתח הכל מההתחלה."
+  },
+  {
+   "sec": 1108,
+   "point": "Google Cloud Messaging שולח push notifications, וכל אפליקציה מקבלת עד מיליון הודעות בחינם לכל 24 שעות."
+  },
+  {
+   "sec": 1219,
+   "point": "ל-Google יש client libraries לשפות רבות, כולל JavaScript, Objective-C, Dart, Go, Node.js ו-Ruby."
+  },
+  {
+   "sec": 1371,
+   "point": "שיתוף הפעולה עם Telit מאפשר להעביר נתוני סנסורים אוטומטית ל-Firebase או ל-BigQuery, כמעט בזמן אמת."
+  },
+  {
+   "sec": 1527,
+   "point": "דוגמה לפתרון IoT: סנסורים בבית אבות אוספים נתונים ל-BigQuery, ו-pattern recognition מנטר את הדיירים."
+  },
+  {
+   "sec": 1947,
+   "point": "Apple היא החברה היחידה עם נוכחות חזקה במובייל אבל בלי נוכחות חזקה בענן, לפי הדיון."
+  },
+  {
+   "sec": 2092,
+   "point": "להתחלה מהירה מומלץ Parse, שמספק backend למובייל בלי קוד, ואחרי זה לעבור ל-Amazon או ל-Google לפי הצורך."
+  }
+ ],
+ "takeaways": [
+  "App Engine מאפשר להעלות backend בכל שפה בלי לנהל שרתים, scale או load balancing.",
+  "Cloud Endpoints וה-client libraries חוסכים את הכתיבה של קוד חיבור בין האפליקציה ל-backend.",
+  "Backend as a Service כמו Parse מהיר להתחלה, אבל מוגבל כשהלוגיקה בצד השרת גדלה.",
+  "ב-IoT, חיבור סנסורים ישירות ל-BigQuery מאפשר ניתוח כמעט בזמן אמת."
+ ],
+ "technologies": [
+  ".NET",
+  "C++",
+  "Dart",
+  "Docker",
+  "Go",
+  "Java",
+  "JavaScript",
+  "Kubernetes",
+  "NoSQL",
+  "Node.js",
+  "Objective-C",
+  "PHP",
+  "Python",
+  "REST",
+  "Ruby",
+  "Ruby on Rails"
+ ],
+ "companies": [
+  "Amazon",
+  "Apple",
+  "DoIT",
+  "Facebook",
+  "Fitbit",
+  "Google",
+  "Heroku",
+  "Microsoft",
+  "Telit",
+  "Waze"
+ ],
+ "tools_repos": [
+  "Amazon ECS",
+  "Android Studio",
+  "App Engine",
+  "BigQuery",
+  "Borg",
+  "Cloud Endpoints",
+  "Compute Engine",
+  "Datastore",
+  "Firebase",
+  "Game Services",
+  "Google API Client Library",
+  "Google Cloud Messaging",
+  "Google Maps API",
+  "Memcache",
+  "Parse",
+  "iCloud"
+ ],
+ "books": [],
+ "tags": [
+  "app-engine",
+  "baas",
+  "cloud-vendors",
+  "docker",
+  "google-cloud",
+  "iot",
+  "mobile-backend"
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "id": "2015-10-278-bumpers-25",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "פרק Bumpers מספר 25 הוא פרק קצר של חדשות וטיפים בעולם הפיתוח, והמנחים מציגים בו כמה נושאים. בין הנושאים: תכונת Protected Branches של GitHub, דוח Technology Radar של ThoughtWorks, הגעת React Native לאנדרואיד ו-Meteor Galaxy. נושאים נוספים הם השימוש של Uber בטלפוני הנהגים כגיבוי נתונים, והתקלה של Stripe שנגרמה מתהליך עבודה לא תקין. בסוף מוצגים כלים כמו fzf, GoReplay ו-Trevor.",
+ "key_points": [
+  {
+   "sec": 82,
+   "point": "GitHub הוסיפה Protected Branches, שמונע push עם force ל-branch מוגן, וגם חוסם push כשה-build שבור."
+  },
+  {
+   "sec": 164,
+   "point": "המנחים מציינים את הסיכון שבפורק של מאגר פרטי למאגר ציבורי, שעלול לחשוף סודות כמו מפתחות AWS."
+  },
+  {
+   "sec": 370,
+   "point": "ThoughtWorks Technology Radar הוא סקירה חצי שנתית של טכנולוגיות, עם ארבע רמות המלצה: Adopt, Trial, Assess ו-Hold."
+  },
+  {
+   "sec": 498,
+   "point": "ThoughtWorks ממליצה נגד יצירת צוות DevOps נפרד, כי הוא עלול למנוע את שיתוף הפעולה שבבסיס DevOps."
+  },
+  {
+   "sec": 552,
+   "point": "GoReplay הוא proxy שנכתב ב-Go, ומשכפל תעבורת HTTP מ-production לשרתי בדיקה או מקליט אותה לבדיקות חוזרות."
+  },
+  {
+   "sec": 736,
+   "point": "אחרי שנים הגיעה React Native גם לאנדרואיד, והגרסה הראשונית כבר יציבה יחסית לאחר כמה ימים."
+  },
+  {
+   "sec": 802,
+   "point": "Meteor Galaxy הוא שירות אירוח רשמי ל-Meteor, שמציע שירות יציב ורובסטי, אם כי הוא אינו זול."
+  },
+  {
+   "sec": 873,
+   "point": "Uber שומרת את נסיעות הנהגים על הטלפון של הנהג, כך שאם ה-data center נופל, אפשר לשחזר את הנסיעות כשהחיבור חוזר."
+  },
+  {
+   "sec": 1402,
+   "point": "מאמר על WhatsApp מסביר איך מערכת עם 900 מיליון משתמשים מנוהלת על ידי כ-50 מהנדסים, בעזרת Erlang ופתרון נקודתי לכל בעיה."
+  },
+  {
+   "sec": 2037,
+   "point": "אחד המנחים מסביר ש-GraphQL מאפשר ל-view לבקש את הנתונים שהוא צריך, ושהשרת מרכיב אותם, בניגוד ל-REST."
+  },
+  {
+   "sec": 2827,
+   "point": "תקלה של Stripe נמשכה כשעתיים, כי בקשה לשינוי אינדקס התפצלה לשתי פעולות שבוצעו בסדר הפוך."
+  },
+  {
+   "sec": 3049,
+   "point": "fzf הוא fuzzy finder שפועל מהטרמינל, ומשתלב בצינורות של Unix כדי לבחור פריטים מכל רשימה."
+  },
+  {
+   "sec": 3217,
+   "point": "Trevor הוא כלי שמתנהג כמו Travis CI אישי, ומריץ בדיקות בקונטיינר שנבנה בזמן ההרצה."
+  },
+  {
+   "sec": 3313,
+   "point": "AeroFS מספרת שמעבר מ-Java ל-Go הקטין את צריכת הזיכרון ואת גודל ה-image של Docker, והם פיתחו גם את הפרוטוקול SSMP."
+  }
+ ],
+ "takeaways": [
+  "Protected Branches מונע איבוד עבודה על ידי חסימת push עם force לענפים משותפים.",
+  "ThoughtWorks ממליצה להימנע מצוות DevOps נפרד, כי שיתוף פעולה בין פיתוח ו-operations הוא הליבה של DevOps.",
+  "כלים כמו fzf, GoReplay ו-Trevor מקצרים עבודה יומיומית, בדיקות והקלטת תעבורה."
+ ],
+ "technologies": [
+  "CSS",
+  "Docker",
+  "Elasticsearch",
+  "Erlang",
+  "Flash",
+  "Go",
+  "GraphQL",
+  "JSF",
+  "Java",
+  "JavaScript",
+  "Less",
+  "MQTT",
+  "Memcached",
+  "Meteor",
+  "PostCSS",
+  "PostgreSQL",
+  "REST",
+  "React",
+  "React Native",
+  "Redis",
+  "Sass",
+  "Stylus",
+  "XMPP"
+ ],
+ "companies": [
+  "AeroFS",
+  "Amazon Web Services",
+  "DigitalOcean",
+  "Facebook",
+  "GitHub",
+  "Google Cloud",
+  "Heroku",
+  "Looker",
+  "Netflix",
+  "Stripe",
+  "Tableau",
+  "ThoughtWorks",
+  "Travis CI",
+  "Uber",
+  "WhatsApp"
+ ],
+ "tools_repos": [
+  "Gatsby",
+  "GoReplay",
+  "Grunt",
+  "Gulp",
+  "Joe",
+  "Popmotion",
+  "PostCSS",
+  "The Art of Command Line",
+  "Trevor",
+  "Velocity.js",
+  "awesome-react-native",
+  "clipboard.js",
+  "fzf",
+  "httpy",
+  "re:dash"
+ ],
+ "books": [
+  "Technology Radar"
+ ],
+ "tags": [
+  "bumpers",
+  "cloud",
+  "devops",
+  "frontend",
+  "github",
+  "javascript",
+  "news",
+  "tools"
+ ]
+}

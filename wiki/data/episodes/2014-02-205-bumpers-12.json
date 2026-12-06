@@ -1,0 +1,41 @@
+{
+ "id": "2014-02-205-bumpers-12",
+ "model": "claude-haiku-5-5",
+ "has_transcript": false,
+ "summary": "הפרק מבוסס על הערות התוכנית בלבד, ללא תמלול. המנחים מדברים על Node.js וכלי בנייה כמו gulp ו-grunt. הם מציגים כלים חדשים, כמו ניתוח תעבורת מאגרי GitHub, API לפריסה אוטומטית וספריות לאנדרואיד. בסוף הפרק יש המלצות על משחקים, כלי פיתוח ומשאבים נוספים.",
+ "key_points": [],
+ "takeaways": [
+  "כלי הבנייה gulp ו-grunt משמשים לאוטומציה של משימות פיתוח.",
+  "GitHub הוסיף אפשרות לנתח את תעבורת המאגר ולערוך pull requests לפני אישורם.",
+  "ספריית rebound של פייסבוק מספקת אנימציות קפיץ לאנדרואיד.",
+  "fpm עוזר לארוז תוכנה לחבילות התקנה."
+ ],
+ "technologies": [
+  "HTML5",
+  "Node.js",
+  "SVG",
+  "Siri"
+ ],
+ "companies": [
+  "GitHub",
+  "Google"
+ ],
+ "tools_repos": [
+  "fpm",
+  "grunt",
+  "gulp",
+  "phaser",
+  "rebound",
+  "snap.svg"
+ ],
+ "books": [],
+ "tags": [
+  "android",
+  "build-tools",
+  "github",
+  "html5",
+  "news",
+  "nodejs",
+  "open-source"
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "id": "2011-02-094-mysql-55",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "שלומי נוח, יועץ MySQL, מתארח שוב בפודקאסט ומסביר את העדכונים האחרונים של MySQL. הוא מדבר על גרסה 5.5 ועל ארכיטקטורת ה-storage engine, על HandlerSocket שמוסיף ממשק key-value מהיר, ועל Online Schema Change של Facebook. בסוף הפרק הם מדברים על InnoDB Plugin, על הדחיסה והשדרוג שלו, ועל מצב החברות אחרי הרכישה של Oracle.",
+ "key_points": [
+  {
+   "sec": 224,
+   "point": "שלומי מסביר ש-HandlerSocket הוא כלי צד שלישי שמוסיף ל-MySQL ממשק בסגנון NoSQL."
+  },
+  {
+   "sec": 273,
+   "point": "שלומי מסביר ש-MySQL מעביר את אחריות האחסון ל-storage engine, כמו InnoDB."
+  },
+  {
+   "sec": 632,
+   "point": "שלומי מספר שבעומס שבו כל הנתונים בזיכרון, כ-40% מזמן השאילתות הולך ל-parsing וה-optimization של MySQL."
+  },
+  {
+   "sec": 683,
+   "point": "שלומי מסביר שאפשר לפנות ל-HandlerSocket בפרוטוקול דומה ל-memcached, בלי לכתוב שאילתת SQL."
+  },
+  {
+   "sec": 787,
+   "point": "אורי ושלומי מסכמים ש-HandlerSocket תומך רק ב-select עם אינדקס, וב-insert, update ו-delete שמבוססים על אינדקס."
+  },
+  {
+   "sec": 1200,
+   "point": "שלומי מספר שהגרסה עם HandlerSocket הגיעה ל-750,000 שאילתות בשנייה על חומרה רגילה, פי שש מ-MySQL רגיל."
+  },
+  {
+   "sec": 1536,
+   "point": "שלומי מספר ש-Facebook פרסמו Online Schema Change, שמאפשר לשנות טבלה בלי לנעול אותה."
+  },
+  {
+   "sec": 1726,
+   "point": "שלומי מסביר שה-Online Schema Change הוא סקריפט patch שבונה טבלה חלופית, מסנכרן אותה ומחליף את השם בסוף."
+  },
+  {
+   "sec": 1978,
+   "point": "שלומי מזהיר שהרצה במקביל של שני שינויי סכימה עלולה להוביל לקטסטרופה, כי אין הגנה מובנית."
+  },
+  {
+   "sec": 2226,
+   "point": "אורי ושלומי מדברים על קובץ ה-shared tablespace של InnoDB, שאי אפשר לצמצם, וכל העברה לקובץ נפרד לא מקטינה אותו."
+  },
+  {
+   "sec": 2326,
+   "point": "שלומי מסביר ש-InnoDB Plugin הוא הדור הבא של InnoDB והוא ברירת המחדל ב-MySQL 5.5."
+  },
+  {
+   "sec": 2483,
+   "point": "שלומי מספר שדחיסת טבלאות ב-InnoDB Plugin חוסכת בדרך כלל בין 25% ל-50% מהנפח, ובמיוחד בנתונים טקסטואליים."
+  },
+  {
+   "sec": 2795,
+   "point": "שלומי מציין שב-InnoDB Plugin יש טבלאות information_schema חדשות שמציגות נעילות וטרנזקציות בצורה נוחה."
+  },
+  {
+   "sec": 2974,
+   "point": "שלומי מספר שאחרי רכישת Oracle עלו מחירי ה-enterprise, וקמו forks וחברות מתחרות כמו Percona ו-Monty Program."
+  }
+ ],
+ "takeaways": [
+  "HandlerSocket נותן גישה מהירה ל-InnoDB בלי parsing ובלי optimization של שאילתות.",
+  "Online Schema Change מאפשר ALTER TABLE בלי נעילה ארוכה, אבל אסור להריץ שני שינויים במקביל.",
+  "InnoDB Plugin מביא דחיסה, יצירת אינדקס מהירה, ושיפור בביצועים על מעבדים מרובי ליבות.",
+  "שדרוג MySQL אפשרי דרך שרת רפליקציה, וזה פחות מסוכן מעצירת השירות."
+ ],
+ "technologies": [
+  "Berkeley DB",
+  "Cassandra",
+  "InnoDB",
+  "MongoDB",
+  "MyISAM",
+  "MySQL",
+  "NoSQL",
+  "PHP",
+  "Perl",
+  "Python",
+  "Redis",
+  "SQL",
+  "memcached",
+  "zlib"
+ ],
+ "companies": [
+  "DeNA",
+  "Dell",
+  "Entrbee",
+  "Facebook",
+  "Innobase",
+  "Monty Program",
+  "Oracle",
+  "Outbrain",
+  "Percona",
+  "SkySQL"
+ ],
+ "tools_repos": [
+  "Aspersa",
+  "HandlerSocket",
+  "Online Schema Change",
+  "Percona Server",
+  "Tokyo Tyrant",
+  "maatkit",
+  "openark kit"
+ ],
+ "books": [
+  "High Performance MySQL"
+ ],
+ "tags": [
+  "compression",
+  "innodb",
+  "mysql",
+  "nosql",
+  "open-source",
+  "performance",
+  "replication",
+  "schema-change"
+ ]
+}

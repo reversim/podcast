@@ -1,0 +1,121 @@
+{
+ "id": "2011-02-091-datacenters-2",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "שני המנחים מדברים על scaling ועל data centers, בהמשך להרצאה של אחד מהם. הם בוחנים את הקשר בין scaling לקוד פתוח, ומי תומך בקוד פתוח כשהוא גדל. הם מדברים גם על מהירות אתרים עם CDN, על graceful degradation ועל מבנה ה-data centers של Outbrain. בסוף הם דנים ב-caching, ב-freshness ובשימוש במספר מסדי נתונים.",
+ "key_points": [
+  {
+   "sec": 66,
+   "point": "הפרק הוא שיחה בין שני המנחים בלי אורחים, על scaling ו-data centers."
+  },
+  {
+   "sec": 156,
+   "point": "חברות שעושות scaling גדול בונות על קוד פתוח, כי מוצרים סגורים לא תמיד מספקים את הפתרון."
+  },
+  {
+   "sec": 188,
+   "point": "חברות גדולות פותרות בעיות scaling בעצמן ותורמות את הפתרונות לקהילה, כי ספקים גדולים לא משקיעים בהן."
+  },
+  {
+   "sec": 284,
+   "point": "דוגמאות לפרויקטים שנולדו מבעיות scaling הן Hadoop, Cassandra, NGINX ו-Memcached."
+  },
+  {
+   "sec": 528,
+   "point": "בחירה בין פרויקטים קוד פתוח צריכה להתחשב בגודל הקהילה ובפעילות הפיתוח, לא רק בביצועים."
+  },
+  {
+   "sec": 620,
+   "point": "סביב פרויקטים מצליחים קמות חברות תמיכה, כמו Red Hat ו-Cloudera, וזה נותן ביטחון לחברה שמשתמשת בהם."
+  },
+  {
+   "sec": 673,
+   "point": "יש פרויקטים קוד פתוח שמוכרים את השירות שלהם בענן כ-SaaS, וזה מממן את הפיתוח."
+  },
+  {
+   "sec": 888,
+   "point": "Outbrain משתמשת במנגנון graceful degradation, כך שווידג'ט נעלם מהדף כשה-data center לא זמין."
+  },
+  {
+   "sec": 983,
+   "point": "תקלת DNS אחת שהורידה את YouTube בעולם מראה שתקלות כאלה יכולות לקרות לכל חברה."
+  },
+  {
+   "sec": 1335,
+   "point": "Outbrain רצה על כמה data centers קטנים, כדי להבטיח business continuity ו-disaster recovery."
+  },
+  {
+   "sec": 1442,
+   "point": "קרבה פיזית לנתונים ולמשתמשים מקצרת את זמני הרשת, ולעיתים נדרשת בגלל חוקים ומיסוי."
+  },
+  {
+   "sec": 1505,
+   "point": "ה-data center בשיקגו הוא dataless, והוא מגיש רק תוכן מ-cache, כמו CDN עם לוגיקה."
+  },
+  {
+   "sec": 1769,
+   "point": "ההמלצות מחושבות offline ונשמרות ב-Memcached, ובזמן אמת נבחרות מתוכן מספר קטן של אפשרויות."
+  },
+  {
+   "sec": 1860,
+   "point": "כדי לשמור על freshness, כתבות פופולריות מתעדכנות בתדירות גבוהה יותר, באמצעות הגרלה."
+  }
+ ],
+ "takeaways": [
+  "חברות שעושות scaling גדול נשענות לעיתים קרובות על קוד פתוח, ותורמות בחזרה לקהילה.",
+  "data centers מרובים נותנים גיבוי, ומאפשרים קרבה למשתמשים ולנתונים, אך דורשים תכנון עלויות.",
+  "caching ו-offline computation חוסכים משאבים, אבל דורשים איזון בין freshness לעלות."
+ ],
+ "technologies": [
+  "CDN",
+  "Cassandra",
+  "DNS",
+  "Elasticsearch",
+  "HBase",
+  "Hadoop",
+  "Hive",
+  "Memcached",
+  "MySQL",
+  "NGINX",
+  "PostgreSQL",
+  "Redis",
+  "SaaS"
+ ],
+ "companies": [
+  "Cloudera",
+  "Cotendo",
+  "Facebook",
+  "Google",
+  "Microsoft",
+  "Oracle",
+  "Outbrain",
+  "Red Hat",
+  "SAP",
+  "Twitter",
+  "Yahoo",
+  "YouTube"
+ ],
+ "tools_repos": [
+  "Cassandra",
+  "Elasticsearch",
+  "HBase",
+  "Hadoop",
+  "Hive",
+  "Membase",
+  "Memcached",
+  "MogileFS",
+  "NGINX",
+  "Redis"
+ ],
+ "books": [],
+ "tags": [
+  "availability",
+  "business",
+  "caching",
+  "cdn",
+  "data centers",
+  "databases",
+  "open source",
+  "scaling"
+ ]
+}

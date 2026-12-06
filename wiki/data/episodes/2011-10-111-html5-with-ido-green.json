@@ -1,0 +1,108 @@
+{
+ "id": "2011-10-111-html5-with-ido-green",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "בפרק 111 האורח עידו גרין, Developer Advocate בגוגל, מספר על דרכו המקצועית. הוא עבד על Yahoo Pipes ועל פלטפורמה לאתרי רכב משלו. בהמשך המנחים שואלים על HTML5, על Chrome OS ועל המעבר מאתרים לאפליקציות web. השיחה עוסקת גם באחסון מידע בדפדפן, כמו Local Storage ו-IndexedDB.",
+ "key_points": [
+  {
+   "sec": 201,
+   "point": "האורח סיפר שפיתח את צד השרת של Yahoo Pipes, כלי ליצירת mashups בין RSS ומידע מובנה אחר."
+  },
+  {
+   "sec": 420,
+   "point": "הפרויקט ROME בג'אווה קדם ל-Pipes, אבל מפתחים לא אימצו אותו בגלל ה-API וה-UI."
+  },
+  {
+   "sec": 600,
+   "point": "האורח הצטרף לגוגל כ-Developer Advocate, ותפקידו משלב בין קשר עם מפתחים לבין עבודת BizDev עם שותפים."
+  },
+  {
+   "sec": 715,
+   "point": "האורח סיפר שהוא ה-Developer Advocate היחיד ל-Chrome OS, והתמחותו כוללת גם Chrome ו-HTML5."
+  },
+  {
+   "sec": 820,
+   "point": "האורח השווה בין תפקיד מפתח עמוק בתוך פרויקט לבין תפקיד Developer Advocate, שדורש אופי וסבלנות לעבודה עם שותפים."
+  },
+  {
+   "sec": 1114,
+   "point": "HTML5 הוא סטנדרט שעדיין לא נסגר, ומביא יכולות כמו אחסון מקומי, וידאו, אודיו ו-geolocation לתוך הדפדפן."
+  },
+  {
+   "sec": 1268,
+   "point": "ה-Chromebook מתעדכן אוטומטית, וגוגל מחליפה את החומרה כל שלוש שנים בתוכנית השכרה לארגונים."
+  },
+  {
+   "sec": 1474,
+   "point": "אפליקציות ב-Chrome OS בנויות על HTML5, ויכולות לעבוד גם ללא חיבור לאינטרנט."
+  },
+  {
+   "sec": 1754,
+   "point": "Chrome מבוסס על WebKit, ו-caniuse.com מראה אילו יכולות HTML5 נתמכות בכל דפדפן."
+  },
+  {
+   "sec": 1827,
+   "point": "Modernizr מאפשר feature detection, ו-polyfills מדמים יכולות שחסרות בדפדפן."
+  },
+  {
+   "sec": 1944,
+   "point": "האורח הציג דרכים לפשט את ה-markup ב-HTML5, כמו doctype פשוט ו-data attributes."
+  },
+  {
+   "sec": 2345,
+   "point": "Facebook ו-Netflix בונים אפליקציות על בסיס HTML5, ורק עוטפים אותן במעטפת native כשצריך."
+  },
+  {
+   "sec": 2675,
+   "point": "האורח עובד בהתנדבות עם צוות MDN על תקינה של IndexedDB."
+  },
+  {
+   "sec": 2798,
+   "point": "כלל אצבע: Local Storage מתאים למפתח-ערך פשוט, ו-IndexedDB מתאים לנתונים גדולים ושאילתות עם אינדקסים."
+  }
+ ],
+ "takeaways": [
+  "HTML5 מטשטש את ההבדל בין אפליקציות desktop לאפליקציות web.",
+  "אפליקציית web יכולה לעבוד offline ולשמור נתונים בדפדפן.",
+  "לבחירה בין Local Storage ל-IndexedDB יש כלל פשוט לפי גודל הנתונים והשאילתות.",
+  "לפני שימוש ב-feature כדאי לבדוק תמיכה ב-caniuse.com או עם Modernizr."
+ ],
+ "technologies": [
+  "HTML5",
+  "IndexedDB",
+  "JSON",
+  "Java",
+  "JavaScript",
+  "Local Storage",
+  "RSS",
+  "SQLite",
+  "Web SQL",
+  "WebKit"
+ ],
+ "companies": [
+  "Chrome OS",
+  "Chromebook",
+  "Facebook",
+  "Google",
+  "High Gear Media",
+  "Mozilla",
+  "Netflix",
+  "Yahoo"
+ ],
+ "tools_repos": [
+  "Chrome",
+  "Modernizr",
+  "ROME",
+  "Yahoo Pipes",
+  "caniuse.com"
+ ],
+ "books": [],
+ "tags": [
+  "chrome-os",
+  "developer-advocacy",
+  "html5",
+  "indexeddb",
+  "mashups",
+  "web-apps"
+ ]
+}

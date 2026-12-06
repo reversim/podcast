@@ -1,0 +1,39 @@
+{
+ "id": "2021-06-412-serverless-at-via",
+ "model": "claude-haiku-5-5",
+ "has_transcript": false,
+ "summary": "פרק 412 מתאר את הדרך שבה חברת Via בנתה את מערך השירותים שלה, שרובו רץ על Serverless. הסיפור מתחיל ב-Monolith שרץ על שרתי EC2, ומסביר למה Scale-up ו-Scale-down ידניים היו יקרים, איטיים ומסובכים. האורח מסביר את המעבר לחלקים מסוימים של המערכת על Lambda, ואת הקשר בין המוקד, הנהגים ומערכת המיפוי. הפרק מבוסס על תקציר הפרק בלבד, ללא תמלול.",
+ "key_points": [],
+ "takeaways": [
+  "עומסים שמשתנים לפי מזג אוויר ושעות קשים לחיזוי, ולכן Scale ידני עלול להיכשל.",
+  "Serverless מפחית את עבודת ה-DevOps, אבל העבודה לא נעלמת והיא משתנה לקונפיגורציה אחרת.",
+  "אפשר לשלב Monolith, Containers ו-Lambda באותה מערכת, לפי צורך כל רכיב."
+ ],
+ "technologies": [
+  "Docker",
+  "Java",
+  "Kubernetes",
+  "Microservices",
+  "Python",
+  "Serverless"
+ ],
+ "companies": [
+  "AWS",
+  "Outbrain",
+  "Ravello",
+  "Via"
+ ],
+ "tools_repos": [
+  "Terraform"
+ ],
+ "books": [],
+ "tags": [
+  "architecture",
+  "aws",
+  "devops",
+  "lambda",
+  "scaling",
+  "serverless",
+  "transportation"
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "id": "2016-01-288-carburetor-21-predictions-for-2016",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "זהו פרק Carburetor מספר 21, מסדרת הענן של הפודקאסט, שמוקלט בסוף 2015 עם האורח. המנחים והאורח מסכמים את מגמות השנה ומציגים תחזיות ל-2016. הם דנים באופן שבו מפתחים בוחרים טכנולוגיות, במעבר לענן הציבורי גם בתעשיות מוסדרות, ובעלייתם של Docker ו-containers. בסוף הם מדברים על OpenStack ועל Kubernetes כעתיד של תשתיות הענן.",
+ "key_points": [
+  {
+   "sec": 160,
+   "point": "האורח טוען שבחירת טכנולוגיה דומה לבחירת מותג באופנה, ולא לפי יכולות בלבד."
+  },
+  {
+   "sec": 249,
+   "point": "כיום יש עשרות ומאות מסדי נתונים, ולכן הבחירה כבר לא מתבססת על השוואה בין שניים שלושה מוצרים."
+  },
+  {
+   "sec": 533,
+   "point": "Cassandra נבנתה לסקיילביליות מהיום הראשון אך עם API מסורבל, ו-MongoDB נבחר בזכות ה-API הנוח."
+  },
+  {
+   "sec": 1404,
+   "point": "מפתחים מקבלים כיום את רוב ההחלטות הטכנולוגיות, כי מהירות הפיתוח היא השיקול המרכזי."
+  },
+  {
+   "sec": 1504,
+   "point": "המיזוג של EMC ו-Dell הוא סימן לשינוי טקטוני בעולם ה-IT הקלאסי, שנגרם בעיקר בגלל ענני ציבור."
+  },
+  {
+   "sec": 1984,
+   "point": "חברות תקשורת יהיו מהאחרונות לעבור לענן ציבורי, כי התשתית היא הליבה של העסק שלהן."
+  },
+  {
+   "sec": 2045,
+   "point": "השוק עובר קומודיטיזציה, והמחירים בענן ימשיכו לרדת, מה שמפחית את הערך של תשתית פרטית."
+  },
+  {
+   "sec": 2118,
+   "point": "גם בנקים שינו את דרישות הרגולציה כדי לעבור לענן ציבורי, והתהליך מתרחש מהר מהצפוי."
+  },
+  {
+   "sec": 2299,
+   "point": "Docker מביא תשתית ענן שלמה חדשה, עם רשת, אחסון וניטור משלה, והיא פחות כבדה מ-hypervisor."
+  },
+  {
+   "sec": 2702,
+   "point": "Kubernetes נחשב כוכב עולה בעולם הענן המבוסס על Docker."
+  },
+  {
+   "sec": 2764,
+   "point": "המטרה המקורית של OpenStack להיות Amazon פתוח כבר אינה רלוונטית, אך היא יכולה לשמש כ-API אחיד למספר ענני ציבור."
+  },
+  {
+   "sec": 2855,
+   "point": "Docker פתח את הטכנולוגיה כדי למנוע קואליציה נגדית, לאחר שגוגל התחברה ל-CoreOS."
+  },
+  {
+   "sec": 3078,
+   "point": "השוק בענן מתרכז בשלושה שחקנים גדולים: Google, Amazon ו-Azure."
+  },
+  {
+   "sec": 3168,
+   "point": "המנחים ממליצים להתעמק ב-containers, Docker ו-Kubernetes בשנת 2016."
+  }
+ ],
+ "takeaways": [
+  "בחירת טכנולוגיה מושפעת מהמותג, מהאקוסיסטם ומחוויית הפיתוח, לא רק מיכולות.",
+  "המעבר לענן ציבורי מתרחש מהר, גם בתעשיות מוסדרות כמו בנקים.",
+  "Docker ו-containers מתפתחים לתשתית ענן חדשה, קלה יותר מ-hypervisor.",
+  "החלפת מסד נתונים נחשבת פחות מכבידה כאשר עלות המעבר נמוכה."
+ ],
+ "technologies": [
+  ".NET",
+  "Android",
+  "Cassandra",
+  "Containers",
+  "Docker",
+  "Elasticsearch",
+  "Hypervisor",
+  "Kubernetes",
+  "Linux",
+  "Mesos",
+  "MongoDB",
+  "OpenStack",
+  "Oracle",
+  "SQL Server",
+  "Solaris",
+  "VMware",
+  "Windows"
+ ],
+ "companies": [
+  "Amazon",
+  "Cisco",
+  "CoreOS",
+  "Dell",
+  "DigitalOcean",
+  "EMC",
+  "GigaSpaces",
+  "Google",
+  "Heroku",
+  "IBM",
+  "Microsoft",
+  "New Relic",
+  "Outbrain",
+  "Platform9",
+  "SAP",
+  "TD Bank",
+  "VMware"
+ ],
+ "tools_repos": [
+  "Amazon ECS",
+  "Docker",
+  "Docker Swarm",
+  "Elasticsearch",
+  "Jepsen",
+  "Kubernetes",
+  "Mesos",
+  "OpenStack",
+  "Platform9",
+  "Visual Studio"
+ ],
+ "books": [
+  "התמוטטות (Collapse)"
+ ],
+ "tags": [
+  "cloud",
+  "containers",
+  "databases",
+  "devops",
+  "docker",
+  "openstack",
+  "predictions",
+  "technology-trends"
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "id": "2012-08-147-bi-with-haggai-and-erez",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "הפרק עוסק בבינה עסקית (BI) וב-Big Data, בעקבות שאלה של מאזין. האורחים ארז מ-Outbrain וחגי מ-LivePerson מסבירים את ההבדל בין OLAP ל-OLTP, את הקוביות ואת מגבלות ה-sharding. הם מתארים את המעבר לאחסון מבוסס עמודות ב-Vertica, ואת ה-stack של Outbrain עם Hadoop, Hive, MySQL, Storm ו-Kafka. בסוף הם ממליצים לבדוק קודם את כמות המידע ואת הבעיות הקיימות לפני בחירת פתרון.",
+ "key_points": [
+  {
+   "sec": 29,
+   "point": "המנחה רן תבורי פותח את הפרק בשאלה של מאזין על כלים מודרניים ל-BI וכמויות מידע גדולות."
+  },
+  {
+   "sec": 169,
+   "point": "האורח חגי מסביר ש-LivePerson נותנת שירותי engagement בזמן אמת, וששם עומדים אנשי מכירות אמיתיים מול הלקוח."
+  },
+  {
+   "sec": 253,
+   "point": "האורח חגי מסביר ש-OLAP הוא עיבוד אנליטי שמסכם כמויות גדולות של מידע, ו-OLTP הוא ניהול טרנזקציות ברמת הרשומה."
+  },
+  {
+   "sec": 384,
+   "point": "השיחה מסבירה שב-OLAP קוראים כמויות גדולות של מידע, ובאחרים כותבים ושולפים שורה אחרי שורה."
+  },
+  {
+   "sec": 431,
+   "point": "האורח חגי מסביר שקוביות הן אגרגציות שמחושבות מראש כדי לתחקר מידע מהר יותר."
+  },
+  {
+   "sec": 653,
+   "point": "האורח ארז מציין שמושג ה-Web-scale מתייחס לטיפול בג'יגות עד טרות של מידע מדי יום."
+  },
+  {
+   "sec": 812,
+   "point": "אורי להב מסביר את vertical sharding שבו eBay חילקה מידע לפי קטגוריות, והבעיות שנוצרו מכך."
+  },
+  {
+   "sec": 888,
+   "point": "האורח חגי מסביר שחלוקה אנכית יוצרת עומס לא מאוזן בין מכונות ומקשה על איזון ועל תחקור."
+  },
+  {
+   "sec": 1106,
+   "point": "האורח חגי מסביר שאחסון לפי עמודות במקום לפי שורות משפר ביצועים ודחיסה, וש-Vertica משתמשת בזה."
+  },
+  {
+   "sec": 1334,
+   "point": "האורח חגי מתאר את התהליך ב-LivePerson: נתונים גולמיים נכנסים ל-Hadoop ומשם מועברים בזהירות ל-Vertica."
+  },
+  {
+   "sec": 1638,
+   "point": "האורח חגי מסביר את שלוש שכבות המידע של LivePerson: real-time, עיבוד ב-Hadoop ו-BI לאנליסטים."
+  },
+  {
+   "sec": 1877,
+   "point": "האורח ארז מתאר את שכבת ה-real-time של Outbrain עם Storm ו-Kafka, שמעבדת את הנתונים בזיכרון."
+  },
+  {
+   "sec": 2280,
+   "point": "האורח חגי מציע מבחן פשוט: האם הארכיטקטורה תעמוד בעומס גדול פי עשרה בלי לשבור את המערכת."
+  },
+  {
+   "sec": 2340,
+   "point": "האורח ארז ממליץ להכיר את BigQuery של Google ואת הפתרונות בתשלום ובקוד פתוח לפני בחירה."
+  }
+ ],
+ "takeaways": [
+  "לפני בחירת כלי Big Data כדאי לבדוק את כמות המידע, קצב השאילתות והבעיות הקיימות.",
+  "OLAP ו-OLTP הם צורכי גישה שונים לנתונים, ולכן הם מצריכים כלים שונים.",
+  "חלוקה אנכית של מידע (vertical partitioning) קשה לאיזון ולתחזוקה, וכדאי להימנע ממנה.",
+  "אחסון לפי עמודות ודחיסה מאפשרים שאילתות מהירות על כמויות גדולות של מידע.",
+  "ארכיטקטורה טובה מפרידה בין שכבת real-time לבין שכבת batch."
+ ],
+ "technologies": [
+  "BigQuery",
+  "Cassandra",
+  "Complex Event Processing",
+  "Hadoop",
+  "Hive",
+  "Kafka",
+  "MapReduce",
+  "MySQL",
+  "NoSQL",
+  "OLAP",
+  "OLTP",
+  "Postgres",
+  "SQL",
+  "Storm",
+  "Vertica",
+  "column-oriented databases",
+  "sharding"
+ ],
+ "companies": [
+  "Amazon",
+  "Cognos",
+  "Exadata",
+  "Facebook",
+  "FriendFeed",
+  "Google",
+  "Greenplum",
+  "IBM",
+  "InfiniDB",
+  "Infobright",
+  "Informatica",
+  "LinkedIn",
+  "LivePerson",
+  "MicroStrategy",
+  "Microsoft",
+  "MonetDB",
+  "Oracle",
+  "Outbrain",
+  "Pentaho",
+  "Sybase",
+  "Twitter",
+  "eBay"
+ ],
+ "tools_repos": [
+  "BigQuery",
+  "Cassandra",
+  "Excel",
+  "Hadoop",
+  "Hive",
+  "Kafka",
+  "MySQL",
+  "Pentaho",
+  "Storm",
+  "Vertica"
+ ],
+ "books": [],
+ "tags": [
+  "big-data",
+  "business-intelligence",
+  "databases",
+  "hadoop",
+  "olap",
+  "real-time-analytics",
+  "sharding"
+ ]
+}

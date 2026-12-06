@@ -1,0 +1,106 @@
+{
+ "id": "2014-11-239-carburetor-18-docker-vs-paas-how",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "הפרק עוסק במגמת ה-PaaS מול Containers, על רקע ההכרזה של Google על מתן Kubernetes כשירות. המנחים מתארים את הפער בין PaaS פשוט לבין בניית תשתית מאפס, ומסבירים שה-Docker ושכבות האורקסטרציה יצאו מתוך הקופסה השחורה של ה-PaaS. הם דנים בגמישות לעומת מהירות פיתוח, בשאלה אילו עומסים אפשר להריץ על פלטפורמות כאלה, ובתפקיד של Heroku לעומת Kubernetes. בסוף הם מסכמים שהמגמה היא למלא את הפער באמצע בין שני הקצוות.",
+ "key_points": [
+  {
+   "sec": 10,
+   "point": "ההכרזה של Google על מתן Kubernetes כשירות היא נקודת הפתיחה של הדיון."
+  },
+  {
+   "sec": 53,
+   "point": "נתי מסביר את מצב ה-PaaS כיום, עם Heroku, Elastic Beanstalk, App Engine, OpenShift ו-Cloud Foundry."
+  },
+  {
+   "sec": 270,
+   "point": "יש פער גדול בין PaaS פשוט לבין בניית תשתית בעצמכם, והפער הזה מתחיל להתמלא."
+  },
+  {
+   "sec": 443,
+   "point": "אורי מתאר את המעבר החד מ-App Engine לתשתית עם VMs, ומציין ש-Docker מרכך את המעבר."
+  },
+  {
+   "sec": 720,
+   "point": "נתי מציע מדד מעשי: איזה אחוז מעומס העבודה של שירות אפשר להריץ בפלטפורמה."
+  },
+  {
+   "sec": 859,
+   "point": "Google Container Engine מאפשר להעלות image של Docker ישירות, בלי לעבור דרך web container."
+  },
+  {
+   "sec": 961,
+   "point": "רן מסביר שהעלאת Docker לענן דומה להעלאת image, והתיאור שלו קומפקטי וסטנדרטי."
+  },
+  {
+   "sec": 1200,
+   "point": "אורי טוען שרוב ה-PaaS לא נבנו לשירותים בקנה מידה גדול, ולכן חברות SaaS רציניות לא רצות עליהם."
+  },
+  {
+   "sec": 1250,
+   "point": "נתי מסביר שהשליטה חשובה גם בגלל עלות בקנה מידה גדול וגם בגלל הצורך לצבור ידע פנימי."
+  },
+  {
+   "sec": 1410,
+   "point": "אורי מציין שיש trade-off בין פשטות לבין חופש פעולה, וששליטה נשמרת רק חלקית ברמות הפשטות."
+  },
+  {
+   "sec": 1614,
+   "point": "נתי רוצה לבחור את המכונות והרשת שעליהן השירותים רצים, כדי להשיג יעילות וגמישות."
+  },
+  {
+   "sec": 1885,
+   "point": "רן סבור ש-Heroku עדיין טוב לדברים פשוטים, בזכות שכבת הניהול שלו."
+  },
+  {
+   "sec": 1982,
+   "point": "נתי רואה ביכולת להריץ את אותם containers גם בסביבה בשליטתכם את הבשורה המרכזית, כ-escape plan."
+  }
+ ],
+ "takeaways": [
+  "PaaS נוח לאפליקציות פשוטות, אבל מגביל כשצריך שליטה.",
+  "Docker וה-orchestration יוצאים מה-PaaS ונעשים שירותים עצמאיים.",
+  "Containers מאפשרים לעבור בין ספקי ענן ולהריץ גם בסביבה פנימית.",
+  "הבחירה בין שליטה למהירות פיתוח תלויה בחברה ובעומסים שלה."
+ ],
+ "technologies": [
+  "Docker",
+  "Hadoop",
+  "Kubernetes",
+  "LXC",
+  "Node.js",
+  "Ruby on Rails",
+  "Tomcat"
+ ],
+ "companies": [
+  "Amazon Web Services",
+  "Google",
+  "Heroku",
+  "Microsoft",
+  "Netflix",
+  "Outbrain",
+  "Pivotal",
+  "Red Hat",
+  "VMware"
+ ],
+ "tools_repos": [
+  "Chef",
+  "Cloud Foundry",
+  "Docker",
+  "Google App Engine",
+  "Google Container Engine",
+  "Heroku",
+  "Kubernetes",
+  "Mesos",
+  "OpenShift"
+ ],
+ "books": [],
+ "tags": [
+  "cloud",
+  "containers",
+  "devops",
+  "docker",
+  "kubernetes",
+  "paas"
+ ]
+}

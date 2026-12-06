@@ -1,0 +1,127 @@
+{
+ "id": "2019-04-364-bumpers-57",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "זהו פרק Bumpers מספר 57, שהוקלט ב-1 באפריל 2019. המנחים דותן, אלון ורן מציגים קצרים על חדשות טכנולוגיה, ובהם CAP Theorem, Kubernetes, Go ו-Rust, AWS, Netflix ו-MongoDB. בסוף הפרק המנחים מודיעים שכל מה שנאמר הוא המצאה של יום אפריל. לכן יש לקרוא את כל הסיפורים כבדיחות ולא כעובדות.",
+ "key_points": [
+  {
+   "sec": 89,
+   "point": "הפרק פותח בטענה, שהמנחים מציגים כניסוי מחשבתי, שניתן לשמור על Consistency, Availability ו-Partition Tolerance יחד אם עוברים את מהירות האור."
+  },
+  {
+   "sec": 176,
+   "point": "המנחים מציגים חלקיקים בשם CAPP, שנצפו בניסוי קוונטי, ומציעים שהמאיץ ב-CERN יתכייל לחפש אותם. זו בדיחה של יום אפריל."
+  },
+  {
+   "sec": 250,
+   "point": "לפי הפרק, Facebook הכריזה על HipContain, מנוע קונטיינרים שנכתב ב-PHP ומשתמש ב-HipHop Compiler."
+  },
+  {
+   "sec": 326,
+   "point": "לפי הפרק, בזק הכריזה על שירות ענן בשם B4 שמכוון לשוק הבינלאומי, והפרק מציג שאלות על מיקום השרתים."
+  },
+  {
+   "sec": 455,
+   "point": "לפי הפרק, AWS הרחיבה את האפשרות להשהות EC2, ולקוח כמו B&H משתמש בה כדי לעצור את הענן בכניסת השבת ולהמשיך ביציאתה."
+  },
+  {
+   "sec": 613,
+   "point": "המנחים מציעים כלי Bash שמממש מנוע חיפוש, כפרויקט צד שנכתב על ידי מהנדסים לשעבר של Google. הם מדגישים שזה לא שימושי."
+  },
+  {
+   "sec": 699,
+   "point": "לפי הפרק, שם Kubernetes מתבטא לעתים כ-Kubernetix, ולכן הפרויקט מתפצל בין מי שמשנה את הקוד לבין מי שלא."
+  },
+  {
+   "sec": 887,
+   "point": "המנחים מציגים transpilers בין Go ל-Rust, ומספרים שכל המרה כזו מקטינה את קובץ ה-binary עד שהוא מגיע לאפס בתים."
+  },
+  {
+   "sec": 1023,
+   "point": "הפרק מציג כלי AutoCode של Google, שמשפר קוד בסיסי שמועלה ל-Google Functions. המנחים מציינים שהכלי עדיין בשלב Alpha."
+  },
+  {
+   "sec": 1200,
+   "point": "לפי הפרק, Angular 9 ייכתב כולו ב-Dart, וזה יחזיר את Dart לדפדפן לאחר שהוחזר ל-Flutter."
+  },
+  {
+   "sec": 1487,
+   "point": "לפי הפרק, חיל האוויר הישראלי מעביר את החישוב של מטוס F-35 לענן, והמנחים מציינים שזה אולי כדי לגייס אנשי דאטה."
+  },
+  {
+   "sec": 1858,
+   "point": "הפרק מציג את WhatsApp כמי שמתרגמת את האנגלית לנבאחו לפני ההצפנה, בתגובה לתחרות מ-Telegram. זו המצאה של יום אפריל."
+  },
+  {
+   "sec": 2161,
+   "point": "לפי הפרק, Netflix מפרסמת סרטים באתרי טורנטים עם המילה Certified בשם הקובץ, ועוברת למודל של תשלום מרצון."
+  },
+  {
+   "sec": 2448,
+   "point": "הפרק מציג את MongoDB כמי שמאבד מידע, ושכלי AI מחזיר אותו. המנחים מציינים שזו המצאה."
+  }
+ ],
+ "takeaways": [
+  "הפרק הוא פרק יום אפריל. כל הסיפורים בו הם בדיחות או המצאות של המנחים.",
+  "הפרק מציג מושגים אמיתיים, כמו CAP Theorem, Kubernetes, Go, Rust, Dart ו-Flutter, אבל לא את העובדות על כל אחד מהם.",
+  "לפני שמשתמשים במידע מפרק כזה, יש לבדוק את המקור האמיתי של כל טענה."
+ ],
+ "technologies": [
+  "Angular",
+  "Bash",
+  "Dart",
+  "EC2",
+  "Flutter",
+  "Go",
+  "JavaScript",
+  "Kubernetes",
+  "Linux",
+  "MongoDB",
+  "PHP",
+  "Python",
+  "RSA",
+  "React Native",
+  "Ruby",
+  "Rust",
+  "Spanner",
+  "UTF-8",
+  "Windows 10"
+ ],
+ "companies": [
+  "AWS",
+  "Amazon",
+  "B&H",
+  "Bezeq",
+  "CERN",
+  "Facebook",
+  "GitHub",
+  "Google",
+  "MIT",
+  "Microsoft",
+  "MongoDB",
+  "Netflix",
+  "Salesforce",
+  "Telegram",
+  "WhatsApp"
+ ],
+ "tools_repos": [
+  "Atom",
+  "AutoCode",
+  "Firecracker",
+  "Flutter",
+  "Getafix",
+  "HipContain",
+  "HipHop Compiler",
+  "VS Code"
+ ],
+ "books": [],
+ "tags": [
+  "april-fools",
+  "bumpers",
+  "cloud",
+  "kubernetes",
+  "netflix",
+  "news",
+  "programming-languages"
+ ]
+}

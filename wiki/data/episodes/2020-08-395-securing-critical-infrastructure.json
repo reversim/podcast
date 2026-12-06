@@ -1,0 +1,38 @@
+{
+ "id": "2020-08-395-securing-critical-infrastructure",
+ "model": "claude-haiku-5-5",
+ "has_transcript": false,
+ "summary": "הפרק מבוסס על תקציר התוכנית בלבד, כי אין לו תמלול. אורי ורן מארחים את עידן בן ארי, חוקר וארכיטקט אבטחת מידע ב-General Electric. האורח מסביר מהן תשתיות קריטיות, כמו מים, חשמל ותעבורה, ומדוע הן פגיעות יותר כשהן מחוברות לרשת. הוא מתאר את ארכיטקטורת SCADA בחמש שכבות, מהבקרים ועד מערכות ה-IT. הפרק עוסק גם בתקיפה ההיסטורית Stuxnet ובהתקפה על מתקני מים בישראל.",
+ "key_points": [],
+ "takeaways": [
+  "תשתיות קריטיות כמו מים וחשמל יכולות להיפגע מהתקפות סייבר.",
+  "חיבור מערכות בקרה לאינטרנט מגדיל את הסיכון לחדירה.",
+  "ארכיטקטורת SCADA מורכבת משכבות, מהבקר הפיזי ועד מערכות ה-IT.",
+  "בקרים מתוכנתים בדרך כלל בשפת Ladder Logic."
+ ],
+ "technologies": [
+  "Active Directory",
+  "FTP",
+  "Ladder Logic",
+  "PLC",
+  "SCADA",
+  "Stuxnet",
+  "Windows"
+ ],
+ "companies": [
+  "General Electric"
+ ],
+ "tools_repos": [
+  "Arduino",
+  "Raspberry Pi"
+ ],
+ "books": [],
+ "tags": [
+  "critical-infrastructure",
+  "cyber-security",
+  "ics",
+  "industrial-control",
+  "scada",
+  "security"
+ ]
+}

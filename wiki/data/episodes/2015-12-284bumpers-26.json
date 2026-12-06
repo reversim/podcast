@@ -1,0 +1,156 @@
+{
+ "id": "2015-12-284bumpers-26",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "זהו פרק Bumpers מספר 26, שמרכז נושאים קצרים שנאספו במשך החודש. המנחים דנים בשינוי של Google בנוגע ל-crawling של אתרי JavaScript, ובכלים חדשים כמו fish shell ו-Flutter. הם מדברים גם על עתיד Rails ו-Ruby, על Let's Encrypt, על Graphite ועל כלים חדשים ל-front end ול-testing. בסוף הפרק יש קישורים קלילים וקטעי הומור.",
+ "key_points": [
+  {
+   "sec": 162,
+   "point": "Google הודיעה שהיא מבטלת את תקן ה-AJAX Crawling. אפשר לבנות אתרי JavaScript בלי ליצור עמודי shadow לשרת."
+  },
+  {
+   "sec": 224,
+   "point": "גם לאתרים אחרים, כמו Facebook ו-Twitter, יש צורך במטא-דאטה של הדף. לכן עדיין צריך לחשוב על server-side rendering במקרים מסוימים."
+  },
+  {
+   "sec": 374,
+   "point": "Let's Encrypt הוא גוף אישורים חינמי ואוטומטי, שמוכר כעת על ידי הדפדפנים המרכזיים. הוא מאפשר להנפיק תעודות לכל שרת בלי תהליך ידני."
+  },
+  {
+   "sec": 484,
+   "point": "fish shell הוא shell מודרני עם שפת סקריפט, השלמה אוטומטית מההיסטוריה ואינטגרציה עם man."
+  },
+  {
+   "sec": 655,
+   "point": "מאמר מסביר למה לא כדאי לבחור ב-Rails לחברה חדשה, כי השיפורים בו איטיים וההתקדמות מוגבלת."
+  },
+  {
+   "sec": 779,
+   "point": "הדיון מציג שני קשיים של Rails: הוא מונוליט, ולא נותן פתרון מלא לאפליקציות client-side. מצד שני, אפשר לשלב אותו עם React ו-API."
+  },
+  {
+   "sec": 952,
+   "point": "Ruby אינו איטי כמו שנטען. לפי ה-benchmarks שנדונו, הוא מהיר מ-Python 3 ומעט מ-PHP."
+  },
+  {
+   "sec": 1344,
+   "point": "מאמר מציין את החסרונות של Graphite. במקביל מופיעים רעיונות להשתמש ב-Elasticsearch כ-time series, אבל המפתחים מסתייגים מכך."
+  },
+  {
+   "sec": 1577,
+   "point": "תחרות שחמט בין asm.js לבין JavaScript רגיל מדגימה את ההבדל בביצועים. asm.js מקמפל JavaScript לקוד עם אופטימיזציה נמוכה."
+  },
+  {
+   "sec": 1670,
+   "point": "Bower נחשב כיום לפרויקט שלא מתוחזק. הוא היה חלק מהמעבר לניהול חבילות ב-npm."
+  },
+  {
+   "sec": 1800,
+   "point": "פודקאסט Software Engineering Radio מארח מהנדסים לשיחה מעמיקה על נושא מסוים. הפרק המוזכר עוסק ב-consensus במערכות מבוזרות ובבדיקת databases."
+  },
+  {
+   "sec": 2000,
+   "point": "Nightwatch.js מאפשר בדיקות אוטומטיות בדפדפן עם Node.js מול Selenium, ומתאים במיוחד לאנשים שמתחילים בתחום."
+  },
+  {
+   "sec": 2179,
+   "point": "Java 8 הביא שיפורים רבים, כמו collections ו-date/time חדשים. Kotlin מוזכרת כשפה מודרנית ל-JVM, שמשלימה את Java."
+  },
+  {
+   "sec": 3719,
+   "point": "ThoughtWorks Radar הוא דוח מסודר של חברת ייעוץ על טכנולוגיות, שיטות עבודה ושפות, שמסמן מה חם ומה קר בתעשייה."
+  }
+ ],
+ "takeaways": [
+  "Google הודיעה שאין עוד צורך בתקן AJAX Crawling, ולכן קל יותר לבנות אתרי JavaScript.",
+  "Let's Encrypt מספק תעודות SSL חינמיות ואוטומטיות, וזה מפשט את ניהול ה-HTTPS.",
+  "דיון על Rails מראה שהוא מונוליט, וחלק מהמפתחים עוברים לפתרונות אחרים.",
+  "ל-Graphite יש חסרונות, אבל לא קיים עדיין תחליף ברור שמתאים לכל מקרה."
+ ],
+ "technologies": [
+  "AJAX",
+  "Angular",
+  "Cassandra",
+  "Dart",
+  "Elasticsearch",
+  "Flux",
+  "Go",
+  "Graphite",
+  "Grunt",
+  "HTTP/2",
+  "InfluxDB",
+  "Java",
+  "JavaScript",
+  "Kotlin",
+  "Meteor",
+  "Node.js",
+  "OpenTSDB",
+  "PHP",
+  "Python",
+  "Rails",
+  "React",
+  "Ruby",
+  "SQL",
+  "SSL",
+  "Scheme",
+  "Selenium",
+  "StatsD",
+  "Swift",
+  "Webpack",
+  "asm.js"
+ ],
+ "companies": [
+  "Basecamp",
+  "BrowserStack",
+  "Cloudflare",
+  "Elasticsearch",
+  "Etsy",
+  "Facebook",
+  "GitHub",
+  "Google",
+  "Linux Magazine",
+  "Microsoft",
+  "Sauce Labs",
+  "ThoughtWorks",
+  "Twitter",
+  "Verisign"
+ ],
+ "tools_repos": [
+  "Arguman",
+  "Artanis",
+  "Awesome OS X Command Line",
+  "Bower",
+  "Capybara",
+  "D3",
+  "Flutter",
+  "Foundation",
+  "Graphene",
+  "IntelliJ",
+  "Let's Encrypt",
+  "Nightwatch.js",
+  "RailsAdmin",
+  "Sails",
+  "Seeing is Believing",
+  "Sinatra",
+  "Symfony",
+  "Teaspoon",
+  "Vim",
+  "fish shell",
+  "react-on-rails",
+  "statsgod",
+  "xmpfilter"
+ ],
+ "books": [
+  "The Birth and Death of JavaScript",
+  "Why I Wouldn't Use Rails for a New Company"
+ ],
+ "tags": [
+  "community",
+  "devops",
+  "javascript",
+  "monitoring",
+  "rails",
+  "testing",
+  "tools"
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "2021-09-420-bumpers-76",
+ "model": "claude-haiku-5-5",
+ "has_transcript": false,
+ "summary": "הפרק מבוסס על תקציר התוכנית בלבד, כי אין לו תמלול. זה פרק באמפרס, סדרת קצרצרים על דברים מעניינים מהאינטרנט. המנחים מדברים על חברת Gumroad, שעובדת בלי פגישות ובלי דדליינים, ושכירה את עובדיה כפרילנסרים. הם מציגים סקר של Stack Overflow על מפתחים צעירים ועל הפריימוורק Svelte. הם מדברים גם על VS Code בדפדפן, על GitHub Codespaces, ועל React שעקף את jQuery.",
+ "key_points": [],
+ "takeaways": [
+  "חברה יכולה לעבוד בתקשורת א-סינכרונית בלבד ולהצליח.",
+  "מפתחים צעירים לומדים בעיקר מסרטונים ומדריכים קצרים.",
+  "React עקף את jQuery בפופולריות לפי הסקר.",
+  "אפשר לפתוח VS Code ישירות מכל Repo ב-GitHub על ידי הוספת נקודה לכתובת."
+ ],
+ "technologies": [
+  "Preact",
+  "Prototype.js",
+  "React",
+  "Svelte",
+  "jQuery"
+ ],
+ "companies": [
+  "AWS",
+  "Adobe",
+  "Buffer",
+  "GitHub",
+  "Gumroad",
+  "Notion",
+  "Slack",
+  "Stack Overflow"
+ ],
+ "tools_repos": [
+  "Brackets",
+  "Cloud9",
+  "GitHub Codespaces",
+  "VS Code"
+ ],
+ "books": [],
+ "tags": [
+  "bumpers",
+  "developer-survey",
+  "frontend",
+  "github",
+  "remote-work",
+  "tools"
+ ]
+}

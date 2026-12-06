@@ -1,0 +1,157 @@
+{
+ "id": "2012-05-138-final-class-18-past-present-future",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "בפרק 138 של רברס עם פלטפורמה, שהוא הפרק ה-18 של 'המחלקה הסגורה', המנחה רן תבורי ושאר המשתתפים מדברים על הדרך שבה מפתחים עבדו בעבר, על הכלים שהם משתמשים בהם היום ועל העתיד. המשתתפים מספרים על המחשבים הראשונים שלהם, כמו ZX Spectrum, Atari ו-Commodore, ועל כלי הפיתוח שהשתמשו בהם לאורך השנים. הם דנים גם בשפות שכדאי ללמד באוניברסיטה, בתכנות מקבילי, בקונפיגורציה בקוד לעומת XML, ובעתיד של קוד פתוח. הפרק מסתיים בחדשות קצרות ובהמלצות על כלים כמו Light Table.",
+ "key_points": [
+  {
+   "sec": 132,
+   "point": "אחד המשתתפים מספר שהתחיל לתכנת ב-Pascal ובצבא עבד עם Visual Basic 6 ו-ADO, בתקופה שבה ה-web החל להתפתח."
+  },
+  {
+   "sec": 208,
+   "point": "המנחה מספר שהתחיל לתכנות על ZX Spectrum 48K, ולמד מדוע שפת מכונה ו-Basic שונות זו מזו."
+  },
+  {
+   "sec": 613,
+   "point": "אחד המשתתפים התחיל ב-Basic על Commodore 64 וכתב משחק בסגנון Tron עם Sprites."
+  },
+  {
+   "sec": 834,
+   "point": "המנחה מתאר את שפות התכנות שלו לאורך השנים, כמו Magic, Visual Basic, ASP, .NET, C++ ו-JavaScript."
+  },
+  {
+   "sec": 1147,
+   "point": "אחד המשתתפים מספר שהמערכת הראשונה לניהול גרסאות שלו הייתה Visual SourceSafe, שבה היה שרת מרכזי לקוד."
+  },
+  {
+   "sec": 1200,
+   "point": "לפי אחד המשתתפים, TDD ו-unit tests לא היו נפוצים לפני 1997, והיום הם חלק מובן מאליו."
+  },
+  {
+   "sec": 1388,
+   "point": "היום קל יותר להקים פרויקט תוכנה בזכות קוד פתוח, ספריות עשירות, שירותי ענן ו-API של צד שלישי."
+  },
+  {
+   "sec": 1559,
+   "point": "המשתתפים דנים איזו שפה כדאי ללמד באוניברסיטה, C, Python או Lisp, ואין הסכמה."
+  },
+  {
+   "sec": 2149,
+   "point": "Light Table הוא IDE ניסיוני, בנוי ב-JavaScript, HTML ו-CSS, שמציג תיעוד ותוצאות של קוד בזמן הכתיבה."
+  },
+  {
+   "sec": 2578,
+   "point": "המשתתפים דנים בתכנות מקבילי, ואחד מהם מסביר שהשפה והפלטפורמה, כמו Scala ו-Akka, פותרות חלק מהבעיה."
+  },
+  {
+   "sec": 3000,
+   "point": "אחד המשתתפים ממליץ על Play framework, שמאפשר עבודה עם כמה שפות ומקמפל תבניות וקוד בזמן אמת."
+  },
+  {
+   "sec": 3177,
+   "point": "המשתתפים דנים בקונפיגורציה ב-XML לעומת קונפיגורציה בתוך הקוד, ובתפקיד של deployment רציף בשינוי הזה."
+  },
+  {
+   "sec": 3643,
+   "point": "המשתתפים דנים באתגר של קוד פתוח בר-קיימא מבחינה כלכלית, ובמודלים שונים לתמיכה בו."
+  },
+  {
+   "sec": 3890,
+   "point": "לפי אחד המשתתפים, GitHub הוסיף תנופה משמעותית לתרבות הקוד הפתוח, בעיקר בזכות ה-fork וה-pull request."
+  }
+ ],
+ "takeaways": [
+  "כלי הפיתוח השתפרו מאוד: היום קל יותר לעבוד בצוותים מבוזרים ולשתף קוד.",
+  "שפות פונקציונליות ו-Scala עוזרות לכתוב תכנות מקבילי בצורה פשוטה יותר.",
+  "קונפיגורציה מוטמעת בקוד מתחילה להחליף את קבצי XML, בעיקר בזכות deployment תכוף.",
+  "קוד פתוח ממשיך לגדול, אבל עדיין חסר מודל כלכלי יציב לרוב הפרויקטים."
+ ],
+ "technologies": [
+  ".NET",
+  "ADO",
+  "ASP",
+  "Akka",
+  "Assembly",
+  "Basic",
+  "Batch",
+  "C",
+  "C++",
+  "CSS",
+  "Caché",
+  "Cassandra",
+  "Clojure",
+  "DB2",
+  "DOS",
+  "EJB",
+  "Git",
+  "Guice",
+  "HTML",
+  "JSP",
+  "JUnit",
+  "Java",
+  "Java EE 7",
+  "JavaScript",
+  "Lisp",
+  "Magic",
+  "Maven",
+  "OpenID",
+  "Oracle",
+  "PDP-11",
+  "PL/I",
+  "Pascal",
+  "Play 2",
+  "Python",
+  "Ruby on Rails",
+  "Scala",
+  "Spring",
+  "TDD",
+  "Tomcat",
+  "Visual Basic",
+  "XML",
+  "ZooKeeper"
+ ],
+ "companies": [
+  "Adobe",
+  "Amiga",
+  "Apple",
+  "Atari",
+  "Commodore",
+  "GitHub",
+  "IBM",
+  "Kickstarter",
+  "Microsoft",
+  "MySQL",
+  "NetWallet",
+  "Netflix",
+  "Oracle",
+  "Outbrain",
+  "Red Hat",
+  "Sinclair",
+  "Sun",
+  "Tufin",
+  "ZX Spectrum"
+ ],
+ "tools_repos": [
+  "Eclipse",
+  "Gauges",
+  "Git",
+  "GitHub",
+  "Guice",
+  "JUnit",
+  "Light Table",
+  "Play framework",
+  "Speaker Deck",
+  "Visual SourceSafe"
+ ],
+ "books": [],
+ "tags": [
+  "career",
+  "concurrency",
+  "future",
+  "history",
+  "open-source",
+  "programming",
+  "tools"
+ ]
+}

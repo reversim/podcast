@@ -1,0 +1,124 @@
+{
+ "id": "2013-08-190-final-class-32-web-apis",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "הפרק הוא חלק מסדרת המחלקה הסגורה, ועוסק ב-Web APIs. המשתתפים דנים האם REST הוא עדיין הסטנדרט, ומה מאפיין API טוב, כגון פשטות, תיעוד ושימוש אפשרי מ-curl. הם דנים גם בגילוי שירותים ו-load balancing עם ZooKeeper, ובהבדל בין WebSockets ל-long polling. נושא האימות (authentication) עלה, אך לא נדון לעומק.",
+ "key_points": [
+  {
+   "sec": 108,
+   "point": "השאלה המרכזית היא האם REST עדיין נחוץ, והמשתתפים מסכימים שהוא הסטנדרט הרווח."
+  },
+  {
+   "sec": 174,
+   "point": "REST הוא API מעל HTTP, שמשתמש במתודות של HTTP, ולרוב ה-payload הוא JSON או XML."
+  },
+  {
+   "sec": 421,
+   "point": "אחד המנחים מספר שבחברה קודמת הוא התחיל עם RSS כ-API הראשון, ומשם המשיך ל-API עשיר יותר."
+  },
+  {
+   "sec": 622,
+   "point": "האורח מזהיר מ-API של שירות תשלומים שמתיימר להיות REST אבל דומה יותר ל-SOAP."
+  },
+  {
+   "sec": 710,
+   "point": "API פשוט ומובן מוביל לאימוץ גבוה, ולכן הוא מאפשר לכתוב ספריות בשפות שונות."
+  },
+  {
+   "sec": 869,
+   "point": "סימן לאיכות API הוא אפשרות לעבוד איתו מ-curl, והמערכות הפנימיות ב-REST הופכות אותן לנגישות יותר."
+  },
+  {
+   "sec": 1097,
+   "point": "לגילוי שירותים משתמשים ב-ZooKeeper, וה-client בוחר את השירות לפי רשימה שמתעדכנת."
+  },
+  {
+   "sec": 1558,
+   "point": "המלצה לתכנון API: למצוא שלושה use cases שונים, ולוודא שכולם מרוצים לפני שמייצבים את ה-API."
+  },
+  {
+   "sec": 1844,
+   "point": "REST שמייצג טבלה במסד נתונים הוא נוח כנקודת התחלה, אבל הוא נמוך מדי ואינו סמנטי מספיק."
+  },
+  {
+   "sec": 2019,
+   "point": "הפרדה בין המודל של מסד הנתונים לבין המודל של ה-JSON היא הכרחית, כי שינוי בשירות אחד לא אמור להשפיע על אחר."
+  },
+  {
+   "sec": 2375,
+   "point": "WebSockets מאפשרים ערוצים דו-כיווניים (full-duplex) בין הלקוח לשרת, בעוד ש-HTTP מבוסס על בקשה ותשובה."
+  },
+  {
+   "sec": 2655,
+   "point": "Long polling משתמש ב-HTTP ונתמך בכל הדפדפנים, ואילו WebSocket מחליף את HTTP בחיבור TCP רציף."
+  },
+  {
+   "sec": 2906,
+   "point": "WebSocket מעל SSL עובר דרך פרוקסים בלי בעיה, ולכן הוא מתאים גם לשימוש ב-mobile."
+  },
+  {
+   "sec": 3094,
+   "point": "API טוב הוא כזה שאפשר להבין מ-request ו-response בלבד, בלי צורך במדריך מפורט."
+  }
+ ],
+ "takeaways": [
+  "API ציבורי הוא מוצר בפני עצמו, ודורש תיעוד ותחזוקה.",
+  "API טוב ניתן לשימוש מ-curl, וברור מתוך בקשה ותשובה בלבד.",
+  "WebSocket מאפשר ערוץ דו-כיווני, אבל REST קל יותר לבדיקה ולשימוש.",
+  "אין להשתמש באותו מודל גם לשמירה במסד הנתונים וגם לסריאליזציה ל-API."
+ ],
+ "technologies": [
+  "CORBA",
+  "Go",
+  "HTTP",
+  "JSON",
+  "JSONP",
+  "Java",
+  "JavaScript",
+  "Long polling",
+  "OAuth 2.0",
+  "Perl",
+  "Python",
+  "REST",
+  "Ruby",
+  "SOAP",
+  "SSL",
+  "Scala",
+  "TCP",
+  "WebSocket",
+  "XML"
+ ],
+ "companies": [
+  "Authorize.Net",
+  "Facebook",
+  "Google",
+  "LinkedIn",
+  "Outbrain",
+  "Square",
+  "Wealthfront"
+ ],
+ "tools_repos": [
+  "Akka",
+  "Glu",
+  "HAProxy",
+  "Jetty",
+  "Netty",
+  "Node.js",
+  "Prototype.js",
+  "Ruby on Rails",
+  "Socket.IO",
+  "ZooKeeper",
+  "curl",
+  "jQuery"
+ ],
+ "books": [],
+ "tags": [
+  "api-design",
+  "documentation",
+  "public-api",
+  "rest",
+  "service-discovery",
+  "web-api",
+  "websocket"
+ ]
+}

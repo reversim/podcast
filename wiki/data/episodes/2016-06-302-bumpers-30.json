@@ -1,0 +1,160 @@
+{
+ "id": "2016-06-302-bumpers-30",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "זהו פרק Bumpers מספר 30, סדרת קצרצרים שבה המנחים סוקרים מה עניין אותם בחודש האחרון. בפרק נדונים שירותי serverless של Google ו-Microsoft לצד AWS Lambda, השפה Rust ופרויקטים שנכתבים בה, ופרויקטים כמו Apollo Data Stack ו-SyntaxNet. בנוסף מוזכרים כלי פיתוח לדפדפן ולטרמינל, ספריות React ו-Redux, וחדשות על npm, Google CDN והסרת Flash מ-Chrome. בסיום מוזכר כנס Reversim Summit 2016 וקריאת ההרצאות שתיפתח בקרוב.",
+ "key_points": [
+  {
+   "sec": 325,
+   "point": "מאמר של Google על ההיסטוריה של Borg, Omega ו-Kubernetes מסביר איך נולדה מערכת הניהול הפתוחה Kubernetes."
+  },
+  {
+   "sec": 478,
+   "point": "שפת Rust תופסת תאוצה, ופרויקטים תשתיתיים כמו GNU coreutils ומערכת ההפעלה Redox נכתבים מחדש בה."
+  },
+  {
+   "sec": 750,
+   "point": "Apollo Data Stack הוא פרויקט חדש וקוד פתוח מבית Meteor, שמפריד את ניהול המידע לפרויקט נפרד."
+  },
+  {
+   "sec": 1059,
+   "point": "SyntaxNet של Google, שנבנה מעל TensorFlow, מנתח משפטים באנגלית ומזהה את תפקיד כל מילה."
+  },
+  {
+   "sec": 1490,
+   "point": "הפרק ממליץ על ES6 Succinctly וכלי Can I Use כדי להבין אילו תכונות ES6 נתמכות בכל פלטפורמה."
+  },
+  {
+   "sec": 1604,
+   "point": "React Storybook מאפשר לבנות ממשק קומפוננטים בלי לכתוב קוד, והוא פרויקט open source."
+  },
+  {
+   "sec": 2026,
+   "point": "Reactotron הוא כלי טרמינל שמחובר ל-Redux ומציג בזמן אמת את הפעולות, הלוגים וקריאות ה-API."
+  },
+  {
+   "sec": 2364,
+   "point": "Elm היא שפה ו-framework פונקציונליים, ורבים מהקונספטים שלה השפיעו על Redux."
+  },
+  {
+   "sec": 3000,
+   "point": "Go Mobile מאפשר לכתוב קוד תשתיתי משותף ב-Go ולהשתמש בו מ-iOS ומ-Android."
+  },
+  {
+   "sec": 3340,
+   "point": "תקלה בהסרת החבילה left-pad מ-npm שברה פרויקטים רבים ואילצה להחזיר גרסה קודמת."
+  },
+  {
+   "sec": 3889,
+   "point": "Google CDN, שבשלב הבטא, נמדד כחזק ביותר במבחני ביצועים, ומעיד על חוזק התשתית של Google."
+  },
+  {
+   "sec": 4141,
+   "point": "Google מסירה את Flash מ-Chrome, ומסמנת את סוף התמיכה ב-Flash בדפדפן."
+  },
+  {
+   "sec": 4245,
+   "point": "בוט ה-AI של Microsoft בטוויטר הפך תוך 24 שעות לתוכן פוגעני, ונמחק."
+  },
+  {
+   "sec": 4334,
+   "point": "הכנס Reversim Summit 2016 מתוכנן לספטמבר, וקריאת ההרצאות תיפתח בקרוב."
+  }
+ ],
+ "takeaways": [
+  "שלוש ענקיות הענן מציעות פתרונות serverless, אבל חוויית הפיתוח עדיין לא בשלה.",
+  "Rust מתאימה לכתיבת תשתיות, בזכות ניהול זיכרון ללא garbage collector.",
+  "Redux מספק שלד בלבד, ולכן כדאי ללמוד את ה-ecosystem שסביבו.",
+  "תקלת השמטת חבילה ב-npm שברה פרויקטים רבים, והדגישה את התלות בחבילות חיצוניות."
+ ],
+ "technologies": [
+  "AWS Lambda",
+  "Angular",
+  "Azure Functions",
+  "C",
+  "C++",
+  "ClojureScript",
+  "D3",
+  "Docker",
+  "ES6",
+  "Elm",
+  "Express",
+  "Flexbox",
+  "Go",
+  "Google Cloud Functions",
+  "GraphQL",
+  "Java",
+  "JavaScript",
+  "Kubernetes",
+  "MariaDB",
+  "Microsoft SQL Server",
+  "MySQL",
+  "Node.js",
+  "Objective-C",
+  "Oracle Database",
+  "PostgreSQL",
+  "Python",
+  "React",
+  "React Native",
+  "Redux",
+  "Ruby",
+  "Rust",
+  "Swift",
+  "TensorFlow",
+  "TypeScript"
+ ],
+ "companies": [
+  "10bis",
+  "Akamai",
+  "Amazon Web Services",
+  "Apex",
+  "Citus Data",
+  "Facebook",
+  "Google",
+  "Kadira",
+  "Medium",
+  "Meteor",
+  "Microsoft"
+ ],
+ "tools_repos": [
+  "Apex",
+  "Apollo Data Stack",
+  "BitBar",
+  "Can I Use",
+  "Flow",
+  "GNU coreutils",
+  "Good Enough NLP",
+  "Graphene",
+  "Graphite",
+  "Learn GraphQL",
+  "Lerna",
+  "Mediumize",
+  "Nuclide",
+  "Octotree",
+  "PostGraphQL",
+  "PostgREST",
+  "RCV",
+  "React Storybook",
+  "Reactotron",
+  "Redox OS",
+  "Rust by Example",
+  "StatsD",
+  "Super Tiny Compiler",
+  "SyntaxNet",
+  "VCR",
+  "graphql-go",
+  "z"
+ ],
+ "books": [
+  "Borg, Omega, and Kubernetes"
+ ],
+ "tags": [
+  "frontend",
+  "graphql",
+  "javascript",
+  "news",
+  "rust",
+  "serverless",
+  "tools"
+ ]
+}

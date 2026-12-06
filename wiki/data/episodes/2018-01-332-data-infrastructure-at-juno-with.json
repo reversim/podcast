@@ -1,0 +1,127 @@
+{
+ "id": "2018-01-332-data-infrastructure-at-juno-with",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "אורי שמאי, ראש צוות הפיתוח ב-Juno, מספר על מערכות עיבוד נתונים בחברה. הוא מסביר למה צריך מנוע חישוב מבוזר ומערכת שמנהלת את התלויות בין המשימות. השיחה עוברת מ-Spark ל-Google Cloud Dataflow ול-Airflow, ומשווה אותם ל-Luigi. בסוף מתואר המעבר בין ענני AWS ו-Google Cloud.",
+ "key_points": [
+  {
+   "sec": 390,
+   "point": "Juno מריצה ארכיטקטורת microservices עם 75 שירותים, רובם עם מסדי נתונים רלציוניים."
+  },
+  {
+   "sec": 746,
+   "point": "נתוני מיקום מהמשתמשים מאפשרים תובנות על זמני ETA וביקוש בכל אזור בעיר."
+  },
+  {
+   "sec": 897,
+   "point": "Juno התחילה לעבד נתונים עם Apache Spark, בעיקר במצב batch."
+  },
+  {
+   "sec": 1059,
+   "point": "ניהול cluster של Spark דורש צוות DevOps, והשירותים הענניים מקלים על כך רק חלקית."
+  },
+  {
+   "sec": 1200,
+   "point": "מודל התמחור השעתי של המכונות גורם לבזבוז כשהמשימות קצרות, ולכן נכתבו כלים קטנים שמפעילים ומכבים את ה-cluster."
+  },
+  {
+   "sec": 1392,
+   "point": "סקריפטים של cron נכשלים כשיש תלויות בין משימות, מקורות חיצוניים ו-retries."
+  },
+  {
+   "sec": 1608,
+   "point": "Airflow, שפותח ב-Airbnb, נבחר לניהול משימות שאינן רק Spark, כמו העתקת קבצים מ-S3 וקריאות API."
+  },
+  {
+   "sec": 1734,
+   "point": "Airflow נבחר על פני Luigi כי יש בו קטלוג רחב יותר של operators ותכונות מתקדמות יותר."
+  },
+  {
+   "sec": 1926,
+   "point": "Airflow מגדיר DAG של משימות, עם תלויות, retries, timeouts ו-SLA."
+  },
+  {
+   "sec": 2115,
+   "point": "הממשק הגרפי של Airflow מציג את מצב המשימות, הלוגים והתלויות בתמונה גדולה."
+  },
+  {
+   "sec": 2322,
+   "point": "Juno נתקלה בבעיה עם Spark כי כל המשאבים היו ב-Scala, והצוות לא הכיר את השפה."
+  },
+  {
+   "sec": 2432,
+   "point": "Google Cloud Dataflow הוא שירות מנוהל שמריץ את הקוד בלי צורך לנהל את המכונות, ומחייב לפי דקה."
+  },
+  {
+   "sec": 2565,
+   "point": "העלות של Dataflow ושל העברת הנתונים בין AWS ל-Google Cloud נמוכה יותר מהחזקת cluster של Spark ב-EMR."
+  },
+  {
+   "sec": 2706,
+   "point": "Apache Beam מספק מודל תכנות אחיד שאפשר להריץ על Spark, Flink ו-Dataflow."
+  },
+  {
+   "sec": 2886,
+   "point": "צוות ה-DevOps של Juno מתמקד ב-AWS, וניהול Google Cloud נשאר בעיקר לצוות ה-BI."
+  }
+ ],
+ "takeaways": [
+  "מנוע חישוב מבוזר פותר בעיות נתונים גדולים, אבל צריך גם מערכת שמנהלת את המשימות והתלויות ביניהן.",
+  "Airflow מאפשר לתזמן משימות מכל סוג במקום אחד, ומכריח מודולריות בקוד.",
+  "שירותים מנוהלים כמו Dataflow מפחיתים את עומס התפעול, אבל יוצרים תלות בספק הענן.",
+  "בחירת כלי צריכה להתחשב גם בשפות שהצוות מכיר, ובעלות לפי שימוש בפועל."
+ ],
+ "technologies": [
+  "Amazon EMR",
+  "Amazon Kinesis Data Firehose",
+  "Amazon Redshift",
+  "Amazon S3",
+  "Apache Beam",
+  "Apache Flink",
+  "Apache Spark",
+  "Go",
+  "Google Cloud Dataflow",
+  "Google Cloud Dataproc",
+  "Google Cloud Storage",
+  "Hadoop",
+  "Java",
+  "Kafka",
+  "MapReduce",
+  "Python",
+  "SQL",
+  "Scala",
+  "Teradata"
+ ],
+ "companies": [
+  "Airbnb",
+  "Amazon Web Services",
+  "Gett",
+  "Google Cloud",
+  "Juno",
+  "Lyft",
+  "Spotify",
+  "Stripe",
+  "Uber"
+ ],
+ "tools_repos": [
+  "Apache Airflow",
+  "Apache Beam",
+  "Apache Spark",
+  "Azkaban",
+  "Luigi",
+  "Oozie",
+  "cron"
+ ],
+ "books": [
+  "MapReduce (white paper)"
+ ],
+ "tags": [
+  "airflow",
+  "big-data",
+  "cloud",
+  "data-processing",
+  "dataflow",
+  "spark",
+  "workflow-orchestration"
+ ]
+}

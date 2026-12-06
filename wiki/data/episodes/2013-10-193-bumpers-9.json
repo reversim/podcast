@@ -1,0 +1,132 @@
+{
+ "id": "2013-10-193-bumpers-9",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "זהו פרק Bumpers קצר, שבו המנחים עוברים בזה אחר זה על כמה פריטים טכנולוגיים מהאחרונה. הנושאים כוללים השוואת סיבוכיות של frameworks לפרונטאנד, מערכות הפעלה חדשות לשרתים, פריסה עם Capistrano ו-Git, ו-Docker ו-PaaS עצמי. בנוסף נסקרים כלי ניטור, etcd ו-CoreOS, ו-Goreman. בסוף הם מזמינים להשתתף ב-Reversim Summit 2014.",
+ "key_points": [
+  {
+   "sec": 89,
+   "point": "הפריט הראשון משווה את הסיבוכיות של אפליקציות TodoMVC שנכתבו בכמה frameworks לפרונטאנד, לפי מדדים כמו מספר שורות קוד ו-cyclomatic complexity."
+  },
+  {
+   "sec": 363,
+   "point": "הפריט על מערכות הפעלה חדשות מציג את OSv, שנועד להרצת Java, ואת NodeOS, שנכתב ב-Node.js."
+  },
+  {
+   "sec": 478,
+   "point": "אחד המנחים מסביר ש-Capistrano נכתב לפני Git, ושבעולם של Git אפשר לפשט את ה-deployment ולעשות rollback עם checkout."
+  },
+  {
+   "sec": 600,
+   "point": "אלון מציין ש-Capistrano 3 הוא שכתוב מלא של הכלי, עם אותו DSL, ושהוא אמור לעבוד גם עם Rails ישנים."
+  },
+  {
+   "sec": 764,
+   "point": "vimdeck מאפשר ליצור מצגות טקסטואליות ב-Vim מתוך קובץ עם markup דומה ל-Markdown."
+  },
+  {
+   "sec": 817,
+   "point": "אלון מציג הרצאה על פירוק אפליקציית Rails מונוליתית ל-services שמתקשרים ביניהם באמצעות messaging."
+  },
+  {
+   "sec": 915,
+   "point": "הפריט על Sidekiq מספר על מפתח שמרוויח כסף מפרויקט קוד פתוח צדדי, ועל Cassandra שנבחן בסדרת מאמרים על partitions."
+  },
+  {
+   "sec": 1131,
+   "point": "אחד המנחים טוען שבמערכות מבוזרות עדיף להיכשל מהר בקריאה ישירה, מאשר לשלוח הודעה שתיתקע ב-queue."
+  },
+  {
+   "sec": 1200,
+   "point": "הפריט על PaaS עצמי מציג את Shipbuilder ואת Deis, שמבוססים על Docker."
+  },
+  {
+   "sec": 1300,
+   "point": "רן מציג את lmctfy מ-Google, פרויקט שמוסיף ל-Linux containers מנגנוני בידוד ובקרת משאבים טובים יותר."
+  },
+  {
+   "sec": 1427,
+   "point": "הדוברים טוענים ש-Docker ו-OSv מאתגרים את Chef, כי מספיק להריץ קונטיינר או בינארי מוכן במקום לנהל תצורה."
+  },
+  {
+   "sec": 1538,
+   "point": "etcd הוא מימוש של ZooKeeper ב-Go, והוא חלק מ-CoreOS, מערכת הפעלה מינימלית להרצת קונטיינרים."
+  },
+  {
+   "sec": 1657,
+   "point": "Goreman הוא מימוש של Foreman ב-Go, וה-binary שלו עצמאי ואינו דורש תלויות."
+  },
+  {
+   "sec": 1800,
+   "point": "רן מכריז על Reversim Summit 2014 בפברואר, ומזמין להוסיף נושאים לרשימת המשאלות ולהגיש הרצאות."
+  }
+ ],
+ "takeaways": [
+  "frameworks לפרונטאנד נבדלים בסיבוכיות הקוד, אבל הזמן ללמוד אותם לא נמדד.",
+  "Docker ו-containers מציעים דרך פשוטה יותר לפרוס שירותים מאשר Chef בלבד.",
+  "בארכיטקטורה מבוזרת, messaging מוסיף סיבוכיות, ולכן כדאי לשקול קריאה ישירה.",
+  "Go מייצר binaries עצמאיים, וזה מפשט deployment.",
+  "Cassandra עובד היטב בתרחישים מסוימים של AP, אבל לא בכולם."
+ ],
+ "technologies": [
+  "Cassandra",
+  "Docker",
+  "Git",
+  "Go",
+  "Heroku",
+  "Java",
+  "JavaScript",
+  "Linux containers",
+  "Node.js",
+  "Python",
+  "RabbitMQ",
+  "Ruby",
+  "Ruby on Rails",
+  "ZooKeeper"
+ ],
+ "companies": [
+  "CoreOS",
+  "Fiverr",
+  "Gogobot",
+  "HubSpot",
+  "JetBrains",
+  "Klarna"
+ ],
+ "tools_repos": [
+  "Capistrano",
+  "Chef",
+  "Deis",
+  "Delayed::Job",
+  "Foreman",
+  "Goreman",
+  "Mesos",
+  "NodeOS",
+  "OSv",
+  "Pace.js",
+  "Puppet",
+  "PyCharm",
+  "Resque",
+  "SaltStack",
+  "Shipbuilder",
+  "Sidekiq",
+  "SmartOS",
+  "TodoMVC",
+  "Vim",
+  "collectd",
+  "collectd3",
+  "etcd",
+  "lmctfy",
+  "vimdeck"
+ ],
+ "books": [],
+ "tags": [
+  "containers",
+  "deployment",
+  "distributed systems",
+  "docker",
+  "frontend frameworks",
+  "go",
+  "messaging",
+  "operating systems"
+ ]
+}

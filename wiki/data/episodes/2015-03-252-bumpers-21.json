@@ -1,0 +1,147 @@
+{
+ "id": "2015-03-252-bumpers-21",
+ "model": "claude-haiku-5-5",
+ "has_transcript": true,
+ "summary": "זהו פרק Bumpers, שבו המנחים מזכירים כלים, מאמרים וחדשות טכנולוגיות מהחודש האחרון. הפרק כולל דיון על שפת Rust לעומת Go, על React Native ועל מעבר של השפה CoffeeScript ל-ES6. המנחים דנים גם ב-Graylog, ב-HTTP/2 וב-Swift, ובכלים כמו Stetho ו-DataScript. בסוף הפרק מוזכרים גם הכנס הקרוב, מבצע הכוסות לתגובות והערות לשעשוע.",
+ "key_points": [
+  {
+   "sec": 0,
+   "point": "הפרק הוא חלק מסדרת Bumpers, ובו המנחים מזכירים נושאים שנתקלו בהם בחודש האחרון."
+  },
+  {
+   "sec": 112,
+   "point": "blessed-contrib היא ספרייה ב-Node.js לציור גרפים ותרשימים בטרמינל."
+  },
+  {
+   "sec": 272,
+   "point": "רן מתאר את Rust by Example, מדריך אינטראקטיבי שבו אפשר לערוך ולהריץ קוד בדפדפן."
+  },
+  {
+   "sec": 506,
+   "point": "React Native מאפשר לכתוב אפליקציות native עם JavaScript, על בסיס React."
+  },
+  {
+   "sec": 627,
+   "point": "המנחים מעלים השערות מדוע WhatsApp Web מתחבר ישירות לטלפון ואינו עובד מול שרתים."
+  },
+  {
+   "sec": 734,
+   "point": "המנחים משווים את CoffeeScript ל-ES6 ומסכימים שרבים מהיתרונות של CoffeeScript כבר קיימים ב-ES6."
+  },
+  {
+   "sec": 1054,
+   "point": "המאמר של Bowery מתאר מעבר מ-Node.js ל-Go, עם שיפור במהירות הפיתוח ובביצועים."
+  },
+  {
+   "sec": 1242,
+   "point": "Lenovo הציבה במחשבים החדשים תוכנת adware של Superfish, ו-Microsoft הוציאה עדכון להסרתה."
+  },
+  {
+   "sec": 1326,
+   "point": "Graylog 1.0 יצא עם שינויי ממשק וביצועים, והחליף את שרת ה-UDP הישן ב-Kafka."
+  },
+  {
+   "sec": 1651,
+   "point": "HTTP/2 מוצג כשינוי הגדול ביותר בפרוטוקול HTTP, עם binary framing, streams ודחיסת headers."
+  },
+  {
+   "sec": 1886,
+   "point": "הפרק מזכיר את סדרת הספרים You Don't Know JS, שחופרת בפינות פחות מוכרות של JavaScript."
+  },
+  {
+   "sec": 2201,
+   "point": "המנחים דנים בשאלה מתי WebSockets מתאימים יותר מ-Ajax, ומציינים את אתגר ה-scale והמצב של השרת."
+  },
+  {
+   "sec": 2565,
+   "point": "Silver היא מימוש קוד פתוח של Swift שמטרתו להריץ את השפה מחוץ לסביבת Apple."
+  },
+  {
+   "sec": 2806,
+   "point": "מוצג פרויקט שמחבר React, Flux ו-Socket.IO לארכיטקטורה בזמן אמת, עם סדרת מאמרים שמתארת את הבנייה."
+  }
+ ],
+ "takeaways": [
+  "כלים רבים מאפשרים לפתח עם JavaScript בצד הלקוח, בשרת ובאפליקציות native.",
+  "ES6 מכסה חלק גדול מהיתרונות של CoffeeScript, ועדיין יש בו פערי תמיכה.",
+  "HTTP/2 משנה את אופן העברת הנתונים, אך דורש הבנה של הפרוטוקול.",
+  "Graylog 1.0 מציע לוגים מקומיים (on-premise) עם ביצועים משופרים לעומת הגרסאות הקודמות."
+ ],
+ "technologies": [
+  "Ajax",
+  "Android",
+  "C++",
+  "ClojureScript",
+  "CoffeeScript",
+  "Datalog",
+  "ES6",
+  "Elasticsearch",
+  "Flow",
+  "Flux",
+  "Go",
+  "HTTP/2",
+  "JavaScript",
+  "Kafka",
+  "Meteor",
+  "Node.js",
+  "React",
+  "React Native",
+  "Redis",
+  "Ruby",
+  "Rust",
+  "SPDY",
+  "Socket.IO",
+  "Swift",
+  "TypeScript",
+  "WebSockets",
+  "XHR",
+  "io.js"
+ ],
+ "companies": [
+  "Appcelerator",
+  "Apple",
+  "Atlassian",
+  "Bowery",
+  "Facebook",
+  "Flipboard",
+  "Google",
+  "Graylog",
+  "Lenovo",
+  "Microsoft",
+  "Mozilla",
+  "Phusion",
+  "Superfish"
+ ],
+ "tools_repos": [
+  "DataScript",
+  "Fetch API",
+  "Flow",
+  "Flux",
+  "Graylog",
+  "Kibana",
+  "Logstash",
+  "Passenger",
+  "React Canvas",
+  "Silver",
+  "Socket.IO",
+  "Stetho",
+  "Traveling Ruby",
+  "async.js",
+  "blessed",
+  "blessed-contrib"
+ ],
+ "books": [
+  "You Don't Know JS"
+ ],
+ "tags": [
+  "bumpers",
+  "go",
+  "http2",
+  "javascript",
+  "logging",
+  "react",
+  "rust",
+  "swift",
+  "web-development"
+ ]
+}
