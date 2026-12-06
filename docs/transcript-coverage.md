@@ -63,6 +63,8 @@ Posts 412 and 413 have `audio_url: https://m.reversim.com/reversim131_uijet.mp3`
 
 ## Failed the check, not published
 
+Decision (Ran, 2026-12-06): one retry only. The retry run hung while it prepared the audio and never submitted. These episodes stay without a transcript. Do not try again.
+
 - 2020-08-395-securing-critical-infrastructure
 - 2018-12-356-developers-for-ngo
 - 2018-10-352-momento-with-genady-okrain

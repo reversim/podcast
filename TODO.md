@@ -8,7 +8,7 @@ Last update: 2026-12-06.
 ### Status (2026-12-06)
 
 - Done and live: agent skill, llms.txt Summit section, summit-talks links (2013 to 2015 added), links catalog, 458 transcripts (gemini-3.8-flash) with the machine-transcript notice, 526 wiki entries (Haiku, audited: 0 unverified names), `/wiki.html` with one page and one `.md` copy per episode, `/episodes.jsonl`.
-- Running: retry of 28 failed transcripts (one try only, Ran's rule).
+- Closed: the 28 failed transcripts stay without a transcript. The one retry hung and Ran said not to try again (2026-12-06).
 - Next: topic, year and series synthesis pages; guest and company pages; predictions ledger (Ran approves statuses); summit joins (D13 to D15); weekly routine (D17); Explore page (D8, D9); MCP tools (D10), then `make mcp-update`.
 - Decided by Ran (2026-12-06): episodes 412 and 413 stay as they are (their audio files were a mistake; the wiki entries use the show notes only). `post-production.mjs` uses `gemini-3.8-flash`. MCP update: Ran thinks `.env` has the credentials; the `.env` token is `CLOUDFLARE_API_TOKEN`, and an earlier note says the update needs `env -u CLOUDFLARE_API_TOKEN` with Ran's wrangler login. Claude tests this when the new MCP tools are ready.
 - Decided by Ran (2026-12-06): `scripts/start-here.mjs` also uses `gemini-3.8-flash` now.

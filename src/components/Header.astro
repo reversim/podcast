@@ -9,7 +9,7 @@ const nav = [
 	{ href: withBase('/start-here.html'), label: 'מאיפה מתחילים?' },
 	{ href: withBase('/guests.html'), label: 'אורחים' },
 	{ href: withBase('/companies.html'), label: 'חברות' },
-	{ href: withBase('/summit-talks.html'), label: 'הרצאות Summit' },
+	{ href: 'https://summit.reversim.com/explore/', label: 'הרצאות Summit', external: true },
 	{ href: withBase('/mcp.html'), label: 'חיבור ל-AI' },
 	{ href: withBase('/about.html'), label: 'אודות' },
 ];
@@ -27,7 +27,7 @@ const enableSearch = import.meta.env.PROD;
 	</div>
 	<nav class="nav" aria-label="ניווט">
 		{nav.map((item) => (
-			<a class="nav-link" href={item.href}>
+			<a class="nav-link" href={item.href} {...(item.external ? { rel: 'noopener' } : {})}>
 				{item.label}
 			</a>
 		))}
