@@ -122,6 +122,7 @@ Notes for AI agents:
 
 - The content is in Hebrew. Episode titles are frequently in English.
 - Each episode page has a Markdown copy. Replace \`.html\` with \`.md\` in the page URL.
+- To use this archive well, read the skill first: ${site}/skills/podcast/SKILL.md
 - To search the archive (titles, guests, companies and transcripts), use the MCP server: ${MCP_URL} (Streamable HTTP, no login, read-only). Tools: search_episodes, search_transcripts, get_episode, get_transcript, list_recent_episodes.
 - When you cite an episode, give the episode title and link to its page. To link to a moment, add \`#t=<seconds>\` to the page URL.
 - Transcripts are automatic and can have errors.
@@ -134,6 +135,7 @@ Notes for AI agents:
 - [Podcast RSS feed](https://feed.reversim.com): audio enclosures, chapters and transcripts (Podcasting 2.0 tags)
 - [Sitemap](${site}/sitemap.xml)
 - [MCP server card](${site}/.well-known/mcp/server-card.json)
+- [Agent skill](${site}/skills/podcast/SKILL.md): how to find, read and cite episodes. Read it and use it to answer a question about the podcast.
 
 ## Pages
 
@@ -148,5 +150,5 @@ Notes for AI agents:
 ## ${full ? 'All episodes' : 'Recent episodes'}
 
 ${recent.map(episodeLine).join('\n')}
-${full ? '' : `\n## Optional\n\n- [Archive by year](${site}/archive.html)\n- [Reversim Summit conference](https://summit.reversim.com/)\n`}`;
+${full ? '' : `\n## Related: Reversim Summit\n\nThe yearly conference has its own archive: transcripts and an LLM wiki of 629 talks (2013 to 2025). Many speakers are also podcast guests.\n\n- [Summit llms.txt](https://summit.reversim.com/llms.txt): index for agents\n- [Summit agent skill](https://summit.reversim.com/skills/transcriptions/SKILL.md): how to find and cite talks\n- [Summit talks with links to the videos](${site}/summit-talks.html)\n\n## Optional\n\n- [Archive by year](${site}/archive.html)\n- [Reversim Summit conference](https://summit.reversim.com/)\n`}`;
 }

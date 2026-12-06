@@ -9,6 +9,9 @@ import { fileURLToPath } from 'node:url';
 
 // The playlist of each year, as embedded on summit.reversim.com/<year>/. Add a line after each Summit.
 const PLAYLISTS = {
+  2013: 'PLp33GadmS4eWYy52JKAvuaiovQA9i_qzU',
+  2014: 'PLp33GadmS4eW5tlupTkS2uzSb024ig1iB',
+  2015: 'PLp33GadmS4eWzZ6ju1x2msWEUl4NdLOGY',
   2016: 'PLqXy0aX6TzQrwbJ_4hG_C9oGQmUDdB2gh',
   2017: 'PLqXy0aX6TzQrRE_sAtkqBsJAdFQOGme8O',
   2018: 'PLqXy0aX6TzQo7_HyHWeN0I0Cldr20g1A8',

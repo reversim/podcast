@@ -1,5 +1,8 @@
 {
 	"playlists": {
+		"2013": "PLp33GadmS4eWYy52JKAvuaiovQA9i_qzU",
+		"2014": "PLp33GadmS4eW5tlupTkS2uzSb024ig1iB",
+		"2015": "PLp33GadmS4eWzZ6ju1x2msWEUl4NdLOGY",
 		"2016": "PLqXy0aX6TzQrwbJ_4hG_C9oGQmUDdB2gh",
 		"2017": "PLqXy0aX6TzQrRE_sAtkqBsJAdFQOGme8O",
 		"2018": "PLqXy0aX6TzQo7_HyHWeN0I0Cldr20g1A8",
@@ -11,6 +14,958 @@
 		"2025": "PLqXy0aX6TzQqBTdWTLnN--urikR5CFIaz"
 	},
 	"talks": [
+		{
+			"year": 2013,
+			"id": "p12xEOD4d5w",
+			"seconds": 2414,
+			"title": "HTML5 APIs For Modern Web Apps, by Ido Green, Reversim Summit 2013",
+			"speaker": ""
+		},
+		{
+			"year": 2013,
+			"id": "b-Lt5SI72cM",
+			"seconds": 2355,
+			"title": "I want to cache it. Now, by Dimitri Krassovski & Eugene Olshenbaum, Reversim Summit 2013",
+			"speaker": ""
+		},
+		{
+			"year": 2013,
+			"id": "5qiG6EgB4A4",
+			"seconds": 3053,
+			"title": "How To Fuckup, by Yosi Taguri, Reversim Summit 2013",
+			"speaker": ""
+		},
+		{
+			"year": 2013,
+			"id": "GOAX1ypl2jc",
+			"seconds": 1327,
+			"title": "Functional OOP, Clojure style, by Yoav Rubin, Reversim Summit 2013",
+			"speaker": ""
+		},
+		{
+			"year": 2013,
+			"id": "0R8omuCREMw",
+			"seconds": 3624,
+			"title": "Ember.js for Large Scale Applications, by Oren Rubin, Reversim Summit 2013",
+			"speaker": ""
+		},
+		{
+			"year": 2013,
+			"id": "A9z0e_ppq-A",
+			"seconds": 1257,
+			"title": "Doing Lean in B2B, by Oren Raboy, Reversim Summit 2013",
+			"speaker": ""
+		},
+		{
+			"year": 2013,
+			"id": "rH7foZ2WiwY",
+			"seconds": 2658,
+			"title": "Distirbuted - reinventing the workplace, by Yoav Farhi, Reversim Summit 2013",
+			"speaker": ""
+		},
+		{
+			"year": 2013,
+			"id": "NcXEBc3dX5A",
+			"seconds": 1759,
+			"title": "Defensive Programming, by Lior Sion, Reversim Summit 2013",
+			"speaker": ""
+		},
+		{
+			"year": 2013,
+			"id": "Iuiy283SZvU",
+			"seconds": 3232,
+			"title": "Data, Design, Meaning, by Idan Gazit, Reversim Summit 2013",
+			"speaker": ""
+		},
+		{
+			"year": 2013,
+			"id": "JyyBuDN6Qn0",
+			"seconds": 3020,
+			"title": "Big data in the cloud, by Nati Shalom, Reversim Summit 2013",
+			"speaker": ""
+		},
+		{
+			"year": 2013,
+			"id": "qKLz4CNRBb0",
+			"seconds": 2972,
+			"title": "A Successful Git branching model with git-flow, by Igal Tabachnik , Reversim Summit 2013",
+			"speaker": ""
+		},
+		{
+			"year": 2013,
+			"id": "f-C9BJtkfbU",
+			"seconds": 3203,
+			"title": "Android App to the challenge, by Udi Cohen, Reversim Summit 2013",
+			"speaker": ""
+		},
+		{
+			"year": 2013,
+			"id": "CiJCZpuG6WE",
+			"seconds": 2601,
+			"title": "How Scala promotes TDD, by Shai Yalin, Reversim Summit 2013",
+			"speaker": ""
+		},
+		{
+			"year": 2013,
+			"id": "1l4bKhoPnjs",
+			"seconds": 3149,
+			"title": "QA without QA, by Uri Nativ, Reversim Summit 2013",
+			"speaker": ""
+		},
+		{
+			"year": 2013,
+			"id": "phFcnLfB2fY",
+			"seconds": 3178,
+			"title": "Continuous Deployment at scale, by Itai Hochman, Reversim Summit 2013",
+			"speaker": ""
+		},
+		{
+			"year": 2013,
+			"id": "EHgtBq2zz4Q",
+			"seconds": 3826,
+			"title": "Building Network and Battery Efficient Apps, by Ran Nachmani, Reversim Summit 2013",
+			"speaker": ""
+		},
+		{
+			"year": 2013,
+			"id": "5XfjKHrPxkE",
+			"seconds": 3357,
+			"title": "Building Lightweight Products, by Uri Lavi, Reversim Summit 2013",
+			"speaker": ""
+		},
+		{
+			"year": 2013,
+			"id": "C5XRptocF90",
+			"seconds": 3418,
+			"title": "Building a web infrastructure for 10M user, by Yoav Abrahami, Reversim Summit 2013",
+			"speaker": ""
+		},
+		{
+			"year": 2013,
+			"id": "hVyHwU1gfjg",
+			"seconds": 3213,
+			"title": "Introduction to node.js, by Ran Mizrahi, Reversim Summit 2013",
+			"speaker": ""
+		},
+		{
+			"year": 2013,
+			"id": "8go-a2KpOvE",
+			"seconds": 3472,
+			"title": "Panel Startups, moderated by Danny Cohen, Reversim Summit 2013",
+			"speaker": ""
+		},
+		{
+			"year": 2013,
+			"id": "ObVGae8w3Xc",
+			"seconds": 4419,
+			"title": "Panel Final Class, moderated by Gili Nachum, Reversim Summit 2013",
+			"speaker": ""
+		},
+		{
+			"year": 2013,
+			"id": "XA1aP-zxCoE",
+			"seconds": 4800,
+			"title": "Panel Are we an industry or just a bunch of companies, moderated by Ori Lahav, Reversim Summit 2013",
+			"speaker": ""
+		},
+		{
+			"year": 2013,
+			"id": "Y-IfitsRbqc",
+			"seconds": 2462,
+			"title": "Lazy Developer Zen, by Eran Sandler, Reversim Summit 2013",
+			"speaker": ""
+		},
+		{
+			"year": 2013,
+			"id": "hGF-Y1uFZyE",
+			"seconds": 3140,
+			"title": "Kenshoo and the GreenPlum, by Lior Harel, Reversim Summit 2013",
+			"speaker": ""
+		},
+		{
+			"year": 2013,
+			"id": "vutizEzkGFY",
+			"seconds": 2907,
+			"title": "Introduction to Storm, by Shay Elkin, Reversim Summit 2013",
+			"speaker": ""
+		},
+		{
+			"year": 2013,
+			"id": "SbHa3gG6WQU",
+			"seconds": 3410,
+			"title": "Play framework, by Andrew Skiba, Reversim Summit 2013",
+			"speaker": ""
+		},
+		{
+			"year": 2013,
+			"id": "EBCDGVzg2H4",
+			"seconds": 2247,
+			"title": "Products have feelings too, by Iris Shoor, Reversim Summit 2013",
+			"speaker": ""
+		},
+		{
+			"year": 2013,
+			"id": "EzsckTggDiM",
+			"seconds": 3467,
+			"title": "River - A data flow management infrastructure, by Harel Ben Attia, Reversim Summit 2013",
+			"speaker": ""
+		},
+		{
+			"year": 2013,
+			"id": "Yo5EKwpGLto",
+			"seconds": 2844,
+			"title": "Streaming BI, by Haggai Sachar, Reversim Summit 2013",
+			"speaker": ""
+		},
+		{
+			"year": 2013,
+			"id": "QvMjIi3N1XA",
+			"seconds": 1945,
+			"title": "The Mathematical Side of User Happiness, by Roee Adler, Reversim Summit 2013",
+			"speaker": ""
+		},
+		{
+			"year": 2013,
+			"id": "wle8Qghlzu0",
+			"seconds": 1936,
+			"title": "To provide & serve...content, by Roy Benyosef, Reversim Summit 2013",
+			"speaker": ""
+		},
+		{
+			"year": 2013,
+			"id": "R8CD97SE6Eg",
+			"seconds": 2630,
+			"title": "Vagrant and Puppet, your ops sketching board, by Ronen Narkis, Reversim Summit 2013",
+			"speaker": ""
+		},
+		{
+			"year": 2014,
+			"id": "OlRphH1RgDw",
+			"seconds": 111,
+			"title": "Reversim Summit 2014 Clip",
+			"speaker": ""
+		},
+		{
+			"year": 2014,
+			"id": "PN1QACoC1Ng",
+			"seconds": 387,
+			"title": "Open Source in Israel - Open Knesset",
+			"speaker": "Ofri Raviv"
+		},
+		{
+			"year": 2014,
+			"id": "dzN88byWM-0",
+			"seconds": 266,
+			"title": "Ignites",
+			"speaker": "Making Drones Dance, Aviv Cnaan"
+		},
+		{
+			"year": 2014,
+			"id": "vAltVK7aMEw",
+			"seconds": 317,
+			"title": "Ignites - How to Increase Your Brain's Cache Hits?",
+			"speaker": "Yaron Wittenstein"
+		},
+		{
+			"year": 2014,
+			"id": "SgjKT42tgOU",
+			"seconds": 2837,
+			"title": "Why Aren't There More Female Entrepreneurs",
+			"speaker": "Dafna Mordechai"
+		},
+		{
+			"year": 2014,
+			"id": "7bi7Khov8Zs",
+			"seconds": 2900,
+			"title": "The unbearable lightness of Meteor web apps development",
+			"speaker": "Udi Bauman"
+		},
+		{
+			"year": 2014,
+			"id": "QCVkA3BI_UI",
+			"seconds": 1350,
+			"title": "או בעיברית איך להקטין את שיחות התמיכה מאבא UX for my dad",
+			"speaker": "בועז קץ"
+		},
+		{
+			"year": 2014,
+			"id": "vtNecC94nb8",
+			"seconds": 3176,
+			"title": "Taboola's experience with Apache Spark",
+			"speaker": "Tal Sliwowicz"
+		},
+		{
+			"year": 2014,
+			"id": "HoiLV_6b_qg",
+			"seconds": 2434,
+			"title": "Software Architecture",
+			"speaker": "Yoav Abrahami"
+		},
+		{
+			"year": 2014,
+			"id": "78PApLdvOQo",
+			"seconds": 3004,
+			"title": "Scaling-out datastores and the CAP theorem",
+			"speaker": "Yoav Abrahami"
+		},
+		{
+			"year": 2014,
+			"id": "XCI_-PRJIM4",
+			"seconds": 2737,
+			"title": "Scaling the R&D While Maintaining Quality",
+			"speaker": "Aviran Mordo"
+		},
+		{
+			"year": 2014,
+			"id": "VPaKFBQxIBI",
+			"seconds": 2840,
+			"title": "Scaling Extending and Expanding your application through messaging",
+			"speaker": "Avi Tzurel"
+		},
+		{
+			"year": 2014,
+			"id": "hi1pz0IPkr0",
+			"seconds": 3331,
+			"title": "Scale up your thinking- Reactive programming with Scala and Akka",
+			"speaker": "Yardena Meiman and Lior Shapsa"
+		},
+		{
+			"year": 2014,
+			"id": "WUhM13j2aCk",
+			"seconds": 2564,
+			"title": "PostgreSQL + JSON -- the best of both worlds",
+			"speaker": "Hadar Davidovitch"
+		},
+		{
+			"year": 2014,
+			"id": "z9UjaNQl7mE",
+			"seconds": 3063,
+			"title": "Panel- Moving fast in big companies",
+			"speaker": ""
+		},
+		{
+			"year": 2014,
+			"id": "BoTP_EruJHE",
+			"seconds": 624,
+			"title": "Open Source in Israel - MEAN",
+			"speaker": "Lior Kisos"
+		},
+		{
+			"year": 2014,
+			"id": "h02GppHlZQg",
+			"seconds": 428,
+			"title": "Open Source in Israel - Celestial",
+			"speaker": "Ronen Narkis"
+		},
+		{
+			"year": 2014,
+			"id": "UEcs_Ih3qlI",
+			"seconds": 445,
+			"title": "Open Source in Israel - Go Proxy",
+			"speaker": "Elazar Leibovitch"
+		},
+		{
+			"year": 2014,
+			"id": "02c0z_ErW1E",
+			"seconds": 313,
+			"title": "Open Source in Israel - Ground Control",
+			"speaker": "Dotan Nachum"
+		},
+		{
+			"year": 2014,
+			"id": "9JNPixvF_T8",
+			"seconds": 375,
+			"title": "Open Source in Israel - Sneakers",
+			"speaker": "Dotan Nachum"
+		},
+		{
+			"year": 2014,
+			"id": "4I4O4n0jOg8",
+			"seconds": 297,
+			"title": "Open Source in Israel - Codein",
+			"speaker": "Ohad Shai"
+		},
+		{
+			"year": 2014,
+			"id": "hiKA9ZnH62w",
+			"seconds": 476,
+			"title": "Open Source in Israel - Tipa.li",
+			"speaker": "Nir Yariv"
+		},
+		{
+			"year": 2014,
+			"id": "oOQ0XQZK0WY",
+			"seconds": 616,
+			"title": "Open Source in Israel - The making of a new open OS",
+			"speaker": "Dor Laor"
+		},
+		{
+			"year": 2014,
+			"id": "41TgPVkmJqA",
+			"seconds": 367,
+			"title": "Open Source in Israel - re:dash",
+			"speaker": "Arik Fraimovitch"
+		},
+		{
+			"year": 2014,
+			"id": "QwSdMw8HTD8",
+			"seconds": 392,
+			"title": "Open Source in Israel - A closed source developer's journy into open source",
+			"speaker": "Alon Mureinik"
+		},
+		{
+			"year": 2014,
+			"id": "oz8_k2aMpOE",
+			"seconds": 2175,
+			"title": "Retrospective to the Hummus Manifesto",
+			"speaker": "Michael Eisenberg"
+		},
+		{
+			"year": 2014,
+			"id": "lELLLbXjJWM",
+			"seconds": 2956,
+			"title": "Panel",
+			"speaker": "Lean Startup"
+		},
+		{
+			"year": 2014,
+			"id": "Hf-CVeFG1J0",
+			"seconds": 3485,
+			"title": "Introduction to Deep Learning",
+			"speaker": "Al Yaros"
+		},
+		{
+			"year": 2014,
+			"id": "C8iS7X1rilk",
+			"seconds": 329,
+			"title": "Ignites - The E2E SE Engineer",
+			"speaker": "Lior Cohen"
+		},
+		{
+			"year": 2014,
+			"id": "TNpQzMX30yQ",
+			"seconds": 316,
+			"title": "Ignites - Top video lectures that every developer should see",
+			"speaker": "Yoav Rubin"
+		},
+		{
+			"year": 2014,
+			"id": "-GJq0sAqOOY",
+			"seconds": 328,
+			"title": "Ignites - Monads in 5 minutes!",
+			"speaker": "Shay Elkin"
+		},
+		{
+			"year": 2014,
+			"id": "cpK1VN3A8xY",
+			"seconds": 1116,
+			"title": "How To Make Your Kids Love Programming",
+			"speaker": "Ran Levi"
+		},
+		{
+			"year": 2014,
+			"id": "A8XBLLCA6MU",
+			"seconds": 2047,
+			"title": "Coding marketing- How I converted our dev team into marketers",
+			"speaker": "Iris Shoor"
+		},
+		{
+			"year": 2014,
+			"id": "bBZz-a_wwoI",
+			"seconds": 314,
+			"title": "Ignites - Rails Girls in Tel Aviv",
+			"speaker": "Inbal Gilai"
+		},
+		{
+			"year": 2014,
+			"id": "OsGP-xr1uGM",
+			"seconds": 0,
+			"title": "NA",
+			"speaker": ""
+		},
+		{
+			"year": 2014,
+			"id": "CuBmC5IfOy4",
+			"seconds": 276,
+			"title": "Ignites - The query which is the peak of my career",
+			"speaker": "Shlomi Noach"
+		},
+		{
+			"year": 2014,
+			"id": "thdowZQuwV8",
+			"seconds": 288,
+			"title": "Ignites - Tools and Tricks for building a remote friendly team",
+			"speaker": "Joey Simhon"
+		},
+		{
+			"year": 2014,
+			"id": "UtQS2vsFClM",
+			"seconds": 310,
+			"title": "Ignites - Drop your weapons",
+			"speaker": "Moran Shimron"
+		},
+		{
+			"year": 2014,
+			"id": "iLrw_c4tXx0",
+			"seconds": 334,
+			"title": "Ignites - Docker",
+			"speaker": "Shlomi Fruchter"
+		},
+		{
+			"year": 2014,
+			"id": "39TwZhR0V_A",
+			"seconds": 306,
+			"title": "Ignites - Random Hacks of kindness",
+			"speaker": "Lital Hassine"
+		},
+		{
+			"year": 2014,
+			"id": "bU_apDqC5fM",
+			"seconds": 2820,
+			"title": "Functional programming in Javascript",
+			"speaker": "Yoav Rubin"
+		},
+		{
+			"year": 2014,
+			"id": "qNY7QNJEM6U",
+			"seconds": 2781,
+			"title": "Evolutionary & Genetic Algorithms",
+			"speaker": "Tzofia Shiftan"
+		},
+		{
+			"year": 2014,
+			"id": "pfru6Oflx5I",
+			"seconds": 2659,
+			"title": "Engineering your culture- how to keep your engineers happy",
+			"speaker": "Oren Ellenbogen"
+		},
+		{
+			"year": 2014,
+			"id": "35Cz-dTcgTY",
+			"seconds": 2949,
+			"title": "DevOps Redux",
+			"speaker": "Tomer Gabel"
+		},
+		{
+			"year": 2014,
+			"id": "WFl7hQjkHf4",
+			"seconds": 3024,
+			"title": "Creative Thinking in KPI Definitions",
+			"speaker": "Danya Shwartz"
+		},
+		{
+			"year": 2014,
+			"id": "haJp9GxLzOE",
+			"seconds": 2768,
+			"title": "Concurrency and Multi-Threading Demystified",
+			"speaker": "Haim Yadid"
+		},
+		{
+			"year": 2014,
+			"id": "z8dYrdD2uB0",
+			"seconds": 2935,
+			"title": "Code Review - Just Do It!",
+			"speaker": "Avi Etzioni"
+		},
+		{
+			"year": 2014,
+			"id": "K-Qku6J49ok",
+			"seconds": 2489,
+			"title": "Building Company Culture for Scale",
+			"speaker": "Ori Lahav"
+		},
+		{
+			"year": 2014,
+			"id": "ABxbam-C99c",
+			"seconds": 2794,
+			"title": "A real life continuous integration war story",
+			"speaker": "Gil Hoffer"
+		},
+		{
+			"year": 2014,
+			"id": "qvbBSpjbf7o",
+			"seconds": 3355,
+			"title": "10 Reasons to be excited about Go",
+			"speaker": "Dvir Volk"
+		},
+		{
+			"year": 2014,
+			"id": "DtspTq7yFPk",
+			"seconds": 2216,
+			"title": "A Hypervisor, a container and a zeroVm were sitting in a restaurant",
+			"speaker": "Dor Laor"
+		},
+		{
+			"year": 2014,
+			"id": "JgEXPmkL5pg",
+			"seconds": 2598,
+			"title": "The Hall of Shame",
+			"speaker": ""
+		},
+		{
+			"year": 2014,
+			"id": "lcyCX2Hzdnk",
+			"seconds": 2768,
+			"title": "Alive and kicking - evolving QA to meet future challenges",
+			"speaker": "Omri Lapidot"
+		},
+		{
+			"year": 2014,
+			"id": "kl0BOJ8xu3U",
+			"seconds": 2718,
+			"title": "Proper Unit Tests",
+			"speaker": "Omer Lachish-Rauchwerger"
+		},
+		{
+			"year": 2014,
+			"id": "pBRK578RVeM",
+			"seconds": 1727,
+			"title": "Latency & Client Side Performance",
+			"speaker": "Gilly Barr"
+		},
+		{
+			"year": 2014,
+			"id": "nySEJG0ojYE",
+			"seconds": 3129,
+			"title": "Automating Machine Learning from Lab to Production",
+			"speaker": "Ofer Ron"
+		},
+		{
+			"year": 2015,
+			"id": "jUy5rjVZmIQ",
+			"seconds": 113,
+			"title": "Reversim 2015 Clip",
+			"speaker": ""
+		},
+		{
+			"year": 2015,
+			"id": "9z8safOdyFE",
+			"seconds": 2356,
+			"title": "Continious Deployment with Docker",
+			"speaker": "Ariel Moskovich"
+		},
+		{
+			"year": 2015,
+			"id": "bT3-E38btbs",
+			"seconds": 299,
+			"title": "Putting your local Israeli Open Source community on the international map, Miriam Schwab",
+			"speaker": ""
+		},
+		{
+			"year": 2015,
+			"id": "aWnmB3QrYtw",
+			"seconds": 364,
+			"title": "Eating the cake while leaving it whole (keeping your core business closed source), Ori Hoch",
+			"speaker": ""
+		},
+		{
+			"year": 2015,
+			"id": "KT1blvwXzL8",
+			"seconds": 320,
+			"title": "open source, CloudSlang – open source workflow engine to automate your docker process, Meir Wahnon",
+			"speaker": ""
+		},
+		{
+			"year": 2015,
+			"id": "zcqcZ_0d5Lk",
+			"seconds": 2403,
+			"title": "Storm in under a second, Reem Bensimhon",
+			"speaker": ""
+		},
+		{
+			"year": 2015,
+			"id": "Cu6YrySKX9U",
+			"seconds": 1767,
+			"title": "The Hall of Shame",
+			"speaker": ""
+		},
+		{
+			"year": 2015,
+			"id": "rRLkEfPsJYQ",
+			"seconds": 2338,
+			"title": "11 ways to learn what users really think about your product, Iris Shoor",
+			"speaker": "The ugly truth"
+		},
+		{
+			"year": 2015,
+			"id": "fJ0C4zN5uOQ",
+			"seconds": 318,
+			"title": "ignites, HTTP2 in 5 Minutes, Ben Maraney",
+			"speaker": ""
+		},
+		{
+			"year": 2015,
+			"id": "AyjrAfLQfBw",
+			"seconds": 364,
+			"title": "open source, Accord: A sane validation library for Scala, Tomer Gabel",
+			"speaker": ""
+		},
+		{
+			"year": 2015,
+			"id": "AzM1U8NmGV0",
+			"seconds": 359,
+			"title": "open source, Batyam - a simple, stronger, collaborative dashboard, Sella Rafaeli",
+			"speaker": ""
+		},
+		{
+			"year": 2015,
+			"id": "lNk-Kz_WqdY",
+			"seconds": 415,
+			"title": "open source, Build a big data dashboard with Ember",
+			"speaker": ""
+		},
+		{
+			"year": 2015,
+			"id": "T1ocj2NL_m8",
+			"seconds": 610,
+			"title": "open source, How to build a succesful opensource community, Ohad Levy",
+			"speaker": ""
+		},
+		{
+			"year": 2015,
+			"id": "QbJCpbvxds4",
+			"seconds": 352,
+			"title": "open source, JTLocalize",
+			"speaker": "an iOS localization framework, Matan Eilat"
+		},
+		{
+			"year": 2015,
+			"id": "QJ7NBPU-RuA",
+			"seconds": 361,
+			"title": "open source, gobench :: ApacheBench (ab) on steroids, Uri Shamay",
+			"speaker": ""
+		},
+		{
+			"year": 2015,
+			"id": "fLLxGJNb8bY",
+			"seconds": 2585,
+			"title": "Microservices and Event-Driven-Architecture with Clojure and Kafka, Nir Rubinstein",
+			"speaker": ""
+		},
+		{
+			"year": 2015,
+			"id": "3yVEeIyTHHE",
+			"seconds": 2648,
+			"title": "Power Trip with a Power Drill - Monitoring distributed systems with Riemann, Itai Frenkel",
+			"speaker": ""
+		},
+		{
+			"year": 2015,
+			"id": "hujAPFtrZ2o",
+			"seconds": 2265,
+			"title": "Programming with Millions of Examples, Eran Yahav",
+			"speaker": ""
+		},
+		{
+			"year": 2015,
+			"id": "kN7PglOtSC0",
+			"seconds": 2442,
+			"title": "Putting the 'D' in TDD, Shai Yalin",
+			"speaker": ""
+		},
+		{
+			"year": 2015,
+			"id": "IPPoyxSwgC4",
+			"seconds": 2450,
+			"title": "Reactive by Example, Eran Harel",
+			"speaker": ""
+		},
+		{
+			"year": 2015,
+			"id": "EgB5OTfF9Do",
+			"seconds": 2092,
+			"title": "Same Problems, Different Actors- Symmetry in the Content Discovery Marketplace, Ronny Lempel",
+			"speaker": ""
+		},
+		{
+			"year": 2015,
+			"id": "sHOPesMeAiU",
+			"seconds": 2363,
+			"title": "Scaling up your R&D group, Avi Wortzel",
+			"speaker": ""
+		},
+		{
+			"year": 2015,
+			"id": "AKuCYI7pKt0",
+			"seconds": 2871,
+			"title": "Scaling with microservices architecture and multi-cloud platforms, Aviran Mordo",
+			"speaker": ""
+		},
+		{
+			"year": 2015,
+			"id": "GZzmFGFGVoo",
+			"seconds": 2288,
+			"title": "Should you move from Objective-C to Swift, Yoni Tsafir",
+			"speaker": ""
+		},
+		{
+			"year": 2015,
+			"id": "tZ3A81f89GI",
+			"seconds": 317,
+			"title": "Ignites, Technical leadership - more impact in less time, Gili Nachum",
+			"speaker": ""
+		},
+		{
+			"year": 2015,
+			"id": "klVngDBpceU",
+			"seconds": 1825,
+			"title": "Interactive Deep Analytics Dashboard, Yaniv Shalev",
+			"speaker": ""
+		},
+		{
+			"year": 2015,
+			"id": "XGo-GjbaL9U",
+			"seconds": 1963,
+			"title": "The Next Big Thing in Web Development, Elad Levy",
+			"speaker": "Isomorphic Javascript"
+		},
+		{
+			"year": 2015,
+			"id": "Sww6TSYRcgo",
+			"seconds": 2168,
+			"title": "Magneto - taking our Automated Testing to the next level, Ran Ben Aharon",
+			"speaker": ""
+		},
+		{
+			"year": 2015,
+			"id": "3pdFdbvaUyg",
+			"seconds": 2018,
+			"title": "Confessions of a Java developer that fell in love with the Groovy language,",
+			"speaker": ""
+		},
+		{
+			"year": 2015,
+			"id": "S6QomjOdAC0",
+			"seconds": 2285,
+			"title": "Consul - much more than a Service Discovery Tool, Alon Becker",
+			"speaker": ""
+		},
+		{
+			"year": 2015,
+			"id": "LBL1Zlnovk8",
+			"seconds": 2386,
+			"title": "Developing a public API, Yonatan Maman",
+			"speaker": ""
+		},
+		{
+			"year": 2015,
+			"id": "fe8rN_er3kU",
+			"seconds": 2456,
+			"title": "Experimenting on Humans",
+			"speaker": "Advanced A-B Testing, Talya Gendler"
+		},
+		{
+			"year": 2015,
+			"id": "aFL33q2U7eM",
+			"seconds": 2368,
+			"title": "How to Create a Native-Like experience in the Mobile Web, Amit Zur",
+			"speaker": ""
+		},
+		{
+			"year": 2015,
+			"id": "Y6ZrSHmHatQ",
+			"seconds": 316,
+			"title": "Ignites, A newcomer's view of the Israeli Video Games industry, Oded Magger",
+			"speaker": ""
+		},
+		{
+			"year": 2015,
+			"id": "mc4UN_b-lZI",
+			"seconds": 322,
+			"title": "Ignites, Artificial Intelligence - Is anyone building the terminator yet, Hagai Levin",
+			"speaker": ""
+		},
+		{
+			"year": 2015,
+			"id": "Qekpo0GJh-Y",
+			"seconds": 316,
+			"title": "Ignites, Captains Log - Applying Kaizen & Scrum to become a ninja developer, Asaf Mesika",
+			"speaker": ""
+		},
+		{
+			"year": 2015,
+			"id": "_V1T8-AS0EA",
+			"seconds": 319,
+			"title": "Ignites, Developers like winning: use gamification to promote code reviews, Tzach Zohar",
+			"speaker": ""
+		},
+		{
+			"year": 2015,
+			"id": "hPfxuRsp3HI",
+			"seconds": 315,
+			"title": "Ignites, Distribution First, Lital Hassine",
+			"speaker": ""
+		},
+		{
+			"year": 2015,
+			"id": "ATj3lCpjrU8",
+			"seconds": 324,
+			"title": "Ignites, JVM Garbage Collection logs, you do not want to ignore them, Haim Yadid",
+			"speaker": ""
+		},
+		{
+			"year": 2015,
+			"id": "uWg8Vuz_k94",
+			"seconds": 311,
+			"title": "Ignites, Loop into the Javascript Event Loop, Yonatan M",
+			"speaker": ""
+		},
+		{
+			"year": 2015,
+			"id": "h7tLy_7FZFs",
+			"seconds": 312,
+			"title": "Ignites, Superpowers of software development, Yoav Rubin",
+			"speaker": ""
+		},
+		{
+			"year": 2015,
+			"id": "LBL1Zlnovk8",
+			"seconds": 2386,
+			"title": "Developing a public API, Yonatan Maman",
+			"speaker": ""
+		},
+		{
+			"year": 2015,
+			"id": "54RIgPijABw",
+			"seconds": 2659,
+			"title": "5 Bullets to Scala Adoption, Tomer Gabel",
+			"speaker": ""
+		},
+		{
+			"year": 2015,
+			"id": "3pdFdbvaUyg",
+			"seconds": 2018,
+			"title": "Confessions of a Java developer that fell in love with the Groovy language,",
+			"speaker": ""
+		},
+		{
+			"year": 2015,
+			"id": "S6QomjOdAC0",
+			"seconds": 2285,
+			"title": "Consul - much more than a Service Discovery Tool, Alon Becker",
+			"speaker": ""
+		},
+		{
+			"year": 2015,
+			"id": "MVacXi_ZUjM",
+			"seconds": 2115,
+			"title": "Two engineers walk into a Stand up Comedy Club, Nir Katz",
+			"speaker": ""
+		},
+		{
+			"year": 2015,
+			"id": "UdBwK1iRpa4",
+			"seconds": 318,
+			"title": "Ignites, Yall don't know how to interview developers, Ori Hoch",
+			"speaker": ""
+		},
+		{
+			"year": 2015,
+			"id": "pN40_0waGVw",
+			"seconds": 2926,
+			"title": "Refactoring of Legacy Code, Avi Etzioni",
+			"speaker": ""
+		},
 		{
 			"year": 2016,
 			"id": "Myzo_UVgfYw",

@@ -2,6 +2,9 @@
 // Talks of Reversim Summit, by year. Each row links to the video on YouTube. Data: scripts/summit-talks.mjs.
 import BaseLayout from '../layouts/BaseLayout.astro';
 import data from '../data/summit-talks.json';
+import { summitLinks, humanUrl } from '../lib/summit-wiki';
+
+const links = await summitLinks();
 
 const years = [...new Set(data.talks.map((t) => t.year))].sort((a, b) => b - a);
 const playlists = data.playlists as Record<string, string>;
@@ -14,7 +17,7 @@ const isTalk = (t: { title: string; speaker: string }) => t.speaker !== '' || !/
 	<h1 class="section-title">הרצאות מ-Reversim Summit</h1>
 	<p>
 		<a href="https://summit.reversim.com/" target="_blank" rel="noreferrer noopener">Reversim Summit</a> הוא הכנס השנתי של קהילת רברסים.
-		כאן כל ההרצאות שצולמו, לפי שנה. הקישורים מובילים לצפייה ב-YouTube.
+		כאן כל ההרצאות שצולמו, לפי שנה. הקישורים מובילים לצפייה ב-YouTube, ולכל הרצאה עם תמלול יש גם קישור לתמלול ולסיכום באתר הכנס. התמלולים והסיכומים נוצרו אוטומטית ועלולים להכיל שגיאות.
 	</p>
 	<nav class="start-topics-nav" aria-label="שנים">
 		{years.map((y) => <a href={`#y${y}`}>{y}</a>)}
@@ -32,6 +35,13 @@ const isTalk = (t: { title: string; speaker: string }) => t.speaker !== '' || !/
 					<li data-search={`${t.title} ${t.speaker}`.toLowerCase()}>
 						<a href={`https://www.youtube.com/watch?v=${t.id}`} target="_blank" rel="noreferrer noopener" dir="ltr">{t.title}</a>
 						<span class="index-meta" dir="ltr">{[t.speaker, minutes(t.seconds)].filter(Boolean).join(' · ')}</span>
+						{links[t.id] && (
+							<span class="index-meta">
+								<a href={humanUrl(links[t.id].transcript)} target="_blank" rel="noreferrer noopener">תמלול</a>
+								{' · '}
+								<a href={humanUrl(links[t.id].wiki)} target="_blank" rel="noreferrer noopener">סיכום</a>
+							</span>
+						)}
 					</li>
 				))}
 			</ul>
