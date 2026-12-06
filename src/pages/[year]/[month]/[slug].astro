@@ -8,6 +8,8 @@ import { SHOW_LINKS } from '../../../lib/links';
 import { formatTime, plainDescription } from '../../../lib/episode';
 import { getAudioMeta } from '../../../lib/audioMeta';
 import { getTranscript } from '../../../lib/transcripts';
+import { humanUrl, summitLinks } from '../../../lib/summit-wiki';
+import summitPosts from '../../../data/summit-posts.json';
 import { SHARE_HEIGHT, SHARE_WIDTH, shareImageUrl } from '../../../lib/shareImage';
 
 export async function getStaticPaths() {
@@ -38,6 +40,8 @@ const dateLabel = post.data.date.toLocaleDateString('he-IL', {
 });
 const permalink = getPostPermalink(post);
 const entry = catalog[post.id];
+const summitVid = (summitPosts as Record<string, string>)[post.id];
+const summitLink = summitVid ? (await summitLinks())[summitVid] : undefined;
 const description = post.data.summary ?? (entry?.hook || plainDescription(post.body ?? '') || undefined);
 const audioPosts = (await getAllPosts()).filter((p) => p.data.audio_url);
 const byId = new Map(audioPosts.map((p) => [p.id, p]));
@@ -137,6 +141,13 @@ const breadcrumbs = {
 					<a class="fact-chip" href={`/topics/${t}.html`}>{TOPIC_LABELS[t] ?? t}</a>
 				))}
 			</div>
+		)}
+		{summitVid && (
+			<p class="summit-talk-links">
+				הרצאה זו בכנס Reversim Summit:
+				<a href={`https://www.youtube.com/watch?v=${summitVid}`} target="_blank" rel="noreferrer noopener" dir="ltr">וידאו</a>
+				{summitLink && <> · <a href={humanUrl(summitLink.wiki)} target="_blank" rel="noreferrer noopener">סיכום ותקציר</a> · <a href={humanUrl(summitLink.transcript)} target="_blank" rel="noreferrer noopener">תמלול</a></>}
+			</p>
 		)}
 		<div class="content">
 			<Content />
