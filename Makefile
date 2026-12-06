@@ -27,7 +27,7 @@ MP3_NAME  = reversim$(EPISODE)-$(shell echo $(SLUG) | tr '-' '_').mp3
 AUDIO_URL = https://m2.reversim.com/$(MP3_NAME)
 
 .PHONY: help install dev build build-pages preview migrate validate audit rss-compare verify clean \
-        produce produce-mix produce-audio produce-transcribe produce-post produce-upload produce-social \
+        wiki-new wiki-weekly produce produce-mix produce-audio produce-transcribe produce-post produce-upload produce-social \
         audio-meta transcribe-backfill mcp-update
 
 help:
@@ -162,7 +162,23 @@ produce: _check-episode
 	node scripts/post-production.mjs $(_post-production-args) \
 		$(_source-args)
 	@set -a && . ./.env && set +a && node scripts/catalog.mjs || echo "WARNING: the catalog update failed. The new episode has no guest and topic links. Run 'node scripts/catalog.mjs' again."
+	@$(MAKE) --no-print-directory wiki-new || echo "WARNING: the wiki entry failed. Run 'make wiki-new' again."
 	@$(MAKE) --no-print-directory mcp-update || echo "WARNING: the MCP update failed. The episode is complete. Run 'make mcp-update' again."
+
+# ── LLM wiki ─────────────────────────────────────────────────────────────────
+
+# One wiki entry for each episode that has none (Gemini Flash batch, about 1 cent). Runs inside `make produce`.
+wiki-new:
+	@set -a && . ./.env && set +a && \
+	uv run --with google-genai python3 scripts/build-wiki.py submit && \
+	uv run --with google-genai python3 scripts/build-wiki.py collect --wait
+	python3 scripts/wiki-audit.py --fix
+	python3 scripts/wiki-synth.py series
+
+# Weekly check: new entries, audit, and a list of what needs a human or a Claude run (synthesis pages, predictions).
+wiki-weekly: wiki-new
+	@echo "--- synthesis pages not written yet:"; python3 scripts/wiki-synth.py todo
+	@echo "--- predictions waiting for approval:"; python3 scripts/wiki-predictions.py stats
 
 # ── Catalog data ─────────────────────────────────────────────────────────────
 
