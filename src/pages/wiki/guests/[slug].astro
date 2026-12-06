@@ -1,0 +1,43 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { guestPages, type Person } from '../../../lib/wikiPeople';
+import { episodeLabel, WIKI_NOTICE } from '../../../lib/wiki';
+import { withBase } from '../../../lib/urls';
+
+export async function getStaticPaths() {
+	return (await guestPages()).map((p) => ({ params: { slug: p.slug }, props: { p } }));
+}
+const { p } = Astro.props as { p: Person };
+const g = p.group;
+---
+
+<BaseLayout title={`${g.name} | ויקי הפרקים | רברס עם פלטפורמה`} description={p.episodes[0]?.rec.summary.slice(0, 160) ?? g.name}>
+	<p><a href={withBase('/wiki.html')}>← הוויקי</a> · <a href={withBase('/guests.html')}>כל האורחים</a></p>
+	<h1 class="section-title" dir="auto">{g.name}{g.altName && <span class="index-alt" dir="ltr"> {g.altName}</span>}</h1>
+	<p class="index-note">{WIKI_NOTICE}</p>
+	{p.technologies.length > 0 && <p><b>טכנולוגיות בפרקים:</b> <span dir="auto">{p.technologies.join(', ')}</span></p>}
+	<h2>פרקים ({p.episodes.length})</h2>
+	<ul class="start-list">
+		{p.episodes.map((e) => (
+			<li>
+				<a href={withBase(`/wiki/episodes/${e.slug}.html`)} dir="auto">{episodeLabel(e)}</a> <span class="index-meta">{e.year}</span>
+				<p class="start-hook">{e.rec.summary.split(/(?<=[.!?])\s/)[0]}</p>
+			</li>
+		))}
+	</ul>
+	{p.talks.length > 0 && (
+		<>
+			<h2>הרצאות ב-Reversim Summit</h2>
+			<ul>
+				{p.talks.map((t) => (
+					<li>
+						<a href={t.youtube} target="_blank" rel="noreferrer noopener" dir="auto">{t.title}</a> <span class="index-meta">{t.year}</span>
+						{t.wiki && <> · <a href={t.wiki} target="_blank" rel="noreferrer noopener">סיכום</a></>}
+						{t.transcript && <> · <a href={t.transcript} target="_blank" rel="noreferrer noopener">תמלול</a></>}
+					</li>
+				))}
+			</ul>
+		</>
+	)}
+	<p><a href={withBase(`/wiki/guests/${p.slug}.md`)}>עותק Markdown</a></p>
+</BaseLayout>

@@ -1,0 +1,74 @@
+{
+ "kind": "series",
+ "key": "carburetor",
+ "episodes": 46,
+ "overview": [
+  "קרבורטור היא סדרה בתוך הפודקאסט שמוקדשת לענן ולתשתיות. הפרק הראשון, פרק 152, שודר בנובמבר 2012. הוא עסק בהתמודדות של Outbrain עם הסופה Sandy ובמבנה ה-disaster recovery שלה. מאז הסדרה כוללת 46 פרקים, והאחרון בהם, פרק 518, מאוגוסט 2026.",
+  "הפורמט משתנה מפרק לפרק. חלק מהפרקים הם סיכומי כנסים, כמו DevOpsCon ו-DevOpsDays ופרקים על OpenStack ועל OSCON. חלקם הם תחזיות שנתיות, למשל פרקים 164, 202, 288, 384 ו-432. חלקם הם שיחות עם אורחים על חברה או על מוצר, ובהם VMware, Google Cloud ו-GigaSpaces. מהשנים האחרונות נתי שלום, ממייסדי Cloudify, הוא אורח קבוע בסדרה.",
+  "בשנים 2012 עד 2014 הנושאים המרכזיים היו הענן הציבורי מול הענן הפרטי, OpenStack ו-CloudStack, PaaS, DevOps וכלי configuration management כמו Chef ו-Puppet. באמצע 2013 נכנס לדיון Docker, ואחריו Mesos ו-Kubernetes. בסוף 2014 הסדרה עסקה ב-microservices וב-Software Defined Operator, כלומר אוטומציה שמחליפה את תפקיד האופרטור.",
+  "בין 2015 ל-2021 הנושאים הם ספקי ענן ומעבר ארגונים לענן. פרקים 269 ו-272 עסקו ב-Google Cloud, פרק 313 ב-NFV ופרק 334 ברשת fabric של Outbrain. פרקים 345, 382 ו-391 עסקו ב-digital transformation, ב-Multi-Cloud ובאוטומציה בשלושה דורות. פרק 418 עסק בעלות הענן.",
+  "משנת 2022 הדיון עובר ל-Platform Engineering, ל-Backstage ול-GitOps. מפרק 452 ואילך נכנס גם נושא ה-AI. פרקים 489, 502, 507 ו-512 עסקו בתחזיות, בפרודוקטיביות של מפתחים, ב-Google ובשוק העבודה. פרקים 516 ו-518 עסקו בקוד פתוח ובסוכנים בקידוד ובפרודקשן. לאורך הסדרה חוזרים גם נושאי הרישוי והמודל העסקי של קוד פתוח (פרקים 365 ו-470)."
+ ],
+ "timeline": [
+  {
+   "period": "2012–2013",
+   "text": "הפרקים הראשונים עוסקים ב-disaster recovery, בענני קוד פתוח כמו OpenStack וב-DevOps. הם נשענים על כנסים, למשל DevOpsCon (פרק 167) ו-OpenStack בפורטלנד (פרק 181), ועל תחזית 2013 (פרק 164)."
+  },
+  {
+   "period": "2013–2014",
+   "text": "Docker נכנס לדיון בפרק 184 על בניית PaaS עצמי. בהמשך הסדרה עוברת לאורקסטרציה ול-SSD ולבסיסי נתונים (פרקים 209 ו-215), ולמעבר של Cloudify מ-Java ל-Python (פרק 222)."
+  },
+  {
+   "period": "סוף 2014 – 2015",
+   "text": "פרקים על Software Defined Operator, על microservices ועל Docker מול PaaS (פרקים 231, 233 ו-239). בהמשך פרקים על VMware ועל Google Cloud, וסדרת ספקי ענן עם פרקים 269, 271 ו-272."
+  },
+  {
+   "period": "2016–2018",
+   "text": "תחזיות 2016 מדברות על Docker ועל Kubernetes. פרק 300 מספר על המעבר של XAP ל-InsightEdge. פרקים 313 ו-334 עוסקים ברשת, ופרק 345 ב-digital transformation."
+  },
+  {
+   "period": "2019–2021",
+   "text": "הדיון מתמקד בפוליטיקה של קוד פתוח (פרק 365), ב-Multi-Cloud עם Kubernetes (פרק 382), באוטומציה בשלושה דורות (פרק 391) ובעלות הענן (פרק 418)."
+  },
+  {
+   "period": "2022–2023",
+   "text": "Platform Engineering ו-Backstage (פרקים 445 ו-452). בפרק 452 מופיעים גם ChatGPT ו-Copilot. פרק 456 עוסק בהייטק ובפערים חברתיים, ופרק 465 ב-Inferencing בקצה."
+  },
+  {
+   "period": "2024–2026",
+   "text": "הסדרה עוסקת במודל העסקי של Open Source (פרק 470) וב-AI: תחזיות 2025, מחקר METR על פרודוקטיביות, Google ו-AI, שוק העבודה, קוד פתוח וקידוד עם סוכנים, וסוכנים בסביבת פרודקשן."
+  }
+ ],
+ "start_here": [
+  {
+   "id": "2012-11-152-carburetors-1-sandy",
+   "why": "הפרק הראשון בסדרה, על התמודדות של Outbrain עם הסופה Sandy ועל disaster recovery."
+  },
+  {
+   "id": "2013-06-184-carburetor-8-build-your-own-paas",
+   "why": "מציג את Docker ואת Mesos ומשווה בין PaaS, DevOps ו-OpenStack."
+  },
+  {
+   "id": "2014-10-233-carburetor-17-microservices",
+   "why": "מסביר מה זה microservices ומשווה אותם ל-SOA."
+  },
+  {
+   "id": "2018-08-345-carburetor-25",
+   "why": "סקירה של ארבע גישות למעבר לענן: lift-and-shift, אוטומציה, microservices ו-serverless."
+  },
+  {
+   "id": "2021-08-418-carboretor-31-cost-of-cloud-paradox",
+   "why": "בוחן מתי כדאי להישאר בענן ומתי לעבור להפעלה פנימית."
+  },
+  {
+   "id": "2022-08-445-carburetor-33-platform-engineering",
+   "why": "מציג את Platform Engineering ואת Backstage כפלטפורמה פנימית למפתחים."
+  },
+  {
+   "id": "2025-08-502-carborator-39",
+   "why": "בוחן את הפרודוקטיביות של מפתחים עם AI לפי מחקר METR."
+  }
+ ],
+ "views": [],
+ "written_by": "claude"
+}

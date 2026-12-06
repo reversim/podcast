@@ -29,6 +29,7 @@ const anchor = (g: IndexGroup) => {
 				{g.name}
 				{g.altName && <span class="index-alt" dir="ltr">{g.altName}</span>}
 			</h2>
+			{g.wikiHref && <p class="index-meta"><a href={g.wikiHref}>דף בוויקי: תקצירים וטכנולוגיות</a></p>}
 			<ul>
 				{g.episodes
 					.map((e) => ({ e, post: posts.get(e.id) }))

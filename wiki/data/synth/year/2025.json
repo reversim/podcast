@@ -1,0 +1,62 @@
+{
+ "kind": "year",
+ "key": "2025",
+ "episodes": 19,
+ "overview": [
+  "בשנת 2025 יש 19 פרקים, פרקים 488 עד 507. נושא מרכזי אחד חוזר כמעט בכל חודש: AI, ובעיקר מודלי שפה, כלי קוד ו-agents. לצד זה יש פרקים על Kubernetes, נגישות, תכנות פונקציונלי וקהילת עמיתים למנהלים.",
+  "בתחום האבטחה והבנייה של מוצרי LLM יש כמה פרקים. פרק 488 עוסק באבטחת אפליקציות LLM, כולל prompt injection ו-guardrails. פרק 491 מראה איך DataRails מחשבת מספרים בקוד ונותנת ל-LLM רק לפרש. פרק 492 מתאר את Ella, בוט ה-AI של בנק One-Zero. פרק 506 מתאר איך Mind בנתה תשתית AI משלה למניעת דליפת מידע.",
+  "פרקי Carburetor ו-Bumpers עוסקים בשינוי שכלי הקוד מביאים. Carburetor 38 (פרק 489) נותן תחזיות ל-2025 בתחום ה-AI. פרקים 501 ו-502 מציגים את מחקר METR, שבו מפתחים עם כלי קידוד האטו למרות שחשבו שהם מהירים יותר. פרקי Bumpers 86, 87, 88 ו-89 עוברים על Claude Code, Cursor, MCP ו-A2A. פרק 507 עוסק בעלייתה של Google בתחום ה-AI.",
+  "בתחום התשתיות והפיתוח יש פרק על Kubernetes (פרק 490), פרק על נגישות דיגיטלית (פרק 493), פרק על רכיבי frontend בזמן ריצה עם Myop (פרק 499) ופרק על תכנות פונקציונלי (פרק 504). פרק 498 עוסק בצ'יפים של Hailo למכשירי Edge, ופרק 495 ב-ML Democratization ב-Voyantis.",
+  "פרקים מיוחדים: פרק 494 הוא פרק ללא אורח, שבו רן ואורי מדברים על פרויקטי צד, כולל SoLead וכנס Reversim Summit. פרק 497 עוסק בהשפעת ה-AI על כוח אדם וגיוס."
+ ],
+ "timeline": [
+  {
+   "period": "ינואר",
+   "text": "הפרק הראשון של השנה (488) עוסק באבטחת LLM. אחריו Carburetor 38 עם תחזיות AI ל-2025 ופרק על Kubernetes."
+  },
+  {
+   "period": "פברואר–מרץ",
+   "text": "GenAI בפיננסים ב-DataRails, Ella ב-One-Zero, נגישות, ופרק ללא אורח על פרויקטי צד."
+  },
+  {
+   "period": "מאי–יולי",
+   "text": "ML Democratization ב-Voyantis, Bumpers 86 עם Vibe Coding ו-MCP, ופרקים על AI וכוח אדם ועל צ'יפי Edge של Hailo."
+  },
+  {
+   "period": "אוגוסט",
+   "text": "שלושה פרקים על פרודוקטיביות עם AI (Bumpers 87 ו-Carburetor 39 עם מחקר METR) ופרק על רכיבי frontend בזמן ריצה."
+  },
+  {
+   "period": "אוקטובר–דצמבר",
+   "text": "Bumpers 88 ו-89, תכנות פונקציונלי, תשתית ML ב-Mind, ופרק 507 על Google ו-AI."
+  }
+ ],
+ "start_here": [
+  {
+   "id": "2025-01-488-developing-with-llms-securely-with",
+   "why": "מבוא לאבטחת אפליקציות LLM: prompt injection, jailbreak ו-guardrails."
+  },
+  {
+   "id": "2025-02-491-precise-genai-for-finance-with-oded",
+   "why": "עיקרון מעשי: לחשב מספרים בקוד ולתת ל-LLM רק לתאר את התוצאה."
+  },
+  {
+   "id": "2025-03-492-podcast-about-ella-ai-assistant-at",
+   "why": "דוגמה לבוט AI שמטפל בשירות לקוחות בארגון מוסדר."
+  },
+  {
+   "id": "2025-08-502-carborator-39",
+   "why": "בוחן את המיתוס מול המציאות של פרודוקטיביות עם AI, על בסיס מחקר METR."
+  },
+  {
+   "id": "2025-01-490-k8s-with-erez-from-komodor",
+   "why": "סקירה של Kubernetes מההיסטוריה ועד control plane, requests ו-limits."
+  },
+  {
+   "id": "2025-11-504-functional-programming-with-daniel",
+   "why": "הצגת היתרונות של תכנות פונקציונלי ואיך אפשר לאמץ את העקרונות בכל שפה."
+  }
+ ],
+ "views": [],
+ "written_by": "claude"
+}

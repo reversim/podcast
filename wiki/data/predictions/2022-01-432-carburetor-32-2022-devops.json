@@ -1,0 +1,91 @@
+{
+ "id": "2022-01-432-carburetor-32-2022-devops",
+ "episode": 432,
+ "year_recorded": 2022,
+ "predictions": [
+  {
+   "n": 1,
+   "by": "נתי שלום",
+   "text": "תהליכי האוטומציה של DevOps ורוב התהליכים בארגון ינוהלו יותר ויותר סביב Git ו-GitOps, ויתכנסו ל-workflow אחד של הפיתוח.",
+   "sec": 834,
+   "about_year": 2022,
+   "topic": "GitOps consolidation",
+   "proposed_status": "partly",
+   "evidence": "GitOps הפך לזרם מרכזי: סקר CNCF מ-2023 מצא ש-Argo CD ו-Flux הם הכלים הנפוצים, וסקר CNCF מ-2025 מצא ש-97% ממשתמשי Argo CD מריצים אותו ב-production. עם זאת, לא נמצאה עדות לכך שרוב התהליכים בארגונים, כולל IT ושיווק, התכנסו ל-Git.",
+   "sources": [
+    "https://www.cncf.io/blog/2023/11/07/cncf-gitops-microsurvey/",
+    "https://cncf.io/announcements/2025/07/24/cncf-end-user-survey-finds-argo-cd-as-majority-adopted-gitops-solution-for-kubernetes"
+   ],
+   "approved_status": null
+  },
+  {
+   "n": 2,
+   "by": "נתי שלום",
+   "text": "Terraform והשפה HCL יישארו הבחירה העיקרית ב-infrastructure as code, ו-Pulumi והשפות הכלליות לא ישלטו; סביב Terraform יגדל ecosystem.",
+   "sec": 1434,
+   "about_year": "unspecified",
+   "topic": "Terraform vs Pulumi",
+   "proposed_status": "partly",
+   "evidence": "Terraform נשאר כלי IaC מרכזי, וב-2024 דווח על נתח של כ-32% בקטגוריה שנמדדה. אבל באוגוסט 2023 HashiCorp עברה לרישיון BSL, קהילה יצרה את הפורק OpenTofu, ו-IBM רכשה את HashiCorp, כך שה-ecosystem התפצל ולא רק גדל.",
+   "sources": [
+    "https://www.theregister.com/2024/05/10/opinion_column_ibm_hashicorp",
+    "https://www.techtarget.com/searchitoperations/news/366610212/OpenTofu-OpenBao-reach-milestones-post-HashiCorp-BSL"
+   ],
+   "approved_status": null
+  },
+  {
+   "n": 3,
+   "by": "נתי שלום",
+   "text": "מגמת ה-repatriation, החזרת workloads מהענן לתשתית עצמית, תלך ותגדל, כי החסם הטכנולוגי ירד.",
+   "sec": 2399,
+   "about_year": 2022,
+   "topic": "Cloud repatriation",
+   "proposed_status": "partly",
+   "evidence": "חברות כמו 37signals עזבו את הענן (חיסכון מוערך של 2 מיליון דולר ב-2024, והעברת האחסון מ-S3 ב-2025), וסקרים מראים כוונה גבוהה להחזיר חלק מה-workloads. מנגד, אנליסטים כמו Gartner אמרו שזו לא מגמה אמיתית, ורוב המעברים הם חלקיים ולא מלאים.",
+   "sources": [
+    "https://www.theregister.com/2025/05/09/37signals_cloud_repatriation_storage_savings",
+    "https://www.itpro.com/uk/cloud/cloud-management/missed-expectations-are-driving-the-cloud-repatriation-trend-but-its-not-as-bad-as-you-might-think"
+   ],
+   "approved_status": null
+  },
+  {
+   "n": 4,
+   "by": "נתי שלום",
+   "text": "התוצאה תהיה מודל היברידי: הענן יישאר המקום המרכזי, אבל כ-80% מה-workload והעלות יעברו אופטימיזציה, ויהיו ספקים נוספים מחוץ לענני הענק.",
+   "sec": 2613,
+   "about_year": "unspecified",
+   "topic": "Hybrid cloud",
+   "proposed_status": "partly",
+   "evidence": "הסקרים והדיווחים מתארים מעבר לסביבות היברידיות ולא יציאה מלאה מהענן. לא נמצאה עדות למספר של 80% שנאמר, ולכן ההתאמה חלקית.",
+   "sources": [
+    "https://www.isdecisions.com/en/blog/it-security/cloud-repatriation-business-case",
+    "https://airbyte.com/data-engineering-resources/cloud-repatriation"
+   ],
+   "approved_status": null
+  },
+  {
+   "n": 5,
+   "by": "נתי שלום",
+   "text": "ייווצר שוק crowdsourcing של תבניות infrastructure as code מוכנות, בסגנון Fiverr, שבו אפשר לסחור במודולי Terraform ובאנשי DevOps.",
+   "sec": 2864,
+   "about_year": "unspecified",
+   "topic": "IaC template marketplace",
+   "proposed_status": "unknown",
+   "evidence": "",
+   "sources": [],
+   "approved_status": null
+  },
+  {
+   "n": 6,
+   "by": "נתי שלום",
+   "text": "יופיעו פתרונות no-code ובניית תשתית בגרירה, בדומה ל-Zapier, גם לעולם ה-infrastructure.",
+   "sec": 3148,
+   "about_year": "unspecified",
+   "topic": "No-code infrastructure",
+   "proposed_status": "unknown",
+   "evidence": "",
+   "sources": [],
+   "approved_status": null
+  }
+ ]
+}

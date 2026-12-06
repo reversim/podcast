@@ -1,0 +1,73 @@
+{
+ "kind": "year",
+ "key": "2015",
+ "episodes": 43,
+ "overview": [
+  "בשנת 2015 יש בארכיון 43 פרקים. הציר הבולט של השנה הוא Cloud Vendor Series: סדרת ראיונות עם נציגים של ספקי ענן, שמתחילה בפרק 264. הפרקים מכסים את Google Cloud Platform (פרקים 264, 269 ו-272), את AWS (פרקים 267, 270 ו-280), את Microsoft Azure ב-IoT (פרק 274), את DigitalOcean (פרק 279) ואת תשתית עצמאית ללא ספק ענן ציבורי בפרק 271 עם Outbrain. הנושאים החוזרים הם High Availability, Disaster Recovery, ביג דאטה ו-mobile backends.",
+  "בתחילת השנה יש כמה פרקים מיוחדים. בפרק 245 מדברים על הטבות לעובדי הייטק, כולל אופציות, עם עורך דין. בפרק 246 מציגים את Gormim, החברה של רן תבורי והאורח לשירות חיפוש עבודה. בפרק 247 סוקרים את כנס DevOpsDays, ובפרק 249 מדברים על VMware. פרק 251 מתאר איך Kenshoo החליפה מודול ישן במערכת מבוזרת מבוססת Spark.",
+  "באפריל יש שלוש הרצאות מכנס Summi2015: על הנדסת תוכנה וסטנדאפ, על refactoring של קוד legacy בג'אווה ועל תכנות עם מיליוני דוגמאות קוד. באותו חודש וסביב אותו זמן יש ראיונות על כנסים: TCE בטכניון (פרק 258) ו-You Gotta Love Frontend (פרק 260). פרק 259 הוא Bumpers מיוחד, Wayback Machine, שיצא ב-1 במאי ולא ב-1 באפריל.",
+  "סדרת Fogcast ממשיכה לדון בשאלות מעשיות: אמון במוצר (פרק 250), deployments (פרקים 253 ו-255), טיסות ועבודת צוות (פרק 262), queues (פרק 276) והשוואה בין מתכנת אופטימי לפסימי (פרק 281). פרק 263 עוסק בעבודה מהבית. סדרת The R in R&D עוסקת במחקר בחברות טכנולוגיה (פרקים 273, 277 ו-282), ופרקים נוספים עוסקים בנושאי חומרה כמו Thunderbolt ו-FPGA. בדצמבר 2015 הפודקאסט עובר להקלטה באולפן חדש (פרק 285)."
+ ],
+ "timeline": [
+  {
+   "period": "ינואר–פברואר 2015",
+   "text": "פרקים על הטבות לעובדים, על Gormim, על DevOpsDays, על VMware ועל המעבר של Kenshoo ל-Spark (פרקים 245 עד 251). בפרק 248 מכריזים על Reversim Summit 2015."
+  },
+  {
+   "period": "מרץ 2015",
+   "text": "פרקים על deployments, על Thunderbolt ופרק Bumpers 21 (פרקים 252 עד 254)."
+  },
+  {
+   "period": "אפריל–מאי 2015",
+   "text": "הרצאות מכנס Summi2015, פרקי כנסים (TCE ו-You Gotta Love Frontend), FPGA, MindCET ופרק Wayback Machine (פרקים 255 עד 263)."
+  },
+  {
+   "period": "יוני–אוגוסט 2015",
+   "text": "מתחילה Cloud Vendor Series, עם Google Cloud, AWS, Azure ו-Outbrain. בתוך הסדרה יש גם פרק על Groovy ופרק על מחקר ב-R&D (פרקים 264 עד 274)."
+  },
+  {
+   "period": "ספטמבר–אוקטובר 2015",
+   "text": "פרקים על queues, על Python מדעי, על DigitalOcean ועל HA/DR ב-AWS, לצד פרקי Bumpers (פרקים 275 עד 280)."
+  },
+  {
+   "period": "נובמבר–דצמבר 2015",
+   "text": "פרקים על מתכנת אופטימי מול פסימי, על R&D, על Totango ועל Shadow Services, ופרק Bumpers 26 (פרקים 281 עד 284)."
+  },
+  {
+   "period": "דצמבר 2015",
+   "text": "פרק 285, A podcast about Nothing, מציין את השקת האולפן החדש, סקר מאזינים וסיכום של Cloud Vendor Series."
+  }
+ ],
+ "start_here": [
+  {
+   "id": "2015-06-264-cloud-vendor-series-google-cloud",
+   "why": "הפרק הראשון ב-Cloud Vendor Series, על High Availability ו-Disaster Recovery ב-Google Cloud Platform."
+  },
+  {
+   "id": "2015-10-290-cloud-vendor-series-hahr-with-aws",
+   "why": "מציג את מודל ה-Availability Zones ב-AWS ואת הגישה לתקלות ולתחקיר."
+  },
+  {
+   "id": "2015-08-271-cloud-vendor-series-hadr-vendor",
+   "why": "מראה איך חברה מריצה תשתית משלה עם כמה מרכזי נתונים ובלי ספק ענן ציבורי."
+  },
+  {
+   "id": "2015-02-251-spark-your-legacy",
+   "why": "סיפור של Kenshoo על החלפת מודול ישן במערכת Spark, כולל בדיקה על נתוני production."
+  },
+  {
+   "id": "2015-04-refactoring-legacy-code-avi-etzioni",
+   "why": "הדגמה חיה של refactoring בקוד legacy, צעד אחר צעד, מכנס Summi2015."
+  },
+  {
+   "id": "2015-05-263-wfh",
+   "why": "דיון בעבודה מהבית ובעבודה מרחוק, עם יתרונות, אתגרים וכלים."
+  },
+  {
+   "id": "2015-12-285-podcast-about-nothing",
+   "why": "פרק שמסמן את תחילת ההקלטה באולפן החדש ומסכם את Cloud Vendor Series."
+  }
+ ],
+ "views": [],
+ "written_by": "claude"
+}

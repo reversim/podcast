@@ -1,0 +1,69 @@
+{
+ "kind": "year",
+ "key": "2013",
+ "episodes": 40,
+ "overview": [
+  "בשנת 2013 יש בארכיון 40 פרקים. הם מתחלקים בין כמה פורמטים קבועים: Bumpers, פרקים קצרים של כלים, ספריות ומאמרים; Carburetor, פרקים על ענן ועל DevOps; Final Class, שיחות פתוחות על נושא אחד בהשתתפות כמה מפתחים; וראיונות עם אורח על נושא מסוים. הפרקים עוסקים בעיקר בפיתוח, בתשתיות ובתפעול, ופחות בנושאים עסקיים.",
+  "נושא מרכזי בשנה הוא הענן והתשתיות. בסדרת Carburetor יש פרקים על תחזית הענן ל-2013 (פרק 164), על DevOpsCon (פרק 167), על AWS OpsWorks (פרק 169), על כנסי OpenStack (פרקים 173 ו-181) ועל בניית PaaS עצמי עם Docker ו-Mesos (פרק 184). בהמשך השנה הפרקים חוזרים אל Docker, אל containers ואל כלי configuration management כמו Chef, Puppet, Ansible ו-SaltStack (פרקים 193 ו-196).",
+  "נושא שני הוא פיתוח צד לקוח ושפות. יש פרקים על בדיקות JavaScript (פרק 172), על AngularJS (פרק 174), על mean.io (פרק 188), על Scala (פרק 180) ועל Xamarin (פרק 183). פרקי Bumpers סוקרים כלים כמו Ember.js, Rails 4, Node.js ו-Go, ומזכירים את המעבר מ-HTML5 ל-native במובייל.",
+  "נושא שלישי הוא תפעול, ניטור ומסדי נתונים. יש פרק על MySQL 5.6 (פרק 171), על Monitorama (פרק 176), על Varnish (פרק 182), על OneRing של Outbrain (פרק 198) ועל גיבוי ושחזור (פרק 175). בפרקי Final Class עולים נושאים רחבים יותר: POC, caching, Web APIs, anti-patterns ו-Continuous Deployment בחברות גדולות."
+ ],
+ "timeline": [
+  {
+   "period": "ינואר 2013",
+   "text": "השנה נפתחת בפרק Bumpers 2, בראיון על המגזין Software Lead Weekly, בסיכום השנתי של 2012 ובפרק על Automattic, חברה מבוזרת (פרקים 161 עד 165)."
+  },
+  {
+   "period": "פברואר–מרץ 2013",
+   "text": "פרקים על התשתית ועל הפרקטיקה: סיכום DevOpsCon, POC מול MVP, OpsWorks ו-MySQL 5.6 (פרקים 167 עד 171)."
+  },
+  {
+   "period": "אפריל 2013",
+   "text": "ריכוז של פרקים טכניים: הרצאה מכנס Reversim Summit 2013 על ביצועי Android, בדיקות JavaScript, AngularJS, גיבוי ושחזור ו-Monitorama (פרקים 172 עד 177)."
+  },
+  {
+   "period": "מאי–יוני 2013",
+   "text": "פרקים על Boxen ו-Vagrant, על Scala, על OpenStack, על Varnish ועל Xamarin. ביוני יש פרק על בניית PaaS עצמי עם Docker ופרק על caching (פרקים 178 עד 185)."
+  },
+  {
+   "period": "יולי–אוגוסט 2013",
+   "text": "הפרקים סוקרים את ThoughtWorks Radar, את MEAN, את סדרת Bumpers (פרקים 6 ו-7) ופרק Final Class על Web APIs (פרקים 187 עד 190)."
+  },
+  {
+   "period": "ספטמבר–אוקטובר 2013",
+   "text": "פרק על הוויכוח סביב OpenStack ו-AWS API בכנס OSCON ושני פרקי Bumpers. בפרק 193 המנחים מזמינים להשתתף ב-Reversim Summit 2014."
+  },
+  {
+   "period": "נובמבר–דצמבר 2013",
+   "text": "סוף השנה כולל פרקים על Swagger, על anti-patterns, על DevOpsDays TLV 2013, על Continuous Deployment בחברות גדולות, על OneRing ופרק Bumpers 10 (פרקים 194 עד 199)."
+  }
+ ],
+ "start_here": [
+  {
+   "id": "2013-01-162-final-class-26-yearly-wrapup-2012",
+   "why": "סיכום אישי של שנת 2012 עם כמה אורחים, שמראה על מה עבדו מפתחים בתחילת התקופה."
+  },
+  {
+   "id": "2013-04-176-monitorama",
+   "why": "ראיון עם מנהל Operations ב-Outbrain על כנס הניטור Monitorama ועל הכלים והתרבות סביבו."
+  },
+  {
+   "id": "2013-06-184-carburetor-8-build-your-own-paas",
+   "why": "פרק Carburetor שמשווה בין PaaS ציבורי, DevOps ו-OpenStack ומציג את Docker ואת Mesos."
+  },
+  {
+   "id": "2013-04-174-angularjs",
+   "why": "ראיון על AngularJS שמשווה אותו ל-Ember ול-Backbone ומציג את כלי הבדיקה והבנייה."
+  },
+  {
+   "id": "2013-12-197-final-class-35-continuous",
+   "why": "שיחה על מעבר של חברה גדולה ל-Continuous Deployment, כולל בדיקות, תרבות וזמן החלמה."
+  },
+  {
+   "id": "2013-11-195-final-class-34-anti-patterns",
+   "why": "דיון בדפוסי קוד שנראים טובים בהתחלה ופוגעים לאורך זמן."
+  }
+ ],
+ "views": [],
+ "written_by": "claude"
+}

@@ -1,0 +1,62 @@
+{
+ "kind": "year",
+ "key": "2018",
+ "episodes": 28,
+ "overview": [
+  "ב-2018 פורסמו 28 פרקים, יותר מבשנה שלפניה. השנה התחילה ברצף ראיונות על data science ועל תשתיות נתונים: שיר מאיר על PyData (פרק 330), Randy Shoup מ-Stitch Fix על ניסויים בסקייל (פרק 331), אורי שמאי על Juno ועל Airflow (פרק 332), וירון חביב על Nuclio, פלטפורמת serverless בקוד פתוח (פרק 333).",
+  "Serverless הוא נושא מרכזי בשנה הזאת. אחרי Nuclio, פרק 340 עם אדם מתן מגדיר Function as a Service ומסביר את המגבלות, כמו עלות, latency לא צפוי ו-cold start. פרק 342 על Optibus מתאר שימוש ב-serverless לחיסכון בעלות, ופרק 339 על JAMstack מראה איך Netlify ופונקציות Lambda מחליפות backend מסורתי. פרקי Bumpers מזכירים את הנושא שוב ושוב.",
+  "נושא נוסף הוא תשתיות ורשתות בענן. פרק 334 (Carburetor 24) מתאר מעבר של Outbrain לרשת IP fabric עם BGP. פרק 345 (Carburetor 25) מציג ארבע גישות למעבר לענן. פרק 338, משותף עם הפודקאסט CloudTalk, שואל אם לעבור לענן ועונה שהתשובה תלויה בשלב החברה ובסוג העומס. פרק 353 מסביר את Istio ופרק 354 עוסק ב-Kubernetes מנוהל וב-GitHub Actions.",
+  "השנה כוללת גם פרקים על אנשים וארגונים: גלית דשא על Power in Diversity (פרק 344), רן דוידוביץ' על שקיפות ב-monday.com (פרק 346), יניב שלו על ZipRecruiter (פרק 348), WhiteSource על ניהול קוד פתוח (פרק 349) ופרק 356 על מתכנתים שמסייעים לעמותות. פרק 350 הוא Bumpers 51 לילדים, עם כלי לימוד לתכנות ולאלקטרוניקה.",
+  "פרקי Bumpers, מספר 45 עד 54, ממשיכים לסקור חדשות. הם עוסקים ב-Meltdown ו-Spectre (פרק 335), ב-GraphQL, ברכישת GitHub על ידי Microsoft (פרק 343), ב-React Hooks (פרק 354) וב-AWS re:Invent (פרק 357). פרק 337 פורסם ב-31 במרץ והוא פרק הומוריסטי שרוב החדשות בו בדיוניות. פרק 347 הוא Bumpers 50, ופרק 351 הוקלט אחרי כנס רברסים 2018."
+ ],
+ "timeline": [
+  {
+   "period": "ינואר",
+   "text": "ארבעה ראיונות על data science, תשתיות נתונים ו-serverless עם Nuclio (פרקים 330–333)."
+  },
+  {
+   "period": "פברואר–מרץ",
+   "text": "Carburetor 24 על רשת ה-fabric של Outbrain, Bumpers 45 על Meltdown ו-Spectre, ופרק אחד באפריל בדיוני (337)."
+  },
+  {
+   "period": "אפריל–יוני",
+   "text": "Serverless עם אדם מתן, פרק משותף עם CloudTalk על המעבר לענן, JAMstack ו-Optibus."
+  },
+  {
+   "period": "יולי–ספטמבר",
+   "text": "פרקים על רכישת GitHub, גיוון בהייטק, digital transformation, שקיפות ב-monday.com, ZipRecruiter ו-WhiteSource. פרק Bumpers 50 מכריז על כנס רברסים 2018."
+  },
+  {
+   "period": "אוקטובר–דצמבר",
+   "text": "Momento, Istio, טרנדים ב-backup עם אסף נתנזון, מתכנתים לעמותות, ו-Bumpers 52, 53 ו-54."
+  }
+ ],
+ "start_here": [
+  {
+   "id": "2018-04-340-serverless-with-adam-matan",
+   "why": "הגדרה ברורה של Serverless, יתרונותיו ומגבלותיו."
+  },
+  {
+   "id": "2018-01-333-nuclio-with-yaron-haviv",
+   "why": "פלטפורמת serverless בקוד פתוח שרצה מעל Kubernetes."
+  },
+  {
+   "id": "2018-04-338-reversim-and-cloudtalk",
+   "why": "דיון על השאלה אם לעבור לענן ועל המודל ההיברידי."
+  },
+  {
+   "id": "2018-11-353-istio",
+   "why": "הסבר על Istio ועל העלות שלו בביצועים ובזיכרון."
+  },
+  {
+   "id": "2018-01-332-data-infrastructure-at-juno-with",
+   "why": "השוואה בין Spark, Dataflow, Airflow ו-Luigi."
+  },
+  {
+   "id": "2018-03-337-bumpers-47",
+   "why": "פרק אחד באפריל בדיוני, שמדגים איך החדשות בו משמשות לדיון בשאלות אמיתיות."
+  }
+ ],
+ "views": [],
+ "written_by": "claude"
+}

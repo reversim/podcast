@@ -1,0 +1,29 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import SynthBlock from '../../../components/SynthBlock.astro';
+import { wikiEpisodes, episodeLabel } from '../../../lib/wiki';
+import { getSynth, series, idKey } from '../../../lib/wikiSynth';
+import { withBase } from '../../../lib/urls';
+
+export async function getStaticPaths() {
+	const all = await wikiEpisodes();
+	return Object.entries(series).map(([key, s]) => {
+		const ids = new Set(s.ids.map(idKey));
+		return { params: { key }, props: { title: s.title, episodes: all.filter((e) => ids.has(idKey(e.rec.id))).reverse() } };
+	});
+}
+const { key } = Astro.params as { key: string };
+const { title, episodes } = Astro.props;
+const synth = getSynth('series', key);
+---
+
+<BaseLayout title={`${title} | ויקי הפרקים | רברס עם פלטפורמה`} description={synth?.overview[0]?.slice(0, 160) ?? `${episodes.length} פרקים בסדרה ${title}.`}>
+	<p><a href={withBase('/wiki.html')}>← הוויקי</a></p>
+	<h1 class="section-title" dir="auto">{title}: {episodes.length} פרקים</h1>
+	<SynthBlock synth={synth} posts={episodes.map((e) => e.post)} />
+	<section class="start-topic">
+		<h2 class="section-title">כל הפרקים</h2>
+		<ul>{episodes.map((e) => <li><a href={withBase(`/wiki/episodes/${e.slug}.html`)}>{episodeLabel(e)}</a></li>)}</ul>
+	</section>
+	<p><a href={withBase(`/wiki/series/${key}.md`)}>עותק Markdown</a></p>
+</BaseLayout>

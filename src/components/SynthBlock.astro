@@ -1,0 +1,54 @@
+---
+// Overview, timeline, different views and start-here list of a topic, year or series page.
+import { getPostPermalink, type PostEntry } from '../lib/posts';
+import { WIKI_NOTICE } from '../lib/wiki';
+import { idKey, type Synth } from '../lib/wikiSynth';
+
+interface Props {
+	synth?: Synth;
+	posts: PostEntry[];
+	showStart?: boolean;
+}
+const { synth, posts, showStart = true } = Astro.props;
+const byId = new Map(posts.map((p) => [idKey(p.id), p]));
+const start = (synth?.start_here ?? []).map((s) => ({ ...s, post: byId.get(idKey(s.id)) })).filter((s) => s.post);
+---
+
+{synth && (
+	<>
+		<p class="index-note">{WIKI_NOTICE}</p>
+		<section class="start-topic">
+			<h2 class="section-title">סקירה</h2>
+			{synth.overview.map((p) => <p>{p}</p>)}
+		</section>
+		{synth.timeline.length > 0 && (
+			<section class="start-topic">
+				<h2 class="section-title">איך זה השתנה</h2>
+				<dl class="synth-timeline">
+					{synth.timeline.map((t) => <><dt dir="auto">{t.period}</dt><dd>{t.text}</dd></>)}
+				</dl>
+			</section>
+		)}
+		{synth.views.length > 0 && (
+			<section class="start-topic">
+				<h2 class="section-title">דעות שונות</h2>
+				<ul>{synth.views.map((v) => <li>{v}</li>)}</ul>
+			</section>
+		)}
+		{showStart && start.length > 0 && (
+			<section class="start-topic">
+				<h2 class="section-title">מאיפה להתחיל</h2>
+				<ul class="start-list">
+					{start.map((s) => <li><a href={getPostPermalink(s.post!)} dir="auto">{s.post!.data.title}</a><p class="start-hook">{s.why}</p></li>)}
+				</ul>
+			</section>
+		)}
+	</>
+)}
+
+<style is:global>
+	.synth-timeline { display: grid; grid-template-columns: max-content 1fr; gap: 0.5rem 1rem; margin: 0; }
+	.synth-timeline dt { font-weight: 700; color: var(--accent-strong); }
+	.synth-timeline dd { margin: 0; }
+	@media (max-width: 600px) { .synth-timeline { grid-template-columns: 1fr; } .synth-timeline dd { margin-bottom: 0.6rem; } }
+</style>

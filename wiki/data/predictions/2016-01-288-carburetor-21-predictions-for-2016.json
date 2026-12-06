@@ -1,0 +1,93 @@
+{
+ "id": "2016-01-288-carburetor-21-predictions-for-2016",
+ "episode": 288,
+ "year_recorded": 2015,
+ "predictions": [
+  {
+   "n": 1,
+   "by": "נתי שלום",
+   "text": "עסקת Dell-EMC מסמנת את סופו של עידן, וכל אפשרות אחרת לענן ציבורי היא זמנית.",
+   "sec": 1843,
+   "about_year": "unspecified",
+   "topic": "end of IT era",
+   "proposed_status": "unknown",
+   "evidence": "",
+   "sources": [],
+   "approved_status": null
+  },
+  {
+   "n": 2,
+   "by": "אורי להב",
+   "text": "הקומודיטיזציה של שוק התשתית והירידה במחירי הענן יימשכו גם ב-2016.",
+   "sec": 2045,
+   "about_year": 2016,
+   "topic": "cloud price commoditization",
+   "proposed_status": "partly",
+   "evidence": "ב-2016 אמזון עדיין הורידה מחירים (למשל ב-S3 בנובמבר 2016, בכ-20 עד 24 אחוז), אבל אנליסטים ציינו שהיקף ותדירות הורדות המחיר ירדו לעומת שנים קודמות, בעיקר 2014.",
+   "sources": [
+    "https://fortune.com/2016/09/15/cloud-price-cuts-2/",
+    "https://fortune.com/2016/11/21/cloud-discounts-ending/"
+   ],
+   "approved_status": null
+  },
+  {
+   "n": 3,
+   "by": "נתי שלום",
+   "text": "בתוך כחמש שנים גם תעשיות שמרניות כמו הבנקים יעברו לענן הציבורי, ואף ישנו את הרגולציה כדי לאפשר זאת.",
+   "sec": 2118,
+   "about_year": 2021,
+   "topic": "enterprise public cloud",
+   "proposed_status": "partly",
+   "evidence": "ב-דצמבר 2020 Capital One סגר את מרכזי הנתונים האחרונים שלו ועבר ל-AWS, אחרי תהליך של כשמונה שנים. זו דוגמה לבנק שעשה את המעבר, אבל לא כל הבנקים והעסקים עברו, ולכן ההתממשות חלקית.",
+   "sources": [
+    "https://siliconangle.com/2020/12/01/capital-one-closes-all-data-centers-to-rely-on-aws-on-demand-infrastructure-reinvent/"
+   ],
+   "approved_status": null
+  },
+  {
+   "n": 4,
+   "by": "נתי שלום",
+   "text": "סביב Docker ייבנה stack שלם של ענן שהוא Docker-native, עם ענני קונטיינרים קלים יותר ששינוי בעלות ובמהירות העלאת המכונות.",
+   "sec": 2620,
+   "about_year": 2016,
+   "topic": "Docker-native clouds",
+   "proposed_status": "partly",
+   "evidence": "Kubernetes הפך לתשתית הקונטיינרים הנפוצה (82 אחוז ממשתמשי הקונטיינרים מריצים אותו בייצור לפי סקר CNCF לשנת 2025). אבל Docker עצמה לא הובילה: Docker Cloud הפסיקה לנהל אשכולות, Swarm הוחלף בפועל ב-Kubernetes, והמתחרים נסוגו.",
+   "sources": [
+    "https://www.cncf.io/announcements/2026/01/20/kubernetes-established-as-the-de-facto-operating-system-for-ai-as-production-use-hits-82-in-2025/",
+    "https://datacenterknowledge.com/business/after-kubernetes-victory-its-former-rivals-change-tack"
+   ],
+   "approved_status": null
+  },
+  {
+   "n": 5,
+   "by": "נתי שלום",
+   "text": "Kubernetes הוא הכוכב העולה שיחליף את מה שנקרא בעבר PaaS, וקונטיינרים הם העתיד.",
+   "sec": 2702,
+   "about_year": "unspecified",
+   "topic": "Kubernetes rise",
+   "proposed_status": "came_true",
+   "evidence": "Kubernetes ניצח את המתחרות Swarm ו-Mesos (DC/OS הוצא משימוש באוקטובר 2021). לפי סקר CNCF שפורסם בינואר 2026, 82 אחוז ממשתמשי הקונטיינרים מריצים Kubernetes בייצור.",
+   "sources": [
+    "https://www.cncf.io/announcements/2026/01/20/kubernetes-established-as-the-de-facto-operating-system-for-ai-as-production-use-hits-82-in-2025/",
+    "https://datacenterknowledge.com/business/after-kubernetes-victory-its-former-rivals-change-tack"
+   ],
+   "approved_status": null
+  },
+  {
+   "n": 6,
+   "by": "נתי שלום",
+   "text": "הרעיון המקורי של OpenStack, Amazon בקוד פתוח, לא יתממש, אבל OpenStack יכול להפוך ל-API אוניברסלי לכמה ענני.",
+   "sec": 2764,
+   "about_year": "unspecified",
+   "topic": "OpenStack future",
+   "proposed_status": "partly",
+   "evidence": "החלק הראשון התממש: OpenStack לא הפך לחלופה ציבורית ל-AWS, וסיסקו ו-HPE נסוגו מענני OpenStack ציבוריים ב-2016 ו-2017, והוא נשאר בעיקר בענן פרטי. לא מצאתי ראיה לכך שהפך ל-API אוניברסלי למולטי-ענן.",
+   "sources": [
+    "https://fortune.com/2017/05/12/openstack-cloud",
+    "https://fortune.com/2016/12/19/openstack-public-cloud/"
+   ],
+   "approved_status": null
+  }
+ ]
+}

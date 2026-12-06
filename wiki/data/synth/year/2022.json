@@ -1,0 +1,66 @@
+{
+ "kind": "year",
+ "key": "2022",
+ "episodes": 23,
+ "overview": [
+  "שנת 2022 כוללת 23 פרקים: רוב הפרקים הם ראיונות, ולצידם שלושה פרקי Bumpers (78, 79 ו-80) ושלושה פרקי Carburetor (32, 33 ו-34). הנושאים הבולטים הם למידת מכונה וניהול ארגוני פיתוח, ולצידם תשתיות, Observability ואבטחה.",
+  "בתחום ה-Data וה-ML יש יותר פרקים מבשנה אחרת בקטע הזה של הרשימה. הם עוסקים ב-Continuous Validation של מודלים עם Deepchecks (פרק 438), ב-Data Science workflow עם AppsFlyer (פרק 441), ב-GPU databases עם SQream (פרק 444), באתגרי NLP ב-Gong (פרק 447), בדאטה סינתטי ל-Computer Vision עם Datagen (פרק 448) ובתפקיד ה-ML Engineer (פרק 450). כמה מהפרקים חוזרים לאותה נקודה: הכנת הדאטה חשובה לפחות כמו המודל.",
+  "בתחום התשתיות, פרקי Carburetor עוסקים בתחזיות DevOps ל-2022 (פרק 432), ב-Platform Engineering (פרק 445) ובתחזיות לתשתיות ב-2023 (פרק 452). פרק 431 מתאר את המעבר של Outbrain מ-mono-repo ל-multi-repo, ופרק 433 מסביר את ההבדל בין Monitoring ל-Observability. פרק 437 עוסק ב-Refactoring וב-Observability.",
+  "שנה זו כוללת גם כמה פרקים על אנשים וניהול: הורות וניהול (פרקים 434 ו-442), גיוס לפי חוזקות (פרק 443), בניית ארגוני פיתוח ב-Island (פרק 451) ודרכו של מתכנת ותיק לפרישה (פרק 436). באבטחה יש פרק על Log4j בפרק Bumpers 78, ופרק 446 על אבטחת Web APIs.",
+  "במהלך השנה מופיעים יותר ויותר כלי AI לפיתוח. בפרק 449 המנחים מדברים על GitHub Copilot ו-Tabnine ועל התקפות Prompt Injection, ובפרק 452 על ChatGPT ו-Copilot והשפעתם על עבודת המפתחים."
+ ],
+ "timeline": [
+  {
+   "period": "ינואר",
+   "text": "פרק Bumpers 78 מסכם את Reversim Summit 2021 ודן בפגיעות Log4j. פרק 431 מראה איך ניהול תלויות מרכזי עזר בתקלה הזו. פרק 432 מציג תחזיות DevOps ל-2022."
+  },
+  {
+   "period": "פברואר–מרץ",
+   "text": "Observability, הורות וניהול, Playback ב-Optibus, דרכו של מתכנת ותיק לפרישה, ו-Refactoring."
+  },
+  {
+   "period": "אפריל–יולי",
+   "text": "Deepchecks ו-OSS, איסוף מידע על עסקים ב-Easy, תהליך עבודה של Data Science ב-AppsFlyer, ושני פרקי ניהול וגיוס."
+  },
+  {
+   "period": "אוגוסט–ספטמבר",
+   "text": "GPU databases, Platform Engineering, אבטחת Web APIs, אתגרי NLP ב-Gong ודאטה סינתטי ב-Datagen."
+  },
+  {
+   "period": "אוקטובר–דצמבר",
+   "text": "Bumpers 80 עם כלי השלמת קוד, פרק על ML Engineer, פרק על מבנה ארגון פיתוח ב-Island, ופרק Carburetor 34 עם תחזיות ל-2023 וגם על AI גנרטיבי."
+  }
+ ],
+ "start_here": [
+  {
+   "id": "2022-01-431-multirepo-at-outbrain",
+   "why": "דוגמה מעשית לבחירה בין mono-repo ל-multi-repo ולניהול תלויות בעת תקלת Log4j."
+  },
+  {
+   "id": "2022-02-433-breaking-down-observability",
+   "why": "הסבר על ההבדל בין Monitoring ל-Observability."
+  },
+  {
+   "id": "2022-06-441-datascience-workflow-with-yuval",
+   "why": "מציג את תהליך העבודה CRISP-DM ואת העובדה שהכנת הדאטה תופסת את רוב הזמן."
+  },
+  {
+   "id": "2022-08-445-carburetor-33-platform-engineering",
+   "why": "מבוא ל-Platform Engineering ולמתח בין פשטות לגמישות."
+  },
+  {
+   "id": "2022-08-446-securing-web-apis",
+   "why": "מסביר את ההבדל בין Authentication ל-Authorization ואת סוגי הטוקנים."
+  },
+  {
+   "id": "2022-11-450-what-is-ml-engineer-with-or-from",
+   "why": "מגדיר את תפקיד ה-ML Engineer ואת עקרונות MLOps."
+  },
+  {
+   "id": "2022-12-452-carburator-34",
+   "why": "תחזיות לשנת 2023 ודיון ראשון באי-AI גנרטיבי כמו ChatGPT."
+  }
+ ],
+ "views": [],
+ "written_by": "claude"
+}

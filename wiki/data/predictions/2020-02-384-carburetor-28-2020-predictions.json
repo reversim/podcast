@@ -1,0 +1,102 @@
+{
+ "id": "2020-02-384-carburetor-28-2020-predictions",
+ "episode": 384,
+ "year_recorded": 2020,
+ "predictions": [
+  {
+   "n": 1,
+   "by": "נתי שלום",
+   "text": "VMware, שכולם הספידו, תקבל עוד כמה שנים של חסד.",
+   "sec": 254,
+   "about_year": "unspecified",
+   "topic": "VMware grace years",
+   "proposed_status": "unknown",
+   "evidence": "",
+   "sources": [],
+   "approved_status": null
+  },
+  {
+   "n": 2,
+   "by": "נתי שלום",
+   "text": "ריבוי ענני ציבורי (multi cloud) הוא מציאות שנכפית על ארגונים ולא בחירה, ולכן ארגונים ימצאו את עצמם בעולם של multi cloud.",
+   "sec": 751,
+   "about_year": 2020,
+   "topic": "multi-cloud reality",
+   "proposed_status": "came_true",
+   "evidence": "סקר Flexera שנערך ברבעון הראשון של 2020 (אפריל 2020) מצא ש-93% מהארגונים מדווחים על אסטרטגיית multi-cloud, ובממוצע משתמשים ב-2.2 ענני ציבורי.",
+   "sources": [
+    "https://flexera.com/about-us/press-center/flexera-releases-2020-state-of-the-cloud-report"
+   ],
+   "approved_status": null
+  },
+  {
+   "n": 3,
+   "by": "נתי שלום",
+   "text": "עולמות private ו-public cloud ילוו אותנו לאורך זמן, אבל Greenfield ייכתב מראש ל-public cloud, ואזורי ה-private ילכו ויצטמצמו.",
+   "sec": 925,
+   "about_year": "unspecified",
+   "topic": "hybrid cloud persists",
+   "proposed_status": "came_true",
+   "evidence": "לפי דוח Flexera 2025, 70% מהארגונים מריצים לפחות ענן ציבורי אחד וענן פרטי אחד, ויותר ממחצית עומסי העבודה רצים בענן ציבורי. מנגד, כחמישית מעומסי העבודה חזרו לסביבות שאינן ענן, כך שהצמצום אינו חד-כיווני.",
+   "sources": [
+    "https://resources.flexera.com/web/pdf/Flexera-State-of-the-Cloud-Report-2025.pdf",
+    "https://thenewstack.io/updated-stats-on-cloud-sustainability-repatriation-and-cost-optimization/"
+   ],
+   "approved_status": null
+  },
+  {
+   "n": 4,
+   "by": "נתי שלום",
+   "text": "ה-cloud הופך להיות ה-network, וחשיבה על רשת ארגונית תיראה אחרת לגמרי.",
+   "sec": 1017,
+   "about_year": "unspecified",
+   "topic": "cloud as network",
+   "proposed_status": "unknown",
+   "evidence": "",
+   "sources": [],
+   "approved_status": null
+  },
+  {
+   "n": 5,
+   "by": "נתי שלום",
+   "text": "כמו ש-CDN צמח לתוכן, יקרה משהו דומה לאפליקציות: ירצו להביא אפליקציות חכמות עם latency נמוך קרוב למשתמש (edge, כמו Wavelength), אך אף אחד לא יודע לתאר בדיוק איך.",
+   "sec": 1671,
+   "about_year": "unspecified",
+   "topic": "edge applications",
+   "proposed_status": "partly",
+   "evidence": "AWS Wavelength הושק בפועל באוגוסט 2020 עם Verizon והורחב לכעשר ערים בארה\"ב עד סוף 2020 ולעוד ערים ב-2021 וב-2022. לא מצאתי נתוני אימוץ שמראים שאפליקציות low-latency בקנה מידה רחב עברו ל-edge של הסלולר.",
+   "sources": [
+    "https://aws.amazon.com/about-aws/whats-new/2020/08/announcing-the-general-availability-of-aws-wavelength-in-boston-and-the-san-francisco-bay-area",
+    "https://aws.amazon.com/about-aws/whats-new/2022/05/aws-wavelength-zone-nashville-tampa"
+   ],
+   "approved_status": null
+  },
+  {
+   "n": 6,
+   "by": "נתי שלום",
+   "text": "גם Azure וגוגל ישחקו את המשחק שאמזון עם Verizon שיחקה: ספקי ענן ציבורי ייכנסו לעסקאות גדולות עם חברות תקשורת, כולל רכישת נדל\"ן של data centers.",
+   "sec": 1822,
+   "about_year": 2020,
+   "topic": "cloud-telco deals",
+   "proposed_status": "came_true",
+   "evidence": "במרץ 2020 הוכרזו עסקאות של AT&T עם Google Cloud (5G edge) ושל Telecom Italia עם Google Cloud, ובנוסף קיים הסכם AT&T עם Microsoft Azure מיולי 2019 שבו מיקרוסופט רכשה את טכנולוגיית ה-Network Cloud של AT&T. לא אימתתי את הפרט על רכישת data centers.",
+   "sources": [
+    "https://fortune.com/2020/03/05/att-google-cloud-5g-deal/",
+    "https://www.gsma.com/solutions-and-impact/technologies/networks/?p=33129"
+   ],
+   "approved_status": null
+  },
+  {
+   "n": 7,
+   "by": "נתי שלום",
+   "text": "CI/CD יהפוך להיות קו הייצור של הארגון, כלומר גם בארגוני enterprise כל תהליך, כולל networking, יצטרך להתחבר ל-CI/CD כדי להיות Agile.",
+   "sec": 1896,
+   "about_year": "unspecified",
+   "topic": "CI/CD enterprise pipeline",
+   "proposed_status": "unknown",
+   "evidence": "",
+   "sources": [],
+   "approved_status": null
+  }
+ ]
+}

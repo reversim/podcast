@@ -1,0 +1,78 @@
+{
+ "id": "2025-01-489-carburetor-38",
+ "episode": 489,
+ "year_recorded": 2025,
+ "predictions": [
+  {
+   "n": 1,
+   "by": "נתי שלום",
+   "text": "OpenAI לא תוביל את מרוץ ה-foundation models ב-2025; היא תישאר שחקן דומיננטי אבל לא בהובלה.",
+   "sec": 217,
+   "about_year": 2025,
+   "topic": "OpenAI leadership",
+   "proposed_status": "partly",
+   "evidence": "בנובמבר 2025 Gemini 3 של גוגל עקף את OpenAI בכמה מבחני ביצועים, וסם אלטמן הוציא תזכיר \"קוד אדום\". עם זאת ChatGPT נשאר בראש מבחינת משתמשים, עם כ-810 מיליון משתמשים חודשיים בדצמבר 2025.",
+   "sources": [
+    "https://www.slashgear.com/2055593/openai-code-red-ai-competition/",
+    "https://www.morningstar.com/news/marketwatch/20251210218/gemini-deals-chatgpt-a-fresh-blow-as-googles-ai-momentum-builds"
+   ],
+   "approved_status": null
+  },
+  {
+   "n": 2,
+   "by": "אורי להב",
+   "text": "חברות שערכן העיקרי הוא הטכנולוגיה, כמו OpenAI, Anthropic ו-Mistral, יעברו קומודיטיזציה משמעותית.",
+   "sec": 1631,
+   "about_year": "unspecified",
+   "topic": "AI model commoditization",
+   "proposed_status": "too_early",
+   "evidence": "המגמה עדיין פתוחה. דיווחים מסוף 2025 מתארים מצב שבו פריצות דרך מושגות על ידי מתחרים בתוך חודשים ואין יתרון ברור וקבוע.",
+   "sources": [
+    "https://qz.com/chatgpt-third-birthday-ai-race-no-clear-winner"
+   ],
+   "approved_status": null
+  },
+  {
+   "n": 3,
+   "by": "אורי להב",
+   "text": "OpenAI לא תוביל; אם לא ב-2025 אז ב-2026 נראה את שאר השחקנים בהובלה, ו-OpenAI תהיה אולי במקום הרביעי.",
+   "sec": 1756,
+   "about_year": 2026,
+   "topic": "OpenAI losing lead",
+   "proposed_status": "too_early",
+   "evidence": "שנת 2026 טרם הסתיימה. בסוף 2025 נחשפה חולשה בהובלה של OpenAI מול Gemini 3, אבל ChatGPT עדיין מוביל בשימוש, ותמונת המצב בדירוגים משתנה כל הזמן.",
+   "sources": [
+    "https://www.axios.com/2025/11/25/google-gemini-openai-chatgpt-anthropic-claude",
+    "https://www.slashgear.com/2055593/openai-code-red-ai-competition/"
+   ],
+   "approved_status": null
+  },
+  {
+   "n": 4,
+   "by": "אחד המשתתפים",
+   "text": "גוגל, עם Gemini, היא בעלת הסיכויים הגבוהים ביותר להוביל בתחום ה-AGI והמודלים הכלליים.",
+   "sec": 2285,
+   "about_year": "unspecified",
+   "topic": "Google AI leadership",
+   "proposed_status": "partly",
+   "evidence": "Gemini 3 הושק בנובמבר 2025 והביא את גוגל לעמדה חזקה מול OpenAI, ונתח השוק של Gemini גדל. עם זאת, ב-2026 לפי דירוגי צד שלישי גם Anthropic הובילה, כך שגוגל לא הייתה המובילה הברורה.",
+   "sources": [
+    "https://www.axios.com/2025/11/25/google-gemini-openai-chatgpt-anthropic-claude",
+    "https://www.morningstar.com/news/marketwatch/20251210218/gemini-deals-chatgpt-a-fresh-blow-as-googles-ai-momentum-builds"
+   ],
+   "approved_status": null
+  },
+  {
+   "n": 5,
+   "by": "אחד המשתתפים",
+   "text": "xAI של אילון מאסק עשויה להפתיע ותוך שנה-שנתיים להיות ראשונה.",
+   "sec": 2327,
+   "about_year": 2026,
+   "topic": "xAI surprise",
+   "proposed_status": "unknown",
+   "evidence": "",
+   "sources": [],
+   "approved_status": null
+  }
+ ]
+}

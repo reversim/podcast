@@ -1,0 +1,124 @@
+{
+ "id": "2014-01-202-carburetor-11",
+ "episode": 202,
+ "year_recorded": 2013,
+ "predictions": [
+  {
+   "n": 1,
+   "by": "נתי שלום",
+   "text": "ב-2014 הפער בנתח השוק בין Amazon לבין Google ייצטמצם ולא יישאר גדול כמו היום.",
+   "sec": 248,
+   "about_year": 2014,
+   "topic": "Cloud market share",
+   "proposed_status": "no",
+   "evidence": "לפי Synergy Research, ב-2014 המלאה החזיקה AWS ב-28% מהשוק (30% ברבעון הרביעי, שיא של חמש שנים), מול 5% בלבד ל-Google. הפער לא הצטמצם ב-2014.",
+   "sources": [
+    "https://www.srgresearch.com/articles/aws-market-share-reaches-five-year-high-despite-microsoft-growth-surge",
+    "https://virtualizationreview.com/articles/2015/02/03/aws-leads-market.aspx"
+   ],
+   "approved_status": null
+  },
+  {
+   "n": 2,
+   "by": "נתי שלום",
+   "text": "ב-2014 כניסת ה-enterprises לענן תהיה הרבה יותר מסיבית.",
+   "sec": 361,
+   "about_year": 2014,
+   "topic": "Enterprise cloud adoption",
+   "proposed_status": "unknown",
+   "evidence": "",
+   "sources": [],
+   "approved_status": null
+  },
+  {
+   "n": 3,
+   "by": "נתי שלום",
+   "text": "ה-enterprises יישארו באחוז גבוה ב-private או hybrid cloud, ומרכז הכובד יישאר data center automation עם רגל קטנה ב-public cloud.",
+   "sec": 432,
+   "about_year": "unspecified",
+   "topic": "Enterprise private cloud",
+   "proposed_status": "unknown",
+   "evidence": "",
+   "sources": [],
+   "approved_status": null
+  },
+  {
+   "n": 4,
+   "by": "נתי שלום",
+   "text": "OpenStack תהפוך לפלטפורמה העיקרית שעליה enterprises יבנו את ה-private cloud שלהם, במקום מספר שתיים אחרי VMware או אפילו מספר אחד.",
+   "sec": 621,
+   "about_year": "unspecified",
+   "topic": "OpenStack enterprise",
+   "proposed_status": "unknown",
+   "evidence": "",
+   "sources": [],
+   "approved_status": null
+  },
+  {
+   "n": 5,
+   "by": "נתי שלום",
+   "text": "עם הגידול של OpenStack, רוב האנשים יעדיפו PaaS שהוא native ל-OpenStack, כמו Solum, על פני Cloud Foundry.",
+   "sec": 869,
+   "about_year": "unspecified",
+   "topic": "OpenStack native PaaS",
+   "proposed_status": "no",
+   "evidence": "פרויקט Solum הוכרז כלא פעיל והופסק רשמית ב-10 במאי 2024, בלי מתחזק. הוא לא תפס את מקומו של Cloud Foundry. לא בדקתי נתוני נתח שוק ישירים של Cloud Foundry.",
+   "sources": [
+    "https://lists.openstack.org/archives/list/openstack-discuss@lists.openstack.org/thread/GD37ISH3TUBH5RQ2CCRZ5YIHE5LHX6G2"
+   ],
+   "approved_status": null
+  },
+  {
+   "n": 6,
+   "by": "נתי שלום",
+   "text": "בשנה הקרובה נראה הרבה פוקוס על כלי אוטומציה ואורקסטרציה.",
+   "sec": 1200,
+   "about_year": 2014,
+   "topic": "Automation orchestration tools",
+   "proposed_status": "unknown",
+   "evidence": "",
+   "sources": [],
+   "approved_status": null
+  },
+  {
+   "n": 7,
+   "by": "נתי שלום",
+   "text": "In-memory data שמגובה ב-Flash יהפוך לבחירה פופולרית לאנליטיקת big data בזמן אמת.",
+   "sec": 1232,
+   "about_year": "unspecified",
+   "topic": "In-memory flash analytics",
+   "proposed_status": "unknown",
+   "evidence": "",
+   "sources": [],
+   "approved_status": null
+  },
+  {
+   "n": 8,
+   "by": "נתי שלום",
+   "text": "אנליטיקה בזמן אמת הופכת ל-mainstream, feature שכל המערכות צריכות לתמוך בו לצד batch analytics.",
+   "sec": 1800,
+   "about_year": "unspecified",
+   "topic": "Real-time analytics",
+   "proposed_status": "unknown",
+   "evidence": "",
+   "sources": [],
+   "approved_status": null
+  },
+  {
+   "n": 9,
+   "by": "נתי שלום",
+   "text": "Linux containers ישפיעו הרבה מעבר ל-PaaS, כולל שימוש כ-packaging ל-continuous deployment, ויהיו נושא חם בשנה הקרובה.",
+   "sec": 2040,
+   "about_year": 2014,
+   "topic": "Linux containers",
+   "proposed_status": "came_true",
+   "evidence": "Docker 1.0 יצא ביוני 2014 ב-DockerCon הראשון, עם מעל 2.75 מיליון הורדות ב-15 החודשים הראשונים, ו-eWeek תיאר את 2014 כשנה שבה Docker תפס את מרכז הבמה. Red Hat תמכה ב-Docker ב-RHEL 7 ו-Amazon הכריזה על EC2 Container Service בנובמבר 2014. לא מצאתי מדידה ספציפית של שימוש ב-continuous deployment.",
+   "sources": [
+    "https://www.infoq.com/news/2014/06/docker_1.0",
+    "https://www.eweek.com/virtualization/docker-to-gain-new-ground-in-2015-after-taking-center-stage-in-2014/",
+    "https://siliconangle.com/2014/06/09/docker-leaps-into-production-with-version-1-0-15-months-of-milestones/"
+   ],
+   "approved_status": null
+  }
+ ]
+}

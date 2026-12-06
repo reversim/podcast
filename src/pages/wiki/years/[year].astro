@@ -1,0 +1,26 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import SynthBlock from '../../../components/SynthBlock.astro';
+import { wikiEpisodes, episodeLabel } from '../../../lib/wiki';
+import { getSynth } from '../../../lib/wikiSynth';
+import { withBase } from '../../../lib/urls';
+
+export async function getStaticPaths() {
+	const all = await wikiEpisodes();
+	return [...new Set(all.map((e) => e.year))].map((y) => ({ params: { year: String(y) }, props: { episodes: all.filter((e) => e.year === y) } }));
+}
+const { year } = Astro.params as { year: string };
+const { episodes } = Astro.props;
+const synth = getSynth('year', year);
+---
+
+<BaseLayout title={`${year} | ויקי הפרקים | רברס עם פלטפורמה`} description={synth?.overview[0]?.slice(0, 160) ?? `${episodes.length} פרקים משנת ${year}.`}>
+	<p><a href={withBase('/wiki.html')}>← הוויקי</a></p>
+	<h1 class="section-title">{year}: {episodes.length} פרקים</h1>
+	<SynthBlock synth={synth} posts={episodes.map((e) => e.post)} />
+	<section class="start-topic">
+		<h2 class="section-title">כל הפרקים</h2>
+		<ul>{episodes.map((e) => <li><a href={withBase(`/wiki/episodes/${e.slug}.html`)}>{episodeLabel(e)}</a></li>)}</ul>
+	</section>
+	<p><a href={withBase(`/wiki/years/${year}.md`)}>עותק Markdown</a></p>
+</BaseLayout>

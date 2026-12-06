@@ -1,0 +1,80 @@
+{
+ "id": "2022-12-452-carburator-34",
+ "episode": 452,
+ "year_recorded": 2022,
+ "predictions": [
+  {
+   "n": 1,
+   "by": "נתי שלום",
+   "text": "נתי צופה ש-Spotify תתחיל לתפוס מקום של שחקן רציני בעולם ה-infrastructure וכלי המפתחים, ו-Backstage יהיה נקודת התחלה ל-pivot משמעותי בעוד כמה שנים.",
+   "sec": 460,
+   "about_year": "unspecified",
+   "topic": "Spotify developer tools",
+   "proposed_status": "partly",
+   "evidence": "באפריל 2024 Spotify השיקה בבטא את Spotify Portal for Backstage, מוצר מסחרי מנוהל, ובהמשך הוא הפך לזמין באופן כללי. עדיין לא ברור שהחברה הפכה לשחקן תשתיות רציני בקנה מידה של אמזון, ולכן הסטטוס חלקי.",
+   "sources": [
+    "https://techcrunch.com/2024/04/30/spotifys-getting-serious-about-its-enterprise-and-dev-tools-business-play",
+    "https://sdtimes.com/softwaredev/spotify-portal-now-generally-available-and-packed-with-features-for-improving-dev-experience/"
+   ],
+   "approved_status": null
+  },
+  {
+   "n": 2,
+   "by": "רן תבורי",
+   "text": "רן מאמין שבשלב ראשון נתחיל לראות מודלי assistant AI משתלבים בתוך כלי ה-DevOps וה-tool chain.",
+   "sec": 795,
+   "about_year": 2023,
+   "topic": "AI in DevOps tooling",
+   "proposed_status": "partly",
+   "evidence": "סקרים מאוחרים יותר מראים אימוץ רחב של כלי AI לכתיבת קוד (72% משתמשים בהם מדי יום בסקר Sonar), אבל רק 9% מתרגלי DevOps בסקר Techstrong דיווחו על שילוב מלא של AI ב-pipelines. לא מצאתי נתונים ספציפיים לשנת 2023.",
+   "sources": [
+    "https://devops.com/survey-sees-wider-adoption-of-ai-coding-tools-creating-more-devops-challenges/",
+    "https://devops.com/survey-sees-steady-adoption-of-ai-among-devops-teams/"
+   ],
+   "approved_status": null
+  },
+  {
+   "n": 3,
+   "by": "נתי שלום",
+   "text": "נתי צופה שכלי generative AI יקצרו משמעותית את כתיבת האוטומציה (Terraform, YAML), ויביאו קפיצת דור באוטומציה וב-DevOps.",
+   "sec": 1578,
+   "about_year": "unspecified",
+   "topic": "AI for DevOps automation",
+   "proposed_status": "partly",
+   "evidence": "Gartner פרסמה מדריך שוק ל-AI assistants עבור infrastructure as code, וסקרים מ-2025 מראים ששיעור גבוה של צוותי תשתית מפעיל קוד Terraform שנוצר על ידי AI. מנגד, סקרים אלה מצביעים גם על תקריות רבות וחוסר ביקורת, כך שקפיצת הדור עדיין שנויה במחלוקת.",
+   "sources": [
+    "https://www.hashicorp.com/de/lp/market-guide-for-ai-assistants-for-infrastructure-as-code",
+    "https://www.helpnetsecurity.com/?p=375737"
+   ],
+   "approved_status": null
+  },
+  {
+   "n": 4,
+   "by": "נתי שלום",
+   "text": "נתי מעריך שחלק מהמתכנתים יאבדו עבודה בגלל AI, למשל באזורי UI עם הרבה חזרתיות.",
+   "sec": 1754,
+   "about_year": "unspecified",
+   "topic": "AI programmer jobs",
+   "proposed_status": "unknown",
+   "evidence": "",
+   "sources": [],
+   "approved_status": null
+  },
+  {
+   "n": 5,
+   "by": "נתי שלום",
+   "text": "נתי מעריך שמודלי AI יתפתחו להתמודד עם טקסטים ארוכים ועם פחות דאטה, ושהגרסה הבאה (GPT-4) תהיה multimodal ותשלב טקסט ותמונה, בשנה או בשנתיים הקרובות.",
+   "sec": 2360,
+   "about_year": 2023,
+   "topic": "GPT-4 multimodal",
+   "proposed_status": "came_true",
+   "evidence": "במרץ 2023 OpenAI הכריזה על GPT-4 שמקבל קלט של תמונה וטקסט, וגם על גרסת gpt-4-32k עם חלון הקשר של 32 אלף טוקנים. בהשקה, קלט התמונה היה זמין רק לשותף אחד ולא לכלל המשתמשים.",
+   "sources": [
+    "https://openai.com/research/gpt-4?tpcc=nleyeonai",
+    "https://arxiv.org/html/2303.08774v6",
+    "https://community.openai.com/t/gpt4-context-size-and-multi-modality/180193"
+   ],
+   "approved_status": null
+  }
+ ]
+}

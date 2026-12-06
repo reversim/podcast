@@ -1,0 +1,62 @@
+{
+ "kind": "year",
+ "key": "2021",
+ "episodes": 29,
+ "overview": [
+  "שנת 2021 כוללת 29 פרקים. רובם ראיונות עם אורחים מחברות ישראליות, ולצידם פרקי Bumpers חודשיים, שני פרקי Carburetor ופרק אחד של 1 באפריל. הנושאים המרכזיים הם ענן ותשתיות, DevOps, למידת מכונה ואבטחה.",
+  "נושא הענן חוזר כמה פעמים. פרק Carburetor 30 (פרק 403) עוסק בגל החדש של DevOps ובמעבר האיטי לענן. פרק 418 ופרק 421 עוסקים בעלות הענן ובפרדוקס שתואר במאמר של חברת הון סיכון, ובפרק 421 מארח את מרטין קסאדו. פרקים אחרים מראים שימוש בענן בפועל: Serverless ב-Via (פרק 412) ובמערכת התשלומים של Melio (פרק 424).",
+  "בתחום ה-DevOps וההנדסה יש פרק על GitOps (פרק 413), פרק על אתגרי פיתוח Cloud-Native (פרק 414) ופרק DevOps Reloaded (פרק 427), שמסכם שכלים צריכים לשרת מטרה עסקית. בנוסף יש כמה פרקים על מדידת פרודוקטיביות של מפתחים, עם LinearB ו-Acumen (פרקים 406 ו-407), ופרק על פיתוח מקצועי של מפתחים (פרק 417).",
+  "בתחום למידת המכונה יש את AutoML ב-Outbrain (פרק 401) ואת Pecan (פרק 409). באבטחה יש פרק על אבטחת רשתות ופרוטוקולים עם Armis (פרק 404) ופרק על Penetration Testing (פרק 422). פרקי Bumpers סוקרים כלים ומאמרים, למשל Copilot של GitHub (פרק 415) ותקלת BGP ב-Facebook (פרק 426).",
+  "פרקים מיוחדים: פרק 405 הוא פרק ליצני של 1 באפריל, ורוב הטענות בו אינן נכונות. פרק 402 עוסק בכתיבת ספרים. פרק 419 עוסק בניווט ב-Waze, ופרק 429 בפרויקט Terminal7."
+ ],
+ "timeline": [
+  {
+   "period": "ינואר–מרץ",
+   "text": "פרק 400 הוא פרק Bumpers. אחריו באים AutoML ב-Outbrain, כתיבת ספרים, Carburetor 30 על DevOps וענן, ואבטחת רשתות עם Armis."
+  },
+  {
+   "period": "אפריל",
+   "text": "פרק ליצני של 1 באפריל (פרק 405), ואחריו שלושה ראיונות על פרודוקטיביות ועל פיתוח מהיר: LinearB, Acumen ו-Next Insurance בסביבה מפוקחת."
+  },
+  {
+   "period": "מאי–יולי",
+   "text": "פרק על ML בעולם האמיתי עם Pecan, פרקי Bumpers 73 ו-74 עם הזמנה להגיש הצעות ל-Reversim Summit 2021, ואז Serverless ב-Via, GitOps ו-Cloud Native Challenges."
+  },
+  {
+   "period": "אוגוסט–ספטמבר",
+   "text": "ניהול State ב-React, פיתוח מפתחים ב-Lightricks, ושני פרקים על עלות הענן (Carburetor 31 ופרק 421). בספטמבר יש גם פרק על הניווט ב-Waze."
+  },
+  {
+   "period": "אוקטובר–דצמבר",
+   "text": "פרק על Penetration Testing, מכירת מוצר למפתחים ב-Cloudinary, מערכת התשלומים של Melio, Bumpers 77, DevOps Reloaded, Jarvis ב-Perimeter 81 ו-Terminal7."
+  }
+ ],
+ "start_here": [
+  {
+   "id": "2021-09-421-cost-of-cloud-trillion-dollar",
+   "why": "ראיון עם מרטין קסאדו על הפרדוקס של עלות הענן, נושא שחוזר בכמה פרקים בשנה."
+  },
+  {
+   "id": "2021-07-413-gitops-with-yaron-from-soluto",
+   "why": "פרק על GitOps, שמוצג בו לראשונה בפודקאסט."
+  },
+  {
+   "id": "2021-09-419-navigation-waze",
+   "why": "הסבר על ניווט כבעיית גרף, עם A* ו-Dijkstra, מפי ראש ניווט ב-Waze."
+  },
+  {
+   "id": "2021-10-422-pentesting-with-erez-metula",
+   "why": "הסבר על Penetration Testing ועל שלוש הגישות Black Box, Gray Box ו-White Box."
+  },
+  {
+   "id": "2021-04-408-iterating-fast-in-regulated",
+   "why": "דוגמה לפריסה רציפה בסביבה מפוקחת ב-Next Insurance."
+  },
+  {
+   "id": "2021-12-429-terminal-7-with-benny-daon_01465763906",
+   "why": "פרויקט צד שמשתמש ב-WebRTC כדי לחבר טרמינל בדפדפן לשרת מרוחק."
+  }
+ ],
+ "views": [],
+ "written_by": "claude"
+}

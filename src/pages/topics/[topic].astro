@@ -4,6 +4,8 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getAllPosts, getPostPermalink } from '../../lib/posts';
 import { catalog, TOPIC_LABELS } from '../../lib/catalog';
 import picks from '../../data/start-here.json';
+import SynthBlock from '../../components/SynthBlock.astro';
+import { getSynth } from '../../lib/wikiSynth';
 
 export function getStaticPaths() {
 	return Object.keys(TOPIC_LABELS).map((topic) => ({ params: { topic } }));
@@ -21,6 +23,7 @@ for (const post of posts) {
 	years.at(-1)!.posts.push(post);
 }
 const firstYear = years.at(-1)?.year;
+const synth = getSynth('topic', topic);
 const pageUrl = new URL(`/topics/${topic}.html`, Astro.site).href;
 const description = `${posts.length} פרקים של רברס עם פלטפורמה בנושא ${label}${firstYear ? `, מ-${firstYear} ועד היום` : ''}. שיחות בעברית עם מהנדסות ומהנדסים מהתעשייה.`;
 const jsonLd = {
@@ -46,6 +49,7 @@ const jsonLd = {
 	<nav class="start-topics-nav" aria-label="נושאים">
 		{Object.entries(TOPIC_LABELS).map(([key, name]) => <a href={`/topics/${key}.html`} aria-current={key === topic ? 'page' : undefined}>{name}</a>)}
 	</nav>
+	<SynthBlock synth={synth} posts={posts} showStart={recommended.length === 0} />
 	{recommended.length > 0 && (
 		<section class="start-topic">
 			<h2 class="section-title">מומלץ להתחיל מכאן</h2>

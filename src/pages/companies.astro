@@ -3,9 +3,12 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import IndexPage from '../components/IndexPage.astro';
 import { getAllPosts } from '../lib/posts';
 import { buildCompanyIndex, catalog } from '../lib/catalog';
+import { companyPages } from '../lib/wikiPeople';
 
 const ids = new Set((await getAllPosts()).map((p) => p.id));
 const groups = buildCompanyIndex(catalog, ids);
+const wikiSlugs = new Map((await companyPages()).map((p) => [p.group.key, p.slug]));
+for (const g of groups) if (wikiSlugs.has(g.key)) g.wikiHref = `/wiki/companies/${wikiSlugs.get(g.key)}.html`;
 ---
 
 <BaseLayout title="חברות | רברס עם פלטפורמה" description={`${groups.length} חברות שהתארחו ברברס עם פלטפורמה, והפרקים עליהן.`}>

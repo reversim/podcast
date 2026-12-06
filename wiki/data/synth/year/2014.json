@@ -1,0 +1,69 @@
+{
+ "kind": "year",
+ "key": "2014",
+ "episodes": 44,
+ "overview": [
+  "בשנת 2014 יש בארכיון 44 פרקים. החידוש הבולט הוא Fogcast: סדרת פרקים שמתחילה בפרק ניסיון (פרק 201) ומדברת על טכנולוגיות שהמנחים השתמשו בהן בפועל. הנושאים כוללים Meteor, לוגים, בחירת טכנולוגיות, scalability, בדיקות, ניהול session, Redis, gulp, באגים קשים ו-API versioning. לצד Fogcast ממשיכות סדרות Carburetor ו-Bumpers, וחלק מהפרקים בשנה מבוססים על הערות הפרק בלבד, בלי תמלול.",
+  "סדרת Carburetor עוסקת השנה בענן ובאוטומציה: תחזיות ל-2014 (פרק 202), אורקסטרציה ב-DevOps (פרק 209), מסדי נתונים על SSD (פרק 215), המעבר של GigaSpaces מ-Java ל-Python (פרק 222), Software Defined Operator (פרק 231), microservices (פרק 233) והשאלה כיצד Docker משנה את שוק ה-PaaS (פרק 239). Docker, Kubernetes ו-containers חוזרים בכמה פרקים.",
+  "בין הראיונות יש פרקים על חברות ופרויקטים מקומיים: AppsFlyer והמעבר ל-Clojure (פרק 216), Propagator של Outbrain לניהול שינויי סכמה (פרק 218), Scalapeño (פרק 228), ארגוני פיתוח שטוחים ב-Convertro (פרק 235) ו-WeWork (פרק 240). פרקים אחרים עוסקים ב-Arduino, ב-Redis וב-ASP.NET vNext.",
+  "יש גם נושאים שאינם טכנולוגיה צרה. פרק 211 ופרק 241 עוסקים ברישיונות קוד פתוח, השני מהצד המשפטי. פרק 225 עוסק במשאבי אנוש ובגיוס. פרק 230 הוא פרק לא טכנולוגי על הורים עובדים. פרקי Bumpers 12 עד 19 ממשיכים לסקור כלים ומאמרים, בהם Go, Rust ו-Node.js."
+ ],
+ "timeline": [
+  {
+   "period": "ינואר–מרץ 2014",
+   "text": "מתחילה סדרת Fogcast. הפרקים הראשונים עוסקים בהפרדה בין צד לקוח לשרת, ב-Meteor, בלוגים ובבחירת טכנולוגיות (פרקים 201 עד 208)."
+  },
+  {
+   "period": "אפריל 2014",
+   "text": "פרקים על בדיקות תוכנה, על רישיונות OSS, על Arduino ועל השפעת flash על מסדי נתונים (פרקים 210 עד 215)."
+  },
+  {
+   "period": "מאי–יוני 2014",
+   "text": "ראיונות על AppsFlyer ועל Propagator, פרק על fullstack, פרק על מעבר טכנולוגי וניהול session (פרקים 216 עד 221)."
+  },
+  {
+   "period": "יולי–ספטמבר 2014",
+   "text": "פרקים על GigaSpaces והמעבר ל-Python, על Redis, על ASP.NET vNext, על גיוס ועל Scalapeño (פרקים 222 עד 228)."
+  },
+  {
+   "period": "אוקטובר 2014",
+   "text": "החודש העמוס בשנה, עם פרקים על gulp, על הורים עובדים, על Software Defined Operator, על microservices, על ארגונים שטוחים ועל Visual Studio (פרקים 229 עד 236)."
+  },
+  {
+   "period": "נובמבר 2014",
+   "text": "פרקים על Docker מול PaaS, על WeWork ועל קוד פתוח מהצד המשפטי. כמה פרקים בחודש זה כוללים רק רשימת קישורים (פרקים 237 עד 241)."
+  },
+  {
+   "period": "דצמבר 2014",
+   "text": "השנה נסגרת בפרק על API versioning ובשני פרקי Bumpers (פרקים 242 עד 244)."
+  }
+ ],
+ "start_here": [
+  {
+   "id": "2014-10-233-carburetor-17-microservices",
+   "why": "הסבר על microservices מול SOA, עם העקרונות והאתגרים."
+  },
+  {
+   "id": "2014-11-239-carburetor-18-docker-vs-paas-how",
+   "why": "דיון על Docker ו-Kubernetes מול PaaS, שמסכם מגמה מרכזית של השנה."
+  },
+  {
+   "id": "2014-05-216-appsflyerand-clojure",
+   "why": "ראיון עם צוות AppsFlyer על המעבר מ-Python ל-Clojure בעיבוד אירועים בזמן אמת."
+  },
+  {
+   "id": "2014-03-208-fogcast-06-many-ways-to-scale",
+   "why": "הפרק מבדיל בין performance ל-scalability ומסביר דרכים להגדיל קיבולת."
+  },
+  {
+   "id": "2014-04-212-fogcast-7-testing-or-not",
+   "why": "דיון על השאלה מתי כדאי לכתוב בדיקות ומתי לא."
+  },
+  {
+   "id": "2014-11-241-open-source-legal",
+   "why": "ראיון עם שני עורכי דין על רישיונות קוד פתוח ועל due diligence."
+  }
+ ],
+ "views": [],
+ "written_by": "claude"
+}

@@ -2,6 +2,8 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { wikiEpisodes, episodeLabel, WIKI_NOTICE } from '../../lib/wiki';
 import { withBase } from '../../lib/urls';
+import { series } from '../../lib/wikiSynth';
+import { TOPIC_LABELS } from '../../lib/catalog';
 
 const all = await wikiEpisodes();
 const years = [...new Set(all.map((e) => e.year))].sort((a, b) => b - a);
@@ -15,6 +17,12 @@ const years = [...new Set(all.map((e) => e.year))].sort((a, b) => b - a);
 		הנתונים זמינים גם לסוכנים ב-<a href={withBase('/episodes.jsonl')}><code>/episodes.jsonl</code></a>,
 		ולכל עמוד יש עותק Markdown.
 	</p>
+	<section class="start-topic">
+		<h2 class="section-title">סקירות</h2>
+		<p>סדרות: {Object.entries(series).map(([k, v], i) => <>{i > 0 && ' · '}<a href={withBase(`/wiki/series/${k}.html`)} dir="auto">{v.title}</a></>)}</p>
+		<p>נושאים: {Object.entries(TOPIC_LABELS).map(([k, v], i) => <>{i > 0 && ' · '}<a href={withBase(`/topics/${k}.html`)} dir="auto">{v}</a></>)}</p>
+		<p>שנים: {years.map((y, i) => <>{i > 0 && ' · '}<a href={withBase(`/wiki/years/${y}.html`)}>{y}</a></>)}</p>
+	</section>
 	<nav class="index-letters" aria-label="קפיצה לשנה">
 		{years.map((y) => <a href={`#y${y}`}>{y}</a>)}
 	</nav>

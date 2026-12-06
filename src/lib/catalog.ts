@@ -27,6 +27,7 @@ export interface IndexGroup {
 	name: string;
 	altName?: string;
 	episodes: IndexedEpisode[];
+	wikiHref?: string; // the wiki page of this guest or company
 	links?: { href: string; label: string; meta?: string }[]; // for example Summit talks of a guest
 }
 
