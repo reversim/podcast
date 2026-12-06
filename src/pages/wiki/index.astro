@@ -1,0 +1,31 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { wikiEpisodes, episodeLabel, WIKI_NOTICE } from '../../lib/wiki';
+import { withBase } from '../../lib/urls';
+
+const all = await wikiEpisodes();
+const years = [...new Set(all.map((e) => e.year))].sort((a, b) => b - a);
+---
+
+<BaseLayout title="ויקי הפרקים | רברס עם פלטפורמה" description={`תקציר, נקודות מרכזיות וטכנולוגיות לכל אחד מ-${all.length} הפרקים.`}>
+	<h1 class="section-title">ויקי הפרקים ({all.length})</h1>
+	<p class="index-note">{WIKI_NOTICE}</p>
+	<p>
+		לכל פרק יש עמוד עם תקציר, נקודות מרכזיות עם קישור לדקה, טכנולוגיות, חברות וכלים.
+		הנתונים זמינים גם לסוכנים ב-<a href={withBase('/episodes.jsonl')}><code>/episodes.jsonl</code></a>,
+		ולכל עמוד יש עותק Markdown.
+	</p>
+	<nav class="index-letters" aria-label="קפיצה לשנה">
+		{years.map((y) => <a href={`#y${y}`}>{y}</a>)}
+	</nav>
+	{years.map((y) => (
+		<section class="start-topic" id={`y${y}`}>
+			<h2 class="section-title">{y}</h2>
+			<ul>
+				{all.filter((e) => e.year === y).map((e) => (
+					<li><a href={withBase(`/wiki/episodes/${e.slug}.html`)}>{episodeLabel(e)}</a></li>
+				))}
+			</ul>
+		</section>
+	))}
+</BaseLayout>

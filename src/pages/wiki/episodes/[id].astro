@@ -1,0 +1,45 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { wikiEpisodes, episodeLabel, mmss, WIKI_NOTICE } from '../../../lib/wiki';
+import { withBase } from '../../../lib/urls';
+
+export async function getStaticPaths() {
+	return (await wikiEpisodes()).map((e) => ({ params: { id: e.slug }, props: { e } }));
+}
+const { e } = Astro.props;
+const { rec, post } = e;
+const url = withBase(`${e.path}.html`);
+const lists: [string, string[]][] = [
+	['טכנולוגיות', rec.technologies], ['חברות', rec.companies], ['כלים וריפוזיטוריז', rec.tools_repos], ['ספרים ומאמרים', rec.books],
+];
+---
+
+<BaseLayout title={`${episodeLabel(e)} | ויקי | רברס עם פלטפורמה`} description={rec.summary.slice(0, 160)}>
+	<p><a href={withBase('/wiki.html')}>← הוויקי</a></p>
+	<h1 class="section-title">{episodeLabel(e)}</h1>
+	<p class="index-note">{WIKI_NOTICE}</p>
+	<p><a href={url}>לעמוד הפרק והנגן</a> · <a href={withBase(`/wiki/episodes/${e.slug}.md`)}>עותק Markdown</a></p>
+	<h2>תקציר</h2>
+	<p>{rec.summary}</p>
+	{rec.key_points.length > 0 && (
+		<>
+			<h2>נקודות מרכזיות</h2>
+			<ul>
+				{rec.key_points.map((k) => <li><a href={`${url}#t=${k.sec}`} dir="ltr">{mmss(k.sec)}</a> {k.point}</li>)}
+			</ul>
+		</>
+	)}
+	{rec.takeaways.length > 0 && (
+		<>
+			<h2>מה לקחת מהפרק</h2>
+			<ul>{rec.takeaways.map((t) => <li>{t}</li>)}</ul>
+		</>
+	)}
+	{lists.filter(([, items]) => items.length).map(([title, items]) => (
+		<>
+			<h2>{title}</h2>
+			<p dir="auto">{items.join(', ')}</p>
+		</>
+	))}
+	{!rec.has_transcript && <p class="index-note">אין תמלול לפרק הזה. התקציר מבוסס על הערות הפרק בלבד.</p>}
+</BaseLayout>
