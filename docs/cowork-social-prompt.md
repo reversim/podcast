@@ -15,7 +15,7 @@ The whole archive of the podcast, 500+ episodes since 2009, is now open for peop
 - **Wiki**: https://www.reversim.com/wiki.html — a summary for every episode, pages for topics, years, series, guests and companies. Machine-made, with a notice on each page.
 - **Transcripts** with a time stamp: click a line and the audio plays from there.
 - **AI assistants**: they can search the archive through https://mcp.reversim.com/mcp (Claude Code: `claude mcp add --transport http reversim https://mcp.reversim.com/mcp`).
-- **Predictions page**: https://www.reversim.com/wiki/predictions.html — what the hosts predicted in the Carburetor episodes, with the minute. A status (came true or not) appears only after the host checks it. If no status is approved yet, do not claim that any prediction came true.
+- **Predictions page**: https://www.reversim.com/wiki/predictions.html — what the hosts predicted in the Carburetor episodes, with the minute and, for 24 of 37, what happened (came true, partly, no, too early; the host approved each status). Use only the statuses that the page shows.
 - **Summit**: the Summit talks link to the podcast audio, and the Summit has its own Explore page: https://summit.reversim.com/explore/.
 
 ## Step 1: collect real examples (do not invent anything)
@@ -52,7 +52,7 @@ The whole archive of the podcast, 500+ episodes since 2009, is now open for peop
 
 - Hebrew only (technology names stay in English). Right-to-left: check that the text is not broken in the composer.
 - Do not invent numbers, quotes or names. Every fact comes from a page that you opened. If you are not sure, leave it out.
-- Do not say that a prediction came true unless the predictions page shows an approved status for it.
+- Say that a prediction came true or not only when the predictions page shows that status for it.
 - Do not tag people or companies.
 - Do not publish, schedule, send or reply to anything. Do not change account settings. If a login is missing, a code is needed or a page looks different from what I describe, stop and ask me.
 - At the end, send me one message with: the three drafts (full text), the screenshot files, where each draft is waiting (X, LinkedIn, Facebook), and anything you could not do.
