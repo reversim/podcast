@@ -27,7 +27,7 @@
    "sources": [
     "https://flexera.com/about-us/press-center/flexera-releases-2020-state-of-the-cloud-report"
    ],
-   "approved_status": null
+   "approved_status": "came_true"
   },
   {
    "n": 3,
@@ -42,7 +42,7 @@
     "https://resources.flexera.com/web/pdf/Flexera-State-of-the-Cloud-Report-2025.pdf",
     "https://thenewstack.io/updated-stats-on-cloud-sustainability-repatriation-and-cost-optimization/"
    ],
-   "approved_status": null
+   "approved_status": "came_true"
   },
   {
    "n": 4,
@@ -69,7 +69,7 @@
     "https://aws.amazon.com/about-aws/whats-new/2020/08/announcing-the-general-availability-of-aws-wavelength-in-boston-and-the-san-francisco-bay-area",
     "https://aws.amazon.com/about-aws/whats-new/2022/05/aws-wavelength-zone-nashville-tampa"
    ],
-   "approved_status": null
+   "approved_status": "partly"
   },
   {
    "n": 6,
@@ -84,7 +84,7 @@
     "https://fortune.com/2020/03/05/att-google-cloud-5g-deal/",
     "https://www.gsma.com/solutions-and-impact/technologies/networks/?p=33129"
    ],
-   "approved_status": null
+   "approved_status": "came_true"
   },
   {
    "n": 7,

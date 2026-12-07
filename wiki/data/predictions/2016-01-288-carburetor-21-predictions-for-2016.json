@@ -28,7 +28,7 @@
     "https://fortune.com/2016/09/15/cloud-price-cuts-2/",
     "https://fortune.com/2016/11/21/cloud-discounts-ending/"
    ],
-   "approved_status": null
+   "approved_status": "partly"
   },
   {
    "n": 3,
@@ -42,7 +42,7 @@
    "sources": [
     "https://siliconangle.com/2020/12/01/capital-one-closes-all-data-centers-to-rely-on-aws-on-demand-infrastructure-reinvent/"
    ],
-   "approved_status": null
+   "approved_status": "partly"
   },
   {
    "n": 4,
@@ -57,7 +57,7 @@
     "https://www.cncf.io/announcements/2026/01/20/kubernetes-established-as-the-de-facto-operating-system-for-ai-as-production-use-hits-82-in-2025/",
     "https://datacenterknowledge.com/business/after-kubernetes-victory-its-former-rivals-change-tack"
    ],
-   "approved_status": null
+   "approved_status": "partly"
   },
   {
    "n": 5,
@@ -72,7 +72,7 @@
     "https://www.cncf.io/announcements/2026/01/20/kubernetes-established-as-the-de-facto-operating-system-for-ai-as-production-use-hits-82-in-2025/",
     "https://datacenterknowledge.com/business/after-kubernetes-victory-its-former-rivals-change-tack"
    ],
-   "approved_status": null
+   "approved_status": "came_true"
   },
   {
    "n": 6,
@@ -87,7 +87,7 @@
     "https://fortune.com/2017/05/12/openstack-cloud",
     "https://fortune.com/2016/12/19/openstack-public-cloud/"
    ],
-   "approved_status": null
+   "approved_status": "partly"
   }
  ]
 }

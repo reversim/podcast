@@ -16,7 +16,7 @@
     "https://techcrunch.com/2024/04/30/spotifys-getting-serious-about-its-enterprise-and-dev-tools-business-play",
     "https://sdtimes.com/softwaredev/spotify-portal-now-generally-available-and-packed-with-features-for-improving-dev-experience/"
    ],
-   "approved_status": null
+   "approved_status": "partly"
   },
   {
    "n": 2,
@@ -31,7 +31,7 @@
     "https://devops.com/survey-sees-wider-adoption-of-ai-coding-tools-creating-more-devops-challenges/",
     "https://devops.com/survey-sees-steady-adoption-of-ai-among-devops-teams/"
    ],
-   "approved_status": null
+   "approved_status": "partly"
   },
   {
    "n": 3,
@@ -46,7 +46,7 @@
     "https://www.hashicorp.com/de/lp/market-guide-for-ai-assistants-for-infrastructure-as-code",
     "https://www.helpnetsecurity.com/?p=375737"
    ],
-   "approved_status": null
+   "approved_status": "partly"
   },
   {
    "n": 4,
@@ -74,7 +74,7 @@
     "https://arxiv.org/html/2303.08774v6",
     "https://community.openai.com/t/gpt4-context-size-and-multi-modality/180193"
    ],
-   "approved_status": null
+   "approved_status": "came_true"
   }
  ]
 }

@@ -16,7 +16,7 @@
     "https://www.srgresearch.com/articles/aws-market-share-reaches-five-year-high-despite-microsoft-growth-surge",
     "https://virtualizationreview.com/articles/2015/02/03/aws-leads-market.aspx"
    ],
-   "approved_status": null
+   "approved_status": "no"
   },
   {
    "n": 2,
@@ -66,7 +66,7 @@
    "sources": [
     "https://lists.openstack.org/archives/list/openstack-discuss@lists.openstack.org/thread/GD37ISH3TUBH5RQ2CCRZ5YIHE5LHX6G2"
    ],
-   "approved_status": null
+   "approved_status": "no"
   },
   {
    "n": 6,
@@ -118,7 +118,7 @@
     "https://www.eweek.com/virtualization/docker-to-gain-new-ground-in-2015-after-taking-center-stage-in-2014/",
     "https://siliconangle.com/2014/06/09/docker-leaps-into-production-with-version-1-0-15-months-of-milestones/"
    ],
-   "approved_status": null
+   "approved_status": "came_true"
   }
  ]
 }

@@ -16,7 +16,7 @@
     "https://www.slashgear.com/2055593/openai-code-red-ai-competition/",
     "https://www.morningstar.com/news/marketwatch/20251210218/gemini-deals-chatgpt-a-fresh-blow-as-googles-ai-momentum-builds"
    ],
-   "approved_status": null
+   "approved_status": "partly"
   },
   {
    "n": 2,
@@ -30,7 +30,7 @@
    "sources": [
     "https://qz.com/chatgpt-third-birthday-ai-race-no-clear-winner"
    ],
-   "approved_status": null
+   "approved_status": "too_early"
   },
   {
    "n": 3,
@@ -45,7 +45,7 @@
     "https://www.axios.com/2025/11/25/google-gemini-openai-chatgpt-anthropic-claude",
     "https://www.slashgear.com/2055593/openai-code-red-ai-competition/"
    ],
-   "approved_status": null
+   "approved_status": "too_early"
   },
   {
    "n": 4,
@@ -60,7 +60,7 @@
     "https://www.axios.com/2025/11/25/google-gemini-openai-chatgpt-anthropic-claude",
     "https://www.morningstar.com/news/marketwatch/20251210218/gemini-deals-chatgpt-a-fresh-blow-as-googles-ai-momentum-builds"
    ],
-   "approved_status": null
+   "approved_status": "partly"
   },
   {
    "n": 5,
