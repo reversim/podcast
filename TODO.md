@@ -12,7 +12,7 @@ Last update: 2026-12-06.
 - Done 2026-12-06: Explore page; synthesis pages (14 topics, 5 series, 18 years); guest and company pages with Summit talks; predictions page (`/wiki/predictions.html`); Summit join (272 audio posts linked, `/summit-links.json`, 3 posts without a match in `docs/summit-join-report.md`); weekly routine (`make wiki-new` inside `make produce`, `make wiki-weekly`); 5 new MCP tools (list_topics, get_topic, get_guest, search_links, get_predictions), live at mcp.reversim.com.
 - Note: the `CLOUDFLARE_API_TOKEN` in `.env` is invalid (error 9109). Deploy with `env -u CLOUDFLARE_API_TOKEN` and the wrangler login (rantav@gmail.com). `make mcp-update` still uses the `.env` token, so it needs `env -u CLOUDFLARE_API_TOKEN make mcp-update`.
 - Done 2026-12-07: Ran approved all 24 proposed statuses; 14 predictions stay "unknown" (not public).
-- Done: social post prompt for Claude CoWork in `docs/cowork-social-prompt.md`.
+- Done: social post prompt for Claude CoWork given to Ran in chat (not in the repo).
 - Decided by Ran (2026-12-06): episodes 412 and 413 stay as they are (their audio files were a mistake; the wiki entries use the show notes only). `post-production.mjs` uses `gemini-3.8-flash`. MCP update: Ran thinks `.env` has the credentials; the `.env` token is `CLOUDFLARE_API_TOKEN`, and an earlier note says the update needs `env -u CLOUDFLARE_API_TOKEN` with Ran's wrangler login. Claude tests this when the new MCP tools are ready.
 - Decided by Ran (2026-12-06): `scripts/start-here.mjs` also uses `gemini-3.8-flash` now.
 
