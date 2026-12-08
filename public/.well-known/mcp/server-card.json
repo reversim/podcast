@@ -2,13 +2,13 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/mcp-server-card/v1.json",
   "name": "com.reversim/podcast",
   "title": "Reversim Podcast archive (רברס עם פלטפורמה)",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Search the episodes and transcripts of the Hebrew software engineering podcast Reversim (since 2009). Read-only, free, no login.",
   "websiteUrl": "https://www.reversim.com/mcp.html",
   "serverInfo": {
     "name": "reversim-podcast",
     "title": "רברס עם פלטפורמה — ארכיון הפרקים",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "protocolVersion": "2025-06-18",
   "transport": {
@@ -48,6 +48,26 @@
     {
       "name": "list_recent_episodes",
       "description": "List the newest episodes, newest first."
+    },
+    {
+      "name": "list_topics",
+      "description": "List the 14 topics of the archive (AI, security, infrastructure and more) with the number of episodes of each."
+    },
+    {
+      "name": "get_topic",
+      "description": "Get the overview of one topic: what the episodes cover, the different views they show, and the episodes to start with. The text is written by an AI from the episode summaries."
+    },
+    {
+      "name": "get_guest",
+      "description": "Find a guest by name (Hebrew or English, part of a name works). Returns the episodes where the person was a guest, with company and role."
+    },
+    {
+      "name": "search_links",
+      "description": "Search the links that the hosts put in the show notes (articles, GitHub repositories, videos, papers). Returns the link, its text and the episode."
+    },
+    {
+      "name": "get_predictions",
+      "description": "Predictions that the hosts and guests made in the Carburetor episodes, with what happened. Only predictions whose status was checked and approved by the host are listed; others are not public yet."
     }
   ]
 }

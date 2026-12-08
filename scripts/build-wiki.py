@@ -108,8 +108,11 @@ def submit(a):
     jsonl = work / "requests.jsonl"
     jsonl.write_text("\n".join(json.dumps(r, ensure_ascii=False) for r in reqs) + "\n", encoding="utf8")
     cl = client()
-    up = cl.files.upload(file=str(jsonl), config=types.UploadFileConfig(mime_type="jsonl", display_name="reversim-wiki"))
-    job = cl.batches.create(model=MODEL, src=up.name, config={"display_name": f"reversim-wiki-{int(time.time())}"})
+    if len(ids) <= 20:  # a new episode: inline requests, no file upload (some networks block the upload service)
+        src = [{"contents": r["request"]["contents"], "config": r["request"]["generation_config"]} for r in reqs]
+    else:
+        src = cl.files.upload(file=str(jsonl), config=types.UploadFileConfig(mime_type="jsonl", display_name="reversim-wiki")).name
+    job = cl.batches.create(model=MODEL, src=src, config={"display_name": f"reversim-wiki-{int(time.time())}"})
     (work / "job.json").write_text(json.dumps({"job": job.name, "ids": ids, "model": MODEL}))
     log("submit", job=job.name, episodes=len(ids), model=MODEL)
     print(f"{len(ids)} episodes, job {job.name}")
@@ -187,7 +190,11 @@ def collect(a):
         if not a.wait: return
         time.sleep(60)
     if job.state.name != "JOB_STATE_SUCCEEDED": sys.exit(f"batch ended: {job.state.name}")
-    data = cl.files.download(file=job.dest.file_name).decode()
+    if job.dest.inlined_responses:  # inline job: responses come in the order of st["ids"]
+        data = "\n".join(json.dumps({"key": pid, "response": r.response.model_dump(mode="json", by_alias=True) if r.response else {}})
+                         for pid, r in zip(st["ids"], job.dest.inlined_responses))
+    else:
+        data = cl.files.download(file=job.dest.file_name).decode()
     (DATA / "episodes").mkdir(parents=True, exist_ok=True)
     ti = to = ok = bad = 0
     for line in data.splitlines():

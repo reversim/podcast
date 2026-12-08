@@ -687,3 +687,5 @@
 {"at": "2026-12-06T14:48:03", "kind": "put", "id": "2020-05-389-with-roy-osherove-cdxp-in-enterprise", "model": "claude-haiku-5-5"}
 {"at": "2026-12-06T14:48:17", "kind": "put", "id": "2021-06-412-serverless-at-via", "model": "claude-haiku-5-5"}
 {"at": "2026-12-06T14:48:27", "kind": "put", "id": "2021-07-413-gitops-with-yaron-from-soluto", "model": "claude-haiku-5-5"}
+{"at": "2026-12-08T23:35:36", "kind": "submit", "job": "batches/6o5jhh94dmieyxosjv4vr79k3jqafoab9496", "episodes": 1, "model": "gemini-3.8-flash"}
+{"at": "2026-12-08T23:38:39", "kind": "collect", "job": "batches/6o5jhh94dmieyxosjv4vr79k3jqafoab9496", "ok": 1, "bad": 0, "tokens_in": 12928, "tokens_out": 3761, "cost_usd": 0.012}

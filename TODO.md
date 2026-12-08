@@ -83,6 +83,9 @@ Reach:
 
 ## Done
 
+- Episode 525 published (2026-12-08): "כנס רברסים 2026, MCP ו-LLM Wiki" (Ran and Ori, no guest), cold open 2 clips 20 s, -16.1 LUFS, true peak -1.6 dBFS, MP3 `reversim525-summit_2026_and_mcp_v2.mp3` on R2 and S3, wiki entry. The first upload (`…_mcp.mp3`, no cold open, wrong ID3 title) stays on R2 and S3 and nothing links to it. Gemini wrote "2024" for the year 4 times in the transcript; corrected to 2026.
+- Network fixes (2026-12-08): on this network the Gemini upload service stops after 128 KB. `post-production.mjs` now sends a 32 kbps copy inline when the upload fails; `build-wiki.py submit` sends up to 20 requests inline (no file upload). New option `--audio-version v2` gives a replaced MP3 a new name.
+
 - Dependency updates (2026-11-26, D8): `astro` 6.4.8 → 7.4.13, `sharp` 0.34.5 → 0.35.5, new `@astrojs/markdown-remark`. `npm audit`: 0 issues. `astro.config.mjs`: `compressHTML: true` (the Astro 7 default removes spaces between menu links) and `markdown.processor: unified(...)`. Check: all 2,058 output files equal to the Astro 6 build except white space; screenshots of 10 pages at 1280 and 390 px are equal; search works. `make verify` no longer runs `validate` (the Blogger sitemap is gone).
 
 - Pipeline guards (2026-11-26): (1) the episode-number guard stops the run when another post has the same number, or when the number is not the last number + 1; (2) the quality gate measures the final MP3 before the upload (-17 to -15 LUFS, true peak ≤ -1 dBFS, 10 to 150 min, ID3 title and artist, 44.1 kHz, cover). `--skip-checks` continues after a failure. Tested: 523 and 526 stop, 525 passes; the first render of 524 (-17.3 LUFS) fails, the final 524 passes.

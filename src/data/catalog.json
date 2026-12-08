@@ -15556,5 +15556,16 @@
 		],
 		"hook": "תכנון מערכות זמן אמת למיליוני פעולות בשנייה ב-latency נמוך של P99 בעזרת שילוב RAM ו-NVMe.",
 		"evergreen": 5
+	},
+	"2026-12-525-summit-2026-and-mcp": {
+		"kind": "summit",
+		"guests": [],
+		"companies": [],
+		"topics": [
+			"ai",
+			"data"
+		],
+		"hook": "סיכום כנס רברסים 2026 ושימוש ב-MCP וב-LLM Wiki להנגשת ארכיון הרצאות ופרקי פודקאסט לסוכני AI.",
+		"evergreen": 3
 	}
 }

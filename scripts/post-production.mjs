@@ -113,6 +113,7 @@ function parseArgs() {
       case '--mix-wavs':                  opts.mixWavs = resolve(args[++i]); break;
       case '--episode':        case '-e': opts.episode = parseInt(args[++i], 10); break;
       case '--title':          case '-t': opts.title = args[++i]; break;
+      case '--audio-version':  opts.audioVersion = args[++i]; break;
       case '--date':           case '-d': opts.date = args[++i]; break;
       case '--slug':           case '-s': opts.slug = args[++i]; break;
       case '--welcome':                   opts.welcome = resolve(args[++i]); break;
@@ -918,7 +919,7 @@ export function transcriptDrift(transcript, audioDur) {
 }
 
 export async function transcribe(opts, audioFile, transcriptFile) {
-  console.log('\n▶ Step 2: Transcription via Gemini 3 Pro');
+  console.log(`\n▶ Step 2: Transcription via ${GEMINI_MODEL}`);
 
   let GoogleGenerativeAI, GoogleAIFileManager, FileState;
   try {
@@ -941,20 +942,32 @@ export async function transcribe(opts, audioFile, transcriptFile) {
   const fileSizeMB = (parseInt(runCapture(`stat -f%z "${audioFile}"`).trim()) / 1024 / 1024).toFixed(1);
   console.log(`  Uploading ${basename(audioFile)} (${fileSizeMB} MB) to Gemini File API...`);
 
-  const uploadResult = await fileManager.uploadFile(audioFile, {
-    mimeType: 'audio/mp3',
-    displayName: `Reversim ${opts.episode} - ${opts.title}`,
-  });
-
-  console.log(`  Waiting for Gemini to process the file...`);
-  let file = await fileManager.getFile(uploadResult.file.name);
-  while (file.state === FileState.PROCESSING) {
-    process.stdout.write('.');
-    await new Promise(r => setTimeout(r, 8000));
-    file = await fileManager.getFile(uploadResult.file.name);
+  // The audio goes to Gemini as an uploaded file. Some networks block the upload service
+  // (the upload stops after 128 KB, seen 2026-12-08); then a small copy goes inline in the request.
+  let uploadResult = null, audioPart;
+  try {
+    uploadResult = await fileManager.uploadFile(audioFile, {
+      mimeType: 'audio/mp3',
+      displayName: `Reversim ${opts.episode} - ${opts.title}`,
+    });
+    console.log(`  Waiting for Gemini to process the file...`);
+    let file = await fileManager.getFile(uploadResult.file.name);
+    while (file.state === FileState.PROCESSING) {
+      process.stdout.write('.');
+      await new Promise(r => setTimeout(r, 8000));
+      file = await fileManager.getFile(uploadResult.file.name);
+    }
+    if (file.state === FileState.FAILED) throw new Error('Gemini file processing failed');
+    console.log(' done.');
+    audioPart = { fileData: { mimeType: file.mimeType, fileUri: file.uri } };
+  } catch (err) {
+    console.warn(`  ⚠ Upload failed (${err.message}); sending a 32 kbps copy inline instead...`);
+    const small = join(opts.workdir, `_inline_${opts.episode}.mp3`);
+    run(`ffmpeg -y -loglevel error -i "${audioFile}" -ac 1 -ar 16000 -b:a 32k "${small}"`);
+    const data = readFileSync(small);
+    if (data.length > 18 * 1024 * 1024) throw new Error(`inline audio too large (${(data.length / 1048576).toFixed(1)} MB)`);
+    audioPart = { inlineData: { mimeType: 'audio/mpeg', data: data.toString('base64') } };
   }
-  if (file.state === FileState.FAILED) throw new Error('Gemini file processing failed');
-  console.log(' done.');
 
   const model = genAI.getGenerativeModel({ model: GEMINI_MODEL });
 
@@ -978,7 +991,7 @@ Format each line as:
   for (let attempt = 1; attempt <= 3; attempt++) {
     console.log(`  Requesting transcription (streaming)${attempt > 1 ? `, attempt ${attempt}` : ''}...`);
     const result = await generateWithRetry(model, [
-      { fileData: { mimeType: file.mimeType, fileUri: file.uri } },
+      audioPart,
       { text: prompt },
     ], 'Transcription', { stream: true });
     transcript = result.response.text();
@@ -991,7 +1004,7 @@ Format each line as:
   writeFileSync(transcriptFile, transcript, 'utf8');
   console.log(`  ✓ Transcript (${transcript.length.toLocaleString()} chars) → ${transcriptFile}`);
 
-  try { await fileManager.deleteFile(uploadResult.file.name); } catch {}
+  if (uploadResult) try { await fileManager.deleteFile(uploadResult.file.name); } catch {}
 
   return transcript;
 }
@@ -1699,7 +1712,8 @@ async function main() {
   mkdirSync(opts.workdir, { recursive: true });
 
   const fileSlug = opts.slug.replace(/-/g, '_');
-  const mp3Name   = `reversim${opts.episode}-${fileSlug}.mp3`;
+  // --audio-version v2 gives a replaced MP3 a new name, because the CDN keeps the old file for hours.
+  const mp3Name   = `reversim${opts.episode}-${fileSlug}${opts.audioVersion ? `_${opts.audioVersion}` : ''}.mp3`;
   const mixedMp3  = join(opts.workdir, `_mixed_${opts.episode}.flac`);  // processed voice tracks, lossless
   const bodyMp3   = join(opts.workdir, `_body_${opts.episode}.mp3`);   // intro/outro + normalize, no cold open
   const outputMp3 = join(opts.workdir, mp3Name);                       // final file: cold open + body
