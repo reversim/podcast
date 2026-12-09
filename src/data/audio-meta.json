@@ -1415,17 +1415,101 @@
 		"bytes": 14365001,
 		"seconds": 359
 	},
+	"https://m2.reversim.com/Reversim28_MySql.mp3": {
+		"bytes": 16173684,
+		"seconds": 2021
+	},
+	"https://m2.reversim.com/Reversim29_danny.mp3": {
+		"bytes": 16860600,
+		"seconds": 2107
+	},
 	"https://m2.reversim.com/reversim-summit-2017-registration.mp3": {
 		"bytes": 11668292,
 		"seconds": 486
+	},
+	"https://m2.reversim.com/reversim1.mp3": {
+		"bytes": 18402869,
+		"seconds": 2300
+	},
+	"https://m2.reversim.com/reversim10.3.mp3": {
+		"bytes": 16873975,
+		"seconds": 2109
+	},
+	"https://m2.reversim.com/reversim11.mp3": {
+		"bytes": 16876691,
+		"seconds": 2109
+	},
+	"https://m2.reversim.com/reversim12.a.mp3": {
+		"bytes": 14941540,
+		"seconds": 1867
+	},
+	"https://m2.reversim.com/reversim12.b.mp3": {
+		"bytes": 21337779,
+		"seconds": 2667
+	},
+	"https://m2.reversim.com/reversim13.mp3": {
+		"bytes": 8463277,
+		"seconds": 2115
+	},
+	"https://m2.reversim.com/reversim14.mp3": {
+		"bytes": 7640315,
+		"seconds": 1909
+	},
+	"https://m2.reversim.com/reversim15.mp3": {
+		"bytes": 9783819,
+		"seconds": 2445
+	},
+	"https://m2.reversim.com/reversim16.mp3": {
+		"bytes": 10329673,
+		"seconds": 2581
+	},
+	"https://m2.reversim.com/reversim17.mp3": {
+		"bytes": 9907012,
+		"seconds": 2476
 	},
 	"https://m2.reversim.com/reversim18.mp3": {
 		"bytes": 10019025,
 		"seconds": 2504
 	},
+	"https://m2.reversim.com/reversim19_php.mp3": {
+		"bytes": 9368890,
+		"seconds": 2341
+	},
+	"https://m2.reversim.com/reversim2.mp3": {
+		"bytes": 15088453,
+		"seconds": 1886
+	},
 	"https://m2.reversim.com/reversim2017-cfp.mp3": {
 		"bytes": 2322934,
 		"seconds": 290
+	},
+	"https://m2.reversim.com/reversim20_django.mp3": {
+		"bytes": 10812312,
+		"seconds": 2702
+	},
+	"https://m2.reversim.com/reversim21_dan_galai.mp3": {
+		"bytes": 17466014,
+		"seconds": 2183
+	},
+	"https://m2.reversim.com/reversim22_ui.mp3": {
+		"bytes": 19988607,
+		"seconds": 2498
+	},
+	"https://m2.reversim.com/reversim23_vcs.mp3": {
+		"bytes": 17156515,
+		"seconds": 2144
+	},
+	"https://m2.reversim.com/reversim24_ppl.mp3": {
+		"bytes": 15895323,
+		"seconds": 1986
+	},
+	"https://m2.reversim.com/reversim25_dc.mp3": {
+		"bytes": 15887382,
+		"seconds": 1985
+	},
+	"https://m2.reversim.com/reversim26_galm.mp3": {
+		"bytes": 18159199,
+		"seconds": 2269
 	},
 	"https://m2.reversim.com/reversim276_fogcast20.mp3": {
 		"bytes": 40200903,
@@ -1442,6 +1526,10 @@
 	"https://m2.reversim.com/reversim279_digital-ocean.mp3": {
 		"bytes": 31870142,
 		"seconds": 1992
+	},
+	"https://m2.reversim.com/reversim27_ext.js.mp3": {
+		"bytes": 16764785,
+		"seconds": 2095
 	},
 	"https://m2.reversim.com/reversim280_aws-HA-DR.mp3": {
 		"bytes": 18586562,
@@ -1523,6 +1611,10 @@
 		"bytes": 74064694,
 		"seconds": 1852
 	},
+	"https://m2.reversim.com/reversim3.mp3": {
+		"bytes": 16676698,
+		"seconds": 2084
+	},
 	"https://m2.reversim.com/reversim300_carburetor22-insight-edge.mp3": {
 		"bytes": 98785935,
 		"seconds": 2470
@@ -1562,6 +1654,10 @@
 	"https://m2.reversim.com/reversim309_bumpers32.mp3": {
 		"bytes": 62422232,
 		"seconds": 3901
+	},
+	"https://m2.reversim.com/reversim30_refactors.mp3": {
+		"bytes": 16672518,
+		"seconds": 2084
 	},
 	"https://m2.reversim.com/reversim310_fed-school2.mp3": {
 		"bytes": 33959102,
@@ -1603,6 +1699,10 @@
 		"bytes": 16312946,
 		"seconds": 1020
 	},
+	"https://m2.reversim.com/reversim31_nothing.mp3": {
+		"bytes": 15636606,
+		"seconds": 1954
+	},
 	"https://m2.reversim.com/reversim320_bumpers39.mp3": {
 		"bytes": 78866389,
 		"seconds": 4929
@@ -1642,6 +1742,10 @@
 	"https://m2.reversim.com/reversim329_Bumpers-44.mp3": {
 		"bytes": 46557100,
 		"seconds": 3880
+	},
+	"https://m2.reversim.com/reversim32_ux_barak.mp3": {
+		"bytes": 16756528,
+		"seconds": 2094
 	},
 	"https://m2.reversim.com/reversim330_shir_meir_lador.mp3": {
 		"bytes": 42091124,
@@ -1683,6 +1787,10 @@
 		"bytes": 42087990,
 		"seconds": 2630
 	},
+	"https://m2.reversim.com/reversim33_caspi.mp3": {
+		"bytes": 17605821,
+		"seconds": 2200
+	},
 	"https://m2.reversim.com/reversim340_serverless-adam-matan.mp3": {
 		"bytes": 16382973,
 		"seconds": 2048
@@ -1723,6 +1831,10 @@
 		"bytes": 19640547,
 		"seconds": 2455
 	},
+	"https://m2.reversim.com/reversim34_accessibility.mp3": {
+		"bytes": 17666007,
+		"seconds": 2208
+	},
 	"https://m2.reversim.com/reversim350-bumpers51.mp3": {
 		"bytes": 4702545,
 		"seconds": 1567
@@ -1758,6 +1870,10 @@
 	"https://m2.reversim.com/reversim359_Serverless-lumigo.mp3": {
 		"bytes": 20603524,
 		"seconds": 2575
+	},
+	"https://m2.reversim.com/reversim35_kolkore.mp3": {
+		"bytes": 17119317,
+		"seconds": 2139
 	},
 	"https://m2.reversim.com/reversim360_via.mp3": {
 		"bytes": 22500432,
@@ -1798,6 +1914,10 @@
 	"https://m2.reversim.com/reversim369-bumpers58.mp3": {
 		"bytes": 19610454,
 		"seconds": 4902
+	},
+	"https://m2.reversim.com/reversim36_biz_continuity.mp3": {
+		"bytes": 16964672,
+		"seconds": 2120
 	},
 	"https://m2.reversim.com/reversim370-ThetaRay.mp3": {
 		"bytes": 17643120,
@@ -1899,6 +2019,10 @@
 		"bytes": 31595015,
 		"seconds": 3949
 	},
+	"https://m2.reversim.com/reversim394-Rancher-with-Lior-Kesos.mp3": {
+		"bytes": 22410571,
+		"seconds": 2801
+	},
 	"https://m2.reversim.com/reversim395-Securing_critical_infrastructure.mp3": {
 		"bytes": 19666460,
 		"seconds": 2458
@@ -1922,6 +2046,10 @@
 	"https://m2.reversim.com/reversim39_product_design.mp3": {
 		"bytes": 17540620,
 		"seconds": 2192
+	},
+	"https://m2.reversim.com/reversim4.1.mp3": {
+		"bytes": 17752525,
+		"seconds": 2219
 	},
 	"https://m2.reversim.com/reversim400_bumpers71.mp3": {
 		"bytes": 20916576,
@@ -2343,6 +2471,10 @@
 		"bytes": 20599245,
 		"seconds": 2574
 	},
+	"https://m2.reversim.com/reversim5.mp3": {
+		"bytes": 21508515,
+		"seconds": 2688
+	},
 	"https://m2.reversim.com/reversim500_bumpers87.mp3": {
 		"bytes": 28878561,
 		"seconds": 3610
@@ -2446,6 +2578,22 @@
 	"https://m2.reversim.com/reversim525-summit_2026_and_mcp_v2.mp3": {
 		"bytes": 29347758,
 		"seconds": 1830
+	},
+	"https://m2.reversim.com/reversim6.mp3": {
+		"bytes": 14692646,
+		"seconds": 1836
+	},
+	"https://m2.reversim.com/reversim7.mp3": {
+		"bytes": 16049968,
+		"seconds": 2006
+	},
+	"https://m2.reversim.com/reversim8.mp3": {
+		"bytes": 24420646,
+		"seconds": 3052
+	},
+	"https://m2.reversim.com/reversim9.mp3": {
+		"bytes": 19338053,
+		"seconds": 2417
 	},
 	"https://m2.reversim.com/reversimreversim353_istio-with-shay-erlichman.mp3": {
 		"bytes": 18326483,
@@ -2854,6 +3002,10 @@
 	"https://m2.reversim.com/summit2018-Tomer_Gabel.mp3": {
 		"bytes": 15205675,
 		"seconds": 1901
+	},
+	"https://m2.reversim.com/summit2018-Tomer_Shay.mp3": {
+		"bytes": 2609848,
+		"seconds": 326
 	},
 	"https://m2.reversim.com/summit2018-Uri_Nativ-and-Roni_Nativ.mp3": {
 		"bytes": 17683128,
