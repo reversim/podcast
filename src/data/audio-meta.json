@@ -2191,6 +2191,10 @@
 		"bytes": 17666943,
 		"seconds": 2208
 	},
+	"https://m2.reversim.com/reversim434-parenting.mp3": {
+		"bytes": 20340210,
+		"seconds": 2542
+	},
 	"https://m2.reversim.com/reversim435-optibus_replay.mp3": {
 		"bytes": 21718431,
 		"seconds": 2715
@@ -2579,9 +2583,9 @@
 		"bytes": 48658008,
 		"seconds": 3029
 	},
-	"https://m2.reversim.com/reversim525-summit_2026_and_mcp_v2.mp3": {
-		"bytes": 29347758,
-		"seconds": 1830
+	"https://m2.reversim.com/reversim525-summit_2026_and_mcp_v3.mp3": {
+		"bytes": 29414095,
+		"seconds": 1834
 	},
 	"https://m2.reversim.com/reversim6.mp3": {
 		"bytes": 14692646,
