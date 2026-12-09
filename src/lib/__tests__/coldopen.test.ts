@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 // @ts-expect-error plain .mjs script without types
-import { envelopeExpr, welcomeTimeline, extendToPause, parseStamp, pickClips, shiftTranscript, snapToSilence } from '../../../scripts/post-production.mjs';
+import { envelopeExpr, signoffTimeline, OUTRO, welcomeTimeline, extendToPause, parseStamp, pickClips, shiftTranscript, snapToSilence } from '../../../scripts/post-production.mjs';
 
 describe('cold open helpers', () => {
   it('shifts transcript timestamps by the cold open length', () => {
@@ -58,5 +58,21 @@ describe('welcome line', () => {
 		expect(at(expr, w.hostsStart + 2)).toBeCloseTo(0.06); // under the hosts
 		expect(at(expr, w.end + 1)).toBe(0);
 		for (let i = 1; i < w.points.length; i++) expect(w.points[i][0]).toBeGreaterThan(w.points[i - 1][0]);
+	});
+	it('outro: low under the last words and the sign-off, then clearly heard, then a fade', () => {
+		const gain = 2.7; // a quiet music file
+		const t = signoffTimeline(9.3, 33.7, gain);
+		const expr = envelopeExpr(t.points);
+		const db = (v: number) => 20 * Math.log10(v / gain);
+		expect(t.speechEnd).toBe(OUTRO.PRE);
+		expect(db(at(expr, t.speechEnd - 1))).toBeCloseTo(OUTRO.BED_DB, 0); // under the last words
+		expect(db(at(expr, t.speechEnd + 5))).toBeCloseTo(OUTRO.UNDER_VOICE_DB, 0); // under the sign-off line
+		const full = t.speechEnd + OUTRO.GAP + 9.3 + OUTRO.RISE;
+		expect(db(at(expr, full + 2))).toBeCloseTo(OUTRO.FULL_DB, 0); // after the sign-off
+		expect(t.end).toBeCloseTo(full + OUTRO.HOLD + OUTRO.FADE_OUT);
+		expect(at(expr, t.end + 1)).toBe(0);
+		const short = signoffTimeline(9.3, 20); // a short music file: less music before the last word
+		expect(short.speechEnd).toBeLessThan(OUTRO.PRE);
+		expect(short.end).toBeLessThanOrEqual(20);
 	});
 });

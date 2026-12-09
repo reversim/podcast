@@ -609,17 +609,30 @@ export function welcomeTimeline(welcomeDur) {
 }
 
 // Timeline of the end when there is a recorded sign-off line. Times are on the clock of the outro music file.
-// music bed under the goodbyes → sign-off voice over ducked music → music rise → fade out.
-export function signoffTimeline(signoffDur, outroDur) {
-  const BED = 0.10, UNDER_VOICE = 0.14, RISE = 0.316;
-  const GAP = 1.0, TAIL = 6, FADE_IN = 5;
-  const speechEnd = Math.max(0, outroDur - GAP - signoffDur - TAIL); // seconds of music before the last word
-  const voiceEnd = Math.min(outroDur, speechEnd + GAP + signoffDur);
+// The music comes in low under the last words, stays low under the sign-off line (the call to action), rises after it,
+// holds for a few seconds and fades out. Volumes are relative to the speech: gain = what brings the music file to the
+// speech loudness (10^((TARGET_LUFS - music LUFS) / 20)), so a quiet or loud music file gives the same result.
+export const OUTRO = { PRE: 8, FADE_IN: 2, GAP: 1, RISE: 1.5, HOLD: 5, FADE_OUT: 4, BED_DB: -16, UNDER_VOICE_DB: -14, FULL_DB: -3 };
+export function signoffTimeline(signoffDur, outroDur, gain = 1) {
+  const O = OUTRO, db = (d) => Number((gain * 10 ** (d / 20)).toFixed(4));
+  const after = O.RISE + O.HOLD + O.FADE_OUT;
+  // A short music file: the music under the last words gets shorter first, then the hold.
+  const pre = Math.max(0, Math.min(O.PRE, outroDur - O.GAP - signoffDur - after));
+  const hold = Math.max(0, Math.min(O.HOLD, outroDur - pre - O.GAP - signoffDur - O.RISE - O.FADE_OUT));
+  const speechEnd = pre;                       // seconds of music before the last word
+  const voiceEnd = speechEnd + O.GAP + signoffDur;
+  const full = voiceEnd + O.RISE, fadeStart = full + hold, end = Math.min(outroDur, fadeStart + O.FADE_OUT);
   const points = [
-    [0, 0], [Math.min(FADE_IN, speechEnd), BED], [speechEnd, BED], [speechEnd + GAP, UNDER_VOICE],
-    [voiceEnd, UNDER_VOICE], [Math.min(outroDur, voiceEnd + 1.5), RISE], [outroDur, 0],
+    [0, 0], [Math.min(O.FADE_IN, speechEnd), db(O.BED_DB)], [speechEnd, db(O.BED_DB)], [speechEnd + O.GAP, db(O.UNDER_VOICE_DB)],
+    [voiceEnd, db(O.UNDER_VOICE_DB)], [full, db(O.FULL_DB)], [fadeStart, db(O.FULL_DB)], [end, 0],
   ].map(([t, v]) => [Number(t.toFixed(3)), v]);
-  return { speechEnd, gap: GAP, points };
+  return { speechEnd, gap: O.GAP, points, end };
+}
+
+// Gain that brings a music file to the speech loudness.
+function musicGain(file) {
+  const i = measureLoudness(file).i;
+  return Number.isFinite(i) ? 10 ** ((VOICE.TARGET_LUFS - i) / 20) : 1;
 }
 
 // Silence at the end of an audio file, in seconds (0 when the file ends with sound).
@@ -644,8 +657,9 @@ export function processAudio(opts, inputMp3, outputMp3) {
   const INTRO_BED_DUR   = 8;      // s — start fade-out at this point
   const INTRO_FADE_OUT  = 12;     // s — gradual fade out (the music ends 20 s into the episode)
 
-  const OUTRO_PRE_VOL   = 0.100;  // -20 dB  — barely audible under speech
-  const OUTRO_POST_VOL  = 0.316;  // -10 dB  — noticeable after speech ends
+  // Outro volumes are relative to the speech loudness (the music file is first brought to TARGET_LUFS).
+  const OUTRO_PRE_VOL   = 10 ** (OUTRO.BED_DB / 20);   // low under the last words
+  const OUTRO_POST_VOL  = 10 ** (OUTRO.FULL_DB / 20);  // clearly heard after speech ends
   const OUTRO_FADE_IN   = 5;      // s — fade in at outro entry
   const OUTRO_POST_ROLL = 10;     // s — outro plays this long after speech ends
   const OUTRO_XFADE     = 2;      // s — crossfade half-width at speech-end boundary
@@ -743,20 +757,22 @@ export function processAudio(opts, inputMp3, outputMp3) {
     // The sign-off line starts a moment after the last word, so the silence at the end of the recording does not count.
     const leveledDur = getAudioDuration(normalizedSpeech);
     const spokenEnd = leveledDur - Math.max(0, trailingSilence(normalizedSpeech, leveledDur) - 0.4);
-    const so = signoffTimeline(getAudioDuration(opts.signoff), outroDur);
+    const gain = musicGain(opts.outro);
+    const so = signoffTimeline(getAudioDuration(opts.signoff), outroDur, gain);
     const outroDelay = Math.max(0, spokenEnd - so.speechEnd);
     const voiceAt = spokenEnd + so.gap + lead;
     inputs.push(`-i "${opts.outro}"`, `-i "${opts.signoff}"`);
     filters.push(
-      `[${idx}:a]volume=eval=frame:volume='${envelopeExpr(so.points)}',atrim=0:${outroDur},asetpts=PTS-STARTPTS,` +
+      `[${idx}:a]volume=eval=frame:volume='${envelopeExpr(so.points)}',atrim=0:${so.end},asetpts=PTS-STARTPTS,` +
       `adelay=${Math.round((outroDelay + lead) * 1000)}:all=1[outro_bed]`,
       `[${idx + 1}:a]aresample=44100,adelay=${Math.round(voiceAt * 1000)}:all=1[signoff]`
     );
     streams.push('[outro_bed]', '[signoff]');
     idx += 2;
-    console.log(`  Outro with sign-off line: music enters ${so.speechEnd.toFixed(1)}s before the last word, voice at ${formatTimestamp(voiceAt)}`);
+    console.log(`  Outro with sign-off line: music enters ${so.speechEnd.toFixed(1)}s before the last word (${OUTRO.BED_DB} dB), voice at ${formatTimestamp(voiceAt)}, then ${OUTRO.FULL_DB} dB for ${OUTRO.HOLD}s and a ${OUTRO.FADE_OUT}s fade (music gain ${(20 * Math.log10(gain)).toFixed(1)} dB)`);
   } else if (hasOutro) {
     inputs.push(`-i "${opts.outro}"`);
+    const gain = musicGain(opts.outro);
 
     // Seconds of outro that play *before* speech ends
     const preRoll    = Math.max(0, outroDur - OUTRO_POST_ROLL);
@@ -782,12 +798,13 @@ export function processAudio(opts, inputMp3, outputMp3) {
     //   [xfEnd, fadeOutStart]:    POST_VOL
     //   [fadeOutStart, outroDur]: ramp POST_VOL → 0
     const volExpr =
+      `${gain}*(` +
       `if(lt(t,${fadeInEnd}), ${OUTRO_PRE_VOL}*t/${fadeInEnd},` +
       `if(lt(t,${xfStart}), ${OUTRO_PRE_VOL},` +
       `if(lt(t,${xfEnd}), ${OUTRO_PRE_VOL}+${dPostPre}*(t-${xfStart})/${xfDur},` +
       `if(lt(t,${fadeOutStart}), ${OUTRO_POST_VOL},` +
       `if(lt(t,${outroDur}), ${OUTRO_POST_VOL}*(${outroDur}-t)/${fOutDur},` +
-      `0)))))`;
+      `0))))))`;
 
     filters.push(
       `[${idx}:a]` +
