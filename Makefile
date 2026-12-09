@@ -162,21 +162,29 @@ produce: _check-episode
 	node scripts/post-production.mjs $(_post-production-args) \
 		$(_source-args)
 	@set -a && . ./.env && set +a && node scripts/catalog.mjs || echo "WARNING: the catalog update failed. The new episode has no guest and topic links. Run 'node scripts/catalog.mjs' again."
-	@$(MAKE) --no-print-directory wiki-new || echo "WARNING: the wiki entry failed. Run 'make wiki-new' again."
+	@$(MAKE) --no-print-directory wiki-new || echo "WARNING: the wiki update failed. Run 'make wiki-new' again (it skips the work that is done)."
 	@$(MAKE) --no-print-directory mcp-update || echo "WARNING: the MCP update failed. The episode is complete. Run 'make mcp-update' again."
 
 # ── LLM wiki ─────────────────────────────────────────────────────────────────
 
-# One wiki entry for each episode that has none (Gemini Flash batch, about 1 cent). Runs inside `make produce`.
+# One wiki entry for each episode that has none (Gemini Flash batch, about 1 cent), then the topic, year and
+# series overview pages that the new episodes belong to (Gemini Flash, checked like `wiki-synth.py put`). Runs inside `make produce`.
 wiki-new:
 	@set -a && . ./.env && set +a && \
 	uv run --with google-genai python3 scripts/build-wiki.py submit && \
 	uv run --with google-genai python3 scripts/build-wiki.py collect --wait
 	python3 scripts/wiki-audit.py --fix
 	python3 scripts/wiki-synth.py series
+	@$(MAKE) --no-print-directory wiki-synth-update
+
+# Overview pages (topic, year, series) whose episode list changed since they were written.
+wiki-synth-update:
+	@set -a && . ./.env && set +a && \
+	uv run -q --with google-genai python3 scripts/wiki-synth.py update
 
 # Weekly check: new entries, audit, and a list of what needs a human or a Claude run (synthesis pages, predictions).
 wiki-weekly: wiki-new
+	@echo "--- synthesis pages that are out of date:"; python3 scripts/wiki-synth.py stale
 	@echo "--- synthesis pages not written yet:"; python3 scripts/wiki-synth.py todo
 	@echo "--- predictions waiting for approval:"; python3 scripts/wiki-predictions.py stats
 

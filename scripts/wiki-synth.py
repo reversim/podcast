@@ -10,11 +10,14 @@ Output: wiki/data/synth/<kind>/<key>.json   kind = topic | year | series
   python3 scripts/wiki-synth.py put KIND KEY < page.json   check and save one page
   python3 scripts/wiki-synth.py series                     write wiki/data/series.json
   python3 scripts/wiki-synth.py todo                       list the pages that are not written yet
+  python3 scripts/wiki-synth.py stale                      list the pages whose episode list changed since they were written
+  uv run --with google-genai python3 scripts/wiki-synth.py update
+                                                           update those pages with Gemini Flash (runs in `make wiki-new`)
 
 The check rejects an English or technical name in the text that is not in the data of the episodes of that page,
 so the writer cannot add names from memory. Hebrew text for people, English for technology names.
 """
-import json, re, sys
+import json, os, re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -101,12 +104,12 @@ def corpus(ids, recs):
     return " ".join(parts).lower() + " reversim bumpers carburetor fogcast final class"
 
 
-def cmd_put(kind, key):
+def check(kind, key, o, written_by="claude"):
+    """Return (record, problems) for a page proposed by a writer."""
     ids, recs = members(kind, key)
-    if not ids: sys.exit(f"REJECTED: no episodes for {kind}/{key}")
-    o = json.loads(sys.stdin.read())
+    if not ids: return None, [f"no episodes for {kind}/{key}"]
     probs = []
-    heb = lambda s: bool(re.search(r"[֐-׿]", s))
+    heb = lambda s: bool(re.search(r"[\u0590-\u05FF]", s))
     ov = [str(x).strip() for x in o.get("overview", []) if str(x).strip()]
     if not 3 <= len(ov) <= 6 or any(len(p) < 60 or not heb(p) for p in ov): probs.append("overview: 3 to 6 Hebrew paragraphs, each 60+ characters")
     tl = [{"period": str(x.get("period", "")).strip(), "text": str(x.get("text", "")).strip()} for x in o.get("timeline", [])]
@@ -119,12 +122,97 @@ def cmd_put(kind, key):
     known = corpus(ids, recs)
     unseen = sorted({w for w in re.findall(r"\b[A-Z][A-Za-z0-9.+#]{2,}\b", text) if w.lower() not in known})
     if unseen: probs.append("names not in the data of these episodes: " + ", ".join(unseen))
+    rec = {"kind": kind, "key": key, "episodes": len(ids), "ids": ids, "overview": ov, "timeline": tl, "start_here": sh, "views": views, "written_by": written_by}
+    return rec, probs
+
+
+def save(rec):
+    (SYN / rec["kind"]).mkdir(parents=True, exist_ok=True)
+    (SYN / rec["kind"] / f"{rec['key']}.json").write_text(json.dumps(rec, ensure_ascii=False, indent=1) + "\n", encoding="utf8")
+
+
+def cmd_put(kind, key):
+    rec, probs = check(kind, key, json.loads(sys.stdin.read()))
     if probs:
         print(f"REJECTED {kind}/{key}: " + "; ".join(probs)); sys.exit(1)
-    rec = {"kind": kind, "key": key, "episodes": len(ids), "overview": ov, "timeline": tl, "start_here": sh, "views": views, "written_by": "claude"}
-    (SYN / kind).mkdir(parents=True, exist_ok=True)
-    (SYN / kind / f"{key}.json").write_text(json.dumps(rec, ensure_ascii=False, indent=1) + "\n", encoding="utf8")
-    print(f"OK {kind}/{key}: {len(ov)} paragraphs, {len(tl)} timeline items, {len(sh)} start-here, {len(views)} views")
+    save(rec)
+    print(f"OK {kind}/{key}: {len(rec['overview'])} paragraphs, {len(rec['timeline'])} timeline items, {len(rec['start_here'])} start-here, {len(rec['views'])} views")
+
+
+def stale():
+    """Pages whose episode list changed since they were written: (kind, key, new ids, old page or None)."""
+    out = []
+    for kind in ("topic", "series", "year"):
+        for k in all_keys(kind):
+            ids, _ = members(kind, k)
+            if not ids: continue
+            f = SYN / kind / f"{k}.json"
+            old = json.loads(f.read_text(encoding="utf8")) if f.exists() else None
+            if old is None: new = ids
+            elif "ids" in old: new = [i for i in ids if i not in old["ids"]]
+            else: new = ids[old["episodes"]:] if len(ids) > old["episodes"] else []
+            if new: out.append((kind, k, new, old))
+    return out
+
+
+def brief_text(ids, recs):
+    out = []
+    for pid in ids:
+        r, c = recs[pid], CAT.get(pid, {})
+        title, date = head(pid)
+        guests = ", ".join(g.get("name_he") or g.get("name_en", "") for g in c.get("guests", []))
+        out += [f"## {pid} | {date} | {title} | kind={c.get('kind')} | guests: {guests or '-'}", r["summary"],
+                *[f"- {t}" for t in r["takeaways"][:2]],
+                "tech: " + ", ".join(r["technologies"][:8]) + (" | companies: " + ", ".join(r["companies"][:5]) if r["companies"] else ""), ""]
+    return "\n".join(out)
+
+
+RULES = """Rules:
+- Write in Hebrew. Write technology and company names in English, as they appear in the data.
+- Use only facts and names from the episode data below. Do not add a name of a person, company or technology from memory.
+- Refer to an episode by its number ("פרק 525").
+- Return JSON only: {"overview": [3 to 6 paragraphs], "timeline": [3 to 8 {"period", "text"}], "start_here": [3 to 7 {"id", "why"}], "views": [...]}.
+- start_here ids must be episode ids of this page. views: 2 to 5 different opinions between episodes for a topic page, else an empty list."""
+
+
+def write_page(kind, key, new, old, model):
+    from google import genai
+    ids, recs = members(kind, key)
+    label = {"topic": f"the topic '{key}'", "year": f"the year {key}", "series": f"the series '{SERIES.get(key, key)}'"}[kind]
+    if old:
+        cur = {k: old[k] for k in ("overview", "timeline", "start_here", "views")}
+        ask = (f"This is the wiki overview page of {label} of the Hebrew tech podcast Reversim. New episodes were added to this page. "
+               "Update the page so it includes the new episodes. Keep all the other text as it is. Change the smallest part possible: "
+               "add the new episodes to the paragraph and the timeline item where they fit (or add one timeline item for a new period), "
+               "and correct counts and episode ranges in the text. Change start_here or views only if a new episode is a clear fit.\n"
+               + RULES + "\n\nCURRENT PAGE:\n" + json.dumps(cur, ensure_ascii=False, indent=1) + "\n\nNEW EPISODES:\n" + brief_text(new, recs))
+    else:
+        ask = (f"Write the wiki overview page of {label} of the Hebrew tech podcast Reversim, from the episode entries below. "
+               f"It has {len(ids)} episodes. The overview tells what the page covers and how it changed over time.\n" + RULES
+               + "\n\nEPISODES:\n" + brief_text(ids, recs))
+    cl = genai.Client()
+    msg = ask
+    for attempt in range(3):
+        r = cl.models.generate_content(model=model, contents=msg, config={"temperature": 0.2, "response_mime_type": "application/json"})
+        try: o = json.loads(r.text)
+        except Exception: o, probs = {}, ["the answer is not JSON"]
+        else: rec, probs = check(kind, key, o, written_by=("claude, updated by " if old and old.get("written_by", "claude").startswith("claude") else "") + model)
+        if not probs:
+            save(rec); return True, attempt + 1
+        msg = ask + "\n\nYour last answer was rejected: " + "; ".join(probs) + ". Correct it."
+    return False, "; ".join(probs)
+
+
+def cmd_update(model):
+    """Bring every page whose episode list changed up to date (Gemini Flash). Runs in `make wiki-new`."""
+    todo = stale()
+    if not todo: print("synthesis pages: all up to date"); return
+    bad = 0
+    for kind, key, new, old in todo:
+        ok, info = write_page(kind, key, new, old, model)
+        if ok: print(f"OK {kind}/{key}: +{len(new)} episodes ({'new page' if not old else 'updated'}, {info} tries)")
+        else: bad += 1; print(f"FAILED {kind}/{key}: {info}")
+    if bad: sys.exit(f"{bad} synthesis pages failed. Run 'make wiki-synth-update' again, or write them with brief/put.")
 
 
 def cmd_todo():
@@ -135,4 +223,5 @@ def cmd_todo():
 
 if __name__ == "__main__":
     a = sys.argv[1:]
-    {"keys": lambda: cmd_keys(a[1]), "brief": lambda: cmd_brief(a[1], a[2]), "put": lambda: cmd_put(a[1], a[2]), "series": cmd_series, "todo": cmd_todo}[a[0]]()
+    {"update": lambda: cmd_update(os.environ.get("WIKI_MODEL", "gemini-3.8-flash")), "stale": lambda: [print(k, key, len(n), "new page" if o is None else "") for k, key, n, o in stale()],
+     "keys": lambda: cmd_keys(a[1]), "brief": lambda: cmd_brief(a[1], a[2]), "put": lambda: cmd_put(a[1], a[2]), "series": cmd_series, "todo": cmd_todo}[a[0]]()

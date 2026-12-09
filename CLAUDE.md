@@ -61,7 +61,7 @@ All wiki text is machine-made and carries a notice. Raw sources (`src/content/po
 - Data: `wiki/data/episodes/*.json` (one per episode), `wiki/data/synth/{topic,series,year}/*.json` (overviews written by Claude), `wiki/data/series.json`, `wiki/data/predictions/*.json`, `wiki/data/log.jsonl`.
 - Pages: `/wiki.html` (index), `/wiki/episodes|years|series|guests|companies/…`, `/wiki/predictions.html`; each has a `.md` copy. `/episodes.jsonl` and `/summit-links.json` are stable data contracts.
 - Rules: names of people only from metadata; `scripts/wiki-audit.py --fix` removes names not found in the source; use a cheap model (Flash or Flash-Lite, never Pro) for bulk Gemini work.
-- New episode: `make produce` runs `make wiki-new` (one entry, about 1 cent). `make wiki-weekly` also lists synthesis pages and predictions that wait for a human.
-- Monthly: re-run `scripts/wiki-synth.py brief/put` for topics and years that gained episodes.
+- New episode: `make produce` runs `make wiki-new`: the episode entry (about 1 cent), then `wiki-synth.py update` brings every topic, year and series page that gained episodes up to date (Gemini Flash, same checks as `put`; a new year gets a new page). `make wiki-weekly` also lists out-of-date pages and predictions that wait for a human.
+- Larger rewrites of a synthesis page: `scripts/wiki-synth.py brief/put` (written by Claude).
 - Predictions: Claude proposes a status with evidence (`docs/predictions-review.md`); a status is public only after Ran runs `scripts/wiki-predictions.py approve`.
 - Summit: `python3 scripts/summit-join.py` links "Summit 20xx" posts to the Summit talks (`docs/summit-links.md`). Do not change the summit repo.

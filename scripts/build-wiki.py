@@ -183,6 +183,7 @@ def todo(a):
 def collect(a):
     cl = client()
     st = json.loads((DATA / "work/job.json").read_text())
+    if st.get("collected"): print(f"job {st['job']} is already collected"); return
     while True:
         job = cl.batches.get(name=st["job"])
         print(job.state.name, flush=True)
@@ -210,6 +211,7 @@ def collect(a):
         (DATA / "episodes" / f"{pid.lower()}.json").write_text(json.dumps(rec, ensure_ascii=False, indent=1) + "\n", encoding="utf8")
         ok += 1
     cost = usage_cost(ti, to)
+    (DATA / "work/job.json").write_text(json.dumps({**st, "collected": True}))
     log("collect", job=st["job"], ok=ok, bad=bad, tokens_in=ti, tokens_out=to, cost_usd=round(cost, 3))
     print(f"{ok} written, {bad} failed; tokens in {ti:,} out {to:,}; cost ${cost:.2f} (Batch)")
 
