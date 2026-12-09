@@ -4,7 +4,6 @@ title: "Summit 2017: Build a High-Performance Microservices Architecture with
 date: 2018-03-15T06:24:00.000Z
 tags:
   - summit
-audio_url: https://m2.reversim.com/summit2017-Uri_Shamay_-_Build_a_High-Performance_Microservices_Architecture_with_NATS.io__Golang.mp3
 legacy_url: https://www.reversim.com/2018/03/summit-2017-build-high-performance.html
 legacy_path: /2018/03/summit-2017-build-high-performance
 ---
@@ -16,7 +15,7 @@ There are many criteria to consider when building your microservices architectur
 <br>
 <iframe allow="autoplay; encrypted-media" allowfullscreen="" frameborder="0" height="315" src="https://www.youtube-nocookie.com/embed/kvc6fE9yPr8" width="560"></iframe><br>
 <br>
-<a href="http://m2.reversim.com/summit2017-Uri_Shamay_-_Build_a_High-Performance_Microservices_Architecture_with_NATS.io__Golang.mp3">MP3</a>
+
 </div>
 <div style="clear: both;"></div>
 </div>

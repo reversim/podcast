@@ -1,4 +1,4 @@
--- Episode archive for the MCP server. scripts/mcp-export.mjs writes seed.sql, which drops and fills these tables.
+-- Episode archive for the MCP server. `make mcp-full` drops and fills these tables (scripts/mcp-export.mjs writes seed.sql); `make mcp-update` sends only the changes.
 DROP TABLE IF EXISTS episodes_fts;
 DROP TABLE IF EXISTS passages_fts;
 DROP TABLE IF EXISTS passages;
@@ -7,6 +7,7 @@ DROP TABLE IF EXISTS topics;
 DROP TABLE IF EXISTS guests;
 DROP TABLE IF EXISTS links;
 DROP TABLE IF EXISTS predictions;
+DROP TABLE IF EXISTS meta;
 
 CREATE TABLE episodes (
   id TEXT PRIMARY KEY,          -- post id, for example 2026-11-522-company-brain-with-shmulik-from-lusha
@@ -41,3 +42,6 @@ CREATE TABLE guests (name TEXT PRIMARY KEY, name_en TEXT, company TEXT, role TEX
 CREATE TABLE links (episode_id TEXT NOT NULL, url TEXT NOT NULL, text TEXT, domain TEXT, kind TEXT, time INTEGER);
 CREATE INDEX links_episode ON links(episode_id);
 CREATE TABLE predictions (episode_id TEXT NOT NULL, n INTEGER NOT NULL, by TEXT, text TEXT NOT NULL, sec INTEGER, about_year TEXT, topic TEXT, status TEXT NOT NULL, evidence TEXT, sources TEXT);  -- only statuses that Ran approved
+
+-- One row for each unit of content (ep:<post id>, topics, guests) with a hash of what was written. `make mcp-update` sends only the units whose hash changed.
+CREATE TABLE meta (unit TEXT PRIMARY KEY, hash TEXT NOT NULL) WITHOUT ROWID;

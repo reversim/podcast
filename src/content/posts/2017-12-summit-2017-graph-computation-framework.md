@@ -3,7 +3,6 @@ title: "Summit 2017: Graph computation framework for SPARK / Elior Malul"
 date: 2017-12-29T11:29:00.000Z
 tags:
   - summit
-audio_url: https://m2.reversim.com/summit2017-Elior_Malul_-_Graph_computation_framework_for_SPARK.mp3
 legacy_url: https://www.reversim.com/2017/12/summit-2017-graph-computation-framework.html
 legacy_path: /2017/12/summit-2017-graph-computation-framework
 ---
@@ -17,7 +16,7 @@ The package also enables users to add more DAG operation on the top of the ones 
 <br>
 <iframe allow="encrypted-media" allowfullscreen="" frameborder="0" gesture="media" height="315" src="https://www.youtube-nocookie.com/embed/ariZeH1QUZA" width="560"></iframe><br>
 <br>
-<a href="http://m2.reversim.com/summit2017-Elior_Malul_-_Graph_computation_framework_for_SPARK.mp3">MP3</a>
+
 </div>
 <div style="clear: both;"></div>
 </div>

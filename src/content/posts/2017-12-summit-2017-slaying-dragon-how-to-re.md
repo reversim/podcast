@@ -4,7 +4,6 @@ title: "Summit 2017: Slaying the dragon - How to re-write a monolith into micro
 date: 2017-12-24T10:55:00.000Z
 tags:
   - summit
-audio_url: https://m2.reversim.com/summit2017-Dalia_Simons_-_Slaying_the_dragon.mp3
 legacy_url: https://www.reversim.com/2017/12/summit-2017-slaying-dragon-how-to-re.html
 legacy_path: /2017/12/summit-2017-slaying-dragon-how-to-re
 ---
@@ -16,7 +15,7 @@ Do you have an old and important monolith project you really want to re-write bu
 <br>
 <iframe allow="encrypted-media" allowfullscreen="" frameborder="0" gesture="media" height="315" src="https://www.youtube-nocookie.com/embed/k16gXpiQNjc" width="560"></iframe><br>
 <br>
-<a href="http://m2.reversim.com/summit2017-Dalia_Simons_-_Slaying_the_dragon.mp3">MP3</a>
+
 </div>
 <div style="clear: both;"></div>
 </div>

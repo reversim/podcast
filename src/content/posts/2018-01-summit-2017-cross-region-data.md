@@ -4,7 +4,6 @@ title: "Summit 2017: Cross Region Data Replication - Design Considerations /
 date: 2018-01-27T16:02:00.000Z
 tags:
   - summit
-audio_url: https://m2.reversim.com/summit2017-Itai_Friendinger_-_Cross_Region_Data_Replication_-_Design_Considerations.mp3
 legacy_url: https://www.reversim.com/2018/01/summit-2017-cross-region-data.html
 legacy_path: /2018/01/summit-2017-cross-region-data
 ---
@@ -17,7 +16,7 @@ Different requirements (high availability, data residency) and high level design
 <br>
 <iframe allow="autoplay; encrypted-media" allowfullscreen="" frameborder="0" height="315" src="https://www.youtube-nocookie.com/embed/6q2nZq8mEfE" width="560"></iframe><br>
 <br>
-<a href="http://m2.reversim.com/summit2017-Itai_Friendinger_-_Cross_Region_Data_Replication_-_Design_Considerations.mp3">MP3</a>
+
 </div>
 <div style="clear: both;"></div>
 </div>

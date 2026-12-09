@@ -4,7 +4,6 @@ title: "Summit 2017: The Greatest Success Stories in History - are Inventions
 date: 2018-01-29T21:49:00.000Z
 tags:
   - summit
-audio_url: https://m2.reversim.com/summit2017-Jenny_Abramov_-_The_Greatest_Success_Stories_in_History_-_are_Inventions_that_Almost_didnt_Exist.mp3
 legacy_url: https://www.reversim.com/2018/01/summit-2017-greatest-success-stories-in.html
 legacy_path: /2018/01/summit-2017-greatest-success-stories-in
 ---
@@ -18,7 +17,7 @@ How can we successfully convince our managers to support our ideas, despite the 
 <br>
 <iframe allow="autoplay; encrypted-media" allowfullscreen="" frameborder="0" height="315" src="https://www.youtube-nocookie.com/embed/b2RbssB8L-I" width="560"></iframe><br>
 <br>
-<a href="http://m2.reversim.com/summit2017-Jenny_Abramov_-_The_Greatest_Success_Stories_in_History_-_are_Inventions_that_Almost_didnt_Exist.mp3">MP3</a>
+
 </div>
 <div style="clear: both;"></div>
 </div>

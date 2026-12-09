@@ -3,7 +3,6 @@ title: "Summit 2017: Wikipedia's Democratic Structure / Agam Rafaeli"
 date: 2017-12-12T07:32:00.000Z
 tags:
   - summit
-audio_url: https://m2.reversim.com/summit2017-Agam_Rafaeli_-_Wikipedias_Democratic_Structure.mp3
 legacy_url: https://www.reversim.com/2017/12/summit-2017-wikipedias-democratic.html
 legacy_path: /2017/12/summit-2017-wikipedias-democratic
 ---
@@ -15,7 +14,7 @@ Wikipedia is the de facto single source of truth for many domains in our life. T
 <br>
 <iframe allow="encrypted-media" allowfullscreen="" frameborder="0" gesture="media" height="315" src="https://www.youtube-nocookie.com/embed/bI4ojSXzKzY" width="560"></iframe><br>
 <br>
-<a href="http://traffic.libsyn.com/reversim/summit2017-Agam_Rafaeli_-_Wikipedias_Democratic_Structure.mp3">MP3</a>
+
 </div>
 <div style="clear: both;"></div>
 </div>

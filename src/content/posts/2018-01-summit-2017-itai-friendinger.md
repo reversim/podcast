@@ -4,7 +4,6 @@ title: "Summit 2017: איך באג בשער של החניון של הקלפי כ
 date: 2018-01-27T23:13:00.000Z
 tags:
   - summit
-audio_url: https://m2.reversim.com/summit2017-Itai_Friendinger_-____________.mp3
 legacy_url: https://www.reversim.com/2018/01/summit-2017-itai-friendinger.html
 legacy_path: /2018/01/summit-2017-itai-friendinger
 ---
@@ -23,7 +22,7 @@ legacy_path: /2018/01/summit-2017-itai-friendinger
 <div style="text-align: left;">
 <br></div>
 <div style="text-align: left;">
-<a href="http://m2.reversim.com/summit2017-Itai_Friendinger_-____________.mp3">MP3</a>
+
 </div>
 </div>
 <div style="clear: both;"></div>

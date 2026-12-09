@@ -55,6 +55,10 @@ Unit tests use Vitest (`npm test`). `make verify` is the full validation suite. 
 - The site serves three feed formats: RSS, Atom, and iTunes podcast XML
 - Images go in `public/images/`; Blogger-migrated images are in `public/images/blogger/`
 
+## New episode
+
+`make produce EPISODE=… TITLE=… SLUG=…` does everything: audio, transcript, post, upload (R2 and S3), catalog, wiki entry and overview pages, MCP database (`make mcp-update` sends only the changes), then commit and push (`make publish`), which deploys the site. A failed step shows a warning and the next steps still run; run the same command again. `make mcp-full` reloads the whole MCP database (near the free daily write limit); use it only when `mcp/schema.sql` changes.
+
 ## LLM wiki
 
 All wiki text is machine-made and carries a notice. Raw sources (`src/content/posts/`, `transcripts/`) never change.

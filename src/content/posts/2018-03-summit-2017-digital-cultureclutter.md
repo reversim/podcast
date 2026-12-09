@@ -3,7 +3,6 @@ title: "Summit 2017: Digital Culture/Clutter / Sheizaf Rafaeli"
 date: 2018-03-05T22:07:00.000Z
 tags:
   - summit
-audio_url: https://m2.reversim.com/summit2017-Sheizaf_Rafaeli_-_Digital_Culture.mp3
 legacy_url: https://www.reversim.com/2018/03/summit-2017-digital-cultureclutter.html
 legacy_path: /2018/03/summit-2017-digital-cultureclutter
 ---
@@ -17,7 +16,7 @@ Science Fiction, Film, Art, Engineering and the Halls of Science are engaging wi
 <br>
 <iframe allow="autoplay; encrypted-media" allowfullscreen="" frameborder="0" height="315" src="https://www.youtube-nocookie.com/embed/EYLqAQN4lOU" width="560"></iframe><br>
 <br>
-<a href="http://m2.reversim.com/summit2017-Sheizaf_Rafaeli_-_Digital_Culture.mp3">MP3</a>
+
 </div>
 <div style="clear: both;"></div>
 </div>

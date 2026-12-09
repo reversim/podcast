@@ -27,7 +27,7 @@ MP3_NAME  = reversim$(EPISODE)-$(shell echo $(SLUG) | tr '-' '_').mp3
 AUDIO_URL = https://m2.reversim.com/$(MP3_NAME)
 
 .PHONY: help install dev build build-pages preview migrate validate audit rss-compare verify clean \
-        wiki-new wiki-weekly produce produce-mix produce-audio produce-transcribe produce-post produce-upload produce-social \
+        wiki-new wiki-weekly wiki-synth-update mcp-full publish produce produce-mix produce-audio produce-transcribe produce-post produce-upload produce-social \
         audio-meta transcribe-backfill mcp-update
 
 help:
@@ -157,13 +157,25 @@ produce-social: _check-episode
 		$(_source-args) \
 		--skip-mix --skip-audio --skip-transcribe --skip-post --skip-upload
 
+# Everything for a new episode, in one command: audio, transcript, post, upload, catalog, wiki (entry and overview
+# pages), MCP database (only the changes), then commit and push (the push deploys the site). A failed step shows a
+# warning and the next steps still run; run `make produce` again with the same values, it skips the work that is done.
 produce: _check-episode
 	@set -a && . ./.env && set +a && \
 	node scripts/post-production.mjs $(_post-production-args) \
 		$(_source-args)
-	@set -a && . ./.env && set +a && node scripts/catalog.mjs || echo "WARNING: the catalog update failed. The new episode has no guest and topic links. Run 'node scripts/catalog.mjs' again."
+	@set -a && . ./.env && set +a && node scripts/catalog.mjs || echo "WARNING: the catalog update failed. Run 'node scripts/catalog.mjs' again."
 	@$(MAKE) --no-print-directory wiki-new || echo "WARNING: the wiki update failed. Run 'make wiki-new' again (it skips the work that is done)."
-	@$(MAKE) --no-print-directory mcp-update || echo "WARNING: the MCP update failed. The episode is complete. Run 'make mcp-update' again."
+	@$(MAKE) --no-print-directory mcp-update || echo "WARNING: the MCP update failed. Run 'make mcp-update' again."
+	@$(MAKE) --no-print-directory publish MESSAGE="Episode $(EPISODE): $(TITLE)"
+
+# Commit and push the content of new episodes (posts, transcripts, data, wiki, images). The push deploys the site.
+MESSAGE ?= Content update
+publish:
+	@test "`git rev-parse --abbrev-ref HEAD`" = main || (echo "publish: not on main, nothing pushed"; exit 1)
+	@git add src/content/posts transcripts src/data wiki/data public/images
+	@if git diff --cached --quiet; then echo "publish: nothing new to commit"; else git commit -q -m "$(MESSAGE)" && echo "publish: committed"; fi
+	@git push -q && echo "publish: pushed; the site deploys in about 10 minutes (https://github.com/reversim/podcast/actions)"
 
 # ── LLM wiki ─────────────────────────────────────────────────────────────────
 
@@ -195,8 +207,12 @@ LIMIT ?= 5
 audio-meta:
 	node scripts/audio-meta.mjs
 
-# Sends all episodes and transcripts to the MCP server database (mcp.reversim.com).
+# MCP server database (mcp.reversim.com): sends only the episodes, transcripts and pages that changed. Runs in `make produce`.
 mcp-update:
+	@node scripts/mcp-export.mjs --delta
+
+# Drops and fills the whole MCP database (about 87,000 rows written; the free plan allows 100,000 a day). Only when the schema changes.
+mcp-full:
 	node scripts/mcp-export.mjs
 	cd mcp && npm run --silent seed:remote
 

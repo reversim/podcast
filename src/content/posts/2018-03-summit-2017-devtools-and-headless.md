@@ -4,7 +4,6 @@ title: "Summit 2017: DevTools and Headless Chrome - The Automation Power-Couple
 date: 2018-03-18T06:26:00.000Z
 tags:
   - summit
-audio_url: https://m2.reversim.com/summit2017-Yonatan_Mevorach_-_DevTools_and_Headless_Chrome_-_The_Automation_Power-Couple.mp3
 legacy_url: https://www.reversim.com/2018/03/summit-2017-devtools-and-headless.html
 legacy_path: /2018/03/summit-2017-devtools-and-headless
 ---
@@ -16,7 +15,7 @@ In this talk we'll see what problems we can fix (or better yet, avoid) by combin
 <br>
 <iframe allow="autoplay; encrypted-media" allowfullscreen="" frameborder="0" height="315" src="https://www.youtube-nocookie.com/embed/vLvhilFjGq0" width="560"></iframe><br>
 <br>
-<a href="http://m2.reversim.com/summit2017-Yonatan_Mevorach_-_DevTools_and_Headless_Chrome_-_The_Automation_Power-Couple.mp3">MP3</a>
+
 </div>
 <div style="clear: both;"></div>
 </div>

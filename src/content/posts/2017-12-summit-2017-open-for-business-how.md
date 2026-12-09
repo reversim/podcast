@@ -4,7 +4,6 @@ title: 'Summit 2017: Open for Business: How Thinking "Productly Open" Will Save
 date: 2017-12-25T20:31:00.000Z
 tags:
   - summit
-audio_url: https://m2.reversim.com/summit2017-Danny_Albocher_-_Open_for_Business.mp3
 legacy_url: https://www.reversim.com/2017/12/summit-2017-open-for-business-how.html
 legacy_path: /2017/12/summit-2017-open-for-business-how
 ---
@@ -16,7 +15,7 @@ We all take part in the open world of software. We use and contribute code to th
 <br>
 <iframe allow="encrypted-media" allowfullscreen="" frameborder="0" gesture="media" height="315" src="https://www.youtube-nocookie.com/embed/AGevNM5dAeY" width="560"></iframe><br>
 <br>
-<a href="http://m2.reversim.com/summit2017-Danny_Albocher_-_Open_for_Business.mp3">MP3</a>
+
 </div>
 <div style="clear: both;"></div>
 </div>

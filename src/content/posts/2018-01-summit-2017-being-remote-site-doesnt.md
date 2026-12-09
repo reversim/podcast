@@ -4,7 +4,6 @@ title: "Summit 2017: Being a remote site doesn’t have to suck / Hagai Levin &
 date: 2018-01-16T20:15:00.000Z
 tags:
   - summit
-audio_url: https://m2.reversim.com/summit2017-Hagai_Levin_and_Noy_Gabay_-_Being_a_remote_site_doesnt_have_to_suck.mp3
 legacy_url: https://www.reversim.com/2018/01/summit-2017-being-remote-site-doesnt.html
 legacy_path: /2018/01/summit-2017-being-remote-site-doesnt
 ---
@@ -19,7 +18,7 @@ At WeWork, we built a remote engineering site that is an integral part of the pl
 <br>
 <iframe allow="encrypted-media" allowfullscreen="" frameborder="0" gesture="media" height="315" src="https://www.youtube-nocookie.com/embed/tTmvz_EusjY" width="560"></iframe><br>
 <br>
-<a href="http://m2.reversim.com/summit2017-Hagai_Levin_and_Noy_Gabay_-_Being_a_remote_site_doesnt_have_to_suck.mp3">MP3</a>
+
 </div>
 <div style="clear: both;"></div>
 </div>

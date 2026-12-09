@@ -3,7 +3,6 @@ title: "Summit 2017: The Secret Life of Side Projects / Ofir Dagan"
 date: 2018-02-20T19:04:00.000Z
 tags:
   - summit
-audio_url: https://m2.reversim.com/summit2017-Ofir_Dagan_-_The_Secret_Life_of_Side_Projects.mp3
 legacy_url: https://www.reversim.com/2018/02/summit-2017-secret-life-of-side.html
 legacy_path: /2018/02/summit-2017-secret-life-of-side
 ---
@@ -15,7 +14,7 @@ So you’re a ninja software engineer, and you work at a really cool company. Yo
 <br>
 <iframe allow="autoplay; encrypted-media" allowfullscreen="" frameborder="0" height="315" src="https://www.youtube-nocookie.com/embed/nIjwwRko6Ls" width="560"></iframe><br>
 <br>
-<a href="http://m2.reversim.com/summit2017-Ofir_Dagan_-_The_Secret_Life_of_Side_Projects.mp3">MP3</a>
+
 </div>
 <div style="clear: both;"></div>
 </div>

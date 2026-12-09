@@ -25,7 +25,7 @@ Live at `https://mcp.reversim.com/mcp` since 2026-11-14 (D1 database `reversim-a
 
 The free plan limit of 100,000 Worker requests each day is for the full account, and the audio Worker uses the same limit. Keep a Cloudflare rate-limit rule on `mcp.reversim.com`.
 
-After each new episode: `node scripts/mcp-export.mjs && (cd mcp && npm run seed:remote)`. The seed drops and fills all tables.
+After each new episode: `make produce` runs `make mcp-update`, which sends only the changed units (table `meta` keeps a hash of each episode, `topics` and `guests`). `make mcp-full` drops and fills all tables (about 87,000 rows written, near the free daily limit of 100,000); use it only when `schema.sql` changes.
 
 ## Use it
 
