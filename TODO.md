@@ -59,7 +59,6 @@ Old questions: (1) OK to replace the 2026-11-13 decline? (2) Flash-Lite quality 
 | T7 | Phase 7: D8, D9 Explore page, D10 MCP tools | T4, T5 |
 ## Reminders with dates
 
-- MCP seed on 2026-12-10 or later (`make mcp-update`): the topic pages AI and Data and the year 2026 page now include episode 525 on the site, but not yet in MCP `get_topic`. The seed of 2026-12-09 used today's D1 write limit.
 - Sign-off line (2026-11-26): `assets/signoff.wav` is text A in a Gemini computer voice (Charon). The pipeline mixes it over the outro music from episode 525. Ran can replace the file with an own recording at any time. No file = no sign-off.
 - YouTube playlist `PLPrpPQF5fJrM` (checked 2026-11-18): 72 of 824 episodes are uploaded (523 down to 450), all public. The RSS import continues. Check later that new uploads are public too.
 - Amazon Music numbers: the first values are 0 (listed 2026-11-15). When real numbers come, check that `followers` is the full count and that the cookies still work (lifetime not known).
@@ -125,7 +124,7 @@ Reach:
 - `make produce` now updates the MCP server at the end (`make mcp-update`).
 - MCP server live at `https://mcp.reversim.com/mcp` (2026-11-14), with a usage page at `/mcp.html`. After each new episode: `node scripts/mcp-export.mjs && (cd mcp && npm run seed:remote)`.
 - Opening preview from the real pipeline: Ran said LGTM (2026-11-14).
-- 99 dead audio URLs: Ran decided to leave them (2026-11-14). List (2026-12-09): 36 episodes of 2009 (`reversim1.mp3` to `reversim36_*.mp3`), 59 Summit 2017 talks (`summit2017-*.mp3`), Summit 2018 Tomer Shay, episodes 394, 420 and 434. All on m2.reversim.com, all HTTP 404.
+- Dead audio URLs (2026-12-09): of 99, 36 episodes from 2009 restored from archive.org (episode 10 uses `reversim10.mp3`, an earlier cut; the item with `reversim10.3.mp3` is removed from archive.org), 394 and Summit 2018 Tomer Shay copied in R2 from files with other names, 59 Summit 2017 talks: audio removed from the posts (the YouTube video stays; Moshe Eshel's talk works and stays). Still missing: 420 (Bumpers 76) and 434 (parenting), not on R2, S3 or archive.org; 385 (Bumpers 65) links to podcasti.co, which does not return audio. If Ran has copies, upload them with the same names.
 - Pushed 2026-11-14: site redesign, feed tags, transcripts 512-522, cold open, welcome line.
 - Guest and company lists: Ran checked them (2026-11-14).
 - Home page: "לכל הפרקים" without the number.
