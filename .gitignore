@@ -29,3 +29,4 @@ pnpm-debug.log*
 # browser test output
 .playwright-mcp/
 wiki/data/work/
+__pycache__/
