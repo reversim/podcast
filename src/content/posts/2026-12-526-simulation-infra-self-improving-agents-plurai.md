@@ -1,5 +1,5 @@
 ---
-title: "526: 526: תשתית סימולציה לסוכנים שמשפרים את עצמם עם אילן מ-Plurai"
+title: "526: תשתית סימולציה לסוכנים שמשפרים את עצמם עם אילן מ-Plurai"
 date: 2026-12-16T00:00:00.000Z
 episode: 526
 audio_url: https://m2.reversim.com/reversim526-simulation_infra_self_improving_agents_plurai.mp3
