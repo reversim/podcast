@@ -3,7 +3,7 @@ title: "526: תשתית סימולציה לסוכנים שמשפרים את עצ
 date: 2026-12-16T00:00:00.000Z
 episode: 526
 audio_url: https://m2.reversim.com/reversim526-simulation_infra_self_improving_agents_plurai.mp3
-cover_image: /images/Plurai-Logo.jpg
+cover_image: /images/Plurai-Logo.png
 ---
 
 פרק מספר 526 של רברס עם פלטפורמה. רן תבורי ואורי להב מארחים את אילן, מנכ"ל Plurai, לשיחה מרתקת על תשתית סימולציה לסוכני AI שמשפרים את עצמם באופן מתמשך. דיברנו על הלקחים מעולם הרכבים האוטונומיים של Waymo, מדוע Golden Datasets ושיטות ה-Evals הקיימות קורסות מול סוכנים, ואיך סוגרים את הפער בין דמו מגניב ב-Happy Path לבין מערכת אמינה בפרודקשן.
