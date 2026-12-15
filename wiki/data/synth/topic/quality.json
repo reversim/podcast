@@ -1,12 +1,73 @@
 {
  "kind": "topic",
  "key": "quality",
- "episodes": 58,
+ "episodes": 59,
+ "ids": [
+  "2009-02-6",
+  "2009-02-7",
+  "2009-02-8-debugger",
+  "2009-03-9-tdd",
+  "2009-07-30-2",
+  "2009-09-36",
+  "2010-06-066-agile-and-kanban",
+  "2010-06-068",
+  "2010-07-072-atdd",
+  "2010-08-075-continuous-deployment",
+  "2010-10-30-59-linq-software-craftsmanship",
+  "2010-12-086-software-axioms",
+  "2011-01-090-sgura-3",
+  "2011-02-093-final-class-4",
+  "2011-02-092-continuous-deployment-at-outbrain",
+  "2011-04-097-final-class-6",
+  "2011-10-109-final-class-10",
+  "2011-11-118-go-lang-with-miki-tebeka",
+  "2011-12-119-final-class-13",
+  "2012-02-final-class-15-oop-ftw",
+  "2012-03-126-android-2",
+  "2012-03-128-final-class-16-simplicity",
+  "2012-06-142-final-class-19-code-as-conversation",
+  "2012-12-157-final-class-25-automated-testing",
+  "2013-04-summit2013-android-app-to-challenge-by",
+  "2013-04-172-js-testing",
+  "2013-08-189-bumpers-7",
+  "2013-11-195-final-class-34-anti-patterns",
+  "2013-12-197-final-class-35-continuous",
+  "2014-04-212-fogcast-7-testing-or-not",
+  "2014-04-213-fogcast-08-testing-cont",
+  "2014-10-234-fogcast-14-my-bug",
+  "2014-10-236-python-and-nodejs-tools-in-visual",
+  "2014-12-242-fogcast-15-api-versioning",
+  "2015-04-refactoring-legacy-code-avi-etzioni",
+  "2015-04-258-tce-conference",
+  "2015-11-281-fogcast-21-optimistic-vs",
+  "2015-12-283-totango",
+  "2019-08-376-pysnooper",
+  "2019-10-378-intuitive-codebases-with-omri-fima",
+  "2020-04-387-bumpers-66",
+  "2020-05-389-with-roy-osherove-cdxp-in-enterprise",
+  "2021-04-406-smart-software-delivery-with-yishai",
+  "2021-04-408-iterating-fast-in-regulated",
+  "2022-03-435-optibus-playback-with-eitan-yanovsky",
+  "2022-03-437-refactoring-and-observability-with",
+  "2022-04-438-with-philip-from-deepchecks-about",
+  "2023-01-454-economics-of-governmental-sites",
+  "2023-05-457-tech-debt-with-gidon-from-redis",
+  "2023-06-460-fuckups-driven-development-with",
+  "2023-08-464-managing-critical-infrastructure",
+  "2023-08-466-with-itamar-from-codium",
+  "2024-04-469-software-development-in-early-stage",
+  "2024-08-476-ml-explainability-and-friends-with",
+  "2024-09-478-with-haim-yadid-software-in-young",
+  "2025-03-493-accessibility-with-asaf-from-evinced",
+  "2025-11-504-functional-programming-with-daniel",
+  "2026-09-520-harness-optimization-with-or-from-ai21labs",
+  "2026-12-526-simulation-infra-self-improving-agents-plurai"
+ ],
  "overview": [
-  "נושא האיכות ברברס עם פלטפורמה מכסה את הדרכים שבהן צוותי תוכנה שומרים על קוד ועל שירות שעובדים: בדיקות, TDD, refactoring, code review, פריסה רציפה, תחקירי תקלות וניהול חוב טכני. הנושא מופיע ב-58 פרקים, מפרק 6 ב-2009 ועד פרק 520 ב-2026. השאלה החוזרת בכולם היא איך משחררים שינויים מהר בלי לשבור את המוצר, ומה העלות של כל שיטה.",
+  "נושא האיכות ברברס עם פלטפורמה מכסה את הדרכים שבהן צוותי תוכנה שומרים על קוד ועל שירות שעובדים: בדיקות, TDD, refactoring, code review, פריסה רציפה, תחקירי תקלות וניהול חוב טכני. הנושא מופיע ב-59 פרקים, מפרק 6 ב-2009 ועד פרק 526 ב-2026. השאלה החוזרת בכולם היא איך משחררים שינויים מהר בלי לשבור את המוצר, ומה העלות של כל שיטה.",
   "בשנים הראשונות הפרקים עסקו בעקרונות ובמקצועיות. הם דנו ב-debugger מול לוגים ובדיקות (פרק 8), ב-TDD (פרק 9), בשכתוב קוד (פרק 7 ופרק 30), ב-ATDD (פרק 72) ובקבוצת Software Craftsmanship (פרק 81). בסדרת מחלקה סגורה (Final Class) דנו המשתתפים בבדיקות יחידה, ב-mocks ובכלי build. פרקי הסדרה לא מציגים כלל אחד, אלא ניסיון מעשי של כמה מהנדסים.",
   "בין 2010 ל-2013 מרכז הכובד עבר לפריסה רציפה. בפרק 75 מסופר ש-Kaching מבצעת כ-50 פריסות ביום, ופרק 92 מתאר איך Outbrain עברה לפריסה אוטומטית, עם הכלי Glu, ענף trunk יציב ו-feature flags. פרק 109 הציג postmortem ושיטת חמשת הלמה. פרקים 128, 142 ו-195 הוסיפו פשטות, קומיטים כתקשורת ו-anti-patterns. המסר החוזר: כלים עוזרים, אבל התרבות קובעת.",
-  "מ-2014 ועד 2024 הנושא נדון בעיקר בראיונות על מקרים מהשטח. Totango בנתה Shadow Services (פרק 283), ו-Optibus בנתה Playback שמריץ מחדש פעולות מהפרודקשן (פרק 435). פרקים אחרים עסקו בחוב טכני (פרק 457), בתחקירים ללא האשמה (פרקים 460 ו-464), בסטארטאפים צעירים (פרקים 469 ו-478) ובמדידת תהליך הפיתוח (פרק 406). בשנים האחרונות נוספו בדיקות של מודלי ML ו-AI (פרקים 438, 466 ו-520)."
+  "מ-2014 ועד 2024 הנושא נדון בעיקר בראיונות על מקרים מהשטח. Totango בנתה Shadow Services (פרק 283), ו-Optibus בנתה Playback שמריץ מחדש פעולות מהפרודקשן (פרק 435). פרקים אחרים עסקו בחוב טכני (פרק 457), בתחקירים ללא האשמה (פרקים 460 ו-464), בסטארטאפים צעירים (פרקים 469 ו-478) ובמדידת תהליך הפיתוח (פרק 406). בשנים האחרונות נוספו בדיקות של מודלי ML ו-AI וסימולציות עבור סוכנים (פרקים 438, 466, 520 ו-526)."
  ],
  "timeline": [
   {
@@ -35,7 +96,7 @@
   },
   {
    "period": "2025–2026",
-   "text": "פרק 504 מציג תכנות פונקציונלי כדרך לשפר בדיקות ותחזוקה. פרק 520 עוסק ב-Evals ובמדידה כתנאי לשיפור Harness של מודל שפה."
+   "text": "פרק 504 מציג תכנות פונקציונלי כדרך לשפר בדיקות ותחזוקה. פרק 520 עוסק ב-Evals ובמדידה כתנאי לשיפור Harness של מודל שפה, ופרק 526 מציג תשתית סימולציה ובדיקת סוכני AI ב-CI/CD."
   }
  ],
  "start_here": [
@@ -75,5 +136,5 @@
   "לשכתב או לשפר בהדרגה: פרק 7 שואל מתי נכון לזרוק קוד ולכתוב מחדש. הדגמת ה-refactoring ב-Summit 2015 מכסה קוד legacy בטסטים צעד אחר צעד, ופרק 437 מציע להשוות בין הסיכון לעשות לבין הסיכון לא לעשות.",
   "כלים או תרבות: בפרקים 92, 197 ו-389 נאמר שפריסה רציפה היא קודם כל שינוי תרבותי, והכלים רק עוזרים. פרק 406 מוסיף מדידה של תהליך ושל צוות, ולא של אנשים."
  ],
- "written_by": "claude"
+ "written_by": "claude, updated by gemini-3.8-flash"
 }
