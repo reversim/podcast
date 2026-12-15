@@ -15567,5 +15567,26 @@
 		],
 		"hook": "סיכום כנס רברסים 2026 ושימוש ב-MCP וב-LLM Wiki להנגשת ארכיון הרצאות ופרקי פודקאסט לסוכני AI.",
 		"evergreen": 3
+	},
+	"2026-12-526-simulation-infra-self-improving-agents-plurai": {
+		"kind": "interview",
+		"guests": [
+			{
+				"name_he": "אילן",
+				"name_en": "",
+				"company": "Plurai",
+				"role": "מנכ\"ל"
+			}
+		],
+		"companies": [
+			"Plurai"
+		],
+		"topics": [
+			"ai",
+			"quality",
+			"infra"
+		],
+		"hook": "שימוש בתשתיות סימולציה, מוקים ומשתמשים וירטואליים לבדיקת סוכני AI ושיפור אמינותם ב-CI/CD.",
+		"evergreen": 4
 	}
 }
