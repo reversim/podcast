@@ -205,7 +205,7 @@ def collect(a):
             obj = json.loads(text)
         except Exception as e:
             print(f"✗ {pid}: {e}"); bad += 1; continue
-        u = resp.get("usageMetadata", {}); ti += u.get("promptTokenCount", 0); to += u.get("candidatesTokenCount", 0) + u.get("thoughtsTokenCount", 0)
+        u = resp.get("usageMetadata", {}); ti += u.get("promptTokenCount") or 0; to += (u.get("candidatesTokenCount") or 0) + (u.get("thoughtsTokenCount") or 0)
         rec = make_record(pid, obj, st["model"])
         if len(rec["summary"]) < 40: print(f"✗ {pid}: no summary"); bad += 1; continue
         (DATA / "episodes" / f"{pid.lower()}.json").write_text(json.dumps(rec, ensure_ascii=False, indent=1) + "\n", encoding="utf8")
