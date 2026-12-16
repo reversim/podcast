@@ -15588,5 +15588,26 @@
 		],
 		"hook": "שימוש בתשתיות סימולציה, מוקים ומשתמשים וירטואליים לבדיקת סוכני AI ושיפור אמינותם ב-CI/CD.",
 		"evergreen": 4
+	},
+	"2026-12-527-aidoc_medical_foundation_model": {
+		"kind": "interview",
+		"guests": [
+			{
+				"name_he": "עידן בסוק",
+				"name_en": "",
+				"company": "Aidoc",
+				"role": "Chief R&D Officer"
+			}
+		],
+		"companies": [
+			"Aidoc"
+		],
+		"topics": [
+			"ai",
+			"architecture",
+			"data"
+		],
+		"hook": "עידן בסוק מ-Aidoc על ארכיטקטורת מודל יסוד רפואי, ניתוב היברידי מקומי-ענן ואימון VLM על מיליארדי פיקסלים.",
+		"evergreen": 4
 	}
 }
