@@ -6,7 +6,7 @@ export type PostEntry = CollectionEntry<'posts'>;
 
 export async function getAllPosts() {
 	const posts = await getCollection('posts', ({ data }) => !data.draft);
-	return posts.sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
+	return posts.sort((a, b) => b.data.date.getTime() - a.data.date.getTime() || (b.data.episode ?? 0) - (a.data.episode ?? 0));
 }
 
 export function getPostPath(entry: PostEntry) {
