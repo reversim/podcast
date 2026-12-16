@@ -2587,10 +2587,6 @@
 		"bytes": 29414095,
 		"seconds": 1834
 	},
-	"https://m2.reversim.com/reversim526-simulation_infra_self_improving_agents_plurai.mp3": {
-		"bytes": 44090490,
-		"seconds": 2751
-	},
 	"https://m2.reversim.com/reversim6.mp3": {
 		"bytes": 14692646,
 		"seconds": 1836
@@ -3062,5 +3058,9 @@
 	"https://m2.reversim.com/summit2018-Zohar_Lerman.mp3": {
 		"bytes": 2525629,
 		"seconds": 316
+	},
+	"https://m2.reversim.com/reversim526-simulation_infra_self_improving_agents_plurai_v2.mp3": {
+		"bytes": 44090480,
+		"seconds": 2751
 	}
 }
