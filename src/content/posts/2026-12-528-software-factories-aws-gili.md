@@ -3,7 +3,7 @@ title: "528: מפעלי תוכנה וארכיטקטורת פתרונות ב-AWS 
 date: 2026-12-17T00:00:00.000Z
 episode: 528
 audio_url: https://m2.reversim.com/reversim528-software_factories_aws_gili.mp3
-# cover_image: /images/TODO.png
+cover_image: /images/AWS-Logo.png
 ---
 
 בפרק 528 של רברס עם פלטפורמה, רן מארח את גילי נחום, ארכיטקט פתרונות AI ב-AWS (וחוזר לפודקאסט אחרי שנים רבות!). השניים צוללים למהפכה שעובר תפקיד ה-Solutions Architect בעידן ה-GenAI, ודנים לעומק בעולם ה-Software Factories – איך בונים מפעלי תוכנה אוטונומיים, כיצד מאמתים את איכות הקוד הנכתב ע"י סוכנים, ואילו תשתיות ענן ייעודיות מפותחות כיום במיוחד עבור AI Agents.
