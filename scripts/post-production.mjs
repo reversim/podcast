@@ -1517,7 +1517,11 @@ ${transcript}`;
     ? '\ntags:\n' + opts.tags.map(t => `  - ${t}`).join('\n')
     : '';
 
-  const coverImage = opts.coverImage ? `\ncover_image: ${opts.coverImage}` : '\n# cover_image: /images/TODO.png';
+  if (!opts.coverImage) {
+    console.error('\n✗ NO COVER IMAGE. Every episode needs a logo or another image. Use --cover-image (make: COVER_IMAGE=...).');
+    process.exit(1);
+  }
+  const coverImage = `\ncover_image: ${opts.coverImage}`;
 
   const frontmatter =
     `---\n` +

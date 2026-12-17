@@ -161,6 +161,7 @@ produce-social: _check-episode
 # pages), MCP database (only the changes), then commit and push (the push deploys the site). A failed step shows a
 # warning and the next steps still run; run `make produce` again with the same values, it skips the work that is done.
 produce: _check-episode
+	@node scripts/check-cover.mjs --episode $(EPISODE) --cover "$(COVER_IMAGE)"
 	@set -a && . ./.env && set +a && \
 	node scripts/post-production.mjs $(_post-production-args) \
 		$(_source-args)
@@ -172,6 +173,7 @@ produce: _check-episode
 # Commit and push the content of new episodes (posts, transcripts, data, wiki, images). The push deploys the site.
 MESSAGE ?= Content update
 publish:
+	@node scripts/check-cover.mjs
 	@test "`git rev-parse --abbrev-ref HEAD`" = main || (echo "publish: not on main, nothing pushed"; exit 1)
 	@git add src/content/posts transcripts src/data wiki/data public/images
 	@if git diff --cached --quiet; then echo "publish: nothing new to commit"; else git commit -q -m "$(MESSAGE)" && echo "publish: committed"; fi
