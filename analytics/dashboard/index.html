@@ -746,6 +746,40 @@ function norm(raw, N) {
   return D;
 }
 
+/* One episode can have several audio files (v2, v3, cold-open re-uploads). Merge the files that
+   carry the same episode number into one row. Bumpers and files without a number stay separate. */
+function fileEpisodeNumber(file) {
+  var m = /^reversim(\d+)[-_]/i.exec(str(file));
+  return m && !/bumper/i.test(file) ? +m[1] : null;
+}
+function mergeVersions(D) {
+  var groups = {}, order = [];
+  D.episodes.forEach(function (e) {
+    var n = e.number != null ? e.number : fileEpisodeNumber(e.file);
+    var k = n != null ? 'n' + n : 'f' + e.file;
+    if (!groups[k]) { groups[k] = []; order.push(k); }
+    groups[k].push(e);
+  });
+  D.episodes = order.map(function (k) {
+    var g = groups[k];
+    if (g.length === 1) return g[0];
+    var main = g.filter(function (e) { return e.meta; })[0] || g.slice().sort(function (a, b) { return b.total - a.total; })[0];
+    var out = Object.assign({}, main, { versions: g.length });
+    ['total', 'd1', 'd7', 'd30', 'in_range'].forEach(function (f) { out[f] = sum(g.map(function (e) { return num(e[f]); })); });
+    var firsts = g.map(function (e) { return e.first_day; }).filter(Boolean).sort();
+    out.first_day = firsts[0] || '';
+    var nn = fileEpisodeNumber(main.file);
+    if (out.number == null && nn != null) out.number = nn;
+    if (!out.dateISO) out.rel = out.first_day;
+    var ser = null;
+    g.forEach(function (e) { if (!e.series) return; if (!ser) ser = e.series.slice(); else for (var i = 0; i < ser.length; i++) ser[i] += e.series[i] || 0; });
+    out.series = ser;
+    if (ser) D.epSeries[out.file] = ser;
+    out.spStreams = out.number != null && D.sp && D.sp.byNum[out.number] != null ? D.sp.byNum[out.number] : null;
+    return out;
+  });
+}
+
 function joinMeta(D, metaList) {
   var by = {};
   metaList.forEach(function (m) { if (m && m.file) by[str(m.file)] = m; });
@@ -763,6 +797,7 @@ function joinMeta(D, metaList) {
     e.series = D.epSeries[e.file] || null;
     e.spStreams = e.number != null && D.sp && D.sp.byNum[e.number] != null ? D.sp.byNum[e.number] : null;
   });
+  mergeVersions(D);
   D.hasMeta = D.episodes.some(function (e) { return e.meta; });
   D.metaList = metaList.filter(function (m) { return m && validDay(m.date); });
 }
