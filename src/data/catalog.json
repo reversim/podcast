@@ -15609,5 +15609,26 @@
 		],
 		"hook": "עידן בסוק מ-Aidoc על ארכיטקטורת מודל יסוד רפואי, ניתוב היברידי מקומי-ענן ואימון VLM על מיליארדי פיקסלים.",
 		"evergreen": 4
+	},
+	"2026-12-528-software-factories-aws-gili": {
+		"kind": "interview",
+		"guests": [
+			{
+				"name_he": "גילי נחום",
+				"name_en": "Gili Nahum",
+				"company": "AWS",
+				"role": "ארכיטקט פתרונות AI"
+			}
+		],
+		"companies": [
+			"AWS"
+		],
+		"topics": [
+			"ai",
+			"architecture",
+			"infra"
+		],
+		"hook": "תכנון מפעלי תוכנה אוטונומיים מבוססי סוכני AI, אימות איכות הקוד באמצעות Holdout Tests ותשתיות ענן ייעודיות.",
+		"evergreen": 4
 	}
 }

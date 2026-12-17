@@ -1,7 +1,7 @@
 {
  "kind": "topic",
  "key": "infra",
- "episodes": 204,
+ "episodes": 205,
  "ids": [
   "2009-03-10-sundaysky",
   "2009-03-12_27",
@@ -206,12 +206,13 @@
   "2025-12-506-ml-infra-with-itai-from-mind",
   "2026-08-518-carburetor42",
   "2026-11-524-databases-speed-at-scale-with-zohar-from-aerospike",
-  "2026-12-526-simulation-infra-self-improving-agents-plurai"
+  "2026-12-526-simulation-infra-self-improving-agents-plurai",
+  "2026-12-528-software-factories-aws-gili"
  ],
  "overview": [
   "הנושא \"infra\" הוא הגדול ביותר באתר ומכסה את מה שמריץ תוכנה בייצור: data centers, שרתים, scalability, פריסה, ניטור, ענן ו-DevOps. הפרקים הראשונים (2009) עוסקים ב-scalability, ב-CDN, במרכזי מידע ובמערכות ניהול קוד. הם מראים שהשאלה \"איך מגדילים מערכת\" נשאלת מתחילת הפודקאסט.",
   "חלק גדול מהפרקים מגיע מניסיון מעשי ב-Outbrain: חוות שרתים שנייה (פרק 46), ניהול שרתים עם Chef (פרק 99), התאוששות מהסופה Sandy (פרק 152), OneRing (פרק 198), Kubernetes ו-Dyploma (פרק 368) ומעבר ל-multi-repo (פרק 431). סדרת Carburetor, עם נתי שלום, מנתחת מגמות ענן ו-DevOps ומוסיפה תחזיות שנתיות.",
-  "הנושא כולל גם כלים וטכניקות. אלה פריסה מתמשכת (פרקים 75 ו-92), Infrastructure as Code, Docker, orchestration, GitOps, ניטור ו-Observability, תורים, workflow engines ותשתיות סימולציה לסוכני AI (פרק 526). סדרת Bumpers מוסיפה סקירות קצרות של כלים חדשים, וסדרת Fogcast עוסקת בשאלות מעשיות כמו deployment, בדיקות ו-queues.",
+  "הנושא כולל גם כלים וטכניקות. אלה פריסה מתמשכת (פרקים 75 ו-92), Infrastructure as Code, Docker, orchestration, GitOps, ניטור ו-Observability, תורים, workflow engines, תשתיות סימולציה לסוכני AI (פרק 526) ומפעלי תוכנה אוטונומיים בענן (פרק 528). סדרת Bumpers מוסיפה סקירות קצרות של כלים חדשים, וסדרת Fogcast עוסקת בשאלות מעשיות כמו deployment, בדיקות ו-queues.",
   "הנושא חשוב כי ההחלטות כאן קובעות עלות, אמינות ומהירות פיתוח. הפרקים חוזרים לכמה שאלות: ענן או תשתית עצמאית, כלי או תרבות, פשטות או שליטה. הם מראים שהתשובה תלויה בשלב החברה ובסוג העומס, ושמעבר טכנולוגי הוא בעיקר שינוי ארגוני."
  ],
  "timeline": [
@@ -245,7 +246,7 @@
   },
   {
    "period": "2024–2026",
-   "text": "workflow engines עמידים עם Temporal (פרק 479), Kubernetes ותולדותיה (פרק 490), תשתית ML (פרק 506), סוכני AI בפרודקשן ו-Observability (פרק 518), מהירות מסדי נתונים ב-scale (פרק 524) ותשתית סימולציה לסוכני AI (פרק 526)."
+   "text": "workflow engines עמידים עם Temporal (פרק 479), Kubernetes ותולדותיה (פרק 490), תשתית ML (פרק 506), סוכני AI בפרודקשן ו-Observability (פרק 518), מהירות מסדי נתונים ב-scale (פרק 524), תשתית סימולציה לסוכני AI (פרק 526) ומפעלי תוכנה ותשתיות ענן לסוכנים ב-AWS (פרק 528)."
   }
  ],
  "start_here": [

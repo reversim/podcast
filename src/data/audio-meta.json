@@ -2587,6 +2587,18 @@
 		"bytes": 29414095,
 		"seconds": 1834
 	},
+	"https://m2.reversim.com/reversim526-simulation_infra_self_improving_agents_plurai_v3.mp3": {
+		"bytes": 44293761,
+		"seconds": 2768
+	},
+	"https://m2.reversim.com/reversim527-aidoc_medical_foundation_model_v2.mp3": {
+		"bytes": 35376449,
+		"seconds": 2203
+	},
+	"https://m2.reversim.com/reversim528-software_factories_aws_gili.mp3": {
+		"bytes": 35638501,
+		"seconds": 2223
+	},
 	"https://m2.reversim.com/reversim6.mp3": {
 		"bytes": 14692646,
 		"seconds": 1836
@@ -3058,13 +3070,5 @@
 	"https://m2.reversim.com/summit2018-Zohar_Lerman.mp3": {
 		"bytes": 2525629,
 		"seconds": 316
-	},
-	"https://m2.reversim.com/reversim526-simulation_infra_self_improving_agents_plurai_v3.mp3": {
-		"bytes": 44293761,
-		"seconds": 2768
-	},
-	"https://m2.reversim.com/reversim527-aidoc_medical_foundation_model_v2.mp3": {
-		"bytes": 35376449,
-		"seconds": 2203
 	}
 }
