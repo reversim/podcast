@@ -22,6 +22,7 @@ CREATE TABLE episodes (
   has_transcript INTEGER NOT NULL DEFAULT 0
 ) WITHOUT ROWID;
 CREATE INDEX episodes_number ON episodes(number);
+CREATE INDEX episodes_date ON episodes(date);
 
 -- A passage is about one minute of the transcript.
 CREATE TABLE passages (
