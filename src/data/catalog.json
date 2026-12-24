@@ -15630,5 +15630,26 @@
 		],
 		"hook": "תכנון מפעלי תוכנה אוטונומיים מבוססי סוכני AI, אימות איכות הקוד באמצעות Holdout Tests ותשתיות ענן ייעודיות.",
 		"evergreen": 4
+	},
+	"2026-12-529-holocaust-documentation-with-alon-carmel": {
+		"kind": "interview",
+		"guests": [
+			{
+				"name_he": "אלון כרמל",
+				"name_en": "",
+				"company": "Holocaust IO",
+				"role": "איש מוצר, מעצב ומפתח"
+			}
+		],
+		"companies": [
+			"Holocaust IO"
+		],
+		"topics": [
+			"ai",
+			"data",
+			"product"
+		],
+		"hook": "עיבוד והנגשת ארכיונים היסטוריים באמצעות מודלי שפה, גרפי ידע והתאמת אתרי תוכן לסוכני AI.",
+		"evergreen": 3
 	}
 }
