@@ -51,6 +51,7 @@ A client is a salted hash of the IP address and the user agent. The salt is the 
 
 A Cloudflare rate limiting rule on the zone blocks an IP address for 10 seconds after 50 requests in 10 seconds to `mcp.reversim.com`.
 The rule is in the dashboard (Security, WAF, Rate limiting rules). A limit in the Worker code is not reliable, because each Worker instance counts separately.
+The Worker sends this limit in the `RateLimit-Policy` header. When the rule changes, change `RATE_LIMIT` in `src/index.ts`, `src/api.ts`, `api.astro` and `public/auth.md` too.
 
 ## MCP Registry
 

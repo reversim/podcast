@@ -1,0 +1,47 @@
+{
+  "specVersion": "0.9",
+  "entries": [
+    {
+      "identifier": "urn:air:reversim.com:podcast:mcp",
+      "displayName": "Reversim Podcast archive (MCP server)",
+      "type": "application/mcp-server-card+json",
+      "url": "https://www.reversim.com/.well-known/mcp/server-card.json",
+      "description": "Search the episodes and transcripts of Reversim, the Hebrew podcast for software developers. Read-only, free, no login.",
+      "capabilities": [
+        "search_episodes",
+        "search_transcripts",
+        "get_episode",
+        "get_transcript",
+        "get_guest",
+        "search_links"
+      ],
+      "representativeQueries": [
+        "what did Israeli developers say about Kafka",
+        "find a Hebrew podcast episode about team management",
+        "which Reversim episode had a guest from AWS"
+      ]
+    },
+    {
+      "identifier": "urn:air:reversim.com:podcast:api",
+      "displayName": "Reversim API",
+      "type": "application/vnd.oai.openapi+json",
+      "url": "https://www.reversim.com/openapi.json",
+      "description": "REST API with the same tools as the MCP server. GET requests, JSON answers, no key.",
+      "representativeQueries": [
+        "REST API to search podcast transcripts in Hebrew",
+        "get the transcript of a Reversim episode as JSON"
+      ]
+    },
+    {
+      "identifier": "urn:air:reversim.com:podcast:skill",
+      "displayName": "Reversim Podcast skill",
+      "type": "application/agent-skills+md",
+      "url": "https://www.reversim.com/skills/podcast/SKILL.md",
+      "description": "How an agent finds, reads and cites episodes of the podcast.",
+      "representativeQueries": [
+        "how do I cite a Reversim podcast episode",
+        "find what was said in a Hebrew software podcast"
+      ]
+    }
+  ]
+}

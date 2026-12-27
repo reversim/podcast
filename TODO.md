@@ -5,9 +5,9 @@ Last update: 2026-12-27.
 
 ## Decisions for Ran
 
-### Agent readiness, orank scan (2026-12-27, score 51 before, 78 after the first deploy)
+### Agent readiness, orank scan (2026-12-27, score 51 before, 80 after WebMCP and the icon)
 
-Done 2026-12-27 (Worker deployed, site pushed): REST API and `/openapi.json`, JSON errors, MCP annotations and output schemas, WebMCP, agent skills index, `/index.md`, `/auth.md`, `/api.html`, "When to use this" in llms.txt, "Reversim" in the home page title.
+Done 2026-12-27 (Worker deployed, site pushed): REST API and `/openapi.json`, JSON errors, MCP annotations and output schemas, WebMCP, agent skills index, `/index.md`, `/auth.md`, `/api.html`, "When to use this" in llms.txt, "Reversim" in the home page title, `/.well-known/ard.json`, `RateLimit-Policy` header, `AGENTS.md`.
 
 | # | Item | Who |
 |---|------|-----|

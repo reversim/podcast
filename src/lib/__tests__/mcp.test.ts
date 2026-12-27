@@ -23,6 +23,11 @@ describe('MCP server', () => {
 		const bad = (await handleRpc(env, { jsonrpc: '2.0', id: 3, method: 'nope' })) as { error: { code: number } };
 		expect(bad.error.code).toBe(-32601);
 	});
+	it('returns a protocol error for an unknown tool', async () => {
+		const r = (await handleRpc({} as never, { jsonrpc: '2.0', id: 5, method: 'tools/call', params: { name: 'nope' } })) as { error: { code: number; message: string } };
+		expect(r.error.code).toBe(-32602);
+		expect(r.error.message).toContain('tools/list');
+	});
 	it('returns a tool error as a result, not as a protocol error', async () => {
 		const r = (await handleRpc({} as never, { jsonrpc: '2.0', id: 4, method: 'tools/call', params: { name: 'search_episodes', arguments: { query: 'ab' } } })) as { result: { isError: boolean } };
 		expect(r.result.isError).toBe(true);

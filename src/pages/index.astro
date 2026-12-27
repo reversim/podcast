@@ -28,7 +28,10 @@ const jsonLd = [
 		image: new URL('/podcast-cover.png', Astro.site).href,
 		webFeed: SHOW_LINKS.feed,
 		sameAs: [SHOW_LINKS.spotify, SHOW_LINKS.apple, SHOW_LINKS.deezer, SHOW_LINKS.amazon, SHOW_LINKS.youtube, SHOW_LINKS.x, SHOW_LINKS.github, SHOW_LINKS.summit],
-		author: [{ '@type': 'Person', name: 'Ran Tavory' }, { '@type': 'Person', name: 'Ori Lahav' }],
+		author: [
+			{ name: 'Ran Tavory', x: 'https://twitter.com/rantav' },
+			{ name: 'Ori Lahav', x: 'https://twitter.com/orilahav' },
+		].map(({ name, x }) => ({ '@type': 'Person', name, description: 'Co-host of the Reversim podcast', jobTitle: 'Podcast host', url: new URL('/about.html', Astro.site).href, sameAs: [x] })),
 	},
 	{ '@context': 'https://schema.org', '@type': 'WebSite', name: 'רברס עם פלטפורמה', alternateName: 'Reversim', url: site, inLanguage: 'he' },
 ];

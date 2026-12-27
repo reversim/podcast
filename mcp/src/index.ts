@@ -178,6 +178,7 @@ export async function handleRpc(env: Env, msg: Rpc): Promise<unknown | null> {
 		case 'tools/call': {
 			const name = String(msg.params?.name ?? '');
 			const args = (msg.params?.arguments ?? {}) as Args;
+			if (!TOOLS.some((t) => t.name === name)) return fail(msg.id, -32602, `Unknown tool: ${name.slice(0, 60)}. Use tools/list to see the tools.`);
 			try {
 				const data = await callTool(env, name, args);
 				// The same JSON twice: structuredContent for clients that read outputSchema, text for the others.
@@ -242,10 +243,13 @@ async function logHits(request: Request, env: Env, keys: string[]): Promise<void
 const CORS = {
 	'access-control-allow-origin': '*',
 	'access-control-allow-methods': 'POST, GET, OPTIONS',
+	'access-control-expose-headers': 'ratelimit-policy',
 	'access-control-allow-headers': 'content-type, accept, mcp-protocol-version, mcp-session-id, authorization, poppy-session',
 };
+// The Cloudflare rule on the zone (README, "Rate limit"). The Worker cannot see the remaining quota, so it sends only the policy.
+const RATE_LIMIT = { 'ratelimit-policy': '"burst";q=50;w=10' };
 const json = (body: unknown, status = 200, headers: Record<string, string> = {}) =>
-	new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json; charset=utf-8', ...CORS, ...headers } });
+	new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json; charset=utf-8', ...CORS, ...RATE_LIMIT, ...headers } });
 
 /** The MCP server card: what a client needs to know before it connects. */
 export function serverCard(origin: string, site: string) {
