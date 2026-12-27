@@ -170,6 +170,7 @@ How to call it: use the MCP server ${MCP_URL} when you support MCP. If you do no
 - [Carburetor predictions](${site}/wiki/predictions.html): what the hosts predicted, with the minute; a status shows only after the host approved it
 - [Reversim Summit talks](${site}/summit-talks.html): conference talks by podcast guests
 - [About and contact](${site}/about.html)
+- [Privacy](${site}/privacy.html)
 - [How to connect an AI assistant (MCP)](${site}/mcp.html)
 
 ## ${full ? 'All episodes' : 'Recent episodes'}

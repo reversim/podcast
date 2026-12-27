@@ -1,0 +1,38 @@
+---
+// Privacy page. The facts come from BaseLayout.astro, analytics/worker and mcp/src/index.ts: when they change, change this text.
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="פרטיות | רברס עם פלטפורמה" description="איזה מידע נאסף באתר, בקובצי השמע ובשרת ה-MCP של רברס עם פלטפורמה, לכמה זמן הוא נשמר ואילו שירותים חיצוניים פועלים באתר.">
+	<section class="article">
+		<h1>פרטיות</h1>
+		<div class="content">
+			<p>האתר לא דורש הרשמה, ואנחנו לא מבקשים מכם שם, אימייל או סיסמה.</p>
+
+			<h2>מה אנחנו סופרים</h2>
+			<ul>
+				<li><strong>ביקורים באתר:</strong> הדף, האתר שממנו הגעתם, המדינה וסוג המכשיר.</li>
+				<li><strong>הורדות והאזנות מהשרת שלנו:</strong> הקובץ, אפליקציית ההאזנה, המדינה, סוג המכשיר וכמות הנתונים.</li>
+				<li><strong>קריאות של ה-RSS:</strong> האפליקציה ומספר המנויים שהיא מדווחת.</li>
+				<li><strong>שימוש בשרת ה-MCP:</strong> שם הכלי, שם התוכנה והיום. מונה השימוש לא שומר את מילות החיפוש.</li>
+			</ul>
+			<p>
+				במונים האלה אין עוגיות (cookies), ואנחנו לא שומרים בהם את כתובת ה-IP. במקומה נשמר קוד שמחושב מכתובת ה-IP
+				ומסוג הדפדפן יחד עם ערך סודי. הרשומות המפורטות נמחקות אחרי 100 יום, ונשארים רק סיכומים.
+			</p>
+
+			<h2>שירותים של חברות אחרות</h2>
+			<ul>
+				<li><strong>Google Analytics:</strong> מודד שימוש באתר, ומשתמש בעוגיות.</li>
+				<li><strong>Google Fonts:</strong> הגופנים נטענים מהשרתים של Google.</li>
+				<li><strong>GitHub Pages ו-Cloudflare:</strong> מאחסנים את האתר, את קובצי השמע ואת ה-API, ורואים את כתובת ה-IP של כל בקשה.</li>
+				<li><strong>YouTube ונגנים אחרים:</strong> בחלק מהפרקים יש נגן מוטמע של אתר חיצוני, ועליו חלה מדיניות הפרטיות של אותו אתר.</li>
+			</ul>
+			<p>לכל אפליקציית פודקאסטים (Spotify, Apple Podcasts ואחרות) יש מדיניות פרטיות משלה.</p>
+
+			<h2>יצירת קשר</h2>
+			<p>שאלות? הפרטים בדף <a href="/about.html">אודות</a>.</p>
+			<p>עודכן: 27 בדצמבר 2026.</p>
+		</div>
+	</section>
+</BaseLayout>

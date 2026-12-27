@@ -9,6 +9,7 @@ export async function GET({ site }: { site: URL }) {
 	const entries: { loc: string; lastmod?: string }[] = [
 		{ loc: '/' },
 		{ loc: '/about.html' },
+		{ loc: '/privacy.html' },
 		{ loc: '/archive.html' },
 		{ loc: '/episodes.html' },
 		{ loc: '/start-here.html' },
