@@ -256,6 +256,7 @@ export function serverCard(origin: string, site: string) {
 		version: SERVER.version,
 		description: 'Search the episodes and transcripts of the Hebrew software engineering podcast Reversim (since 2009). Read-only, free, no login.',
 		websiteUrl: `${site.replace(/\/$/, '')}/mcp.html`,
+		icons: [{ src: `${site.replace(/\/$/, '')}/podcast-cover.png`, mimeType: 'image/png' }],
 		serverInfo: SERVER,
 		protocolVersion: PROTOCOL,
 		transport: { type: 'streamable-http', endpoint: `${origin}/mcp` },

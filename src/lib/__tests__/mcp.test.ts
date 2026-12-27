@@ -1,6 +1,7 @@
-import { describe, it, expect } from 'vitest';
+import { describe, it, expect, vi } from 'vitest';
 import { ftsQuery, handleRpc } from '../../../mcp/src/index';
-import { apiUrl, handleApi, openApi, ROUTES } from '../../../mcp/src/api';
+import { handleApi, openApi } from '../../../mcp/src/api';
+import { apiUrl, ROUTES } from '../../../mcp/src/routes';
 import { TOOLS, ToolError } from '../../../mcp/src/tools';
 // @ts-expect-error plain .mjs script without types
 import { toPassages } from '../../../scripts/mcp-export.mjs';
@@ -41,6 +42,14 @@ describe('REST API', () => {
 			expect(t.annotations).toMatchObject({ readOnlyHint: true, destructiveHint: false });
 			expect(Object.keys(t.outputSchema.properties).length).toBeGreaterThan(0);
 		}
+	});
+	it('registers the same tools in the browser (WebMCP) as on the server', async () => {
+		const registered: Record<string, unknown>[] = [];
+		vi.stubGlobal('document', { modelContext: { registerTool: async (t: Record<string, unknown>) => registered.push(t) } });
+		await import('../../scripts/webmcp');
+		vi.unstubAllGlobals();
+		const pick = ({ name, title, description, inputSchema }: Record<string, unknown>) => ({ name, title, description, inputSchema });
+		expect(registered.map(pick)).toEqual(TOOLS.map((t) => pick({ ...t })));
 	});
 	it('maps a request to a tool call, and apiUrl does the opposite', async () => {
 		const args = { episode: '2026-11-522-x', from_seconds: 0, to_seconds: 60 };

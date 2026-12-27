@@ -5,7 +5,7 @@ Last update: 2026-12-27.
 
 ## Decisions for Ran
 
-### Agent readiness, orank scan (2026-12-27, score 51/100 before the work)
+### Agent readiness, orank scan (2026-12-27, score 51 before, 78 after the first deploy)
 
 Done 2026-12-27 (Worker deployed, site pushed): REST API and `/openapi.json`, JSON errors, MCP annotations and output schemas, WebMCP, agent skills index, `/index.md`, `/auth.md`, `/api.html`, "When to use this" in llms.txt, "Reversim" in the home page title.
 
@@ -13,7 +13,7 @@ Done 2026-12-27 (Worker deployed, site pushed): REST API and `/openapi.json`, JS
 |---|------|-----|
 | R2 | Publish to the MCP Registry: needs a TXT record on reversim.com (steps in `mcp/README.md`) | Ran |
 | R3 | Markdown negotiation (`Accept: text/markdown` on `/`): GitHub Pages cannot do it. It needs the Cloudflare proxy and a Worker in front of www.reversim.com. Claude recommends no: 1 bonus point, and a new part that can break the site | Ran |
-| R4 | Rescan at https://ora.ai/score/reversim.com. The search-rank checks (7 points) change only after search engines index the new pages | Claude |
+| R4 | Search rank for the API and MCP pages (4 points): search engines must index them first. Scan again in some weeks | Claude |
 
 ### Status (2026-12-06)
 

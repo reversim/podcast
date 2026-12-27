@@ -11,7 +11,8 @@ It lets an AI assistant search what was said in the podcast and link to the exac
 ## REST API
 
 The same tools are a REST API: `GET /api/v1/…` (`src/api.ts`, one route for each tool). `src/tools.ts` holds the tool definitions.
-`/openapi.json` (on this Worker and on www.reversim.com), `https://www.reversim.com/api.html` and the in-page WebMCP tools of the site (`src/scripts/webmcp.ts`) are made from these definitions.
+`/openapi.json` (on this Worker and on www.reversim.com) and `https://www.reversim.com/api.html` are made from these definitions.
+The in-page WebMCP tools of the site (`src/scripts/webmcp.ts`) are a written copy, because scanners read them from the source. A test keeps the copy equal.
 Errors are JSON: `{ "error": { "code", "message", "hint", "docs" } }`. The access count does not include REST requests.
 
 When a tool result changes, change its `outputSchema` too: a client can reject a result that does not match.
