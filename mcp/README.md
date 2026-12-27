@@ -55,18 +55,16 @@ The Worker sends this limit in the `RateLimit-Policy` header. When the rule chan
 
 ## MCP Registry
 
-`server.json` is the entry for the official registry (https://registry.modelcontextprotocol.io), with the name `com.reversim/podcast`.
-The name needs proof of the domain: a TXT record on `reversim.com` (the apex, not a subdomain). Keep `key.pem` out of the repo.
+`server.json` is the entry in the official registry (https://registry.modelcontextprotocol.io), with the name `com.reversim.mcp/podcast`.
+The proof of the name is `https://mcp.reversim.com/.well-known/mcp-registry-auth` (the public key, `REGISTRY_KEY` in `src/index.ts`).
+The private key is on Ran's computer, `~/.config/reversim/mcp-registry-key.pem`. Never put it in the repo. If it is lost, make a new key and change `REGISTRY_KEY`.
+
+A published version cannot change. To publish again, increase the version in `src/index.ts`, `server.json` and the card files, deploy, then:
 
 ```bash
 brew install mcp-publisher openssl@3
 SSL="$(brew --prefix openssl@3)/bin/openssl"
-$SSL genpkey -algorithm Ed25519 -out ~/reversim-mcp-key.pem
-echo "v=MCPv1; k=ed25519; p=$($SSL pkey -in ~/reversim-mcp-key.pem -pubout -outform DER | tail -c 32 | base64)"   # the TXT value
-# Add the TXT record in Cloudflare (name: @), wait some minutes, then:
 cd mcp
-MCP_PRIVATE_KEY="$($SSL pkey -in ~/reversim-mcp-key.pem -noout -text | sed -n '/priv:/,/pub:/p' | sed '1d;$d' | tr -d ' :\n')" mcp-publisher login dns --domain reversim.com
+MCP_PRIVATE_KEY="$($SSL pkey -in ~/.config/reversim/mcp-registry-key.pem -noout -text | sed -n '/priv:/,/pub:/p' | sed '1d;$d' | tr -d ' :\n')" mcp-publisher login http --domain mcp.reversim.com
 mcp-publisher publish
 ```
-
-Publish again after each version change.

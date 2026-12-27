@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "com.reversim/podcast",
+  "name": "com.reversim.mcp/podcast",
   "title": "Reversim Podcast archive",
   "description": "Search episodes and transcripts of Reversim, the Hebrew podcast for software developers",
   "version": "1.2.0",

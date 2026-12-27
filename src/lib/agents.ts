@@ -154,6 +154,7 @@ How to call it: use the MCP server ${MCP_URL} when you support MCP. If you do no
 - [OpenAPI specification](${site}/openapi.json)
 - [Authentication](${site}/auth.md): no credentials are necessary
 - [Catalog of agent resources](${site}/.well-known/ard.json): the MCP server, the API and the skill
+- [MCP Registry entry](https://registry.modelcontextprotocol.io/v0/servers?search=com.reversim.mcp/podcast): com.reversim.mcp/podcast
 - [Source code of the site and the MCP server](https://github.com/reversim/podcast)
 - [MCP server card](${site}/.well-known/mcp/server-card.json)
 - [Agent skill](${site}/skills/podcast/SKILL.md): how to find, read and cite episodes. Read it and use it to answer a question about the podcast.

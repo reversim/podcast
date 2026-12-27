@@ -13,6 +13,7 @@ export interface Env {
 const PROTOCOL = '2025-06-18';
 const SERVER = { name: 'reversim-podcast', title: 'רברס עם פלטפורמה — ארכיון הפרקים', version: '1.2.0' };
 const MAX_BODY = 64 * 1024;
+const REGISTRY_KEY = '2HimU9uALdYKiJhahHDpx5WxA6U63fT54khvXCjOxCM=';
 
 type Args = Record<string, unknown>;
 
@@ -255,7 +256,7 @@ const json = (body: unknown, status = 200, headers: Record<string, string> = {})
 export function serverCard(origin: string, site: string) {
 	return {
 		$schema: 'https://static.modelcontextprotocol.io/schemas/mcp-server-card/v1.json',
-		name: 'com.reversim/podcast',
+		name: 'com.reversim.mcp/podcast',
 		title: 'Reversim Podcast archive (רברס עם פלטפורמה)',
 		version: SERVER.version,
 		description: 'Search the episodes and transcripts of the Hebrew software engineering podcast Reversim (since 2009). Read-only, free, no login.',
@@ -275,6 +276,10 @@ export default {
 	async fetch(request: Request, env: Env, ctx: ExecutionContext): Promise<Response> {
 		const url = new URL(request.url);
 		if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: CORS });
+		// Proof for the official MCP Registry that this host is ours (public key; README, "MCP Registry").
+		if (url.pathname === '/.well-known/mcp-registry-auth' && request.method === 'GET') {
+			return new Response(`v=MCPv1; k=ed25519; p=${REGISTRY_KEY}\n`, { headers: { 'content-type': 'text/plain; charset=utf-8' } });
+		}
 		if (url.pathname === '/' && request.method === 'GET') {
 			return new Response(
 				`Reversim podcast MCP server.\nEndpoint: ${url.origin}/mcp (Streamable HTTP).\nREST API: ${url.origin}/api/v1 (OpenAPI: ${url.origin}/openapi.json).\nTools: ${TOOLS.map((t) => t.name).join(', ')}.\nSite: ${env.SITE}\n`,
