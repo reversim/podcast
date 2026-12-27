@@ -5,7 +5,7 @@ Last update: 2026-12-27.
 
 ## Decisions for Ran
 
-### Agent readiness, orank scan (2026-12-27, score 51 before, 80 after WebMCP and the icon)
+### Agent readiness, orank scan (2026-12-27, score 51 before, 85 after three rounds)
 
 Done 2026-12-27 (Worker deployed, site pushed): REST API and `/openapi.json`, JSON errors, MCP annotations and output schemas, WebMCP, agent skills index, `/index.md`, `/auth.md`, `/api.html`, "When to use this" in llms.txt, "Reversim" in the home page title, `/.well-known/ard.json`, `RateLimit-Policy` header, `AGENTS.md`.
 
@@ -14,6 +14,9 @@ Done 2026-12-27 (Worker deployed, site pushed): REST API and `/openapi.json`, JS
 | R2 | Publish to the MCP Registry: needs a TXT record on reversim.com (steps in `mcp/README.md`) | Ran |
 | R3 | Markdown negotiation (`Accept: text/markdown` on `/`): GitHub Pages cannot do it. It needs the Cloudflare proxy and a Worker in front of www.reversim.com. Claude recommends no: 1 bonus point, and a new part that can break the site | Ran |
 | R4 | Search rank for the API and MCP pages (4 points): search engines must index them first. Scan again in some weeks | Claude |
+| R5 | orank also grades `summit2026.reversim.com/mcp` (Summit project, not this repo): no output schemas, an unknown tool gives no error code, and 1 tool with a write name has a hint that says it is safe | Ran, in the Summit repo |
+| R6 | API deprecation policy (for example 90 days of notice) and a privacy page: Ran decides the promise and approves the text | Ran |
+| R7 | Publish the podcast skill on skills.sh (public listing) | Ran approves |
 
 ### Status (2026-12-06)
 
