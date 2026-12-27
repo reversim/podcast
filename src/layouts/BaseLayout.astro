@@ -10,6 +10,7 @@ const {
 	canonical,
 	image = '/podcast-cover.png',
 	ogType = 'website',
+	noindex = false, // for the 404 page: no canonical link, and not in search engines
 	largeImage, // { width, height } when the image is a wide share image
 } = Astro.props;
 // GitHub Pages serves every page at both /x and /x.html. Point Google at the .html form,
@@ -30,8 +31,8 @@ const gaId = import.meta.env.PUBLIC_GA_ID ?? 'G-Y4CQKFBQGR';
 		<meta name="generator" content={Astro.generator} />
 		<title>{title}</title>
 		<meta name="description" content={description} />
-		<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
-		<link rel="canonical" href={canonicalUrl} />
+		<meta name="robots" content={noindex ? 'noindex' : 'index, follow, max-image-preview:large, max-snippet:-1'} />
+		{!noindex && <link rel="canonical" href={canonicalUrl} />}
 		<meta property="og:site_name" content="רברס עם פלטפורמה" />
 		<meta property="og:locale" content="he_IL" />
 		<meta property="og:type" content={ogType} />

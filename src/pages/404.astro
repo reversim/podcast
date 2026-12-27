@@ -1,0 +1,41 @@
+---
+// GitHub Pages shows this page, with status 404, for each address that does not exist.
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { withBase } from '../lib/urls';
+import { TOPIC_LABELS } from '../lib/catalog';
+---
+
+<BaseLayout title="הדף לא נמצא | רברס עם פלטפורמה" description="הדף לא נמצא. אפשר לחפש פרק או לעבור לרשימת הפרקים." noindex>
+	{/* Old Blogger label links (/search/label/kafka) start a search for the label. The search box in the header reads "?q=". */}
+	<script slot="head" is:inline>
+		(function () {
+			var m = location.pathname.match(/^\/search\/label\/([^/]+)/);
+			if (!m || new URLSearchParams(location.search).get('q')) return;
+			try {
+				history.replaceState(null, '', location.pathname + '?q=' + encodeURIComponent(decodeURIComponent(m[1])));
+			} catch (e) {}
+		})();
+	</script>
+	<section class="article" data-pagefind-ignore="all">
+		<h1>הדף לא נמצא (404)</h1>
+		<div class="content">
+			<p>הכתובת הזאת לא קיימת באתר. אפשר לחפש פרק בתיבת החיפוש שלמעלה, או לעבור לאחד הדפים האלה:</p>
+			<ul>
+				<li><a href={withBase('/')}>דף הבית</a></li>
+				<li><a href={withBase('/episodes.html')}>כל הפרקים</a></li>
+				<li><a href={withBase('/archive.html')}>ארכיון לפי שנים</a></li>
+				<li><a href={withBase('/start-here.html')}>מאיפה מתחילים?</a></li>
+				<li><a href={withBase('/guests.html')}>אורחות ואורחים</a></li>
+			</ul>
+			<h2>פרקים לפי נושא</h2>
+			<ul>
+				{Object.entries(TOPIC_LABELS).map(([key, label]) => <li><a href={withBase(`/topics/${key}.html`)} dir="auto">{label}</a></li>)}
+			</ul>
+			<h2>For AI agents</h2>
+			<p dir="ltr">
+				This page does not exist. Start at <a href={withBase('/llms.txt')}>/llms.txt</a>, or search the episodes with the
+				<a href={withBase('/openapi.json')}>REST API</a> or the <a href={withBase('/mcp.html')}>MCP server</a>.
+			</p>
+		</div>
+	</section>
+</BaseLayout>
