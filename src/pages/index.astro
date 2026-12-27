@@ -23,10 +23,11 @@ const jsonLd = [
 		alternateName: ['Reversim', 'Reversim Podcast', 'רברסים'],
 		description: 'פודקאסט בעברית למפתחות ולמפתחי תוכנה: ארכיטקטורה, תשתיות, AI, ניהול הנדסה וקריירה. משדרים מאז 2009.',
 		url: site,
+		keywords: 'פודקאסט למפתחי תוכנה, ארכיטקטורה, תשתיות, AI, ניהול הנדסה',
 		inLanguage: 'he',
 		image: new URL('/podcast-cover.png', Astro.site).href,
 		webFeed: SHOW_LINKS.feed,
-		sameAs: [SHOW_LINKS.spotify, SHOW_LINKS.apple, SHOW_LINKS.deezer, SHOW_LINKS.amazon, SHOW_LINKS.youtube, SHOW_LINKS.x, SHOW_LINKS.summit],
+		sameAs: [SHOW_LINKS.spotify, SHOW_LINKS.apple, SHOW_LINKS.deezer, SHOW_LINKS.amazon, SHOW_LINKS.youtube, SHOW_LINKS.x, SHOW_LINKS.github, SHOW_LINKS.summit],
 		author: [{ '@type': 'Person', name: 'Ran Tavory' }, { '@type': 'Person', name: 'Ori Lahav' }],
 	},
 	{ '@context': 'https://schema.org', '@type': 'WebSite', name: 'רברס עם פלטפורמה', alternateName: 'Reversim', url: site, inLanguage: 'he' },
@@ -34,15 +35,16 @@ const jsonLd = [
 ---
 
 <BaseLayout
-	title="רברס עם פלטפורמה — פודקאסט למפתחי תוכנה, בעברית"
+	title="רברס עם פלטפורמה (Reversim) — פודקאסט למפתחי תוכנה, בעברית"
 	description={`פודקאסט בעברית למפתחות ולמפתחי תוכנה, מאז 2009: פרקים על ארכיטקטורה, תשתיות, AI, ניהול הנדסה וקריירה — עם סיכומים, תמלולים וקישורים.`}
 >
+	<link slot="head" rel="alternate" type="text/markdown" title="Markdown" href="/index.md" />
 	<script slot="head" type="application/ld+json" set:html={JSON.stringify(jsonLd).replace(/</g, '\\u003c')} />
 	<section class="hero">
 		<div class="hero-copy">
 			<h1>הפודקאסט של מפתחי התוכנה בישראל. מאז 2009.</h1>
 			<p>
-				רן תבורי ואורי להב מארחים את האנשים שבונים את התוכנה שמאחורי ההייטק הישראלי.
+				ב-<bdi>Reversim</bdi>, פודקאסט למפתחי תוכנה בעברית, רן תבורי ואורי להב מארחים את האנשים שבונים את התוכנה שמאחורי ההייטק הישראלי.
 				פרקים על ארכיטקטורה, תשתיות, AI, ניהול הנדסה וקריירה — עם סיכומים, תמלולים וקישורים.
 			</p>
 			<div class="hero-actions">

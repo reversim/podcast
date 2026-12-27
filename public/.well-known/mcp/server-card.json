@@ -2,13 +2,13 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/mcp-server-card/v1.json",
   "name": "com.reversim/podcast",
   "title": "Reversim Podcast archive (רברס עם פלטפורמה)",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Search the episodes and transcripts of the Hebrew software engineering podcast Reversim (since 2009). Read-only, free, no login.",
   "websiteUrl": "https://www.reversim.com/mcp.html",
   "serverInfo": {
     "name": "reversim-podcast",
     "title": "רברס עם פלטפורמה — ארכיון הפרקים",
-    "version": "1.1.0"
+    "version": "1.2.0"
   },
   "protocolVersion": "2025-06-18",
   "transport": {
@@ -47,7 +47,7 @@
     },
     {
       "name": "list_recent_episodes",
-      "description": "List the newest episodes, newest first."
+      "description": "List the newest episodes, newest first. Use it for questions about the latest episode. Returns the same fields as search_episodes."
     },
     {
       "name": "list_topics",

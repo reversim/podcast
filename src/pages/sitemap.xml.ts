@@ -18,6 +18,7 @@ export async function GET({ site }: { site: URL }) {
 		{ loc: '/explore.html' },
 		{ loc: '/wiki.html' },
 		{ loc: '/mcp.html' },
+		{ loc: '/api.html' },
 		{ loc: '/share-guide.html' },
 		...Object.keys(TOPIC_LABELS).map((topic) => ({ loc: `/topics/${topic}.html` })),
 		...Array.from({ length: pageCount }, (_, i) => ({ loc: `/page/${i + 1}.html` })),

@@ -8,4 +8,5 @@ export const SHOW_LINKS = {
 	feed: 'https://feed.reversim.com',
 	summit: 'https://summit.reversim.com/',
 	x: 'https://twitter.com/reversim',
+	github: 'https://github.com/reversim',
 };

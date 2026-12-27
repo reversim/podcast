@@ -9,10 +9,15 @@ const tools = [
 	['get_episode', 'פרטי פרק: תקציר, אורחים, נושאים וקישורים'],
 	['get_transcript', 'תמלול של פרק, כולו או קטע לפי זמנים'],
 	['list_recent_episodes', 'הפרקים האחרונים'],
+	['list_topics', 'רשימת הנושאים בארכיון'],
+	['get_topic', 'סקירה של נושא אחד והפרקים שכדאי להתחיל בהם'],
+	['get_guest', 'חיפוש אורח לפי שם, עם הפרקים שלו'],
+	['search_links', 'חיפוש בקישורים מתוך תקצירי הפרקים'],
+	['get_predictions', 'תחזיות מפרקי הקרבורטור, ומה קרה בסוף'],
 ];
 ---
 
-<BaseLayout title="חיבור עוזר AI לארכיון הפודקאסט (MCP) | רברס עם פלטפורמה" description="שרת MCP ציבורי וחינמי של רברס עם פלטפורמה: חברו את Claude, Cursor או כל עוזר AI לארכיון הפרקים, וחפשו מה נאמר ובאיזה פרק.">
+<BaseLayout title="Reversim MCP — חיבור עוזר AI לארכיון הפודקאסט | רברס עם פלטפורמה" description="שרת MCP ציבורי וחינמי של רברס עם פלטפורמה: חברו את Claude, Cursor או כל עוזר AI לארכיון הפרקים, וחפשו מה נאמר ובאיזה פרק.">
 	<h1 class="section-title">רברס עם פלטפורמה בתוך עוזר ה-AI שלכם</h1>
 	<p>
 		לפודקאסט יש שרת <a href="https://modelcontextprotocol.io" target="_blank" rel="noreferrer noopener">MCP</a> ציבורי.
@@ -56,7 +61,7 @@ const tools = [
 		</ul>
 		<p>
 			חיפוש הפרקים מכסה את כל הארכיון (כותרות, תקצירים, אורחים וחברות).
-			תמלולים מלאים זמינים מפרק 512 והלאה.
+			לרוב הפרקים יש גם תמלול אוטומטי, חוץ מפרקי Summit וחלק מהפרקים הישנים.
 		</p>
 	</section>
 	<section class="start-topic">
@@ -66,6 +71,7 @@ const tools = [
 			<li><a href="/llms.txt"><code>/llms.txt</code></a> — נקודת הכניסה: מה יש באתר ואיפה.</li>
 			<li><a href="/llms-full.txt"><code>/llms-full.txt</code></a> — כל הפרקים, שורה לכל פרק.</li>
 			<li>לכל פרק יש עותק Markdown: מחליפים <code>.html</code> ב-<code>.md</code> בכתובת הפרק.</li>
+			<li><a href="/api.html">Reversim API</a> — אותם כלים כ-REST API, בלי מפתח ובלי הרשמה.</li>
 			<li><a href="/episodes.json"><code>/episodes.json</code></a> — רשימת הפרקים כ-JSON.</li>
 			<li><a href="/.well-known/mcp/server-card.json"><code>/.well-known/mcp/server-card.json</code></a> — תיאור שרת ה-MCP לגילוי אוטומטי.</li>
 		</ul>

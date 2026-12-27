@@ -1,5 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { ftsQuery, handleRpc } from '../../../mcp/src/index';
+import { apiUrl, handleApi, openApi, ROUTES } from '../../../mcp/src/api';
+import { TOOLS, ToolError } from '../../../mcp/src/tools';
 // @ts-expect-error plain .mjs script without types
 import { toPassages } from '../../../scripts/mcp-export.mjs';
 
@@ -23,6 +25,44 @@ describe('MCP server', () => {
 	it('returns a tool error as a result, not as a protocol error', async () => {
 		const r = (await handleRpc({} as never, { jsonrpc: '2.0', id: 4, method: 'tools/call', params: { name: 'search_episodes', arguments: { query: 'ab' } } })) as { result: { isError: boolean } };
 		expect(r.result.isError).toBe(true);
+	});
+});
+
+describe('REST API', () => {
+	const get = (path: string, call: (tool: string, args: Record<string, unknown>) => Promise<unknown> = async (tool, args) => ({ tool, args }), method = 'GET') =>
+		handleApi({ method }, new URL(path, 'https://mcp.reversim.com'), call);
+
+	it('has one route for each tool, and the OpenAPI file describes all of them', () => {
+		expect(ROUTES.map((r) => r.tool).sort()).toEqual(TOOLS.map((t) => t.name).sort());
+		expect(Object.keys(openApi().paths)).toHaveLength(TOOLS.length);
+	});
+	it('marks every tool as read-only and gives it an output schema', () => {
+		for (const t of TOOLS) {
+			expect(t.annotations).toMatchObject({ readOnlyHint: true, destructiveHint: false });
+			expect(Object.keys(t.outputSchema.properties).length).toBeGreaterThan(0);
+		}
+	});
+	it('maps a request to a tool call, and apiUrl does the opposite', async () => {
+		const args = { episode: '2026-11-522-x', from_seconds: 0, to_seconds: 60 };
+		expect((await get(apiUrl('get_transcript', args)))?.body).toEqual({ tool: 'get_transcript', args });
+		expect((await get(apiUrl('search_episodes', { query: 'ניהול צוות & AI' })))?.body).toEqual({ tool: 'search_episodes', args: { query: 'ניהול צוות & AI' } });
+	});
+	it('returns errors as JSON with a code and a hint', async () => {
+		const cases: [string, number, string][] = [
+			['/api/v1/search/episodes', 400, 'invalid_parameter'],
+			['/api/v1/episodes?limit=500', 400, 'invalid_parameter'],
+			['/api/v1/episodes?limit=x', 400, 'invalid_parameter'],
+			['/api/v1/predictions?status=x', 400, 'invalid_parameter'],
+			['/api/v1/nope', 404, 'route_not_found'],
+			['/api/v1/episodes/%E0%A4%A', 404, 'route_not_found'],
+		];
+		for (const [path, status, code] of cases) {
+			expect(await get(path)).toMatchObject({ status, body: { error: { code, message: expect.any(String), hint: expect.any(String) } } });
+		}
+		const missing = await get('/api/v1/episodes/9999', async () => { throw new ToolError('No episode', 404); });
+		expect(missing).toMatchObject({ status: 404, body: { error: { code: 'not_found' } } });
+		expect(await get('/api/v1/episodes', undefined, 'POST')).toMatchObject({ status: 405 });
+		expect(await get('/mcp')).toBeNull();
 	});
 });
 

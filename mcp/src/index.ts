@@ -1,5 +1,8 @@
 // Read-only MCP server (Streamable HTTP, stateless JSON responses) over the Reversim episode archive.
-// Endpoint: POST /mcp with JSON-RPC 2.0. No login: all data is already public on www.reversim.com.
+// Endpoint: POST /mcp with JSON-RPC 2.0. The same tools are a REST API under /api/v1 (api.ts). No login: all data is already public on www.reversim.com.
+import { handleApi } from './api';
+import { TOOLS, ToolError } from './tools';
+
 export interface Env {
 	ARCHIVE: D1Database;
 	SITE: string;
@@ -8,97 +11,10 @@ export interface Env {
 }
 
 const PROTOCOL = '2025-06-18';
-const SERVER = { name: 'reversim-podcast', title: 'רברס עם פלטפורמה — ארכיון הפרקים', version: '1.1.0' };
+const SERVER = { name: 'reversim-podcast', title: 'רברס עם פלטפורמה — ארכיון הפרקים', version: '1.2.0' };
 const MAX_BODY = 64 * 1024;
 
-const TOOLS = [
-	{
-		name: 'search_episodes',
-		description:
-			'Search the episodes of the Hebrew tech podcast "רברס עם פלטפורמה" (Reversim, since 2009) by title, guest, company and show notes. Query in Hebrew or English. Returns episode ids, titles, dates, guests and a one-line summary.',
-		inputSchema: {
-			type: 'object',
-			properties: {
-				query: { type: 'string', description: 'Words to find, for example "Kafka", "ניהול צוות", a guest name or a company name.' },
-				limit: { type: 'integer', minimum: 1, maximum: 25, default: 10 },
-			},
-			required: ['query'],
-		},
-	},
-	{
-		name: 'search_transcripts',
-		description:
-			'Search inside what was said in the episodes (full transcripts, Hebrew with English technical terms). Returns passages of about one minute with the episode, the time, and a link that plays from that time. Not all old episodes have a transcript.',
-		inputSchema: {
-			type: 'object',
-			properties: {
-				query: { type: 'string', description: 'Words that were said, for example "Vendor Lock-in" or "מוח ארגוני".' },
-				episode: { type: 'string', description: 'Optional: an episode id or number, to search in one episode only.' },
-				limit: { type: 'integer', minimum: 1, maximum: 20, default: 8 },
-			},
-			required: ['query'],
-		},
-	},
-	{
-		name: 'get_episode',
-		description: 'Get one episode: title, date, guests, companies, topics, links and the full show notes. Use an episode id from a search, or the episode number.',
-		inputSchema: { type: 'object', properties: { episode: { type: 'string', description: 'Episode id or number, for example "522".' } }, required: ['episode'] },
-	},
-	{
-		name: 'get_transcript',
-		description: 'Get the transcript of one episode, or a part of it by time. A full transcript is long (about 10,000 words for an hour); ask for a time range when you can.',
-		inputSchema: {
-			type: 'object',
-			properties: {
-				episode: { type: 'string', description: 'Episode id or number.' },
-				from_seconds: { type: 'integer', minimum: 0, default: 0 },
-				to_seconds: { type: 'integer', minimum: 0, description: 'Default: 15 minutes after from_seconds.' },
-			},
-			required: ['episode'],
-		},
-	},
-	{
-		name: 'list_recent_episodes',
-		description: 'List the newest episodes, newest first.',
-		inputSchema: { type: 'object', properties: { limit: { type: 'integer', minimum: 1, maximum: 50, default: 10 } } },
-	},
-	{
-		name: 'list_topics',
-		description: 'List the 14 topics of the archive (AI, security, infrastructure and more) with the number of episodes of each.',
-		inputSchema: { type: 'object', properties: {} },
-	},
-	{
-		name: 'get_topic',
-		description: 'Get the overview of one topic: what the episodes cover, the different views they show, and the episodes to start with. The text is written by an AI from the episode summaries.',
-		inputSchema: { type: 'object', properties: { topic: { type: 'string', description: 'A topic key from list_topics, for example "security".' } }, required: ['topic'] },
-	},
-	{
-		name: 'get_guest',
-		description: 'Find a guest by name (Hebrew or English, part of a name works). Returns the episodes where the person was a guest, with company and role.',
-		inputSchema: { type: 'object', properties: { name: { type: 'string', description: 'Guest name, at least 2 characters.' } }, required: ['name'] },
-	},
-	{
-		name: 'search_links',
-		description: 'Search the links that the hosts put in the show notes (articles, GitHub repositories, videos, papers). Returns the link, its text and the episode.',
-		inputSchema: {
-			type: 'object',
-			properties: {
-				query: { type: 'string', description: 'Part of the link text or address, for example "kubernetes" or "github.com".' },
-				kind: { type: 'string', enum: ['article', 'video', 'github-repo', 'github', 'wikipedia', 'paper', 'site'], description: 'Optional: only this kind.' },
-				limit: { type: 'integer', minimum: 1, maximum: 30, default: 10 },
-			},
-			required: ['query'],
-		},
-	},
-	{
-		name: 'get_predictions',
-		description: 'Predictions that the hosts and guests made in the Carburetor episodes, with what happened. Only predictions whose status was checked and approved by the host are listed; others are not public yet.',
-		inputSchema: { type: 'object', properties: { status: { type: 'string', enum: ['came_true', 'partly', 'no', 'too_early'], description: 'Optional filter.' } } },
-	},
-];
-
 type Args = Record<string, unknown>;
-class ToolError extends Error {}
 
 const clampInt = (v: unknown, def: number, min: number, max: number) => {
 	const n = Math.floor(Number(v));
@@ -127,7 +43,7 @@ async function findEpisode(env: Env, ref: unknown) {
 	const row = /^\d{1,4}$/.test(key)
 		? await env.ARCHIVE.prepare('SELECT * FROM episodes WHERE number = ?1 ORDER BY date DESC LIMIT 1').bind(Number(key)).first<Record<string, unknown>>()
 		: await env.ARCHIVE.prepare('SELECT * FROM episodes WHERE id = ?1').bind(key.toLowerCase()).first<Record<string, unknown>>();
-	if (!row) throw new ToolError(`No episode found for "${key.slice(0, 80)}". Use search_episodes to find the id.`);
+	if (!row) throw new ToolError(`No episode found for "${key.slice(0, 80)}". Use search_episodes to find the id.`, 404);
 	return row;
 }
 
@@ -137,7 +53,7 @@ const brief = (r: Record<string, unknown>) => ({
 	has_transcript: r.has_transcript === 1,
 });
 
-async function callTool(env: Env, name: string, args: Args): Promise<unknown> {
+export async function callTool(env: Env, name: string, args: Args): Promise<unknown> {
 	switch (name) {
 		case 'search_episodes': {
 			const match = ftsQuery(String(args.query ?? ''));
@@ -174,7 +90,7 @@ async function callTool(env: Env, name: string, args: Args): Promise<unknown> {
 		}
 		case 'get_transcript': {
 			const r = await findEpisode(env, args.episode);
-			if (r.has_transcript !== 1) throw new ToolError(`Episode "${r.title}" has no transcript yet. Use get_episode for the show notes.`);
+			if (r.has_transcript !== 1) throw new ToolError(`Episode "${r.title}" has no transcript yet. Use get_episode for the show notes.`, 404);
 			const from = clampInt(args.from_seconds, 0, 0, 86400);
 			const to = clampInt(args.to_seconds, from + 900, from + 1, 86400);
 			const { results } = await env.ARCHIVE.prepare(
@@ -197,7 +113,7 @@ async function callTool(env: Env, name: string, args: Args): Promise<unknown> {
 		case 'get_topic': {
 			const key = String(args.topic ?? '').trim().toLowerCase().slice(0, 40);
 			const r = await env.ARCHIVE.prepare('SELECT * FROM topics WHERE key = ?1').bind(key).first<Record<string, unknown>>();
-			if (!r) throw new ToolError(`No topic "${key}". Use list_topics.`);
+			if (!r) throw new ToolError(`No topic "${key}". Use list_topics.`, 404);
 			return { key: r.key, label: r.label, episodes: r.episodes, url: r.url, note: 'Written by an AI from the episode summaries.', overview: r.overview, views: String(r.views || '').split('\n').filter(Boolean), start_here: JSON.parse(String(r.start_here || '[]')) };
 		}
 		case 'get_guest': {
@@ -264,7 +180,8 @@ export async function handleRpc(env: Env, msg: Rpc): Promise<unknown | null> {
 			const args = (msg.params?.arguments ?? {}) as Args;
 			try {
 				const data = await callTool(env, name, args);
-				return ok(msg.id, { content: [{ type: 'text', text: JSON.stringify(data, null, 1) }] });
+				// The same JSON twice: structuredContent for clients that read outputSchema, text for the others.
+				return ok(msg.id, { content: [{ type: 'text', text: JSON.stringify(data, null, 1) }], structuredContent: data });
 			} catch (e) {
 				// Tool problems go back as a tool result, so the model can read them and try again.
 				const text = e instanceof ToolError ? e.message : 'The archive search failed. Try again later.';
@@ -327,7 +244,8 @@ const CORS = {
 	'access-control-allow-methods': 'POST, GET, OPTIONS',
 	'access-control-allow-headers': 'content-type, accept, mcp-protocol-version, mcp-session-id, authorization, poppy-session',
 };
-const json = (body: unknown, status = 200) => new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json; charset=utf-8', ...CORS } });
+const json = (body: unknown, status = 200, headers: Record<string, string> = {}) =>
+	new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json; charset=utf-8', ...CORS, ...headers } });
 
 /** The MCP server card: what a client needs to know before it connects. */
 export function serverCard(origin: string, site: string) {
@@ -354,7 +272,7 @@ export default {
 		if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: CORS });
 		if (url.pathname === '/' && request.method === 'GET') {
 			return new Response(
-				`Reversim podcast MCP server.\nEndpoint: ${url.origin}/mcp (Streamable HTTP).\nTools: ${TOOLS.map((t) => t.name).join(', ')}.\nSite: ${env.SITE}\n`,
+				`Reversim podcast MCP server.\nEndpoint: ${url.origin}/mcp (Streamable HTTP).\nREST API: ${url.origin}/api/v1 (OpenAPI: ${url.origin}/openapi.json).\nTools: ${TOOLS.map((t) => t.name).join(', ')}.\nSite: ${env.SITE}\n`,
 				{ headers: { 'content-type': 'text/plain; charset=utf-8', ...CORS } },
 			);
 		}
@@ -362,6 +280,8 @@ export default {
 		if (request.method === 'GET' && (url.pathname === '/.well-known/mcp/server-card.json' || url.pathname === '/.well-known/mcp.json')) {
 			return json(serverCard(url.origin, env.SITE));
 		}
+		const api = await handleApi(request, url, (name, args) => callTool(env, name, args));
+		if (api) return json(api.body, api.status, api.headers);
 		if (url.pathname !== '/mcp') return json({ error: 'not found' }, 404);
 		// This server has no server-to-client stream and no sessions.
 		if (request.method !== 'POST') return new Response(null, { status: 405, headers: { allow: 'POST, OPTIONS', ...CORS } });

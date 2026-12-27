@@ -1,8 +1,10 @@
 // Plain-text and Markdown output for AI agents: /llms.txt, /llms-full.txt and a .md copy of each post.
 // Pure functions only (no Astro imports), so vitest can test them.
+import { createHash } from 'node:crypto';
 import * as cheerio from 'cheerio';
 import { formatTime, type TranscriptLine } from './episode';
 import type { CatalogEntry } from './catalog';
+import { TOOLS } from '../../mcp/src/tools';
 
 export const MCP_URL = 'https://mcp.reversim.com/mcp';
 
@@ -118,12 +120,26 @@ export function llmsTxt(site: string, episodes: AgentEpisode[], full = false): s
 
 > A Hebrew-language podcast for software developers in Israel, on the air since 2009. Hosts: Ran Tavory and Ori Lahav. More than 500 episodes about software architecture, infrastructure, AI, engineering management and careers. Each episode page has a summary, show notes and links. New episodes also have chapters and a full transcript.
 
-Notes for AI agents:
+## When to use this
+
+Use this archive when the user:
+
+- asks what Israeli software developers said about a technology, tool or practice (for example Kafka, Kubernetes, AI agents, team management): search the transcripts and link to the minute.
+- wants an episode to hear on a software subject, in Hebrew: search the episodes, or open a topic page.
+- asks about a guest, a company or an episode of Reversim (רברס עם פלטפורמה): get the guest or the episode.
+- looks for a link that the hosts recommended in the show notes: search the links.
+
+Do not use it for general news, for product documentation, or as proof of a technical fact. It holds opinions and conversations. For talks from the Reversim Summit conference, use the Summit archive below.
+
+How to call it: use the MCP server ${MCP_URL} when you support MCP. If you do not, send GET requests to the REST API (${site}/openapi.json). If you can only read pages, use the Markdown files. No key or login is necessary.
+
+## Notes for AI agents
 
 - The content is in Hebrew. Episode titles are frequently in English.
 - Each episode page has a Markdown copy. Replace \`.html\` with \`.md\` in the page URL.
 - To use this archive well, read the skill first: ${site}/skills/podcast/SKILL.md
-- To search the archive (titles, guests, companies and transcripts), use the MCP server: ${MCP_URL} (Streamable HTTP, no login, read-only). Tools: search_episodes, search_transcripts, get_episode, get_transcript, list_recent_episodes.
+- To search the archive (titles, guests, companies and transcripts), use the MCP server: ${MCP_URL} (Streamable HTTP, no login, read-only). Tools: ${TOOLS.map((t) => t.name).join(', ')}.
+- The same tools are a REST API, for example https://mcp.reversim.com/api/v1/search/episodes?query=kafka
 - When you cite an episode, give the episode title and link to its page. To link to a moment, add \`#t=<seconds>\` to the page URL.
 - Transcripts are automatic and can have errors.
 - The content is free to read, quote and use as input for answers. Give attribution to "רברס עם פלטפורמה" with a link.
@@ -134,6 +150,9 @@ Notes for AI agents:
 - [Episode list as JSON](${site}/episodes.json): number, title, date and URL of each episode
 - [Podcast RSS feed](https://feed.reversim.com): audio enclosures, chapters and transcripts (Podcasting 2.0 tags)
 - [Sitemap](${site}/sitemap.xml)
+- [Reversim API documentation](${site}/api.html): REST API, free, no key
+- [OpenAPI specification](${site}/openapi.json)
+- [Authentication](${site}/auth.md): no credentials are necessary
 - [MCP server card](${site}/.well-known/mcp/server-card.json)
 - [Agent skill](${site}/skills/podcast/SKILL.md): how to find, read and cite episodes. Read it and use it to answer a question about the podcast.
 
@@ -146,7 +165,6 @@ Notes for AI agents:
 - [Explore the archive](${site}/explore.html): examples, charts and statistics computed from the data
 - [Episode wiki](${site}/wiki.html): machine-made summary, key points and technologies for each episode; data in [episodes.jsonl](${site}/episodes.jsonl)
 - [Carburetor predictions](${site}/wiki/predictions.html): what the hosts predicted, with the minute; a status shows only after the host approved it
-- [Carburetor predictions](${site}/wiki/predictions.html): what the hosts predicted, with the minute; a status shows only after the host approved it
 - [Reversim Summit talks](${site}/summit-talks.html): conference talks by podcast guests
 - [About and contact](${site}/about.html)
 - [How to connect an AI assistant (MCP)](${site}/mcp.html)
@@ -155,4 +173,15 @@ Notes for AI agents:
 
 ${recent.map(episodeLine).join('\n')}
 ${full ? '' : `\n## Related: Reversim Summit\n\nThe yearly conference has its own archive: transcripts and an LLM wiki of 629 talks (2013 to 2025). Many speakers are also podcast guests.\n\n- [Summit llms.txt](https://summit.reversim.com/llms.txt): index for agents\n- [Summit agent skill](https://summit.reversim.com/skills/transcriptions/SKILL.md): how to find and cite talks\n- [Summit talks with links to the videos](${site}/summit-talks.html)\n\n## Optional\n\n- [Archive by year](${site}/archive.html)\n- [Reversim Summit conference](https://summit.reversim.com/)\n`}`;
+}
+
+/** The Agent Skills index: name and description from the front matter of each SKILL.md, and the SHA-256 of the file. */
+export function skillsIndex(files: Record<string, string>) {
+	return {
+		$schema: 'https://schemas.agentskills.io/discovery/0.2.0/schema.json',
+		skills: Object.entries(files).map(([url, text]) => {
+			const field = (name: string) => new RegExp(`^${name}: (.+)$`, 'm').exec(text)![1].trim();
+			return { name: field('name'), type: 'skill-md', description: field('description'), url, digest: `sha256:${createHash('sha256').update(text).digest('hex')}` };
+		}),
+	};
 }

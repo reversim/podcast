@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
-import { htmlToMarkdown, episodeMarkdown, llmsTxt, MCP_URL, type AgentEpisode } from '../agents';
+import { htmlToMarkdown, episodeMarkdown, llmsTxt, skillsIndex, MCP_URL, type AgentEpisode } from '../agents';
 import { serverCard } from '../../../mcp/src/index';
 
 const ep: AgentEpisode = {
@@ -41,8 +41,23 @@ describe('agent output', () => {
 		expect(txt.startsWith('# ')).toBe(true);
 		expect(txt).toMatch(/\n> /);
 		expect(txt).toContain(MCP_URL);
+		expect(txt).toContain('## When to use this');
+		expect(txt).toContain('https://www.reversim.com/openapi.json');
 		expect(txt.match(/2026-11-522-x\.md/g)).toHaveLength(30);
 		expect(llmsTxt('https://www.reversim.com', many, true).match(/2026-11-522-x\.md/g)).toHaveLength(40);
+	});
+	it('writes the agent skills index with the hash of the file', () => {
+		const text = readFileSync('public/skills/podcast/SKILL.md', 'utf8');
+		const [skill] = skillsIndex({ '/skills/podcast/SKILL.md': text }).skills;
+		expect(skill).toMatchObject({ name: 'podcast', type: 'skill-md', url: '/skills/podcast/SKILL.md' });
+		expect(skill.description).toContain('Reversim');
+		expect(skill.digest).toMatch(/^sha256:[0-9a-f]{64}$/);
+	});
+	it('keeps server.json (MCP Registry) equal to the Worker', () => {
+		const server = JSON.parse(readFileSync('mcp/server.json', 'utf8'));
+		const card = serverCard('https://mcp.reversim.com', 'https://www.reversim.com');
+		expect(server).toMatchObject({ name: card.name, version: card.version, websiteUrl: card.websiteUrl, remotes: card.remotes });
+		expect(server.description.length).toBeLessThanOrEqual(100); // limit of the registry
 	});
 	it('keeps the static MCP server card equal to the card of the Worker', () => {
 		const expected = JSON.parse(JSON.stringify(serverCard('https://mcp.reversim.com', 'https://www.reversim.com')));

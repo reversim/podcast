@@ -19,18 +19,19 @@ You need only HTTP GET for the static pages. The MCP server needs no key.
 | https://www.reversim.com/topics/<topic>.html | One of 14 topics, with its episodes. |
 | https://www.reversim.com/guests.html , /companies.html | Guests and companies, each with their episodes. |
 | https://www.reversim.com/start-here.html | Recommended episodes for new listeners. |
-| https://mcp.reversim.com/mcp | MCP server (Streamable HTTP, read-only): `search_episodes`, `search_transcripts`, `get_episode`, `get_transcript`, `list_recent_episodes`. |
+| https://mcp.reversim.com/mcp | MCP server (Streamable HTTP, read-only): `search_episodes`, `search_transcripts`, `get_episode`, `get_transcript`, `list_recent_episodes`, `list_topics`, `get_topic`, `get_guest`, `search_links`, `get_predictions`. |
+| https://mcp.reversim.com/api/v1/search/episodes?query=kafka | REST API with the same tools (GET, JSON, no key). Routes: https://www.reversim.com/openapi.json |
 
 ## Which one to use
 
-- Search by subject, guest, company, or exact words: use the MCP server. It searches titles, show notes and transcripts.
+- Search by subject, guest, company, or exact words: use the MCP server, or the REST API when you have no MCP. Both search titles, show notes and transcripts.
 - Counts and lists (how many episodes, per year): download `episodes.json`. Do not count by hand.
 - Browse a topic or a guest: use the static pages.
-- Without MCP: read `llms-full.txt`, pick the episodes, then open their `.md` copies.
+- With static files only: read `llms-full.txt`, pick the episodes, then open their `.md` copies.
 
 ## Transcripts
 
-- Only part of the archive has a transcript. New episodes (from 512) have one. Old episodes have show notes and a summary only. Say so when a transcript is missing. Do not guess what was said.
+- Only part of the archive has a transcript. More than 450 episodes have one. The posts of Summit talks and some old episodes have show notes and a summary only. The field `has_transcript` tells you. Say so when a transcript is missing. Do not guess what was said.
 - Transcripts are made by a machine. Names, numbers and technical terms can be wrong. Check a detail before you quote it. Do not present a quote as exact.
 - Each transcript line starts with a time, `[mm:ss]` or `[h:mm:ss]`.
 - Most speech is Hebrew. English terms often appear in Latin script. Search in both scripts.

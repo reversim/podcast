@@ -1,0 +1,81 @@
+---
+// Documentation of the REST API (mcp/src/api.ts). The route table is made from the same definitions as /openapi.json.
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { API_ORIGIN, ROUTES } from '../../mcp/src/api';
+import { TOOLS } from '../../mcp/src/tools';
+
+const text: Record<string, string> = {
+	list_recent_episodes: 'הפרקים האחרונים',
+	get_episode: 'פרק אחד, לפי מספר או מזהה: אורחים, נושאים ותקציר מלא',
+	get_transcript: 'תמלול של פרק, כולו או קטע לפי זמנים',
+	search_episodes: 'חיפוש פרקים לפי נושא, אורח או חברה',
+	search_transcripts: 'חיפוש במה שנאמר בפרקים, עם קישור לדקה',
+	search_links: 'חיפוש בקישורים מתוך תקצירי הפרקים',
+	list_topics: 'רשימת הנושאים',
+	get_topic: 'סקירה של נושא אחד',
+	get_guest: 'חיפוש אורח לפי שם',
+	get_predictions: 'תחזיות מפרקי הקרבורטור, ומה קרה בסוף',
+};
+const routes = ROUTES.map(({ path, tool }) => {
+	const { inputSchema } = TOOLS.find((t) => t.name === tool)!;
+	const params = Object.keys(inputSchema.properties)
+		.filter((name) => !path.includes(`{${name}}`))
+		.map((name) => ({ name, required: inputSchema.required?.includes(name) }));
+	return { path: `/api/v1${path}`, text: text[tool], params };
+});
+---
+
+<BaseLayout title="Reversim API — REST API לארכיון הפודקאסט | רברס עם פלטפורמה" description="Reversim API: גישה חינמית ב-REST לארכיון של רברס עם פלטפורמה. חיפוש פרקים, תמלולים, אורחים וקישורים ב-JSON, בלי מפתח ובלי הרשמה.">
+	<h1 class="section-title">Reversim API</h1>
+	<p>
+		REST API ציבורי לארכיון הפודקאסט: חיפוש פרקים, תמלולים, אורחים, נושאים וקישורים.
+		השירות חינמי, לקריאה בלבד, ומחזיר JSON. לא צריך מפתח ולא צריך להירשם.
+	</p>
+
+	<section class="start-topic">
+		<h2 class="section-title">דוגמה</h2>
+		<pre class="code-block"><code>{`curl '${API_ORIGIN}/api/v1/search/episodes?query=kafka&limit=3'`}</code></pre>
+		<p>
+			התיאור המלא של כל השדות נמצא בקובץ OpenAPI: <a href="/openapi.json"><code dir="ltr">/openapi.json</code></a>.
+		</p>
+	</section>
+
+	<section class="start-topic">
+		<h2 class="section-title">הכתובות</h2>
+		<ul>
+			{routes.map((r) => (
+				<li>
+					<code dir="ltr">GET {r.path}</code> — {r.text}.
+					{r.params.length > 0 && <>פרמטרים: {r.params.map((p, i) => <>{i > 0 && ', '}<code>{p.name}</code>{p.required && ' (חובה)'}</>)}.</>}
+				</li>
+			))}
+		</ul>
+	</section>
+
+	<section class="start-topic">
+		<h2 class="section-title">שגיאות ומגבלות</h2>
+		<p>גם שגיאה חוזרת כ-JSON, עם קוד, הסבר והצעה מה לעשות:</p>
+		<pre class="code-block"><code>{`{
+  "error": {
+    "code": "invalid_parameter",
+    "message": "The parameter \\"query\\" is required.",
+    "hint": "See the parameters in ${API_ORIGIN}/openapi.json.",
+    "docs": "https://www.reversim.com/api.html"
+  }
+}`}</code></pre>
+		<p>
+			כתובת IP ששולחת יותר מ-50 בקשות ב-10 שניות נחסמת ל-10 שניות. התמלולים אוטומטיים, וייתכנו בהם טעויות.
+			כשמצטטים, נותנים קרדיט לרברס עם פלטפורמה עם קישור לפרק.
+		</p>
+	</section>
+
+	<section class="start-topic">
+		<h2 class="section-title">עוד דרכים להתחבר</h2>
+		<ul>
+			<li><a href="/mcp.html">Reversim MCP</a> — אותם כלים, ישירות בתוך עוזר ה-AI שלכם.</li>
+			<li><a href="/llms.txt"><code dir="ltr">/llms.txt</code></a> — מפת האתר לסוכני AI.</li>
+			<li><a href="/auth.md"><code dir="ltr">/auth.md</code></a> — למה לא צריך הזדהות.</li>
+			<li><a href="https://github.com/reversim/podcast/tree/main/mcp" target="_blank" rel="noreferrer noopener">קוד המקור ב-GitHub</a></li>
+		</ul>
+	</section>
+</BaseLayout>
