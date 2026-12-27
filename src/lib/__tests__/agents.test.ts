@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
-import { htmlToMarkdown, episodeMarkdown, llmsTxt, skillsIndex, MCP_URL, type AgentEpisode } from '../agents';
+import { htmlToMarkdown, episodeMarkdown, llmsTxt, schemaFeed, schemaMap, skillsIndex, MCP_URL, type AgentEpisode } from '../agents';
 import { serverCard } from '../../../mcp/src/index';
 
 const ep: AgentEpisode = {
@@ -45,6 +45,13 @@ describe('agent output', () => {
 		expect(txt).toContain('https://www.reversim.com/openapi.json');
 		expect(txt.match(/2026-11-522-x\.md/g)).toHaveLength(30);
 		expect(llmsTxt('https://www.reversim.com', many, true).match(/2026-11-522-x\.md/g)).toHaveLength(40);
+	});
+	it('writes one schema.org record per episode, and a schema map that points to the feed', () => {
+		const lines = schemaFeed('https://www.reversim.com', [ep, ep]).trim().split('\n').map((l) => JSON.parse(l));
+		expect(lines).toHaveLength(2);
+		expect(lines[0]).toMatchObject({ '@type': 'PodcastEpisode', url: ep.url, name: ep.title, datePublished: '2026-11-10' });
+		expect(schemaMap('https://www.reversim.com')).toContain('<loc>https://www.reversim.com/schema/episodes.jsonl</loc>');
+		expect(readFileSync('public/robots.txt', 'utf8')).toContain('schemamap: https://www.reversim.com/schemamap.xml');
 	});
 	it('writes the agent skills index with the hash of the file', () => {
 		const text = readFileSync('public/skills/podcast/SKILL.md', 'utf8');

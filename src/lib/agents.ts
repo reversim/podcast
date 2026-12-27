@@ -149,6 +149,7 @@ How to call it: use the MCP server ${MCP_URL} when you support MCP. If you do no
 - [All episodes, with summaries](${site}/llms-full.txt): one line for each episode, newest first
 - [Episode list as JSON](${site}/episodes.json): number, title, date and URL of each episode
 - [Podcast RSS feed](https://feed.reversim.com): audio enclosures, chapters and transcripts (Podcasting 2.0 tags)
+- [Schema.org feed](${site}/schema/episodes.jsonl): one PodcastEpisode record per line, for each episode
 - [Sitemap](${site}/sitemap.xml)
 - [Reversim API documentation](${site}/api.html): REST API, free, no key
 - [OpenAPI specification](${site}/openapi.json)
@@ -167,6 +168,7 @@ How to call it: use the MCP server ${MCP_URL} when you support MCP. If you do no
 - [Companies](${site}/companies.html): each company with its episodes
 - [Explore the archive](${site}/explore.html): examples, charts and statistics computed from the data
 - [Episode wiki](${site}/wiki.html): machine-made summary, key points and technologies for each episode; data in [episodes.jsonl](${site}/episodes.jsonl)
+- [Index of the episode wiki only](${site}/wiki/llms.txt): topics, series, years, guests and companies
 - [Carburetor predictions](${site}/wiki/predictions.html): what the hosts predicted, with the minute; a status shows only after the host approved it
 - [Reversim Summit talks](${site}/summit-talks.html): conference talks by podcast guests
 - [About and contact](${site}/about.html)
@@ -176,8 +178,39 @@ How to call it: use the MCP server ${MCP_URL} when you support MCP. If you do no
 ## ${full ? 'All episodes' : 'Recent episodes'}
 
 ${recent.map(episodeLine).join('\n')}
-${full ? '' : `\n## Related: Reversim Summit\n\nThe yearly conference has its own archive: transcripts and an LLM wiki of 629 talks (2013 to 2025). Many speakers are also podcast guests.\n\n- [Summit llms.txt](https://summit.reversim.com/llms.txt): index for agents\n- [Summit agent skill](https://summit.reversim.com/skills/transcriptions/SKILL.md): how to find and cite talks\n- [Summit talks with links to the videos](${site}/summit-talks.html)\n\n## Optional\n\n- [Archive by year](${site}/archive.html)\n- [Reversim Summit conference](https://summit.reversim.com/)\n`}`;
+${full ? '' : `\n## Related: Reversim Summit\n\nThe yearly conference has its own archive: transcripts and an LLM wiki of 686 talks (2013 to 2026). Many speakers are also podcast guests.\n\n- [Summit llms.txt](https://summit.reversim.com/llms.txt): index for agents\n- [Summit agent skill](https://summit.reversim.com/skills/transcriptions/SKILL.md): how to find and cite talks\n- [Summit talks with links to the videos](${site}/summit-talks.html)\n\n## Optional\n\n- [Archive by year](${site}/archive.html)\n- [Reversim Summit conference](https://summit.reversim.com/)\n`}`;
 }
+
+/** One schema.org PodcastEpisode per line. The Schema Map in robots.txt points to this feed. */
+export function schemaFeed(site: string, episodes: AgentEpisode[]): string {
+	return episodes
+		.map((ep) =>
+			JSON.stringify({
+				'@context': 'https://schema.org',
+				'@type': 'PodcastEpisode',
+				'@id': ep.url,
+				url: ep.url,
+				name: ep.title,
+				datePublished: ep.date.toISOString().slice(0, 10),
+				inLanguage: 'he',
+				...(ep.episode ? { episodeNumber: ep.episode } : {}),
+				...(ep.summary ? { description: ep.summary } : {}),
+				...(ep.audioUrl ? { associatedMedia: { '@type': 'MediaObject', contentUrl: ep.audioUrl } } : {}),
+				partOfSeries: { '@type': 'PodcastSeries', name: 'רברס עם פלטפורמה', url: `${site}/` },
+			}),
+		)
+		.join('\n') + '\n';
+}
+
+/** Schema Map (https://github.com/nlweb-ai/website/blob/main/SCHEMA_SPEC.md). */
+export const schemaMap = (site: string) => `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:sf="http://schema.org/schemas/schemafeed/0.1">
+  <url>
+    <loc>${site}/schema/episodes.jsonl</loc>
+    <sf:contentType>structuredData/schema.org</sf:contentType>
+  </url>
+</urlset>
+`;
 
 /** The Agent Skills index: name and description from the front matter of each SKILL.md, and the SHA-256 of the file. */
 export function skillsIndex(files: Record<string, string>) {

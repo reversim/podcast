@@ -18,7 +18,7 @@ const description = listDescription(
 ---
 
 <BaseLayout title={`עמוד ${page.currentPage} | רברס עם פלטפורמה`} description={description}>
-	<h2 class="section-title">עוד פרקים</h2>
+	<h1 class="section-title">עוד פרקים, עמוד {page.currentPage}</h1>
 	<div class="posts-grid">
 		{page.data.map((post) => (
 			<PostCard post={post} />
