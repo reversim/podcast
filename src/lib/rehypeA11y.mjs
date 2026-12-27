@@ -15,6 +15,10 @@ const attr = (text) => text.replace(/&/g, '&amp;').replace(/"/g, '&quot;').repla
 export function nameMediaHtml(html, postTitle) {
 	const alt = attr(postTitle ? `תמונה מתוך: ${postTitle}` : 'תמונה');
 	return html
+		// The post title is the h1 of the page.
+		.replace(/<(\/?)h1\b/gi, '<$1h2')
+		// A heading with no text is only an empty line. A screen reader still announces it.
+		.replace(/<(h[1-6])\b[^>]*>(?:\s|&nbsp;|<br\s*\/?>)*<\/\1>/gi, '<br>')
 		// A link with an address and no content is invisible, but the keyboard stops on it. Remove it. Keep named anchors.
 		.replace(/<a\b(?=[^>]*\shref\s*=)(?![^>]*\s(?:name|id)\s*=)[^>]*>((?:\s|&nbsp;|<br\s*\/?>|<(b|i|u|span)\b[^>]*>\s*<\/\2>)*)<\/a>/gi, '$1')
 		// An image that is the only content of a link gives the link its name, so an empty alt is not enough there.
@@ -27,6 +31,7 @@ export function nameMediaHtml(html, postTitle) {
 export function nameMedia(node, postTitle) {
 	if (node.type === 'element') {
 		const props = (node.properties ??= {});
+		if (node.tagName === 'h1') node.tagName = 'h2';
 		if (node.tagName === 'img' && props.alt === undefined) {
 			props.alt = postTitle ? `תמונה מתוך: ${postTitle}` : 'תמונה';
 		}

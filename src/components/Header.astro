@@ -48,6 +48,8 @@ const enableSearch = import.meta.env.PROD;
 							zero_results: 'לא נמצאו תוצאות עבור [SEARCH_TERM]',
 						},
 					});
+					// Pagefind gives the field only a placeholder and a title. A screen reader needs a name.
+					document.querySelector('#search input')?.setAttribute('aria-label', 'חיפוש בפרקים');
 					// "?q=term" in the URL starts a search. Old Blogger search links point here.
 					const q = new URLSearchParams(location.search).get('q');
 					if (q) ui.triggerSearch(q);

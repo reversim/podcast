@@ -385,7 +385,7 @@ img {
 	border-color: color-mix(in oklab, var(--accent) 35%, var(--line) 65%);
 }
 
-.post-card h3 {
+.post-card-title {
 	margin: 0;
 	font-size: 1.05rem;
 	line-height: 1.42;
@@ -1090,8 +1090,25 @@ img {
 	color: #e6edf7;
 	padding: 0.9rem 1.1rem;
 	border-radius: 12px;
-	overflow-x: auto;
+	white-space: pre-wrap; /* no sideways scrolling, which a keyboard cannot reach */
+	overflow-wrap: anywhere;
 	font-family: 'IBM Plex Mono', 'JetBrains Mono', monospace;
 	font-size: 0.9rem;
 	line-height: 1.5;
+}
+
+/* Lists of links: at least 24 CSS pixels high for each link (WCAG 2.5.8). */
+main li > a:only-child {
+	display: inline-block;
+	min-height: 24px;
+}
+
+/* A larger target for links in post lists. Inline padding does not move the text. */
+.content li a {
+	padding-block: 4px;
+}
+
+/* Keeps the hidden table captions inside the scroll area. Without this, the page scrolls sideways on phones. */
+.ch-scroll {
+	position: relative;
 }

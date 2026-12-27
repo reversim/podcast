@@ -23,9 +23,9 @@ const deferredPosts = posts.slice(initialCount).map((post) => ({
 					{post.data.episode && <span class="episode-number">פרק {post.data.episode}</span>}
 					<span>{post.data.date.toLocaleDateString('he-IL')}</span>
 				</div>
-				<h3 class="episode-title">
+				<h2 class="episode-title">
 					<a href={getPostPermalink(post)}>{post.data.title}</a>
-				</h3>
+				</h2>
 				{post.data.audio_url && (
 					<div class="audio-player">
 						<audio controls preload="none" src={post.data.audio_url}></audio>
@@ -73,7 +73,7 @@ const deferredPosts = posts.slice(initialCount).map((post) => ({
 				meta.appendChild(date);
 				article.appendChild(meta);
 
-				const title = document.createElement('h3');
+				const title = document.createElement('h2');
 				title.className = 'episode-title';
 				const titleLink = document.createElement('a');
 				titleLink.href = episode.permalink;

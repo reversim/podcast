@@ -4,7 +4,9 @@ import type { PostEntry } from '../lib/posts';
 import { catalog } from '../lib/catalog';
 import { coverThumbUrl } from '../lib/episodeArt';
 
-const { post } = Astro.props as { post: PostEntry };
+// `level`: h3 below a section heading, h2 when the card list comes directly after the page heading.
+const { post, level = 3 } = Astro.props as { post: PostEntry; level?: 2 | 3 };
+const Heading = `h${level}` as 'h2' | 'h3';
 const permalink = getPostPermalink(post);
 const coverImageUrl = coverThumbUrl(post.id, post.data.cover_image);
 const blurb = post.data.summary ?? catalog[post.id]?.hook;
@@ -27,7 +29,7 @@ const dateLabel = post.data.date.toLocaleDateString('he-IL', {
 		<span>{dateLabel}</span>
 		{post.data.episode && <span>פרק {post.data.episode}</span>}
 	</div>
-	<h3 dir="auto"><a href={permalink} dir="auto">{post.data.title}</a></h3>
+	<Heading class="post-card-title" dir="auto"><a href={permalink} dir="auto">{post.data.title}</a></Heading>
 	{blurb && <p>{blurb}</p>}
 	{post.data.tags && post.data.tags.length > 0 && (
 		<div class="post-tags">

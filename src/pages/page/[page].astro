@@ -21,7 +21,7 @@ const description = listDescription(
 	<h1 class="section-title">עוד פרקים, עמוד {page.currentPage}</h1>
 	<div class="posts-grid">
 		{page.data.map((post) => (
-			<PostCard post={post} />
+			<PostCard post={post} level={2} />
 		))}
 	</div>
 	<Pagination page={page} />

@@ -31,7 +31,7 @@ function axes(xs: (string | number)[], yMax: number, fmt: (n: number) => string,
 }
 
 function table(caption: string, head: string[], rows: (string | number)[][]): string {
-	return `<details class="ch-data"><summary>הצגת הנתונים כטבלה</summary><div class="ch-scroll"><table><caption class="sr-only">${esc(caption)}</caption><thead><tr>${head.map((h) => `<th scope="col">${esc(h)}</th>`).join('')}</tr></thead><tbody>${rows.map((r) => `<tr>${r.map((c, i) => (i === 0 ? `<th scope="row">${esc(c)}</th>` : `<td>${esc(c)}</td>`)).join('')}</tr>`).join('')}</tbody></table></div></details>`;
+	return `<details class="ch-data"><summary>הצגת הנתונים כטבלה</summary><div class="ch-scroll" role="region" aria-label="${esc(caption)}, טבלה" tabindex="0"><table><caption class="sr-only">${esc(caption)}</caption><thead><tr>${head.map((h) => (h ? `<th scope="col">${esc(h)}</th>` : '<td></td>')).join('')}</tr></thead><tbody>${rows.map((r) => `<tr>${r.map((c, i) => (i === 0 ? `<th scope="row">${esc(c)}</th>` : `<td>${esc(c)}</td>`)).join('')}</tr>`).join('')}</tbody></table></div></details>`;
 }
 
 function legend(items: { name: string; color: string }[]): string {
@@ -97,7 +97,7 @@ export function heat(label: string, cols: (string | number)[], rows: { label: st
 		const a = v <= 0 ? 0 : 0.12 + 0.88 * Math.min(v / max, 1);
 		return `background:rgba(15,74,150,${a.toFixed(2)});color:${a > 0.5 ? '#fff' : 'inherit'}`;
 	};
-	return `<figure class="ch ch-heat"><div class="ch-scroll"><table dir="ltr"><caption class="sr-only">${esc(label)}</caption><thead><tr><th scope="col"></th>${cols.map((c) => `<th scope="col">${esc(String(c).slice(-2))}</th>`).join('')}</tr></thead><tbody>${rows.map((r) => `<tr><th scope="row" dir="auto">${esc(r.label)}</th>${r.values.map((v, i) => `<td style="${cell(v)}" title="${esc(r.label)} · ${esc(cols[i])}: ${esc(fmt(v))}">${v ? esc(fmt(v)) : ''}</td>`).join('')}</tr>`).join('')}</tbody></table></div></figure>`;
+	return `<figure class="ch ch-heat"><div class="ch-scroll" role="region" aria-label="${esc(label)}, טבלה" tabindex="0"><table dir="ltr"><caption class="sr-only">${esc(label)}</caption><thead><tr><td></td>${cols.map((c) => `<th scope="col">${esc(String(c).slice(-2))}</th>`).join('')}</tr></thead><tbody>${rows.map((r) => `<tr><th scope="row" dir="auto">${esc(r.label)}</th>${r.values.map((v, i) => `<td style="${cell(v)}" title="${esc(r.label)} · ${esc(cols[i])}: ${esc(fmt(v))}">${v ? esc(fmt(v)) : ''}</td>`).join('')}</tr>`).join('')}</tbody></table></div></figure>`;
 }
 
 /** Horizontal bars as HTML. */
