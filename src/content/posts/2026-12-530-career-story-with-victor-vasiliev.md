@@ -3,7 +3,7 @@ title: "530: סיפור קריירה עם ויקטור וסילייב"
 date: 2026-12-29T00:00:00.000Z
 episode: 530
 audio_url: https://m2.reversim.com/reversim530-career_story_with_victor_vasiliev.mp3
-cover_image: /images/Google-Logo.png
+cover_image: /images/Lenovo-Logo.png
 ---
 
 פרק מספר 530 של רברס עם פלטפורמה – הפרק שסוגר את השנה. רן תבורי ואורי להב מארחים את ויקטור וסילייב, כיום מהנדס במרכז המחקר החדש של לנובו בישראל, לשיחה פתוחה על מסלול קריירה לא שגרתי. ויקטור משתף בחוויות מסטארטאפים קטנים, הקמת מיזם עצמאי בעולם ה-ConTech, ועד למעבר לאנטרפרייז עולמי.
