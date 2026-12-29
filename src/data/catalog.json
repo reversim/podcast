@@ -15651,5 +15651,25 @@
 		],
 		"hook": "עיבוד והנגשת ארכיונים היסטוריים באמצעות מודלי שפה, גרפי ידע והתאמת אתרי תוכן לסוכני AI.",
 		"evergreen": 3
+	},
+	"2026-12-530-career-story-with-victor-vasiliev": {
+		"kind": "interview",
+		"guests": [
+			{
+				"name_he": "ויקטור וסילייב",
+				"name_en": "",
+				"company": "Lenovo",
+				"role": "מהנדס במרכז המחקר"
+			}
+		],
+		"companies": [
+			"Lenovo"
+		],
+		"topics": [
+			"career",
+			"management"
+		],
+		"hook": "מסלול קריירה מאיש QA בסטארטאפ קטן, דרך יזמות ותפקיד VP R&D, ועד לחזרה לתפקיד Hands-on באנטרפרייז.",
+		"evergreen": 5
 	}
 }
