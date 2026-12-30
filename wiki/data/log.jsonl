@@ -698,3 +698,5 @@
 {"at": "2026-12-17T11:31:18", "kind": "collect", "job": "batches/bsmtew0362dgcezz3iyyhd8d986uiar3z79b", "ok": 1, "bad": 0, "tokens_in": 14391, "tokens_out": 1442, "cost_usd": 0.008}
 {"at": "2026-12-24T11:22:37", "kind": "submit", "job": "batches/pkvo47x4p63912www9ps25oaggeadis4y5lv", "episodes": 1, "model": "gemini-3.8-flash"}
 {"at": "2026-12-24T11:25:39", "kind": "collect", "job": "batches/pkvo47x4p63912www9ps25oaggeadis4y5lv", "ok": 1, "bad": 0, "tokens_in": 12415, "tokens_out": 1393, "cost_usd": 0.007}
+{"at": "2026-12-30T17:26:46", "kind": "submit", "job": "batches/4xhcqpi4q998fr9ter1v0nymxpbdj3brpcgs", "episodes": 1, "model": "gemini-3.8-flash"}
+{"at": "2026-12-30T17:30:49", "kind": "collect", "job": "batches/4xhcqpi4q998fr9ter1v0nymxpbdj3brpcgs", "ok": 1, "bad": 0, "tokens_in": 14178, "tokens_out": 1585, "cost_usd": 0.008}

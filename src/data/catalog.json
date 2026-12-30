@@ -15651,5 +15651,25 @@
 		],
 		"hook": "עיבוד והנגשת ארכיונים היסטוריים באמצעות מודלי שפה, גרפי ידע והתאמת אתרי תוכן לסוכני AI.",
 		"evergreen": 3
+	},
+	"2026-12-530-career-story-with-victor-vasiliev": {
+		"kind": "interview",
+		"guests": [
+			{
+				"name_he": "ויקטור וסילייב",
+				"name_en": "",
+				"company": "Lenovo",
+				"role": "מהנדס"
+			}
+		],
+		"companies": [
+			"Lenovo"
+		],
+		"topics": [
+			"career",
+			"security"
+		],
+		"hook": "ויקטור וסילייב משתף במסלול הקריירה שלו מסטארטאפים קטנים והקמת מיזם ועד למעבר לחברת אנטרפרייז גלובלית.",
+		"evergreen": 5
 	}
 }
